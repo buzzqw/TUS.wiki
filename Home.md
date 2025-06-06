@@ -2,3 +2,7 @@
 
 Benvenuto nella wiki del progetto TUS.
 
+## OBSSv2 - Wiki
+
+- 2025-06-06 - [OBSSv2](2025-06-06-OBSSv2)
+- 2025-06-06 - [OBSSv2-eng](2025-06-06-OBSSv2-eng)
