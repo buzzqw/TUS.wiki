@@ -1,28 +1,28 @@
-{**Old Bell School System**}   {**(\textbf{OBSS**)   { {Fantasy Adventure Game 
+{**Old Bell School System**} {**(**OBSS**) { {Fantasy Adventure Game
 
----
+—
 
 Dedicato all'unica Donna mai amata, colei che ogni giorno mi accompagna nei sogni
 
 Mai rinunciare ai tuoi desideri, persevera fino ad renderli reali.
 
->> 
----
+>>
+—
 
 **Playtesting**: Federica Angeli, Simona Bissi, Fabrizio Bonetti, Francesco Converso, Carlo Dall'Ara, Lucia Dolcini, Michele Faedi, Dario Galassi, Micaela Gramellini, Stefano Mannino, Samuele Mazzotti, Emanuele Pezzi, Leonardo Pezzi, Gian Luca Fava, Nicola Ricottone, Marco Valmori, Edoardo Zanzani, Isotta Zanzani, SicuramenteNonMirko,
 
 **Condizioni d'uso**: OBSS, Old Bell School System, è un marchio registrato di Andres Zanzani (azanzani@gmail.com), licenziato con Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). Consultare i dettagli nel capitolo Licenza.
----
+—
 
 >> "May you make all your Saving Throws!" Frank Mentzer, Spring 1985. Master Player's Book
 
----
+—
 
->> 
+>>
 Il fatto che gli uomini non imparino molto dalla storia è la lezione più importante che la storia ci insegna. (Aldous Huxley)
 
 >>
->> 
+>>
 
 # La storia fino ad adesso...
 
@@ -57,13 +57,13 @@ All'alba del trentesimo giorno Tàhil proclamò l'Editto della Rifondazione. Nuo
 
 Intanto e per 1 anno intero i draghi distrussero e uccisero qualsiasi cosa, qualunque persona. Nessun esercito sopravvisse, nessun governo rimase in carica, nessuna nazione si poteva ancora chiamare tale.
 
-I Terrestri erano stati puniti per il loro affronto, solo un 10\% della popolazione era sopravvissuta.
+I Terrestri erano stati puniti per il loro affronto, solo un 10
 
 Questi nuovi esseri distruggevano, facevano scomparire, sprofondare, ribaltare, alteravano intere città, mutavano gli ambienti, gli animali, facevano comparire nuove specie. Dal nulla apparivano orde di mostri descritti nei libri di gioco dei bambini. La realtà era per loro un capriccio da manipolare secondo i loro eccentrici gusti.
 
 Non esistevano più le nazioni come le conoscevamo, la stessa natura era mutata nelle forme più aliene possibili. Molte zone erano deserti nucleari, inospitali e letali per chiunque, o quasi.
 
-Poi le entità, tranne Tàhil ed i draghi, sparirono nel nulla, per sei mesi. Passati questi 6 mesi i sogni dei pochi esseri rimasti incominciarono ad essere assaliti da visioni di altri \emph, altre entità.
+Poi le entità, tranne Tàhil ed i draghi, sparirono nel nulla, per sei mesi. Passati questi 6 mesi i sogni dei pochi esseri rimasti incominciarono ad essere assaliti da visioni di altri , altre entità.
 
 E arrivò così la seconda ondata dei *Patroni* come collettivamente si facevano chiamare. Per fortuna questi esseri si rivelarono, tutto sommato, più gentili e *umani*, o almeno qualcuno lo era. Bonificarono buona parte delle zone radioattive ed insegnarono a chi accettava i loro Tratti ad attingere alla loro energia per poter formulare delle vere, reali, concrete **magie**!
 Alcune entità crearono o richiamarono altre razze; vuoi per poter dominare gli umani, vuoi per poterli guidare, vuoi per aggiungere caos ed entropia al mondo.
@@ -74,7 +74,7 @@ Molti dei Patroni più oscuri hanno aperto portali verso regni dell'incubo se no
 
 >> Si può scoprire di più su una persona in un'ora di gioco che in un anno di conversazione. (Platone)
 >>
->> 
+>>
 
 ## Introduzione
 
@@ -106,7 +106,7 @@ Andres Zanzani
 >> D | D ha nelle proprie origini tratti misogini e razzisti che con il tempo sono stati rimossi grazie alle tantissime persone di tutti i generi e tipi che ci hanno giocato.
 OBSS vuole continuare nel solco di un gioco inclusivo e libero. Ogni gruppo è libero di approcciare argomenti controversi come meglio crede ma sempre nel rispetto di ogni giocatore e sensibilità. Non fate che OBSS sia motivo di litigio ma di unione e spirito fraterno, un gioco che unisca e mai divida. (Andres Zanzani)
 
----
+—
 
 ## Termini Comuni
 
@@ -116,7 +116,7 @@ Ti elenco un pò di termini e concetti che troverai ripetuti più volte nel libr
 
 **Abilità**: sono capacità particolari che il personaggio ha imparato ad usare. Spesso simili a capacità magiche, permettono azioni particolari, di sovvertire le regole e concedono dei bonus ai Tiri Salvezza che si cumulano tra loro. Si prendono ai passaggi di livello (vedi Abilità, pag. )
 
-**Azione**:  è ciò che si fa in un intervallo di tempo. Ogni cosa che viene fatta dal personaggio si misura in Azioni. Combattere, lanciare Incantesimi, scassinare, bere pozioni, lo spostarsi... in ogni round si possono fare 3 Azioni. Un'Azione dura circa 3 secondi.
+**Azione**: è ciò che si fa in un intervallo di tempo. Ogni cosa che viene fatta dal personaggio si misura in Azioni. Combattere, lanciare Incantesimi, scassinare, bere pozioni, lo spostarsi... in ogni round si possono fare 3 Azioni. Un'Azione dura circa 3 secondi.
 
 **Bonus**: qualsiasi modificatore dovuto a fattori esterni, ambientali, magici, di circostanza o che decida il Narratore è un bonus o penalità da applicare al tiro di dado o difficoltà nella prova.
 
@@ -138,7 +138,7 @@ A seconda dei risultati potrebbe ottenere vantaggi o svantaggi.
 
 **Competenza** (skill): la competenza ci dice ciò che sappiamo ed il suo valore indica il grado di conoscenza della stessa. Possa essere lo studio di una lingua, l'arrampicarsi, il notare piccole cose.
 
-**Competenza con le Armi (CA) (da mischia o distanza)**  è la tua capacità di saper colpire l'avversario con armi da mischia (spade, mazze, pugni..) o da tiro/distanza (pugnali da lancio, archi, balestre..)
+**Competenza con le Armi (CA) (da mischia o distanza)** è la tua capacità di saper colpire l'avversario con armi da mischia (spade, mazze, pugni..) o da tiro/distanza (pugnali da lancio, archi, balestre..)
 
 **Competenza Magica (CM)**: è la tua capacità di usare le magie, più è alto questo valore più le magie saranno efficaci, più ne avrai a disposizione, più ne potrai lanciare.
 
@@ -181,9 +181,9 @@ Si considera in mischia qualsiasi creatura che il personaggio possa raggiungere 
 
 **PNG**: personaggio non giocante. Sono personaggi particolari, importanti o meno che il Narratore tiene per condurre l'avventura.
 
-**Punti Esperienza/PX**:   ogni qual volta si risolvano difficoltà, indovinelli, si affrontino mostri o si trovino dei tesori, si giochi bene il personaggio e ci si diverta si guadagna esperienza. Questi punti accumulati nel tempo stabiliscono il livello e quindi le capacità del personaggio.
+**Punti Esperienza/PX**: ogni qual volta si risolvano difficoltà, indovinelli, si affrontino mostri o si trovino dei tesori, si giochi bene il personaggio e ci si diverta si guadagna esperienza. Questi punti accumulati nel tempo stabiliscono il livello e quindi le capacità del personaggio.
 
-**Punteggi caratteristica**:   abbreviati anche in caratteristica o statistiche. Ogni personaggio ha 6 Caratteristiche: Forza (FOR), Destrezza (DES), Intelligenza (INT), Saggezza (SAG) e Carisma (CAR). più è alto il punteggio maggiore è la valenza o capacità del personaggio in quello specifico ambito.
+**Punteggi caratteristica**: abbreviati anche in caratteristica o statistiche. Ogni personaggio ha 6 Caratteristiche: Forza (FOR), Destrezza (DES), Intelligenza (INT), Saggezza (SAG) e Carisma (CAR). più è alto il punteggio maggiore è la valenza o capacità del personaggio in quello specifico ambito.
 
 **Punti Fato**: o Fortuna del Principiante sono dei punti a disposizione che il giocatore può trasformare in d6 da aggiungere ai Tiri Salvezza o Tiri per Colpire o Tiri Competenze. Vengono chiamati Fortuna dei Principianti perché il loro numero diminuisce all'aumentare di livello del personaggio.
 
@@ -193,7 +193,7 @@ Ad ogni passaggio di livello si guadagna un certo numero di Punti Ferita, stabil
 
 Se si viene ulteriormente feriti ed i Punti Ferita scendono fino 10+valore doppio della Costituzione allora si muore.
 
-**Riduzione del Danno (DR)**:   alcune creature hanno una resistenza innata al danno e ferite. Questa resistenza si denota come DR. La Riduzione si applica dopo la Resistenza ed i Tiri Salvezza.
+**Riduzione del Danno (DR)**: alcune creature hanno una resistenza innata al danno e ferite. Questa resistenza si denota come DR. La Riduzione si applica dopo la Resistenza ed i Tiri Salvezza.
 
 **Resistenza al Danno (RD)**, **Resistenza**: : una creatura potrebbe avere una resistenza ad una tipologia di danno. In questo caso si considera che dimezzi automaticamente il danno subito prima di applicare eventuali Tiri Salvezza.
 
@@ -226,7 +226,7 @@ Nel Manuale troverete diverse tipologie di box, ognuno ha un significato preciso
 >> Box contenente indicazioni e chiarimenti per il Giocatore.
 
 >>> Box contenente indicazioni e suggerimenti per il Narratore
----
+—
 
 # Razze
 
@@ -553,7 +553,7 @@ Fate nascere i più belli e completi personaggi possibili. Ogni personaggio è v
 >> Nota sul Sesso del personaggi
 >>
 >> Casomai foste così ottusi ribadisco che non c'è differenza di capacità o caratteristiche in base al sesso. Ogni giocatrice e giocatore è invitato a fare il personaggio del genere che preferisce.
----
+—
 
 # Caratteristiche Speciali
 
@@ -561,7 +561,7 @@ Ogni creatura è speciale ed unica eppure ci sono esseri ancora più unici e spe
 
 ## Visione Crepuscolare
 
-Quello che per molti é oscurità per chi ha \hypertarget{visionecrepuscolare}{visione crepuscolare} é vedere bene purché ci sia una fonte minima di luce.
+Quello che per molti é oscurità per chi ha é vedere bene purché ci sia una fonte minima di luce.
 
 La visione crepuscolare è una visione a colori.
 Un incantatore dotato di visione crepuscolare può leggere una Pergamena fino a quando ha accanto come fonte di luce anche la più smorta delle candele.
@@ -619,7 +619,7 @@ Una creatura dotata di Senso Tellurico è sensibile alle vibrazioni del suolo e 
 Le Creature Acquatiche dotate di Senso Tellurico (ecolocalizzazione) possono percepire la posizione di creature in contatto con l'acqua.
 
 Il raggio della capacità è specificato nel testo descrittivo della creatura.
----
+—
 
 # Le Caratteristiche
 
@@ -712,21 +712,21 @@ Ogni punteggio di Caratteristica in genere va da 0 a 3, un punteggio di Caratter
 
 Un punteggio di -1 e giudicato debole, un -2 subnormale, un -3 severamente problematico, un -4 porta quasi ad un non utilizzo della caratteristica, un -5 è opportuno che stia nel letto e basta (se non è già in una bara).
 
-### Opzionale - Eta' del personaggio 
+### Opzionale - Eta' del personaggio
 
 L'età del personaggio influisce sulle Caratteristiche fisiche e mentali.
 
 | **Periodo** | **FOR** | **DES** | **COS** | **INT** | **SAG** |
-| --- | --- | --- | --- | --- | --- |
-| Giovane |  |  | +1 |  | -1 |
-Adulto |  |  |  |  |
-| Maturo |  |  | -1 |  | +1 |
-| --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — |
+| Giovane | | | +1 | | -1 |
+Adulto | | | | |
+| Maturo | | | -1 | | +1 |
+| — | — | — | — | — | — |
 | Anziano | -2 | -1 | -1 | +1 | +1 |
 | Venerabile | -1 | -1 | -1 | -1 | +1 |
 I modificatori indicati si cumulano.
 
-## I punteggi delle Caratteristiche 
+## I punteggi delle Caratteristiche
 
 I punteggi delle Caratteristiche hanno un ruolo importante ma non fondamentale. Il giocatore deve capire che un punteggio basso non significa avere un pessimo personaggio, ma bensì si divertirà di più nel ruolarlo facendo leva sulle competenze, Abilità e capacità peculiari, usando ingegno e arguzia. Sono presentati più sistemi per tirare le caratteristiche.
 
@@ -764,15 +764,15 @@ La somma dei dadi tirati per le Caratteristiche va confrontata con questa tabell
 | 3 (o meno) | -3 | 12-13-14 | +1 |
 | 4-5 | -2 | 15-16-17 | +2 |
 | 6-7-8 | -1 | 18 (o più) | +3 |
-| 9-10-11 | +0 |  | **Ricordate di applicare i modificatori razziali!** |
+| 9-10-11 | +0 | | **Ricordate di applicare i modificatori razziali!** |
 
 >> Tiriamo le Caratteristiche di Tups
 >>
->> **Prima terzina**: \st,1,4,3 totale 8. Forza è -1
+>> **Prima terzina**: ,1,4,3 totale 8. Forza è -1
 
 		**Seconda**: 5,6,6 totale 17. Destrezza è +2
 
-		**Terza**: \st,2,1,4 totale 7. Costituzione è -1
+		**Terza**: ,2,1,4 totale 7. Costituzione è -1
 
 		**Quarta**: 6,6,6 totale 18. Intelligenza è +3
 
@@ -797,7 +797,7 @@ L'aumento di Caratteristica applica immediatamente il modificatore ai Tiri Salve
 >> Il Personaggio fa schifo! - Caratteristiche basse
 >>
 >> Avere delle Caratteristiche basse non è la morte del personaggio! Cercate piuttosto di giocare affinché non sia necessario tirare dadi o fare prove! Sforzatevi di essere arguti, intuitivi, propositivi, furbi.. insomma tutto ciò che vi può fare risolvere la situazione senza dover per forza tirare dadi. In OBSS il Narratore premia i giocatori che descrivono e si esaltano in ciò che il personaggio fa!
----
+—
 
 # Punti Ferita
 
@@ -813,7 +813,7 @@ Segna nella scheda i Punti Ferita massimi che hai ed indica il valore attuale di
 
 I **Punti Ferita si recuperano** in diversi modi:
 
-- per ogni notte di riposo (almeno 8 ore) recuperi in Punti Ferita il valore di Costituzione*Livello, con un minimo di PF pari a Livello. 
+- per ogni notte di riposo (almeno 8 ore) recuperi in Punti Ferita il valore di Costituzione*Livello, con un minimo di PF pari a Livello.
 - tramite magie curative (incantesimi, pozioni.. o altri effetti magici)
 - competenza Pronto Soccorso (pag. ), tramite trattamenti più o meno lunghi
 
@@ -853,7 +853,7 @@ Si mette al centro del tavolo un contenitore, una piccola ciotola, con dentro un
 
 I dadi usati dai giocatori vengono poi spostati in un altro contenitore che il Narratore, sempre massimo uno alla volta per avversario, userà a *suo beneficio*. Una volta che il Narratore ha usato il dado lo rimette nel contenitore dei giocatori.
 
----
+—
 
 # I Tratti
 
@@ -873,7 +873,7 @@ Un Tratto è un dettaglio che aiuta meglio a inquadrare il personaggio, ne delin
 
 >> Scegliere i Tratti
 >>
->> %box giocatore
+>>
 I Tratti non sono il personaggio, non lo bloccano ne lo fissano eterno nel tempo. Un personaggio è sempre in costante evoluzione e così il suo carattere, morale, comportamento e desideri. Non essere rigido ma usa i Tratti per darti dei suggerimenti da cui farti ispirare.
 
 I Tratti non hanno accezione positiva o negativa, servono solo ad inquadrare il personaggio e capire quale Patrono è più interessato al personaggio. Non vogliono definire se sei buono o cattivo, ognuno ha la propria morale indipendentemente dai Tratti posseduti.
@@ -946,13 +946,13 @@ Se il personaggio è completamente difforme ai suoi Tratti non acquisirà punti 
 
 > Se un viaggiatore non riporta qualcosa da condividere, non è un *Eroe* ma un impostore, un egoista privo di saggezza. (Il viaggio dell'Eroe, Christopher Vogler)
 
----
+—
 
 # Opzionale - Archetipi del Carattere
 
-Questa opzione presenta un sistema che integra gli archetipi junghiani \autocite{jung1971} con il framework esistente di Tratti del carattere e Patroni. Ispirandosi agli archetipi di Carl Jung e all'indicatore tipologico Myers-Briggs (MBTI) \autocite{myers1995}, vengono presentati 21 distinti pattern archetipici che possono essere utilizzati per la creazione del personaggio, lo sviluppo e la narrazione.
+Questa opzione presenta un sistema che integra gli archetipi junghiani con il framework esistente di Tratti del carattere e Patroni. Ispirandosi agli archetipi di Carl Jung e all'indicatore tipologico Myers-Briggs (MBTI) , vengono presentati 21 distinti pattern archetipici che possono essere utilizzati per la creazione del personaggio, lo sviluppo e la narrazione.
 
-Ogni archetipo è presentato con un insieme di Tratti raccomandati che si allineano naturalmente con quell'energia archetipica. Insieme ai Tratti sono anche riportati quelli  generalmente incompatibili o contraddittori (e per questo stimolanti) alla natura fondamentale dell'archetipo. Inoltre vengono elencati quali Patroni condividono almeno due Tratti (e quindi permettono di essere Devoti) con ogni archetipo, suggerendo affinità spirituali naturali.
+Ogni archetipo è presentato con un insieme di Tratti raccomandati che si allineano naturalmente con quell'energia archetipica. Insieme ai Tratti sono anche riportati quelli generalmente incompatibili o contraddittori (e per questo stimolanti) alla natura fondamentale dell'archetipo. Inoltre vengono elencati quali Patroni condividono almeno due Tratti (e quindi permettono di essere Devoti) con ogni archetipo, suggerendo affinità spirituali naturali.
 - Scegli un archetipo che ti attrae o si adatta alla tua idea del personaggio
 - Considera di adottare almeno 2-3 dei Tratti raccomandati per quell'archetipo
 - Evita i Tratti sconsigliati a meno che tu non stia specificamente mirando a creare conflitto interno
@@ -1156,7 +1156,7 @@ Ogni transizione tra archetipi rappresenta un momento significativo di sviluppo 
 Alcuni Patroni incarnano naturalmente o risuonano con archetipi specifici più fortemente di altri. Queste connessioni possono informare sia lo sviluppo del personaggio che la narrazione:
 
 | **Patrono** | **Risonanze Archetipiche** |
-| --- | --- |
+| — | — |
 | Ljust | L'Eroe, Il Custode, Il Martire, Il Mentore |
 | Calicante | L'Ombra, Il Tiranno, Il Mutaforma, Il Sovrano |
 | Atmos | Il Saggio, L'Eremita, Il Guardiano della Soglia |
@@ -1205,7 +1205,7 @@ Questo sistema archetipico fornisce un altro livello di profondità alla creazio
 
 **Piuttosto che limitare la creatività, questi archetipi servono come framework e linee guida utili che possono essere abbracciati, sovvertiti o trasformati durante il viaggio di un personaggio**. L'integrazione di Tratti e affinità con i Patroni con pattern archetipici crea un ricco arazzo di possibilità per lo sviluppo del personaggio e la narrazione.
 
----
+—
 
 # Competenze
 
@@ -1227,8 +1227,8 @@ Nella scheda va segnata la Professione iniziale e le competenze acquisite, in ac
 
 **Tabella: Elenco delle Professioni e relative Competenze**
 
-| **\textbf{Professione**} | **1 punto** | **2 punti** | **2 punti** | **3 punti** |
-| --- | --- | --- | --- | --- |
+| ****Professione**** | **1 punto** | **2 punti** | **2 punti** | **3 punti** |
+| — | — | — | — | — |
 | **Accolito** | Occulto | Storia o Geografia | Arcana | Religione |
 | **Agricoltore** | Sopravvivenza | Erboristeria | Gestire Animali | Natura |
 | **Alchimista** | Valutare | Natura | Erboristeria | Arcana |
@@ -1289,18 +1289,18 @@ Il giocatore **aumenta di 1 il punteggio di una Caratteristica che si colleghi a
 **Tabella: Elenco Competenze e relativa Caratteristica d'uso**
 
 | **Forza** | **Destrezza** | **Intelligenza** | **Saggezza** | **Carisma** |
-| --- | --- | --- | --- | --- |
+| — | — | — | — | — |
 | Arrampicarsi | Acrobatica | Arcana | Cavalcare | Diplomazia |
 | Atletica | Artista della fuga | Artigianato | *Consapevolezza* | Intrattenere |
 | Intimidire | Furtività | Conoscenza | Gestire animali | Ingannare |
 | Nuotare | Mani di fata | Disattivare congegni | Natura | Tradizioni locali |
 | Usare corda | Erboristeria | Percepire Emozioni | |
-|  | Falsificare | Pronto soccorso | |
-|  | Valutare | Seguire tracce | |
-|  |  | Sopravvivenza |
+| | Falsificare | Pronto soccorso | |
+| | Valutare | Seguire tracce | |
+| | | Sopravvivenza |
 La **Conoscenza** va esplicitata su quale argomento verte: Architettura ed Ingegneria, Dungeon, Geografia, Legge, Lingue (terrestri o meno), Miti e Leggende, Nobiltà ed Araldica, Occulto, Piani, Religione, Storia, Tecnologia Antica ...
 
-Ad ogni **livello successivo al primo** distribuisci un numero di punti pari la metà del punteggio di Intelligenza +1, $[(Int/2)+1]$, con un minimo di 1 punto, tra le competenze già conosciute o perfezionate nell'avventura od apprese ex novo.
+Ad ogni **livello successivo al primo** distribuisci un numero di punti pari la metà del punteggio di Intelligenza +1, `[(Int/2)+1]`, con un minimo di 1 punto, tra le competenze già conosciute o perfezionate nell'avventura od apprese ex novo.
 
 **Nessuna competenza di Base o Attiva può avere più del livello +3 punti assegnati.**
 
@@ -1400,7 +1400,7 @@ La Competenze con un * subiscono le penalità dovute all'armatura indossata (pag
 
 **Usare corda (DES)**: Con questa competenza si è esperti in legacci e nodi per fissare e bloccare oggetti o persone. 2 Azioni.
 
-**Valutare (INT)**: Con questa competenza si sa stimare il valore monetario di un oggetto. La difficoltà è in base alla rarità dell'oggetto, DC 12 + 2 comune, 4 non comune, 8 raro, 12 molto raro, 16 leggendario. 1 Azione ogni 5 di DC. Con 6 punti il tempo è 1 Azione ogni 10 di DC, con punteggio 12 è 1 Azione ogni 20 DC. 
+**Valutare (INT)**: Con questa competenza si sa stimare il valore monetario di un oggetto. La difficoltà è in base alla rarità dell'oggetto, DC 12 + 2 comune, 4 non comune, 8 raro, 12 molto raro, 16 leggendario. 1 Azione ogni 5 di DC. Con 6 punti il tempo è 1 Azione ogni 10 di DC, con punteggio 12 è 1 Azione ogni 20 DC.
 
 ### Opzionale - Non usare le Competenze di Base
 
@@ -1414,8 +1414,8 @@ La prova se pertinente alla professione si risolve con un 3d6+Saggezza+1/2LV, se
 
 Le **Competenze Attive** sono: Competenza Magica, Competenza Armi, Tiri Salvezza (Riflessi, Tempra, Volontà).
 
-- **Competenza Magica (CM)**:  indica la capacità e competenza nel lanciare un incantesimo.
-- **Competenza Armi (CA)**:  è la capacità e bravura di combattere con un'arma da mischia o da tiro/distanza.
+- **Competenza Magica (CM)**: indica la capacità e competenza nel lanciare un incantesimo.
+- **Competenza Armi (CA)**: è la capacità e bravura di combattere con un'arma da mischia o da tiro/distanza.
 - I **Tiri Salvezza** rappresentano la resistenza, la capacità fisica e psichica del personaggio.
 
 Attribuire il punto di Competenze Attive alle **Competenza di Base** significa distribuire 4 punti aggiuntivi su almeno 3 Competenze di Base a piacere. Attribuire il punto ai Tiri Salvezza significa aumentare di 1 punto un Tiro Salvezza.
@@ -1519,7 +1519,7 @@ Ogni punto attribuito nella Competenze di Base o Competenza Armi o Magica permet
 **4 livello**: +1 Competenza Armi, Abilità: Incantatore Prudente (+2 Riflessi, +1 Tempra, **Intelligenza**)
 
 ***Totale***: +2 CA, +2 CM, +4 Tiro Salvezza Riflessi, +6 Tiro Salvezza Tempra, +6 Tiro Salvezza Volontà
----
+—
 
 # Costruiamo il Personaggio
 
@@ -1568,7 +1568,7 @@ Se hai Intelligenza pari o superiore a 2 scegli un altra lingua (pag. ) parlata/
 Scegli al Professione del personaggio, le Competenze Base vengono assegnata in base a questa. Sceglila con attenzione e cura, oltre alle competenze previste dalla Professione scelta ne puoi prendere una quinta data dal tuo background oppure aumentare di uno il punteggio in una già presa.
 In base al background e professione scelta aumenti una caratteristica di 1, fino ad un massimo di 4 + modificatore razziale.
 
-Passa alle Competenze Attive: qui hai 1 punto  da distribuire tra Competenza Armi e Competenza Magica.
+Passa alle Competenze Attive: qui hai 1 punto da distribuire tra Competenza Armi e Competenza Magica.
 
 La Competenza Armi ti aiuta nel colpire meglio. La Competenza Magica è l'unica cosa che ti permette di usare la magia. Ricorda anche che i punti in Competenze Armi vanno dichiarati a quale Lista Armi (pag. ) sono stati applicati.
 
@@ -1618,7 +1618,7 @@ Ogni qual volta il Narratore ti conferma il passaggio di livello sono da compier
 - Aggiornate il punteggio dei Tiri Salvezza in base alle nuove Abilità prese.
 - Aggiornate il punteggio dei Tiri per Colpire in base al nuovo valore della Competenza Armi, Abilità, bonus dati dalla Lista d'Armi
 - Distribuite (Int/2)+1, con un minimo di 1 punto, tra le Competenze Base (pag. ) conosciute o apprese durante le avventure. Verificate il punteggio di Consapevolezza.
-- Aggiornate il punteggio dei Punti Fato $(20-livello)/5$ , all'intero più vicino
+- Aggiornate il punteggio dei Punti Fato `(20-livello)/5` , all'intero più vicino
 - Aumentate il punteggio dei Tratti come vi dirà il Narratore. Verificate se avete raggiunto un punteggio sufficiente per acquisire poteri legati ai Tratti
 - Verificate in base al nuovo punteggio di Competenza Magica ed all'Abilità Adepto della Magia il livello massimo di incantesimo (pag. ) lanciabile ed i Punti Magia disponibili (pag. )
 - Se avete aumentato la Competenza Magica apprendete 1 nuovo incantesimo dal Tomo di Magia oppure potete apprendere due Trucchetti (Incantesimi di livello 0)
@@ -1655,7 +1655,7 @@ Vado matto per i piani ben riusciti! (Colonnello John *Hannibal* Smith, A-Team)}
 - Fai in modo che il tuo personaggio si preoccupi sempre di qualcosa di più che della sua vita.
 - Non aver paura di discutere con gli altri personaggi, ma assicurati sempre di non andare sul personale con i giocatori.
 
----
+—
 
 # Regole per le Competenze
 
@@ -1686,7 +1686,7 @@ Il Narratore non ti dirà fammi una prova a difficoltà 10, ma dirà che la prov
 **Tabella: Classe di difficoltà**
 
 | **Diff.** | **Descrizione** | **Livello** |
-| --- | --- | --- |
+| — | — | — |
 | **DC** | **difficoltà** | **Competenza** |
 | 5 | Estremamente facile | Nulla |
 | 10 | Facile | Scarsa |
@@ -1701,15 +1701,15 @@ Se devi fare una prova su una Caratteristica devi tirare 3d6 e sommare il punteg
 
 ## Le Golden Rules
 
-Se non specificato diversamente per tutte le prove di competenza (Base, Attive) valgono tre regole base  chiamate **Golden Rules**:
+Se non specificato diversamente per tutte le prove di competenza (Base, Attive) valgono tre regole base chiamate **Golden Rules**:
 
 - I **6 esplodono**, ovvero se nella prova dei 3d6 un dado fa sei, somma il risultato e ritira, e se fa 6 nuovamente sommi il risultato e ritiri ancora e ancora..
 - Gli **1 portano male**. Quando si tira 1 con un dado, quel dado non contribuisce al risultato. Il valore del dado che mostra 1 viene considerato zero.
 - **Affidarsi alla sorte**. Ogni 4 punti tra Competenza (Base o Attiva) e Caratteristica che rinunci a sommare nella prova tiri un dado a 6 in più (Tiro per Colpire, Tiro Salvezza, prove Competenza). Questo valore non può essere tolto dal punteggio dato da Abilità o oggetti magici.
 - **Tirare 3 volte 6 con i primi tre dadi è un successo**, sia nelle Prove di Competenza, Tiri Salvezza e Tiri per Colpire indipendentemente dal risultato finale.
-- **Tirare 3 volte 1 con i primi tre dadi è fallimento**, sia nelle Prove di Competenza, Tiri Salvezza e Tiri per Colpire indipendentemente dal risultato finale. 
-- **Tirare due volte 6** è presagio di buona ventura (Successo Critico) se riesci nella prova 
-- **Tirare 2 volte 1 oppure 1 volta 1 e due volte 2** è presagio di sventura (Fallimento Critico) se non riesci nella prova 
+- **Tirare 3 volte 1 con i primi tre dadi è fallimento**, sia nelle Prove di Competenza, Tiri Salvezza e Tiri per Colpire indipendentemente dal risultato finale.
+- **Tirare due volte 6** è presagio di buona ventura (Successo Critico) se riesci nella prova
+- **Tirare 2 volte 1 oppure 1 volta 1 e due volte 2** è presagio di sventura (Fallimento Critico) se non riesci nella prova
 - **Gli 1 tirati a seguito di un 6** valgono sempre zero e non si contano per verificare il Fallimento Critico.
 
 **NOTA**: vedi anche Variante Tiri Critici. pag. .
@@ -1753,7 +1753,7 @@ Ci sono situazioni in cui il personaggio deve effettuare una Prova Contrapposta 
 
 In questo caso il personaggio effettua la prova indicata la cui **difficoltà (DC) è pari 10** + il punteggio della Caratteristica + Competenza oppure Tiro Salvezza (come indicato dalla prova) + modificatori (bonus/penalità) contingenti.
 
-Chi ottiene il valore più alto vince, in caso di parità vince chi ha il valore più alto nella Competenza, poi nella Caratteristica ed infine l'eventuale *avversario*. 
+Chi ottiene il valore più alto vince, in caso di parità vince chi ha il valore più alto nella Competenza, poi nella Caratteristica ed infine l'eventuale *avversario*.
 
 **Alcuni esempi di Prova Contrapposte**
 - - **Ingannare qualcuno**: Ingannare Vs Percepire Emozioni
@@ -1772,7 +1772,7 @@ Ogni qual volta la **Prova** o **Prova Contrapposta** riguarda una **Caratterist
 **Tabella: Prove Contrapposte**
 
 | **Prova Contrapposta** | **TS** |
-| --- | --- |
+| — | — |
 | Forza | Tempra |
 | Destrezza | Riflessi |
 | Costituzione | Tempra |
@@ -1790,7 +1790,7 @@ Qualora la Prova sia contrapposta ad un *avversario statico*, ovvero non una cre
 
 > Audentes fortuna iuvat (*La fortuna aiuta gli audaci*, Virgilio)
 
-## Bonus e Penalità 
+## Bonus e Penalità
 
 A seconda delle circostanze potranno esserci dei bonus, vantaggio o penalità, svantaggi nella prove.
 
@@ -1798,7 +1798,7 @@ Il modificatore nelle **prove dinamiche** è da usarsi quando la prova viene fat
 
 Se le penalità accumulate portano i dadi della prova sotto zero si conta solo il valore della Competenza e Caratteristica.
 
-Si intendono **prove a valore fisso**  quando il valore non dipende dal tiro di dadi (es. Difesa), in questo caso il punteggio si alza/abbassa del valore indicato.
+Si intendono **prove a valore fisso** quando il valore non dipende dal tiro di dadi (es. Difesa), in questo caso il punteggio si alza/abbassa del valore indicato.
 
 Cercate di rimanere sempre tra questi valori di bonus e penalità, altrimenti potete direttamente dire che la prova è riuscita o fallita.
 
@@ -1806,9 +1806,9 @@ Il giocatore può richiedere di effettuare la prova anche se il risultato è cer
 
 **Tabella: Vantaggi e Svantaggi**:
 
-| \multirow*{**Vantaggio / Svantaggio**} | **Prove** | |
-| --- | --- |
-| \cmidrule(lr) | **Dinamiche** | **Fisse** |
+| | **Prove** | |
+| — | — |
+| (lr) | **Dinamiche** | **Fisse** |
 | Bonus leggero | +1 | +1 |
 | Bonus normale | +2 | +2 |
 | Bonus forte | +1d6 | +4 |
@@ -1818,17 +1818,17 @@ Il giocatore può richiedere di effettuare la prova anche se il risultato è cer
 | Svantaggio forte | -1d6 | -4 |
 | Svantaggio molto forte | -2d6 | -8 |
 
-I bonus e penalità nel tiro di 3d6 hanno più *effetto* che nella prova fatta con il d20. Cercate di rimanere entro i $\pm2$ e solo in situazioni particolari di effettivo e forte vantaggio o svantaggio applicate bonus o penalità maggiori.
+I bonus e penalità nel tiro di 3d6 hanno più *effetto* che nella prova fatta con il d20. Cercate di rimanere entro i `2` e solo in situazioni particolari di effettivo e forte vantaggio o svantaggio applicate bonus o penalità maggiori.
 
 ### Fattore tempo
 
-**Se un personaggio non è in difficoltà o pressione** nell'effettuare la prova può prendere il 10 (+ Caratteristica + Competenze + Abilità..), ovvero considerare che abbia tirato 10 con i dadi. L'azione impiega 10 round. 
+**Se un personaggio non è in difficoltà o pressione** nell'effettuare la prova può prendere il 10 (+ Caratteristica + Competenze + Abilità..), ovvero considerare che abbia tirato 10 con i dadi. L'azione impiega 10 round.
 
-**Se il personaggio non ha impellenti limiti di tempo**, ovvero può dedicare almeno 10 minuti per lavorarci (60 round) può considerare di prendere 14. Ovvero come se avesse fatto la prova e tirato 14 con i 3d6. 
+**Se il personaggio non ha impellenti limiti di tempo**, ovvero può dedicare almeno 10 minuti per lavorarci (60 round) può considerare di prendere 14. Ovvero come se avesse fatto la prova e tirato 14 con i 3d6.
 
 **Se il tempo diventa un fattore da non considerare**, ovvero il personaggio ha almeno 1 ora per pensare e lavorare e non ha alcuna penalità o rischio considerare di avere tirato 18 (ma non c'è nessuna esplosione di dadi o successo critico anche se il totale è 18).
 
-Consiglio a tutti di leggere l'ottimo articolo di Lorenzo Bertini \href{https://dietroschermo.wordpress.com/2022/03/10/elogio-del-10-e-del-20}{Elogio del 10 e del 20} per una disamina critica ed intelligente sul successo e fallimento delle prove.
+Consiglio a tutti di leggere l'ottimo articolo di Lorenzo Bertini Elogio del 10 e del 20 per una disamina critica ed intelligente sul successo e fallimento delle prove.
 
 Se vuoi prendere questi valori chiedilo al Narratore, sarà lui che ti dirà se in base alla situazione, urgenza, pericolosità di ciò che ti circonda riesci a prendere il punteggio. Mettersi a scassinare una porta in un dungeon chiedendo il 10 richiede un estremo sangue freddo ed incoscienza. Prendere il 10/14/18 non deve essere concesso per le prove di conoscenza.
 
@@ -1868,19 +1868,19 @@ Ci sono situazioni in cui il gruppo deve fare una prova di competenza ma il risu
 
 Le Competenza che hanno un * a fianco al nome, come **Acrobatica*** hanno le penalità alla prova dovuta dall'armatura portata.
 
-### Acrobatica* 
+### Acrobatica*
 Una prova di Acrobatica riuscita con DC 15 permette al personaggio di ridurre di 3 il danno quando cade entro 6 metri (**Reazione**).
 
-**Scendere o Salire** entro 50 cm è terreno difficile, tra i 50 e 150 cm è terreno doppiamente difficile, oltre è cadere o arrampicarsi. Il danno da caduta è 1d6 danni ogni 3 metri in caduta. 
+**Scendere o Salire** entro 50 cm è terreno difficile, tra i 50 e 150 cm è terreno doppiamente difficile, oltre è cadere o arrampicarsi. Il danno da caduta è 1d6 danni ogni 3 metri in caduta.
 
 Vedi paragrafo Cadute (pag. ) per i dettagli su come usare Acrobatica quando si cade.
 
-### Arrampicarsi/Scalare* 
+### Arrampicarsi/Scalare*
 
 Arrampicarsi, scalari o scendere da una superficie impervia equivale a muoversi in un **terreno doppiamente difficile**.
 
 | **Esempio di Superficie** | **DC** |
-| --- | --- |
+| — | — |
 | Movimento solo dimezzato | -2d6 |
 | Superficie scivolosa | +4 |
 | { Parete grezza con appigli, mattoni sporgenti} | +12 |
@@ -1892,7 +1892,7 @@ Arrampicarsi, scalari o scendere da una superficie impervia equivale a muoversi 
 | Ti puoi appoggiare a 2 pareti angolari | -4 |
 Esempi di prove con uso della corda |
 | Usare una corda per calarsi | 12 |
-| --- | --- |
+| — | — |
 | Usare una corda per arrampicarsi | 15 |
 | La corda ha nodi | -3 |
 
@@ -1902,11 +1902,11 @@ In caso di **Successo Critico** nella prova scali, ti arrampichi o scendi come f
 
 Vedi anche la Tabella: Pareti, pag. .
 
-### Arcana - Riconoscere un oggetto magico 
+### Arcana - Riconoscere un oggetto magico
 
 Per riconoscere un oggetto magico le sue capacità è necessaria una prova di **Arcana** a difficoltà 20 per avere indicazioni di massima sui poteri e ambiti di utilizzo, solo con un risultato di almeno 25 nella prova, puoi apprenderne i dettagli, bonus magici e cariche. **10 minuti**. Con punteggio Arcana 6 impiega 5 minuti, con 12 impiega 1 minuto, con Arcana 18 impiega 1 Round eseguire la prova.
 
-### Arcana - Riconoscere un incantesimo  
+### Arcana - Riconoscere un incantesimo
 Mentre viene lanciato è una prova di **Arcana** a DC pari la 10 + livello dell'incantesimo. Costa una **Reazione**. Se fatto assieme al lancio di un Controincantesimo non costa Reazione.
 
 ### Atletica*
@@ -1921,21 +1921,21 @@ Se non si ha almeno 3 metri di rincorsa si salta la metà. In lungo si salta al 
 
 Effettuare un Salto da fermo costa 1 Azione. Un Salto effettuato entro metà del proprio movimento (quindi si salta entro 4 metri percorsi per un umano) usa la stessa Azione del Movimento, altrimenti consumi una Azione per il Movimento ed una Azione per il Salto.
 
-### Conoscenza - Identificare una pozione o veleno naturale 
+### Conoscenza - Identificare una pozione o veleno naturale
 è possibile con una prova di **Erboristeria** a DC uguale al fattore di rarità della pianta, oppure il TS che questa concede in caso di Veleni.
 
 Impiega 1 Azione ogni 10 di DC. Con 6 in Erboristeria il tempo è 1 Azione ogni 15 di DC, con 12 punti è 1 Azione ogni 20 DC eseguire la prova. Se si fallisce con un fallimento critico si è venuti a contatto/ingerito parte della pozione e se ne subiscono gli effetti.
 
-### Conoscenza - Identificare una creatura 
+### Conoscenza - Identificare una creatura
 si effettua una prova di Conoscenza. Controlla il capitolo Riconoscere i Mostri nel Mostruario (pag. ). Costa 1 Azione.
 
 ### Intimidire
 Il personaggio usa **1 Azione** ed esegue una Prova Contrapposta al Tiro Salvezza su Volontà con bonus dato dal Carisma.
-Se il Tiro Salvezza fallisce, l'avversario fino alla fine del suo round successivo ha -1 al Tiro per Colpire contro colui che l'ha intimidito. L'avversario deve avere Intelligenza pari o maggiore di -3. Il Tiro Salvezza prende un modificatore di $\pm2$ per taglia di differenza. In caso di successo critico il modificatore diventa -2.
+Se il Tiro Salvezza fallisce, l'avversario fino alla fine del suo round successivo ha -1 al Tiro per Colpire contro colui che l'ha intimidito. L'avversario deve avere Intelligenza pari o maggiore di -3. Il Tiro Salvezza prende un modificatore di `2` per taglia di differenza. In caso di successo critico il modificatore diventa -2.
 
 Se chi tenta la prova di Intimidire esegue un fallimento critico subisce le medesime penalità come se fosse stato intimidito.
 
-### Furtività*  
+### Furtività*
 
 Furtività raccoglie le capacità di muoversi silenziosamente, nascondersi nelle ombre, passare non visto e tutte quelle azioni che richiedono di non essere visti o sentiti.
 Cercare di muoversi silenziosamente non costa Azioni, è *compresa* nell'Azione di Movimento usata per spostarsi. Il terreno viene però trattato come difficile e se già lo fosse diviene doppiamente difficile. Muoversi a piena velocità cercando di non fare rumore impone alla prova di Furtività una penalità di 2d6.
@@ -1974,10 +1974,10 @@ Oggetti come Borsa da Guaritore (pag. ) e Fermasangue (pag. ) possono essere uti
 Alla **Difficoltà base di 15** si applicano i seguenti modificatori:
 
 | Se il terreno è molto morbido | DC -4 |
-| --- | --- |
+| — | — |
 | Se il terreno è stabile | DC +5 |
 | Se il terreno è duro | DC +10 |
-| A seconda della taglia | DC $\pm4$ |
+| A seconda della taglia | DC `4` |
 | Ogni 3 creature inseguite | DC -2 |
 | Ogni 24 ore passate | DC +4 |
 | Ogni ora di pioggia | DC +4 |
@@ -2010,7 +2010,7 @@ Le creature extraplanari come Celestiali, Demoni, Diavoli, Draghi, Elfi, Nani, G
 **Tabella delle Lingue**
 
 | **Ambito culturale** | **Parlato** | **Scritto** |
-| --- | --- | --- |
+| — | — | — |
 | Vecchie lingue terrestri | varie | varie |
 | Creature marine* | Aquan | Elfico |
 | Uccelli senzienti | Ictun | - |
@@ -2034,7 +2034,7 @@ Ascoltate sempre le proposte dei giocatori, anche quelle che sembrano poco sagge
 
 **Non c'è una regola per tutto ma divertimento e buon senso non devono mai mancare**!
 
----
+—
 
 # Combattimento Sociale
 
@@ -2075,7 +2075,7 @@ Non dovete pensare che dare l'informazione sia un problema, alla fine i giocator
 
 > Colui che non vuole ragionare è un fanatico, colui che non sa ragionare è un pazzo e colui che non osa ragionare è uno schiavo. (William Drummond di Hawthornden)
 
----
+—
 
 # Combattimento Armato
 
@@ -2101,8 +2101,7 @@ Il giocatore sceglie la Caratteristica che preferisce. Se viene scelta la Destre
 
 Chi ha l'iniziativa tra giocatori e nemici più alta incomincia per primo e successivamente agiscono gli altri in ordine decrescente, dichiarando le Azioni ed eseguendole. In caso di Iniziativa di pari punteggio agisce per primo chi ha il punteggio Caratteristica più alto, altrimenti lo scontro sarà in contemporanea. L'iniziativa vale per l'intero scontro e si ritira al cambio dell'avversario.
 
- %box narratore
-Cercate di fare fluire il combattimento in maniera naturale. Non interrompete il flusso delle azioni, bensì descrivendone gli effetti coinvolgete i giocatori (e nemici) nelle azioni seguenti. Vi consiglio la lettura dell'articolo \href{https://theangrygm.com/manage-combat-like-a-dolphin/}{How to Manage Combat Like a Dolphin} per capire nel dettaglio il metodo.
+Cercate di fare fluire il combattimento in maniera naturale. Non interrompete il flusso delle azioni, bensì descrivendone gli effetti coinvolgete i giocatori (e nemici) nelle azioni seguenti. Vi consiglio la lettura dell'articolo How to Manage Combat Like a Dolphin per capire nel dettaglio il metodo.
 
 **Anche nella Prova di Iniziativa valgono le Golden Rules.**
 
@@ -2118,7 +2117,7 @@ In questo modo la scelta dell'azione avviene quando è il round del giocatore ch
 
 ### Il Tempo (Round, Minuti e Turni)
 
-{L'esitazione è la morte del vantaggio (Magic, V.E. Schwab)} 
+{L'esitazione è la morte del vantaggio (Magic, V.E. Schwab)}
 
 Un **round** dura 10 secondi circa, è un lasso di tempo sufficiente per agire, correre, parlare.. combattere. Un Minuto sono quindi 6 round ed un Turno dura 10 Minuti (o 60 round).
 
@@ -2138,7 +2137,7 @@ Le Azioni possono essere eseguite nell'ordine preferito.
 
 Nella tabella sottostante sono indicate le Azioni principali che un personaggio può fare, sono linee guida da seguire. Nel capitolo dedicato al combattimento e degli esempi d'uso delle competenze vengono elencate altre Azioni ed i loro costi relativi in Azioni.
 
-**Una Azione non può essere interrotta da un altra Azione, ma può essere seguita da una Azione di Reazione o da una Azione Immediata**. 
+**Una Azione non può essere interrotta da un altra Azione, ma può essere seguita da una Azione di Reazione o da una Azione Immediata**.
 Se un personaggio vuole fare più attacchi spostandosi nel campo di battaglia può usare una Azione per eseguire un attacco, usare una Azione di Movimento per spostarsi fino a tutto il suo movimento a disposizione, ed usare un ultima Azione di attacco per eseguire un ultimo singolo attacco, questo secondo attacco conta come attacco multiplo con le relative penalità.
 
 E' possibile **ritardare** una o più Azioni per aspettare lo svolgersi delle scene. Il personaggio che ritarda una sua Azione agisce per primo tra i soggetti che agiscono in quel valore di iniziativa, nei successivi round continuerà ad agire nel nuovo ordine di iniziativa. In questa maniera il giocatore ritarda volontariamente la sua iniziativa per inserirsi nell'ordine delle iniziative in un altro posto.
@@ -2153,7 +2152,7 @@ La **Azioni Gratuite** possono essere usate in qualsiasi momento.
 **Tabella: Azioni per Round**
 
 | **Cosa si fa** | **Azioni** |
-| --- | --- |
+| — | — |
 | Eseguire un attacco | 1 |
 | Eseguire due attacchi | 2 |
 | Eseguire più di due attacchi | 3 |
@@ -2231,7 +2230,7 @@ A parità di PA usati agisce per primo chi ha Destrezza od Intelligenza più alt
 Nella tabella sottostante sono indicate alcune azioni tipiche e relativi costi.
 
 | **Cosa si fa** | **PA** |
-| --- | --- |
+| — | — |
 | Attaccare con Arma leggera / mani nude | 3 |
 | Attaccare con Arma media / da Tiro | 4 |
 | Attaccare con Arma grande | 5 |
@@ -2262,7 +2261,7 @@ Nella tabella sottostante sono indicate alcune azioni tipiche e relativi costi.
 
 Lo spostarsi, il decidere che arma usare od incantesimo determinano non solo quando si agisce ma la tattica che si vuole perseguire. La collaborazione tra i personaggi diventa fondamentale e non rallenta il flusso delle azioni.
 
----
+—
 
 ## Movimento
 
@@ -2294,9 +2293,9 @@ Nel Mostruario sono indicate le dimensioni e relativi spazi occupati dalle creat
 
 ## Distanza
 
-Per **distanza di Tocco**  si intende una distanza che permette il toccare l'avversario, quindi non più di un metro per creature di taglia media senza armi lunghe o con portata. La distanza di tocco è distanza di mischia qualora non si usino armi lunghe.
+Per **distanza di Tocco** si intende una distanza che permette il toccare l'avversario, quindi non più di un metro per creature di taglia media senza armi lunghe o con portata. La distanza di tocco è distanza di mischia qualora non si usino armi lunghe.
 
-Per **distanza di Mischia**  si intende una distanza che permette il combattimento corpo a corpo (entro 1 metro attorno al personaggio, oppure entro 2 metri in caso di arma lunga).
+Per **distanza di Mischia** si intende una distanza che permette il combattimento corpo a corpo (entro 1 metro attorno al personaggio, oppure entro 2 metri in caso di arma lunga).
 
 Nei mostri questa distanza è indicata dalla portata, per le armi da lancio è chiamata gittata.
 
@@ -2307,7 +2306,7 @@ Se non indicata nella scheda del avversario la **portata** è pari a metà dello
 >> Es. per una creatura armata di lancia la portata è 2 ovvero la distanza di mischia è 2 metri perché l'arma è lunga. Per uno gnomo armato di martello, o a mani nude, la distanza di mischia è 1 metro. Per creature particolarmente grandi (Enormi o più) con armi altrettanto grandi la portata viene indicata o si desume dalle dimensioni del mostro e dalla tipologia di arma.
 
 **La portata indica fino a che distanza puoi colpire in mischia.**
----
+—
 
 ## Vita e Morte
 
@@ -2357,7 +2356,7 @@ Un personaggio morto non può beneficiare delle cure normali o magiche, e non pu
 >>
 >> Cerca di capire perché è morto, quali sono le cause, gli errori commessi. Quali sono le scelte che lo hanno portato fino a li. Ogni personaggio che muore è una ferita personale ma anche esperienza e consapevolezza. Fanne tesoro sia tu ma anche tutto il gruppo. Se qualcosa non ha funzionato cercate di capirlo insieme, senza accusarsi o darsi colpe ma con lo spirito consapevole che si può migliorare, tutti.
 
-### Opzionale - Recupero da 0 Punti Ferita  
+### Opzionale - Recupero da 0 Punti Ferita
 
 > Le notizie sulla mia morte sono molto esagerate. (Samuel Clemens)
 
@@ -2386,7 +2385,7 @@ Ogni ora si recupera, con un minimo di 1 Punto Ferita, il proprio valore di Cost
 Se non indicato diversamente ogni qual volta il personaggio subisce un danno che abbassa i Punti Ferita Massimi oltre ad abbassare questi deve anche sottrarli dai Punti Ferita attuali. Un personaggio quando curato non può superare i Punti Ferita Massimi attuali.
 
 Ogni 8 ore di riposo, nelle 24 ore, si recupera 1d4 + Costituzione in Punti Ferita Massimi, con un minimo di 1.
----
+—
 
 ## Tiro per Colpire e Difesa
 
@@ -2531,7 +2530,7 @@ Se l'obiettivo è entro la gittata indicata non si hanno penalità al colpire, s
 
 Un pugnale tirato entro 6 metri non ha penalità, tirato tra i 6 ed i 12 metri ha un -6 al colpire, a distanza tra 12 e 18 metri un -12 al colpire, oltre non può essere tirato.
 
-## Arma Lunga 
+## Arma Lunga
 
 l'arma lunga permette di colpire un obiettivo a distanza di 2 metri.
 
@@ -2553,17 +2552,17 @@ Usare **Arma lunga a breve distanza** , inferiore ai 2 metri, comporta una penal
 
 		Il brigante molto ferito prova a colpirlo confidando che la sua difficoltà ad usare una arma lunga così da vicino sia bilanciata dalle penalità date dalla corsa di Tups. Tups viene colpito ed il brigante getta a terra la lancia ed estrae un corto pugnale e si mette sulla difensiva anche lui.
 
-## Arma Doppia 
+## Arma Doppia
 
 un'arma doppia è un'arma che è pericolosa da entrambe le estremità. Può essere usata come arma singola, oppure, incorrendo nelle penalità del combattimento con due armi, come appunto due armi.
 
 Se non specificato un'arma doppia usata per combattimento con due armi equivale ad usare due armi medie.
 
-## Armi Versatili 
+## Armi Versatili
 
 le armi con il talento Versatile possono usare la Destrezza invece della Forza sui Tiri per Colpire. Al danno si usa sempre la Forza.
 
-## Armi Leggere 
+## Armi Leggere
 
 queste armi sono leggere ed indicate per il combattimento a due armi.
 
@@ -2576,7 +2575,7 @@ Il bonus al danno dato dalla Forza sull'arma secondaria viene dimezzato. Se l'ar
 
 E' possibile usare l'arma secondaria per migliorare la Difesa di un punto ma non si possono fare attacchi con quell'arma.
 
-## Carica 
+## Carica
 
 l'avversario deve essere entro 2 Azioni di movimento (18 o 12 metri solitamente) ed a non meno di 3 metri, il terreno non deve essere difficile (vedi anche Abilità Rinoceronte, pag. ). Si deve correre fino ad essere a distanza di mischia.
 
@@ -2590,13 +2589,13 @@ L'Azione di Carica ti porta addosso, in mischia, con l'avversario. L'attacco se 
 
 se effettui una Carica ed il Tiro per Colpire ha successo, la tua arma con tratto Controcarica infligge un Tiro Critico aggiuntivo.
 
-### Preparare una arma lunga/da controcarica contro una carica 
+### Preparare una arma lunga/da controcarica contro una carica
 
 Solo un arma con il tratto controcarica può essere usata contro una carica. Preparare l'arma contro una carica costa una Reazione.
 
 Se chi carica ha un portata minore dell'avversario allora chi prepara la controcarica può effettuare un attacco con l'arma, come Azione Gratuita (oltre alla Reazione per preparare l'arma) con un Tiro per Colpire con -1d6 di penalità, prima dell'avversario. Se colpisce infligge un Tiro Critico aggiunto.
 
-## Attacchi con armi a spargimento 
+## Attacchi con armi a spargimento
 
 sono armi a spargimenti quelle che *spargono* il loro contenuto dove cadono, ad esempio olio incendiato/Acqua santa... Una arma a spargimento ha una gittata di 6 metri.
 
@@ -2611,7 +2610,7 @@ Ad esempio con il tiro del d8 faccio 5 e poi tirando 2d6 faccio 4, significa che
 
 E' anche possibile che ci si sia tirati sui piedi la boccetta (es faccio 7 e poi 6.. potrei averla tirata addosso ad un compagno o dietro di me!).
 
-## Impreparato -- Colti di Sorpresa
+## Impreparato – Colti di Sorpresa
 
 se una creatura viene colta di sorpresa, ovvero non si aspetta di essere attaccata, si deve considerare questo primo round come round di sorpresa. Chi è sorpreso ha un -2 alla Difesa ed ai Tiri Salvezza su Riflessi.
 
@@ -2625,25 +2624,25 @@ Quando entrambe le creature sono colte di sorpresa per valutare chi effettivamen
 
 l'incantatore che lancia una magia mentre è in combattimento (ha un avversario in mischia o viene bersagliato da distanza) si considera Distratto.
 
-## Modificatori in attacco o difesa 
+## Modificatori in attacco o difesa
 
 Il migliore suggerimento che si può dare nel gestire le situazioni di combattimento più caotiche è pensare a queste come ad un film, valutate la cinematicità della situazione.
 
 Non è una questione di miniature, spazi, quadretti.. è una questione di divertimento e visualizzazione della scena. Soluzioni non ortodosse per situazioni non ortodosse.
 
-Concedete un bonus o penalità ($\pm 1-2$) se non indicato diversamente) ogni qual volta il giocatore abbia un vantaggio o svantaggio ed allo stesso modo all'avversario.
+Concedete un bonus o penalità (` 1-2`) se non indicato diversamente) ogni qual volta il giocatore abbia un vantaggio o svantaggio ed allo stesso modo all'avversario.
 
-| **Attaccante** |  | **Difensore** |
-| --- | --- | --- |
+| **Attaccante** | | **Difensore** |
+| — | — | — |
 | **Mod**. | *Situazione* | *Situazione* |
 | | Affaticato (1), Luce fioca | Affaticato (1) |
 | | Affaticato (2), Intralciato | Affaticato (2), Afferrato, Intralciato, Sorpreso |
 | | Affaticato (3), Prono, Arma Lunga a corta distanza, attacco non letale con arma letale | Affaticato (3), Prono, In ginocchio, Seduto, Ristretto, Stordito, Afferrato ad una parete, Bloccato |
 | **-1d6** | Ristretto, Spaventato, Arma da Lancio contro avversario in mischia, Arma non conosciuta, Bersaglio invisibile ma Individuato, Afferrato ad una parete, Bloccato | |
 | **+2** | Fiancheggia, Posizione Sopraelevata, Attacca al spalle | Copertura leggera |
-| **+4** |  | Copertura media |
+| **+4** | | Copertura media |
 | **+1d6** | Invisibile, Carica, avversario Indifeso | |
-| **+8** |  | Copertura completa |
+| **+8** | | Copertura completa |
 
 Cercate di non interrompere il gioco cercando la regola precisa, lasciatelo fluire, dite ai giocatori che per brevità gestite la situazione in una certa maniera; ci sarà poi tempo per ricordare la situazione e trovare la regola giusta. Interrompere il gioco di continuo spezza il *pathos* della situazione.
 
@@ -2659,9 +2658,9 @@ Le **penalità** si sommano per intero tra loro. Se il personaggio è sorpreso e
 
 >>> Ricordate sempre che lo scopo è divertirsi, a scapito (per il Narratore) di qualche mostro, non siate rigidi ma dinamici e adattatevi alle situazioni.
 
-## Altre azioni e situazioni 
+## Altre azioni e situazioni
 
-### Attacco a mani nude  
+### Attacco a mani nude
 
 due armi che non mancheranno mai a nessuno sono i propri pugni e calci, con queste armi si è sempre addestrato e non si considerano attacchi improvvisati.
 
@@ -2681,7 +2680,7 @@ costa 1 Azione. Con una Azione Immediata il personaggio può eseguire una prova 
 
 Quando sei prono puoi strisciare o muoverti a carponi. Il terreno si considera difficile e sei comunque considerato ancora prono finché non ti alzi.
 
-### Colpo di Grazia 
+### Colpo di Grazia
 
 costa 3 Azioni, si può utilizzare un'arma da mischia per infliggere un colpo di grazia ad un bersaglio inabile o indifeso (svenuto o intrappolato). Si può anche usare un arco o una balestra, l'importante è che si sia adiacente al bersaglio.
 
@@ -2699,8 +2698,6 @@ il danno non letale è una forma di danno causato da armi particolari o quando l
 
 Il danno non letale si tratta come il danno normale se non che si recupera più velocemente e scendere sotto zero Punti Ferita causa svenimento e non l'avvicinarsi della morte.
 
- 
-
 Se vuoi fare danno non letale con un'arma non predisposta al danno non letale hai un -4 al Tiro per Colpire.
 
 ### Senza Competenza
@@ -2709,7 +2706,7 @@ usare un'arma senza l'adeguata competenza, ovvero non avere la Lista d'Armi d'ap
 
 Non puoi usare la capacità Versatile di un arma se non la sai usare. Calci e Pugni oppure un Arma Semplice sono usabili senza penalità anche senza competenze specifiche.
 
-### Lanciare armi 
+### Lanciare armi
 
 una spada o comunque un arma non fatta per essere lanciata, senza Gittata, può comunque essere scagliata contro l'avversario.
 
@@ -2719,7 +2716,7 @@ Il Tiro per Colpire prende un -1d6 e l'arma fa una categoria di danno inferiore 
 
 Il personaggio al momento dell'attacco può dichiarare di aggiungere un +1 al danno togliendo 2 al Tiro per Colpire con l'arma da mischia (requisito Competenza Armi +1). Non si può togliere più di Competenza Armi/4 al Tiro per Colpire. Da dichiarare prima del Tiro per Colpire.
 
-### Fiancheggiare, attaccare alle spalle 
+### Fiancheggiare, attaccare alle spalle
 
 se due personaggi sono attorno allo stesso bersaglio ma non sono a fianco tra loro prendono +2 al Tiro per Colpire o alla Difesa (a loro scelta quale bonus prendere).
 
@@ -2732,7 +2729,7 @@ Un creatura può attaccare alle spalle se l'avversario non è in grado di fronte
 **Esempio di fiancheggiamento**
 
 | A | G | D |
-| --- | --- | --- |
+| — | — | — |
 | B | | E |
 | C | H | F |
 
@@ -2740,7 +2737,7 @@ In questo schema il fiancheggiamento è preso dalle coppie: A-F, B-E, C-D, G-H
 
 Se la creatura può fronteggiare più creature contemporaneamente queste non godranno del bonus di fiancheggiamento.
 
-### Maestria del combattimento 
+### Maestria del combattimento
 
 Il personaggio al momento dell'attacco può dichiarare di aggiungere un +1 alla Difesa togliendo 2 al Tiro per Colpire. Viceversa può prendere un -2 alla Difesa per alzare di +1 il Tiro per Colpire e quindi migliorare l'attacco.
 
@@ -2754,25 +2751,25 @@ Il personaggio può usare una Azione per prepararsi meglio ai successivi attacch
 
 Se almeno un arma che usi ha il tratto **Parata** prendi un ulteriore +1 alla Difesa.
 
-### Difesa totale 
+### Difesa totale
 
 Il personaggio usa 2 Azioni, prende un bonus di +4 alla Difesa e tratta come Difficile il terreno fino all'inizio del suo prossimo round.
 
-### Disingaggiare 
+### Disingaggiare
 
 Il personaggio usando 1 Azione si sposta di 1 metro e non causa attacchi di opportunità.
 
-### Colpo Preciso 
+### Colpo Preciso
 
 Il personaggio usando 2 Azioni effettua un solo attacco in mischia. Su questo singolo attacco ottiene un bonus di +1d4 al Tiro per Colpire.
 
-### Prendere la Mira (cecchino) 
+### Prendere la Mira (cecchino)
 
 Il personaggio che attacca con un arma da lancio può usare 2 Azioni a round, fino ad un massimo di 3 round, per prendere la mira contro un obiettivo. Ha un bonus al Tiro per Colpire pari a +1 il primo round, +2 il secondo round ed infine nel terzo round di Prendere la Mira il bonus arriva a +4.
 
 Non può usare Azioni di Movimento mentre prende la mira.
 
-### Arma da lancio contro obiettivi in combattimento 
+### Arma da lancio contro obiettivi in combattimento
 
 In combattimento non è facile mirare un obiettivo che è in combattimento con un altra creatura.
 
@@ -2787,13 +2784,13 @@ In caso di Fallimento Critico nel Tiro per Colpire si colpisce casualmente una c
 
 Vedi anche Abilità Precisino (pag. ).
 
-### Usare un'arma da lancio sotto minaccia 
+### Usare un'arma da lancio sotto minaccia
 
 usare un'arma da lancio come arco, balestra o pugnale (che si vuole lanciare) mentre si è minacciati in mischia impone una penalità di -1d6 al Tiro per Colpire.
 
 Vedi anche Abilità Uno con l'arco (pag. .)
 
-### Arma troppo grande 
+### Arma troppo grande
 
 La taglia indicata nelle tabella delle armi (vedi Dimensioni delle Armi ) è riferita ad una creature di taglia media. Per una creatura di taglia piccola la dimensione si deve intendere di una categoria superiore, es. una spada corta che è di dimensioni piccole per una creatura di taglia media, se usata da una creatura di taglia piccola si considera un'arma di dimensioni medie.
 
@@ -2809,7 +2806,7 @@ Nella tabella delle armi la dimensione è segnata come P (piccola), M (media), G
 
 Es. uno spada lunga grande (+1 taglia) passa da 1d8 a 1d10 di danno.
 
-### Usare un'arma con due mani 
+### Usare un'arma con due mani
 
 un arma ad una mano che può (ma non deve) essere usata a due mani aumenta il dado di danno quando usata a due mani.
 
@@ -2824,7 +2821,7 @@ Il valore di EDX se diverso dal massimo danno dell'arma aumenta di 2 (la Katana 
 Combattere in condizioni di luminosità ridotta comporta delle difficoltà riassunte in questo schema.
 
 | **Visione** | **Condizione** | |
-| --- | --- |
+| — | — |
 | Luce Fioca | Oscurità |
 | Normale | -1 TC, -2 Cons. | Invis. (pag. ) |
 | Crepuscolare | Normale | Invis. (pag. ) |
@@ -2844,13 +2841,13 @@ fai una Prova Contrapposta di Competenza Armi + Destrezza o Forza (3d6+CA+For o 
 
 Se chi tenta la manovra non riesce e ottiene un fallimento critico è lui che perde l'arma. Costa 2 Azioni (Riflessi).
 
-### Finta* 
+### Finta*
 
 fai una Prova Contrapposta di Competenza Armi + Ingannare (chi fa la finta) contro Competenza Armi + Percepire Emozioni (chi subisce la finta). Se la prova riesce l'avversario ha un -2 alla Difesa contro di te fino alla fine del tuo round.
 
 Se chi tenta la manovra non riesce e ottiene un fallimento critico è lui che prende -2 alla Difesa fino alla fine del suo round successivo. Costa 1 Azione (Volontà).
 
-### Spingere/Tirare un avversario* 
+### Spingere/Tirare un avversario*
 
 è una prova di Atletica contrapposta ad un Tiro Salvezza su Tempra con Forza. Chi ha una taglia maggiore guadagna un bonus di +1d6 per taglia di differenza.
 
@@ -2880,7 +2877,7 @@ Costa 1 Azione (Riflessi) la prova per attraversare oltre all'Azione di Moviment
 Se si fallisce si rimane ne quadretto immediatamente precedente al nemico, con il rischio di essere ristretti (pag. ). Si considera terminata sia l'Azione di Movimento che quella di oltrepassare.
 Se il nemico ha l'Abilità Opportunista oltre ad ostacolare il passaggio può eseguire un attacco (usando una Reazione).
 
-### Fare cadere un avversario* 
+### Fare cadere un avversario*
 
 è una prova di Atletica contrapposta ad un Tiro Salvezza su Tempra con Forza per mettere Prono l'avversario.
 
@@ -2901,52 +2898,52 @@ L'attivazione di queste Azioni Critiche costa una Reazione se non indicato diver
 
 Usate questi esempi come delle linee guida per stimolare il personaggio a creare un suo stile di combattimento.
 
-**Critici** \hskip 0.5cm **Effetto\#** | **Attacchi agli occhi**
+**Critici** 0.5cm **Effetto#** | **Attacchi agli occhi**
 | | Sabbia negli occhi. Entro la fine del tuo prossimo round l'avversario ha -2 al primo Tiro per Colpire |
-| --- | --- |
+| — | — |
 | | Graffio agli occhi. Entro la fine del tuo prossimo round l'avversario ha -4 al Tiro per Colpire |
 | | Bersaglio abbagliato. Tira 1d6, con 1-2-3 l'avversario ha mancato il suo attacco. Dura fino alla fine del prossimo round. |
 
 | | Bersaglio accecato. Per 1d6 round, l'avversario considera tutti come invisibili. |
-| --- | --- |
+| — | — |
 | | Orbo. L'avversario esegue un Tiro Salvezza su Tempra con DC pari al tuo ultimo Tiro per Colpire, se fallisce è accecato permanentemente, altrimenti subisce gli effetti del punto 4. |
-**\#** | **Attacchi all'arma**
-| | Colpisci l'arma. L'avversario esegue un Tiro Salvezza su Tempra DC 15, $ \pm 2 $ per taglia dell'arma rispetto a media, oppure lascia cadere l'arma |
-| --- | --- |
+**#** | **Attacchi all'arma**
+| | Colpisci l'arma. L'avversario esegue un Tiro Salvezza su Tempra DC 15, ` 2 ` per taglia dell'arma rispetto a media, oppure lascia cadere l'arma |
+| — | — |
 | | Arma danneggiata. L'arma dell'avversario infligge una categoria di danno in meno |
-| | Colpo alla mano. A causa del dolore entro la fine del tuo prossimo round  l'avversario perde i primi due attacchi |
+| | Colpo alla mano. A causa del dolore entro la fine del tuo prossimo round l'avversario perde i primi due attacchi |
 | | Disarmi l'avversario. L'avversario lascia cadere l'arma |
 | | Mano compromessa. L'avversario fino all'alba del giorno successivo ha -4 al Tiro per Colpire |
-**\#** | **Spintoni e Slanci**
-| | Allontani l'avversario di 3 metri, $ \pm 1$ per taglia di differenza |
-| --- | --- |
+**#** | **Spintoni e Slanci**
+| | Allontani l'avversario di 3 metri, ` 1` per taglia di differenza |
+| — | — |
 | | Ti puoi spostare di una Azione di Movimento come Reazione. Tratti il terreno come difficile |
 | | Come punto 1 ma la distanza iniziale è di 6 metri |
 | | Ti puoi spostare di una Azione di Movimento come Reazione |
 | | Come punto 1 ma la distanza iniziale è di 9 metri |
 | | Come punto 3 e puoi spostarti con l'avversario |
-**\#** | **Sgambetti**
-| | Spallata. L'avversario esegue un Tiro Salvezza su Tempra DC 15, $ \pm 4 $ per taglia differenza o cadere prono |
-| --- | --- |
-| | Sgambetto. L'avversario esegue un Tiro Salvezza su Riflessi DC 19, $ \pm 2 $ per taglia differenza o cadere prono |
-| | Spinta. L'avversario esegue un Tiro Salvezza su Tempra DC 23, $ \pm 2 $ per taglia differenza o cadere prono. Se il Tiro Salvezza riesce viene allontanato di 1d6 metri |
-| | Urto. L'avversario esegue un Tiro Salvezza su Tempra con DC pari al tuo ultimo Tiro per Colpire, $ \pm 2 $ per taglia differenza o cadere prono. Se il Tiro Salvezza riesce viene allontanato di 1d10 metri |
-**\#** | **Proiettili**
+**#** | **Sgambetti**
+| | Spallata. L'avversario esegue un Tiro Salvezza su Tempra DC 15, ` 4 ` per taglia differenza o cadere prono |
+| — | — |
+| | Sgambetto. L'avversario esegue un Tiro Salvezza su Riflessi DC 19, ` 2 ` per taglia differenza o cadere prono |
+| | Spinta. L'avversario esegue un Tiro Salvezza su Tempra DC 23, ` 2 ` per taglia differenza o cadere prono. Se il Tiro Salvezza riesce viene allontanato di 1d6 metri |
+| | Urto. L'avversario esegue un Tiro Salvezza su Tempra con DC pari al tuo ultimo Tiro per Colpire, ` 2 ` per taglia differenza o cadere prono. Se il Tiro Salvezza riesce viene allontanato di 1d10 metri |
+**#** | **Proiettili**
 | **Vari** | Per ogni Tiro Critico usato aggiungi una ulteriore gittata alla tua arma |
-| --- | --- |
+| — | — |
 | **Vari** | Per ogni due Tiro Critico usato aggiungi +4 al prossimo Tiro per Colpire entro la fine del round successivo |
 | | *Freccia Kennedy*. Entro la fine del tuo prossimo round il primo proiettile ignora qualsiasi copertura o ostacolo e se fisicamente possibile colpisce l'avversario |
 
-**\#** | **Furia**
+**#** | **Furia**
 | | Incitare i compagni. I tuoi compagni entro 6 metri hanno al loro primo attacco +2 al Tiro per Colpire |
-| --- | --- |
+| — | — |
 | | Berserker. Un tuo compagno entro sei metri può eseguire una Azione di Attacco contro un avversario in mischia al costo di una Reazione |
 | | Scossa. Un tuo compagno, entro 6 metri, può usare una Reazione per eseguire una Azione di Movimento trattando il terreno come difficile |
 | | Gloria. I tuoi compagni entro 6 metri hanno +2 al Tiro per Colpire entro la fine del loro prossimo round |
 | | Gloria!. I tuoi compagni entro 9 metri hanno +4 al Tiro per Colpire entro la fine del loro prossimo round |
-**\#** | **Difesa!**
+**#** | **Difesa!**
 | | Fino alla fine del tuo prossimo round hai +2 alla Difesa. |
-| --- | --- |
+| — | — |
 | | Fino alla fine del tuo prossimo round tutti i compagni nel tuo raggio di mischia hanno +2 alla Difesa |
 | | Fino alla fine del tuo prossimo round un compagno ha +8 alla Difesa. |
 | | Fino alla fine del tuo prossimo round tutti i compagni nel raggio di 9 metri hanno +4 alla Difesa |
@@ -3000,129 +2997,129 @@ Le Manovre d'Arme sono raggruppate per livello, ovvero il punteggio di Competenz
 **Manovre livello 4** |
 | **Schivata Acrobatica**
 | Attiv.: | Mancato con un dispari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | +1 ai Tiri Salvezza sui Riflessi fino al prossimo turno. |
 | *Critico*: | +2 ai Tiri Salvezza sui Riflessi. |
 | **Finta e Riposizionamento**
 | Attiv.: | Mancato con un pari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Muovi 1 metro senza provocare attacchi di opportunità. |
 | *Critico*: | Come sopra ma di muovi 2 metri. |
 | **Colpo Distraente**
 | Attiv. | : Mancato. |
-| --- | --- |
+| — | — |
 | *Effetto*: | +1 alla Difesa contro l'avversario fino al fine del prossimo round. |
 | *Critico*: | L'avversario considera il personaggio come se avesse copertura leggera. |
 | **Intralcio Rapido**
 | Attiv.: | Mancato con un dispari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | L'avversario riduce di 1 metro il suo movimento nel prossimo round. |
 | *Critico*: | il prossimo movimento entro il prossimo round dell'avversario lo considera come terreno difficile. |
 | **Apertura Tattica**
 | Attiv.: | Mancato con un pari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Un alleato ottiene +1 al prossimo Tiro per Colpire contro l'avversario. |
 | *Critico*: | L'alleato ottiene +2 al Tiro per Colpire. |
 **Manovre livello 6** |
 | **Reazione Rapida**
 | Attiv.: | Mancato. |
-| --- | --- |
+| — | — |
 | *Effetto*: | il personaggio può bere una pozione. |
 | *Critico*: | Il personaggio può somministrare una pozione ad un alleato adiacente. |
 | **Finta Avanzata**
 | Attiv. | : Pari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Aggiungi il modificatore di Intelligenza o Saggezza alla Difesa contro l'avversario fino all'inizio del prossimo round. |
 | *Critico*: | Aggiungi il modificatore di Intelligenza e Saggezza al prossimo Tiro per Colpire contro l'avversario fino all'inizio del prossimo round. |
 | **Supporto Coordinato**
 | Attiv. | : Pari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Un alleato adiacente ottiene un bonus al Tiro per Colpire pari al modificatore di Intelligenza del personaggio. |
 | *Critico*: | Il bonus si applica a due alleati a te adiacenti. |
 | **Contrattacco Immediato**
 | Attiv. | : Dispari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Se il Tiro per Colpire del fallimento avrebbe colpito un avversario adiacente, infliggi danni pari al modificatore di Forza. |
 | *Critico*: | Infliggi danni pari al doppio del modificatore di Forza. |
-| {0.5\textwidth} | **Distrazione Sonica** |
+| {0.5} | **Distrazione Sonica** |
 | Attiv.: | Dispari. |
 | *Effetto*: | Un alleato afferrato o bloccato può effettuare una prova per liberarsi. |
 | *Critico*: | Come sopra e può muoversi di 1 metro. |
 **Manovre livello 8** |
 | **Concentrazione guerriera**
 | Attiv.: | Mancato. |
-| --- | --- |
+| — | — |
 | *Effetto*: | +2 ai Tiri per Colpire in mischia fino alla fine del prossimo round. |
 | *Critico*: | Fino alla fine del prossimo round se colpisci causi un Danno Critico in più. |
 | **Elusione Perfetta**
 | Attiv.: | Dispari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | +2 alla Difesa fino al prossimo turno. |
 | *Critico*: | Il prossimo attacco in mischia da quell'avversario manca automaticamente. |
 | **Analisi dell'Avversario**
 | Attiv.: | Dispari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Puoi effettuare una Prova di Conoscenze per ottenere informazioni sull'avversario. |
 | *Critico*: | Un alleato può effettuare la stessa prova. |
 | **Terreno Instabile**
 | Attiv.: | Pari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Fino alla fine del prossimo round consideri il terreno come difficile ed hai +4 al Tiro per Colpire |
 | *Critico*: | Non puoi muoverti entro la fine del prossimo round ma se colpisci causi due danni critici in più. |
 | **Attacco a Sorpresa**
 | Attiv.: | Pari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Usando una Reazione puoi effettuare un Attacco con il medesimo Tiro per Colpire dell'ultimo attacco. |
 | *Critico*: | Se sufficiente il tuo Tiro per Colpire colpisce un altro avversario in mischia. |
 **Manovre livello 10** |
 | **Manovra Laterale**
 | Attiv.: | Mancato. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Ti muovi di 1 metro. |
 | *Critico*: | Ti muovi fino a 4 metri, ma il prossimo round esegui una Azione in meno. |
 | **Apertura Devastante**
 | Attiv.: | Dispari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Un alleato ottiene +4 al Tiro per Colpire contro l'avversario fino alla fine del tuo prossimo round. |
 | *Critico*: | Due alleati ottengono il bonus, ma il personaggio subisce -4 al Tiro per Colpire fino alla fine del prossimo round. |
 | **Intimidazione Superiore**
 | Attiv.: | Dispari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | L'avversario subisce -4 al primo attacco contro di te entro la fine del prossimo round. |
 | *Critico*: | Entro la fine del prossimo round l'avversario in mischia non può fare danno critico contro di te. |
-| {0.5\textwidth} | **Ferita Sanguinante** |
+| {0.5} | **Ferita Sanguinante** |
 | Attiv.: | Pari. |
 | *Effetto*: | L'avversario subisce +1 al sanguinamento. |
 | *Critico*: | +2 al sanguinamento e il personaggio subisce danni pari al modificatore di Forza. |
 | **Valutazione Strategica**
 | Attiv.: | Pari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Il prossimo attacco a segno entro fine del round prossimo infligge un danno critico in più. |
 | *Critico*: | Come sopra e due danni critici ma il round successivo esegui una Azione in meno. |
 **Manovre livello 12** |
 | **Assalto Incessante**
 | Attiv.: | Mancato. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Il prossimo round hai un +1 cumulativo al Tiro per Colpire per volta che attacchi. |
 | *Critico*: | Il prossimo round hai solo 1 Azione. Se la usi per attaccare e colpisci causi 2 danni critici in più. |
 | **Attacco Predittivo**
 | Attiv.: | Dispari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Il prossimo round il primo attacco portato manca, se colpisci con un attacco successivo infliggi 2 danni critici aggiuntivi. |
 | *Critico*: | Come sopra ma 3 danni critici ed esegui 1 Azione in meno nel round. |
 | **Grido di Guerra Potente**
 | Attiv.: | Dispari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Gli alleati entro 9 metri ottengono +1d6 al Tiro per Colpire entro la fine del tuo prossimo round. |
 | *Critico*: | Come sopra ma +2d6, e il personaggio esegue una sola Azione. |
 | **Intuizione Letale**
 | Attiv.: | Pari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Il prossimo attacco andato a segno entro la fine del round successivo infligge danni critici massimizzati. |
 | *Critico*: | Come sopra ma computi 2 danni critici massimizzati, ma esegui una Azione in meno. |
 | **Furia Incontenibile**
 | Attiv.: | Pari. |
-| --- | --- |
+| — | — |
 | *Effetto*: | Confronta il Tiro per Colpire con un avversario adiacente per capire se l'hai colpito, se si sommi anche un danno critico. |
 | *Critico*: | Fino alla fine del prossimo round hai -4 alla Difesa, +1d6 al Tiro per Colpire e ogni attacco andato a segno causa un danno critico aggiuntivo. |
 
@@ -3167,16 +3164,16 @@ Puoi controllare una cavalcatura solo se questa è stata addestrata ad accettare
 Spendendo 1 tua Azione puoi fare eseguire 2 di queste Azioni alla cavalcatura: Muoversi, Attaccare, Disingaggiare.
 
 Se la cavalcatura è intelligente questa potrebbe agire e muoversi come preferisce a discapito delle indicazioni del cavaliere. Potrebbe fuggire dal combattimento, lanciarsi all'attacco e divorare un nemico ferito gravemente, o agire in qualche altro modo contro la volontà di chi la cavalca.
----
+—
 
-# Nascondigli e coperture 
+# Nascondigli e coperture
 
 Non sempre l'avversario si palesa davanti a noi, spesso può essere nascosto se non addirittura invisibile.
 
 Potrebbe essere nascosto dietro un muretto o dei barili, se non coperto da un muscoloso e gigantesco famiglio.
 E se fosse alle nostre spalle e neanche l'abbiamo notato ?
 
-## La Copertura 
+## La Copertura
 
 Se l'obiettivo è noto che ci sia ma è occultato in qualche maniera allora si dice che ha **copertura**.
 
@@ -3210,7 +3207,7 @@ La copertura fornita da una creatura di taglia maggiore rispetto alla taglia del
 
 Vedi anche Abilità Precisino (pag. ).
 
-## Invisibilita' 
+## Invisibilita'
 
 Se un avversario è invisibile o non si sa dove è si seguono le regole della Invisibilità.
 
@@ -3227,7 +3224,7 @@ A seconda della distanza della creatura invisibile o di ciò che questa ha fatto
 **Tabella: Modificatori alla DC di Consapevolezza per Rilevare Creature Invisibili**
 
 | **La Creatura Invisibile...** | **Mod.** |
-| --- | --- |
+| — | — |
 | Si è mossa | -4 |
 | Ha scagliato un proiettile | -4 |
 | Un compagno che lo vede ti indirizza | -4 |
@@ -3262,11 +3259,11 @@ Una creatura invisibile nell'acqua muove il liquido, rivelando la propria posizi
 Una torcia accesa invisibile emana comunque luce (così come un oggetto invisibile soggetto ad una magia di luce).
 
 Le creature invisibili non possono utilizzare gli attacchi con lo sguardo. L'invisibilità non influisce sull'essere obiettivo di un incantesimo di Divinazione.
----
+—
 
 # Lista Armi per Tipologia Omogenea
 
-> La forza non risiede in una Spada, ma nelle braccia di un valoroso. (The Legend of Zelda: Twilight Princess)} 
+> La forza non risiede in una Spada, ma nelle braccia di un valoroso. (The Legend of Zelda: Twilight Princess)}
 
 Ogni qual volta si assegna un punto a Competenza Armi si può decidere se continuare a perfezionarsi in una Lista di Armi già nota o apprendere una nuova, se non si dichiara l'uso questo è assegnato alla Lista delle Armi Semplici.
 
@@ -3290,7 +3287,7 @@ I bonus indicati nelle Liste d'Armi si applicano solo quando combatti con le arm
 
 I vantaggi indicati sono cumulativi se non indicato diversamente.
 
-## Archi  Arco Lungo, Arco Corto, Arco Lungo Composito, Arco Corto Composito
+## Archi Arco Lungo, Arco Corto, Arco Lungo Composito, Arco Corto Composito
 
 - 4 punti: aggiungi il valore di Forza al danno, anche se l'arco non è composito. Su un arco corto puoi aggiungere fino a +1 di danno, su un arco lungo fino a +2 di danno.
 - 5 punti: riduci di 6 la penalità per tirare oltre la gittata standard.
@@ -3299,7 +3296,7 @@ I vantaggi indicati sono cumulativi se non indicato diversamente.
 - 11 punti: riduci di 6 la penalità per tirare oltre la gittata standard.
 - 16 punti: la prima freccia che colpisce nel round aggiunge un danno critico.
 
-## Armature 
+## Armature
 
 Questa Lista conferisce solo i bonus cumulativi qui elencati quando si indossa una Armatura.
 
@@ -3320,7 +3317,7 @@ Questa Lista conferisce solo i bonus cumulativi qui elencati quando si indossa u
 - 11 punti: aumenti di un grado il dado di danno dell'arma. L'EDX si riduce di 1.
 - 16 punti: usando una Reazione prendi +4 alla Difesa contro attacchi in mischia. Se eviti l'attacco puoi effettuare un attacco in risposta.
 
-## Armi doppie  Grande Ascia Doppia, Flagello Doppio, Spada a due lame, Urgrosh
+## Armi doppie Grande Ascia Doppia, Flagello Doppio, Spada a due lame, Urgrosh
 
 - 4 punti: la tua competenza nell'uso di queste armi ti rende estremamente versatile dandoti la possibilità a inizio del tuo round di scegliere se essere difensivo o offensivo aumentando di 1 il Tiro per Colpire o la Difesa fino all'inizio del round successivo. Non costa Azioni.
 - 5 punti: prendendo -4 al Tiro per Colpire al primo attacco che esegui nel round prendi +4 alla Difesa fino all'inizio del tuo round successivo.
@@ -3369,9 +3366,9 @@ Questa Lista conferisce solo i bonus cumulativi qui elencati quando si indossa u
 
 - 4 punti: contro avversari sorpresi aggiungi al danno la tua Competenza Armi.
 - 5 punti: il primo Tiro Critico che esegui sull'avversario somma un Colpo Critico in aggiunta.
-- 7 punti: aumenti di un grado il dado di danno dell'arma. Se questo porta l'arma ad avere il d8 come dado di danno acquisisce anche EDX pari a 8.  Se l'arma ha già un EDX  questo diminuisce di 1.
+- 7 punti: aumenti di un grado il dado di danno dell'arma. Se questo porta l'arma ad avere il d8 come dado di danno acquisisce anche EDX pari a 8. Se l'arma ha già un EDX questo diminuisce di 1.
 - 9 punti: il primo Colpo Critico che esegui sull'avversario aggiunge due Colpi Critici.
-- 11 punti: migliori EDX.  Se l'arma ha già un EDX  questo diminuisce di 1.
+- 11 punti: migliori EDX. Se l'arma ha già un EDX questo diminuisce di 1.
 - 16 punti: aumenti di un grado il dado di danno dell'arma.
 
 ## Aste Giavellotto, Tridente, Alabarda
@@ -3500,11 +3497,11 @@ Questa suddivisione è sceglibile anche da chi non ha assegnato punti a Competen
 Quando un personaggio usa un arma presente in più Liste d'Armi conosciute può applicare per avversario una sola tecnica (una Lista d'Armi) di combattimento, non cumula i vantaggi anche di eventuali altre liste.
 
 Utilizzando 2 Azioni può concentrarsi e passare ad utilizzare i bonus derivanti dall'applicazione di una diversa Lista D'Armi.
----
+—
 
 # Abilità
 
-{Il martirio è l'unica maniera per un uomo di diventare famoso se non ha abilità (George Bernard Shaw, The Devil's Disciple)} 
+{Il martirio è l'unica maniera per un uomo di diventare famoso se non ha abilità (George Bernard Shaw, The Devil's Disciple)}
 
 Le Abilità sono capacità peculiari, frutto di allenamento o doti particolari. Le Abilità hanno sempre un effetto pratico.
 
@@ -3637,9 +3634,9 @@ L'**equipaggiamento** viene assorbito nella nuova forma e non può essere usato.
 
 La creatura in cui ti trasformi deve avere un **Grado di Sfida** entro un terzo del tuo punteggio di Competenza Magica + le volte che hai preso l'Abilità Animalia.
 
-I **Punti Ferita** rimangono quelli attuali del personaggio. La **taglia** della creatura in cui ti trasformi deve essere entro la tua $\pm 1$ ogni 2 volte che hai preso questa Abilità.
+I **Punti Ferita** rimangono quelli attuali del personaggio. La **taglia** della creatura in cui ti trasformi deve essere entro la tua ` 1` ogni 2 volte che hai preso questa Abilità.
 
-Puoi **rimanere trasformato** per 1 minuto per somma Tratto in comune con il Patrono  o per punto in Competenza Magica, con utilizzo minimo di 1 minuto.
+Puoi **rimanere trasformato** per 1 minuto per somma Tratto in comune con il Patrono o per punto in Competenza Magica, con utilizzo minimo di 1 minuto.
 
 Costa 2 Azioni cambiare forma e prima di passare da una forma all'altra è necessario tornare in forma normale.
 
@@ -4269,7 +4266,7 @@ I tuoi naturali processi curativi sono estremamente efficienti. Le capacità si 
 
 La **prima volta** che prendi questa Abilità dopo una notte di riposo recuperi 1d6 Punti Ferita in più.
 
-La **seconda volta**, requisito Costituzione 1,  che prendi questa Abilità alla fine di ogni tuo round diminuisci di 1 la condizione di Sanguinamento.
+La **seconda volta**, requisito Costituzione 1, che prendi questa Abilità alla fine di ogni tuo round diminuisci di 1 la condizione di Sanguinamento.
 
 La **terza volta**, requisito Costituzione 2, che prendi questa Abilità dopo una notte di riposo recuperi il doppio dei Punti Ferita.
 
@@ -4420,7 +4417,7 @@ Tramite l'Imposizione delle mani crei un'aura istantanea nel raggio di 3 metri a
 
 Ogni volta che prendi questa Abilità, oltre la prima, aumenti il raggio di 1 metro e puoi escludere una creatura dall'effetto dell'aura.
 
-L'energia proviene dal tuo corpo ed influenza te stesso e le creature intorno a te. Tiro Salvezza su Riflessi DC 10 + somma Tratti in comune con il Patrono + Saggezza per evitare l'effetto.  2 Azioni.
+L'energia proviene dal tuo corpo ed influenza te stesso e le creature intorno a te. Tiro Salvezza su Riflessi DC 10 + somma Tratti in comune con il Patrono + Saggezza per evitare l'effetto. 2 Azioni.
 
 ## Infondere Coraggio
 - **Requisito**:: Carisma 2, Intrattenere 1
@@ -4681,7 +4678,7 @@ Ogni ulteriori **due volte** che prendi l'Abilità il tuo movimento aumenta di 1
 E' la capacità di non essere rallentati in un ambiente ostile. E' necessario dichiarare su quale ambiente si prende l'Abilità. In questi ambienti il terreno naturale non è difficile. Finché ci si muove nell'ambiente scelto si ha un +1 alle prove di Sopravvivenza.
 
 | **Ambiente** | **Ambiente** |
-| --- | --- |
+| — | — |
 | Giungla | Aquatico | Costale |
 | Palude | Collina | Foresta |
 | Pianura | Desertico |
@@ -5161,7 +5158,7 @@ La **seconda volta** il bonus al Tiro per Colpire per Incantesimi diventa +1 per
 
 ## Un solo corpo, una sola mente, un solo spirito
 - **Requisito**:: nessuno
-- **Tiri Salvezza**::  +1 a scelta
+- **Tiri Salvezza**:: +1 a scelta
 - **Caratteristica**:: nessuna
 
 Assegnate un punto a Competenza Armi oppure Competenza Magica. Questa Abilità può essere presa al massimo 2 volte.
@@ -5200,7 +5197,7 @@ La **sesta volta** che prendi questa Abilità, requisito Competenza Magica 20, n
 
 **Regole**:
 
-- Ogni volta che l'Abilità viene presa, oltre la prima, si devono selezionare due nuove Lista di Magia *opposta* e il livello massimo lanciabile di incantesimi per tutte le Liste di magia *opposte* diminuisce di 2.  La Lista di Magia Universale non è sceglibile tra le *opposte*.
+- Ogni volta che l'Abilità viene presa, oltre la prima, si devono selezionare due nuove Lista di Magia *opposta* e il livello massimo lanciabile di incantesimi per tutte le Liste di magia *opposte* diminuisce di 2. La Lista di Magia Universale non è sceglibile tra le *opposte*.
 - L'Abilità *Un solo credo* non può essere presa assieme a: Figlio Unico, Magie Potenti, Specialista.
 - Se usi l'Abilità *Un solo credo* non puoi usare usare le Abilità di Lista (pag. ).
 
@@ -5214,14 +5211,14 @@ Nel tempo hai allenato la tua volontà per resistere a qualsiasi debolezza e pau
 La **prima volta** prendi questa Abilità ottieni un bonus di +2 ai Tiri Salvezza su Volontà. Il bonus è cumulativo, +2 la prima volta, +1 la **seconda volta**, +1 la **terza** volta.
 
 La **quarta volta** che prendi questa Abilità puoi decidere di riuscire automaticamente in un Tiro Salvezza su Volontà una volta al giorno prima di aver tirato i dadi.
----
+—
 
 ## Raggruppamento Abilita' per Stile
 
 Per facilitare la transizione da chi viene da altri giochi di ruolo con classi sono qui suddivise le Abilità per le classi più canoniche. Sono chiaramente solo indicazioni, in OBSS il personaggio può essere costruito come meglio si preferisce e come la storia che vive lo sta istruendo.
 
-| **Lv** | **Guerriero** |  |  | **Abilità** |
-| --- | --- | --- | --- | --- |
+| **Lv** | **Guerriero** | | | **Abilità** |
+| — | — | — | — | — |
 | **CA** | **CM** | **PF** | |
 | 1 | 1 | 0 | 8+3 | Arma Focalizzata - Colpi Poderosi |
 | 2 | 2 | 0 | 2d6+6 | Estrazione rapida |
@@ -5245,8 +5242,8 @@ Per facilitare la transizione da chi viene da altri giochi di ruolo con classi s
 | 20 | 20 | 0 | 20d6+60 | a scelta |
 ### Ladro
 
-| **Lv** | **Ladro** |  |  | **Abilità** |
-| --- | --- | --- | --- | --- |
+| **Lv** | **Ladro** | | | **Abilità** |
+| — | — | — | — | — |
 | **CA** | **CM** | **PF** | |
 | 1 | 1 | 0 | 8+3 | Persona veramente malvagia - Estrazione rapida |
 | 2 | 2 | 0 | 2d6+6 | Opportunista |
@@ -5270,8 +5267,8 @@ Per facilitare la transizione da chi viene da altri giochi di ruolo con classi s
 | 20 | 20 | 0 | 20d6+60 | a scelta |
 ### Mago
 
-| **Lv** | **Mago** |  |  | **Abilità** |
-| --- | --- | --- | --- | --- |
+| **Lv** | **Mago** | | | **Abilità** |
+| — | — | — | — | — |
 | **CA** | **CM** | **PF** | |
 | 1 | 0 | 1 | 8 | Adepto della Magia - Tutt'uno con la magia |
 | 2 | 0 | 2 | 2d6 | Un colpo un morto |
@@ -5295,8 +5292,8 @@ Per facilitare la transizione da chi viene da altri giochi di ruolo con classi s
 | 20 | 5 | 15 | 20d6+15 | a scelta |
 ### Chierico
 
-| **Lv** | **Chierico** |  |  | **Abilità** |
-| --- | --- | --- | --- | --- |
+| **Lv** | **Chierico** | | | **Abilità** |
+| — | — | — | — | — |
 | **CA** | **CM** | **PF** | |
 | 1 | 0 | 1 | 8 | Adepto della Magia - Tutt'uno con la magia |
 | 2 | 0 | 2 | 2d6 | Il Patrono è la mia Arma |
@@ -5320,8 +5317,8 @@ Per facilitare la transizione da chi viene da altri giochi di ruolo con classi s
 | 20 | 5 | 15 | 20d6+15 | a scelta |
 ### Barbaro
 
-| **Lv** | **Barbaro** |  |  | **Abilità** |
-| --- | --- | --- | --- | --- |
+| **Lv** | **Barbaro** | | | **Abilità** |
+| — | — | — | — | — |
 | **CA** | **CM** | **PF** | |
 | 1 | 1 | 0 | 8+3 | Ferocia - Furia |
 | 2 | 2 | 0 | 2d6+6 | La mia morte la tua morte |
@@ -5345,8 +5342,8 @@ Per facilitare la transizione da chi viene da altri giochi di ruolo con classi s
 | 20 | 20 | 0 | 20d6+83 | a scelta |
 ### Paladino
 
-| **Lv** | **Paladino** |  |  | **Abilità** |
-| --- | --- | --- | --- | --- |
+| **Lv** | **Paladino** | | | **Abilità** |
+| — | — | — | — | — |
 | **CA** | **CM** | **PF** | |
 | 1 | 1 | 0 | 8+3 | Il Patrono è la mia Arma - Rappresaglia |
 | 2 | 2 | 0 | 2d6+6 | Questa è la mia arma! |
@@ -5370,8 +5367,8 @@ Per facilitare la transizione da chi viene da altri giochi di ruolo con classi s
 | 20 | 15 | 5 | 20d6+45 | a scelta |
 ### Bardo
 
-| **Lv** | **Bardo** |  |  | **Abilità** |
-| --- | --- | --- | --- | --- |
+| **Lv** | **Bardo** | | | **Abilità** |
+| — | — | — | — | — |
 | **CA** | **CM** | **PF** | |
 | 1 | 0 | 1 | 8 | Incantatore da Combattimento - Infondere Coraggio |
 | 2 | 1 | 1 | 2d6+3 | Fortunato |
@@ -5395,8 +5392,8 @@ Per facilitare la transizione da chi viene da altri giochi di ruolo con classi s
 | 20 | 10 | 10 | 20d6+30 | a scelta |
 ### Druido
 
-| **Lv** | **Druido** |  |  | **Abilità** |
-| --- | --- | --- | --- | --- |
+| **Lv** | **Druido** | | | **Abilità** |
+| — | — | — | — | — |
 | **CA** | **CM** | **PF** | |
 | 1 | 0 | 1 | 8 | Adepto della Magia - Distillare pozioni |
 | 2 | 0 | 2 | 2d6 | Animalia |
@@ -5419,7 +5416,7 @@ Per facilitare la transizione da chi viene da altri giochi di ruolo con classi s
 | 19 | 5 | 14 | 19d6+15 | |
 | 20 | 5 | 15 | 20d6+15 | a scelta |
 
----
+—
 
 # Famiglio
 
@@ -5444,7 +5441,7 @@ Se un famiglio viene congedato, perso oppure muore, può essere sostituito una s
 **Tabella: Tipi di Famiglio**
 
 | **Famiglio** | **Capacità acquisita dal padrone** |
-| --- | --- |
+| — | — |
 | Civetta | +2 alle prove di Arcana |
 | Corvo | +2 alle prove di Intimidire |
 | *Dobi* | +2 al Tiro Salvezza vs Ammaliamento |
@@ -5481,7 +5478,7 @@ Tutti i famigli possiedono Capacità Speciali e le attribuiscono ai loro padroni
 
 | **CM del Padrone** | **Difesa** | **Intelligenza** | **Speciale** |
 | 1-2 | +1 | 0 | Allerta, Condividere Incantesimi |
-|  |  | Legame Empatico
+| | | Legame Empatico
 | 3-4 | +1 | +1 | Trasmettere Incantesimi a contatto |
 | 5-6 | +2 | +1 | Parlare con gli Animali della Sua Specie |
 | 7-8 | +3 | +1 | Parlare con il Padrone |
@@ -5519,7 +5516,7 @@ Il famiglio può trasmettere l'Incantesimo proprio come il padrone. Il famiglio 
 ***Trasmettere Incantesimi a Contatto Migliorato***: come *Trasmettere Incantesimi a Contatto* ma il famiglio può essere entro 18 metri dal padrone.
 
 **NOTE**: intelligente ed unico un famiglio rimane un animale e come tale non può usare oggetti magici o pergamene, può arrivare ad usare una pozione se ne ha le capacità per berla. Un famiglio particolarmente intelligente potrebbe eseguire semplici ed immediati compiti.
----
+—
 
 # Altre Abilità Speciali
 
@@ -5554,7 +5551,7 @@ Determinate creature o Abilità conferiscono la capacità soprannaturale di resi
 
 Solitamente assume il valore di XX/ZZ ovvero quanto danno (XX) è ignorato se non si è attaccati con (ZZ). Ignorare il danno significa anche che effetti connessi all'attacco non funzionano, come veleni sull'arma. La Riduzione si applica dopo Resistenze e Tiri Salvezza.
 
-Determinate armi, particolarmente magiche possono ignorare la DR 
+Determinate armi, particolarmente magiche possono ignorare la DR
 
 **Proiettili (frecce, dardi, sassi) tirati da *propulsori** magici NON sono considerati magici.*
 
@@ -5601,7 +5598,7 @@ Una creatura spaventata ha -1d6 ai Tiri per Colpire, Tiri Salvezza e Prove Compe
 Ci sono diversi metodi per Paralizzare una creatura, sia magici che naturali. Mentre quelli naturali spesso hanno sistemi per liberarsi successivamente, sistemi magici possono prevedere di liberarsi dalla paralisi o meno, magari solo dopo un certo lasso di tempo.
 
 Un personaggio paralizzato non può compiere Azioni o Reazioni ne parlare, gli attacchi in mischia contro di lei hanno +1d6 di bonus e perde il bonus alla Difesa dato dalla Destrezza. La creatura è consapevole di ciò che ha intorno, non lascia cadere gli oggetti. La creatura fallisce automaticamente i Tiri Salvezza su Riflessi.
----
+—
 
 # La Magia
 
@@ -5609,7 +5606,7 @@ La magia non è nel pendolino, ma in chi lo usa. (NCIS - Unità anticrimine)
 
 Non lascerai vivere colei che pratica la magia. (Libro dell'Esodo)(Sempre a seconda dei propri Tratti...)
 
-Uno stregone non è mai in ritardo, Frodo Baggins. Né in anticipo. Arriva precisamente quando intende farlo. (Gandalf, Il Signore degli Anelli - La Compagnia dell'Anello. J.R.R. Tolkien)}  
+Uno stregone non è mai in ritardo, Frodo Baggins. Né in anticipo. Arriva precisamente quando intende farlo. (Gandalf, Il Signore degli Anelli - La Compagnia dell'Anello. J.R.R. Tolkien)}
 
 La magia permea i mondi di gioco e la sua forma più comune è quella di un incantesimo. Questo capitolo fornisce le regole per lanciare incantesimi.
 
@@ -5637,22 +5634,22 @@ La maggior parte degli incantesimi possono essere lanciati con due Azioni. Alcun
 
 Durante lo stesso round non puoi lanciare un altro incantesimo, a meno che non si tratti di un incantesimo di livello 0 (chiamati Trucchetti).
 
- **Azione Immediata** 
+**Azione Immediata**
 
 Un incantesimo lanciato con un'Azione Immediata è particolarmente rapido. Puoi lanciare un solo incantesimo a round come Azione Immediata e non devi averla già usata.
 
- **Reazioni** 
+**Reazioni**
 
 Alcuni incantesimi possono essere lanciati come Reazioni. Questi incantesimi richiedono una frazione di secondo per essere formulati e possono essere lanciati in risposta a un evento. Se un incantesimo può essere lanciato come Reazione, la descrizione dell'incantesimo ti dice esattamente quando puoi farlo. Devi avere a disposizione una Azione di Reazione e non averla già usata.
 
- **Tempo di Lancio più Lungo** 
+**Tempo di Lancio più Lungo**
 
 Certi incantesimi richiedono più tempo per essere lanciati: round, minuti o addirittura ore.
 Quando lanci un incantesimo con un tempo di lancio di 1 round, significa che passi un intero round a formulare l'incantesimo e il round successivo usando 1 Azione tiri l'incantesimo con l'iniziativa che hai tirato all'inizio della formulazione.
 
 Quando la formulazione dura più di 1 round devi spendere 1 Azione a round per continuare la formulazione. Per quei round è come se dovessi mantenere la Concentrazione per determinare eventuali effetti.
 
-### Le Liste di Magia 
+### Le Liste di Magia
 
 Le Liste qui presentate sono quelle codificate ed insegnate nelle poche scuole di magia.
 
@@ -5778,7 +5775,7 @@ Una palla di fuoco che viene generata in una stanza di 9x9 m ne prenderà una bu
 
 ### Rarità degli Incantesimi
 
-Negli incantesimi è indicata la Rarità ovvero quanto è probabile trovare questo incantesimo o quanto può essere conosciuto. La rarità dipende non solo dal livello stesso dell'incantesimo, ovviamente gli incantesimi più potenti sono anche i più rari, ma anche da quanto normalmente sono diffusi e conosciuti. Il Narratore userà questa scala su 3d6 per valutare cosa può essere trovato più facilmente: % Comune (1-75\%) - Non Comune (76-93\%) - Raro (94-97\%) - Molto Raro (98-99\%) - Leggendario (100\%).
+Negli incantesimi è indicata la Rarità ovvero quanto è probabile trovare questo incantesimo o quanto può essere conosciuto. La rarità dipende non solo dal livello stesso dell'incantesimo, ovviamente gli incantesimi più potenti sono anche i più rari, ma anche da quanto normalmente sono diffusi e conosciuti. Il Narratore userà questa scala su 3d6 per valutare cosa può essere trovato più facilmente:
 
 Comune (1-14) - Non Comune (15) - Raro (16) - Molto Raro (17) - Leggendario (18).
 
@@ -5804,10 +5801,10 @@ Questo modificatore viene chiamato **modificatore di caratteristica per incantes
 
 **Tabella: esempio Incantesimi Conosciuti ed Appresi**
 
-| **Competenza** | **Conosciuti (presenti nel Tomo)** |  | **Appresi (che puoi lanciare)** |
-| --- | --- | --- | --- |
-\cline
-| **Magica** | **Trucchetti** | **Livello inc. 1+** | **Trucchetti oppure /  \textbf{Livello inc. 1+**} |
+| **Competenza** | **Conosciuti (presenti nel Tomo)** | | **Appresi (che puoi lanciare)** |
+| — | — | — | — |
+
+| **Magica** | **Trucchetti** | **Livello inc. 1+** | **Trucchetti oppure / **Livello inc. 1+**** |
 | 1 | mod +2 (minimo 4) | mod (minimo 4) | mod (minimo 4) / 2 |
 | 2 | presenti nel Tomo | presenti nel Tomo | +2 oppure / +1 |
 | 3 | presenti nel Tomo | presenti nel Tomo | +2 oppure / +1 |
@@ -5856,9 +5853,9 @@ Fate che la partecipazione e recitazione guidi sempre il personaggio, coinvolgen
 
 **Prima di effettuare** la Prova di Magia l'incantatore può decidere investire ulteriori Punti Magia per migliorare la sua Prova di Magia.
 
-Per ogni volta, fino ad un massimo di tre volte, che paga il costo dell'incantesimo, può **aggiungere** 1d6 in più nella Prova di magia. 
+Per ogni volta, fino ad un massimo di tre volte, che paga il costo dell'incantesimo, può **aggiungere** 1d6 in più nella Prova di magia.
 
-**Dopo aver effettuato** la Prova di Magia, usando una Reazione, per ogni due volte che paga il costo dell'incantesimo (fino ad un massimo di sei volte), può **ignorare** un dado tirato nella Prova di magia. 
+**Dopo aver effettuato** la Prova di Magia, usando una Reazione, per ogni due volte che paga il costo dell'incantesimo (fino ad un massimo di sei volte), può **ignorare** un dado tirato nella Prova di magia.
 
 Un incantatore può anche **volontariamente fallire la Prova di Magia**.
 
@@ -5905,7 +5902,7 @@ In caso di Trucchetti questi non consumano Punti Magia ma è necessario avere al
 
 L'incantatore ha un **bonus** al punteggio di Punti Magia pari al suo modificatore di caratteristica per incantesimi.
 
-I Punti Magia si recuperano tutti con 8 ore di riposo. 
+I Punti Magia si recuperano tutti con 8 ore di riposo.
 
 **Tabella: Competenza Magica (CM) e Punti Magia (PM)**
 
@@ -6019,7 +6016,7 @@ Se è il personaggio a dover resistere ad una magia il Narratore non ti dirà di
 - Se nel Tiro Salvezza tiri 3 volte 6 sei riuscito a passarlo, indipendentemente dal totale, ed ottieni un **Successo Critico Salvezza**.
 - Se il Tiro Salvezza riesce e tiri almeno due 6 nel lancio dei dadi ottieni un **Successo Critico Salvezza**.
 - Se nel Tiro Salvezza tiri 3 volte 1 hai fallito il tiro, indipendentemente dal totale, ed ottieni un **Fallimento Critico Salvezza**.
-- Se il Tiro Salvezza fallisce e tiri almeno due 1 oppure un 1 e due 2 nel lancio dei dadi ottieni un **Fallimento Critico Salvezza**. 
+- Se il Tiro Salvezza fallisce e tiri almeno due 1 oppure un 1 e due 2 nel lancio dei dadi ottieni un **Fallimento Critico Salvezza**.
 
 >> Tups lancia Dardo Tracciante!
 >>
@@ -6085,7 +6082,7 @@ L'incantatore può modificare gli incantesimi in diversi modi. Queste possibilit
 
 - **Magia pietosa**: aumentando di 3 i Punti Magia spesi le magie infliggono danni temporanei. Le magie che infliggono danni di un tipo particolare (come da fuoco) infliggono danni temporanei dello stesso tipo. 1 Azione.
 
-- **Magia mirata**: ogni 2 Punti Magia che paghi in aggiunta al costo dell'incantesimo puoi escludere una persona dall'area di effetto dell'incantesimo. Non puoi escludere più persone di quante volte non abbia preso l'Abilità Adepto della Magia. 1 Azione. %1 punto magia per livello incantesimo per creatura esclusa
+- **Magia mirata**: ogni 2 Punti Magia che paghi in aggiunta al costo dell'incantesimo puoi escludere una persona dall'area di effetto dell'incantesimo. Non puoi escludere più persone di quante volte non abbia preso l'Abilità Adepto della Magia. 1 Azione.
 
 - **Magia lontana**: aumentando di 1 i Punti Magia usati aumenti fino a 9 metri la distanza di lancio dell'incantesimo. 1 Azione.
 
@@ -6096,9 +6093,9 @@ Ogni incantatore sacrifica metà dei Punti Magia dell'incantesimo lanciato dal c
 
 Le possibilità concesse da Alterare le Magie sono cumulabili tra loro.
 
-**Modifiche lievi**  alla manifestazione dell'incantesimo possono essere concordati con il Narratore per un costo di Punti Magia aggiuntivi o con una Prova di Magia riuscita.
+**Modifiche lievi** alla manifestazione dell'incantesimo possono essere concordati con il Narratore per un costo di Punti Magia aggiuntivi o con una Prova di Magia riuscita.
 
-### Tentare Incantesimi con impedimenti 
+### Tentare Incantesimi con impedimenti
 
 Il lancio di un incantesimo è vincolato a gesti e parole particolari e unici. Quando il personaggio si trova in una situazione in cui non può gesticolare o parlare allora può tentare di lanciare l'incantesimo comunque anche se diventa molto più difficile.
 
@@ -6204,14 +6201,12 @@ Le capacità indicate sono attivabili se con le Azioni precedenti l'incantatore 
 
 ## Circa OBSS e la dimensione degli incantesimi
 
-Partiamo da un assunto: in OBSS una creatura media occupa uno spazio di $(1*1)\si{m^}$ mentre nella 5e la stessa creatura occupa $(1.5*1.5)\si{m{^2$ (2.25\si{m{^2).
-
-Una Palla di Fuoco agisce in un raggio di 6 metri, ovvero *occupa* ($6*6*\pi$)\si{m^}, in questo spazio ci stanno *circa 110* creature in OBSS e 50 creature, sempre medie, della 5e!
+Partiamo da un assunto: in OBSS una creatura media occupa uno spazio di `(1*1)` mentre nella 5e la stessa creatura occupa `(1.5*1.5), in questo spazio ci stanno *circa 110* creature in OBSS e 50 creature, sempre medie, della 5e!
 
 A fare due conti la Palla di Fuoco dovrebbe avere un raggio di 4 metri per influenzare lo stesso numero di creature!
 
-Se questo fattore influisce troppo sul vostro gioco riducete della metà ($r-r/2$) i raggi delle esplosioni e le lunghezze dei coni.
----
+Se questo fattore influisce troppo sul vostro gioco riducete della metà (`r-r/2`) i raggi delle esplosioni e le lunghezze dei coni.
+—
 
 # Gli Incantesimi
 
@@ -6352,10 +6347,10 @@ Se non impartisci comandi, la creatura si limiterà a difendersi dalle creature 
 
 **Per ogni Successo Critico Magico** ottenuto nella Prova di Magia la durata massima raddoppia.
 
-\rule   {**Oggetto Animato**}
+{**Oggetto Animato**}
 - **Tipo**: varie, costrutto, disallineato
 - **Caratt.**: For 3 Des 0 Cos 0 Int -4 Sag -4 Car -5
-- **Punti Ferita**: 10/20/40,  **Difesa:** 15,  **Iniziativa:** +0
+- **Punti Ferita**: 10/20/40, **Difesa:** 15, **Iniziativa:** +0
 - **Movimento**: 6 m
 - **Tiri Salvezza**: Tempra +3, Riflessi +1, Volontà 0
 - **Imm. Danni**: Veleno, Energia Positiva, Energia Negativa
@@ -6367,7 +6362,7 @@ Se non impartisci comandi, la creatura si limiterà a difendersi dalle creature 
 
 *Schianto.* Tiro per Colpire in Mischia Bonus pari al tuo modificatore di attacco con incantesimo, portata 1 m.
 
-*Colpito*: Danni da botta pari a 1d4 + 3 (taglia Media o più piccola), 2d6 + 3 + il tuo modificatore di caratteristica da incantatore (Grande),  2d12 + 3 + il tuo modificatore di caratteristica da incantatore (Enorme).
+*Colpito*: Danni da botta pari a 1d4 + 3 (taglia Media o più piccola), 2d6 + 3 + il tuo modificatore di caratteristica da incantatore (Grande), 2d12 + 3 + il tuo modificatore di caratteristica da incantatore (Enorme).
 
 Quando l'oggetto animato scende a 0 Punti Ferita, ritorna alla sua normale forma di oggetto, e tutti i danni in eccesso vengono inflitti alla sua forma originale.
 
@@ -6882,9 +6877,9 @@ Conferisci un potenziamento magico a una creatura con cui sei in contatto. Scegl
 - *Astuzia della Volpe*. Il bersaglio ha +1d6 alle Competenze base basate su di Intelligenza e Forza
 - *Forza del Toro*. Il bersaglio ha +1d6 alle Competenze base basate su Forza e la sua capacità di Ingombro raddoppia.
 - *Grazia del Energia Luminosa*. Il bersaglio ha +1d6 alle Competenze base basate su Destrezza. Inoltre, qualora non sia inabile, non subisce danni dalle cadute di 6 metri o meno.
-- *Resistenza della Nutria*. Il bersaglio ha +1d6 alle Competenze base basate su  Costituzione. Ottiene anche 2d6 Punti Ferita temporanei, che vengono persi alla fine dell'incantesimo.
-- *Saggezza del Dobi*. Il bersaglio ha +1d6 alle Competenze base basate su  Saggezza e +2 alla Consapevolezza.
-- *Splendore della Topi*. Il bersaglio ha +1d6 alle Competenze base basate su  Carisma.
+- *Resistenza della Nutria*. Il bersaglio ha +1d6 alle Competenze base basate su Costituzione. Ottiene anche 2d6 Punti Ferita temporanei, che vengono persi alla fine dell'incantesimo.
+- *Saggezza del Dobi*. Il bersaglio ha +1d6 alle Competenze base basate su Saggezza e +2 alla Consapevolezza.
+- *Splendore della Topi*. Il bersaglio ha +1d6 alle Competenze base basate su Carisma.
 
 **Per ogni Successo Critico Magico** ottenuto nella Prova di Magia puoi prendere come bersaglio un'ulteriore creatura
 
@@ -6995,7 +6990,7 @@ Quando ottieni la capacità di lanciare questo incantesimo, apprendi le sequenze
 
 Puoi creare un cerchio di teletrasporto permanente eseguendo questo incantesimo nello stesso luogo ogni giorno per un anno. Non devi usare il cerchio di teletrasporto quando lanci l'incantesimo in questo modo.
 
-**NOTA**: Teletrasportarsi per più di 500 km ha solo il 5\% di riuscita.
+**NOTA**: Teletrasportarsi per più di 500 km ha solo il 5
 
 ## Chiaroveggenza
 - **Lista di Magia**:: Divinazione
@@ -7012,7 +7007,7 @@ Crei un sensore invisibile in un luogo a te familiare e che sia a gittata (un lu
 ## Chiudi Portale
 - **Lista di Magia**:: Abiurazione
 - **Livello**:: 2, Raro
-- **T. di Lancio**::  1 Turno
+- **T. di Lancio**:: 1 Turno
 - **Gittata**:: 18 metri
 - **Componenti**:: V, S
 - **Durata**:: Istantanea
@@ -7166,7 +7161,7 @@ Un bersaglio non può essere obbligato a muoversi dentro un pericolo palesemente
 
 Comunichi con il tuo Patrono e gli poni fino a tre domande a cui si può dare risposta con un sì o un no. Devi porre le domande prima della fine dell'incantesimo. Riceverai la risposta corretta a ciascuna domanda. Le creature divine non sono necessariamente onniscienti, quindi potresti ricevere un *non è chiaro* come risposta a una domanda che riguarda informazioni non pertinenti alle conoscenze del Patrono. Nel caso in cui una risposta di una parola potrebbe essere fuorviante o contraria agli interessi del Patrono, il Narratore potrebbe invece dare una breve frase come risposta.
 
-Se lanci l'incantesimo due o più volte prima che sia sorta la nuova alba c'è una probabilità cumulativa del 25\% che per ogni lancio dopo il primo tu non ottenga alcuna risposta. Il Narratore effettua questo tiro in segreto.
+Se lanci l'incantesimo due o più volte prima che sia sorta la nuova alba c'è una probabilità cumulativa del 25
 
 **NOTA:** è necessario essere almeno Seguace per poter formulare questo incantesimo.
 
@@ -7305,7 +7300,7 @@ Usi una Azione di Reazione per fare una prova di Arcana a DC 13. Se la prova rie
 
 Fino al termine dell'incantesimo, controlli qualsiasi acqua libera all'interno dell'area che hai scelto fino a un cubo di 30 metri di spigolo. Quando lanci questo incantesimo puoi scegliere qualsiasi tra i seguenti effetti. Come Azione, durante il tuo round, puoi ripetere lo stesso effetto o sceglierne uno diverso.
 
-- *Allagamento*. Fai sì che il livello di tutta l'acqua nell'area aumenti fino a 6 metri. Se l'area include una costa, l'acqua inonda la terraferma. Se scegli un'area all'interno di un grosso corpo d'acqua, crei invece un'onda alta 6 metri che viaggia da un lato all'altro dell'area prima di infrangersi. Qualsiasi veicolo di taglia Enorme o inferiore sul percorso dell'onda viene trasportato dall'altro lato. Qualsiasi veicolo di taglia Enorme o inferiore colpito dall'acqua ha una percentuale del 25\% di cappottarsi.
+- *Allagamento*. Fai sì che il livello di tutta l'acqua nell'area aumenti fino a 6 metri. Se l'area include una costa, l'acqua inonda la terraferma. Se scegli un'area all'interno di un grosso corpo d'acqua, crei invece un'onda alta 6 metri che viaggia da un lato all'altro dell'area prima di infrangersi. Qualsiasi veicolo di taglia Enorme o inferiore sul percorso dell'onda viene trasportato dall'altro lato. Qualsiasi veicolo di taglia Enorme o inferiore colpito dall'acqua ha una percentuale del 25
 
 Il livello dell'acqua resta elevato fino al termine dell'incantesimo o finché non scegli un effetto diverso. Se questo effetto ha prodotto un'onda, l'onda si ripete all'inizio del tuo round successivo, finché perdura l'effetto di allagamento.
 
@@ -7458,7 +7453,7 @@ La durata dipende dal materiale dell'oggetto. Se l'oggetto è composto da più m
 Tabella Materiale - Durata
 
 | Materia vegetale | 1 giorno |
-| --- | --- |
+| — | — |
 | Pietra o cristallo | 12 ore |
 | Metalli preziosi | 1 ora |
 | Gemme | 10 minuti |
@@ -7651,7 +7646,7 @@ Dopo averne retto lo stress, ogni volta che lancerai un incantesimo, fino a che 
 
 Per ciascun giorno che trascorri a riposare e non svolgere altro che un'attività leggera, il tuo tempo di recupero rimanente diminuisce di 2 giorni.
 
-Tira 1d100, se fai da 1 a 33\% tu non sarai mai più in grado di lanciare desiderio a causa dello stress sofferto, 34\%-66\% invecchi di 5 anni, 67\%-99\% non succede alcun altro effetto particolare, 100\% recuperi immediatamente lo stress del lancio.
+Tira 1d100, se fai da 1 a 33
 
 **In caso di 2 Successi Critici magico ottenuti** non subisci effetti collaterali dal lancio di Desiderio.
 
@@ -7801,7 +7796,7 @@ La tua magia e un'offerta votiva ti mettono in comunicazione con un Patrono o il
 
 L'incantesimo non tiene conto di ogni possibile circostanza che possa modificare il risultato, come il lancio di ulteriori incantesimi o la perdita o l'arrivo di un alleato.
 
-Se lanci l'incantesimo due o più volte prima di aver riposato almeno 8 ore, c'è una probabilità cumulativa del 25\% che per ogni lancio dopo il primo tu ottenga una lettura erronea. Il Narratore effettua questo tiro in segreto.
+Se lanci l'incantesimo due o più volte prima di aver riposato almeno 8 ore, c'è una probabilità cumulativa del 25
 
 **NOTA**: l'incantesimo deve essere formulato da almeno un Seguace
 
@@ -8105,9 +8100,9 @@ Una linea di forte vento lunga 18 metri e larga 3 metri esplode partendo da te i
 
 Qualsiasi creatura sulla linea deve spendere il doppio del movimento per avvicinarsi a te.
 
-La folata disperde gas o vapori, estingue candele, torce e simili fiamme non protette nell'area. Le fiamme protette, come quelle della lanterne, si agitano, e hanno una probabilità del 50\% di estinguersi. Come 1 Azione durante ciascun tuo round, prima del termine dell'incantesimo, puoi cambiare la direzione in cui la linea si proietta da te.
+La folata disperde gas o vapori, estingue candele, torce e simili fiamme non protette nell'area. Le fiamme protette, come quelle della lanterne, si agitano, e hanno una probabilità del 50
 
-Un arma da lancio che attraversa una folata di vento ha il 50\% di mancare il bersaglio.
+Un arma da lancio che attraversa una folata di vento ha il 50
 
 ## Forma Eterea
 - **Lista di Magia**:: Trasmutazione
@@ -8176,8 +8171,8 @@ Una freccia verde luminosa saetta verso un bersaglio a gittata ed esplode con un
 Esplodi un fulmine che forma una linea lunga 30 metri e larga 1 metro che parte da dove ti trovi in una direzione scelta da te. Ogni creatura sulla linea deve superare un Tiro Salvezza su Riflessi. La creatura subisce 8d6 danni da elettricità se fallisce il Tiro Salvezza, o la metà di questi danni se lo supera.
 Il fulmine incendia gli oggetti infiammabili nell'area che non sono indossati o trasportati.
 
-| Il fulmine se lanciato contro della pietra dura lavorata rimbalza con un angolo di uscita uguale a quello di entrata (\textbackslash|/) (180-angolo di entrata). Un fulmine lanciato in acqua crea una sfera di 3 metri di raggio di elettricità nel punto in cui entra. |
-| --- | --- |
+| Il fulmine se lanciato contro della pietra dura lavorata rimbalza con un angolo di uscita uguale a quello di entrata (|/) (180-angolo di entrata). Un fulmine lanciato in acqua crea una sfera di 3 metri di raggio di elettricità nel punto in cui entra. |
+| — | — |
 
 **Per ogni Successo Critico Magico** ottenuto nella Prova di Magia il danno aumenta di 4d6.
 
@@ -8379,9 +8374,9 @@ Scegli una creatura a gittata e che puoi vedere. un'ondata di energia positiva c
 
 Un effluvio di energia guaritrice scorre da te verso le creature ferite che ti circondano. Ripristini fino a 700 Punti Ferita, divisi come preferisci tra qualsiasi creatura a gittata e che puoi vedere (con un massimo di 70 Punti Ferita a creatura). Le creature guarite da questo incantesimo sono curate anche di tutte le malattie e da qualsiasi effetto che le renda accecate o assordate. Questo incantesimo può infliggere fino a 120 Punti Ferita di danno ad un non morto. TS su Tempra per annullare l'effetto.
 
-Se l'incantatore e creatura curata sono entrambi **Seguaci** dello stesso Patrono la cura assegnata aumenta di 20\%
+Se l'incantatore e creatura curata sono entrambi **Seguaci** dello stesso Patrono la cura assegnata aumenta di 20
 
-Se l'incantatore e creatura curata sono entrambi **Devoti** dello stesso Patrono la cura assegnata aumenta di 50\%
+Se l'incantatore e creatura curata sono entrambi **Devoti** dello stesso Patrono la cura assegnata aumenta di 50
 
 ## Guida
 - **Lista di Magia**:: Divinazione
@@ -8698,7 +8693,7 @@ Al termine della durata, gli oggetti e le creature colpite ricadono verso il bas
 
 Invii un breve messaggio di 25 parole o meno a una creatura con cui sei familiare. La creatura sente il messaggio nella sua mente, ti riconosce come mittente e può risponderti in modo simile. L'incantesimo permette a creature con un punteggio di Intelligenza almeno di -2 di comprendere il significato del tuo messaggio anche se non comprende la tua lingua.
 
-Puoi inviare il messaggio attraverso qualsiasi distanza e anche su altri piani di esistenza, ma se il bersaglio è su di un piano diverso dal tuo, c'è una probabilità del 5\% che il messaggio non arrivi.
+Puoi inviare il messaggio attraverso qualsiasi distanza e anche su altri piani di esistenza, ma se il bersaglio è su di un piano diverso dal tuo, c'è una probabilità del 5
 
 **Per ogni Successo Critico Magico** ottenuto nella Prova di Magia aumenti di 25 parole il messaggio o di un round la durata.
 
@@ -9696,7 +9691,7 @@ Gettando bastoncini intarsiati con gemme, facendo rotolare ossa di drago, impila
 
 - Nulla, per i risultati che non sono né particolarmente positivi né negativi
 
-L'incantesimo non tiene conto di ogni possibile circostanza che possa modificare il risultato, come il lancio di ulteriori incantesimi o la perdita o l'arrivo di un alleato. Se lanci l'incantesimo due o più volte prima che sia sorto il nuovo sole, c'è una probabilità cumulativa del 25\% che per ogni lancio dopo il primo tu ottenga una lettura erronea. Il Narratore effettua questo tiro in segreto.
+L'incantesimo non tiene conto di ogni possibile circostanza che possa modificare il risultato, come il lancio di ulteriori incantesimi o la perdita o l'arrivo di un alleato. Se lanci l'incantesimo due o più volte prima che sia sorto il nuovo sole, c'è una probabilità cumulativa del 25
 
 ## Prestidigitazione
 - **Lista di Magia**:: Universale
@@ -10001,7 +9996,7 @@ Lanci l'incantesimo a contatto con una creatura consenziente. Una volta prima de
 
 Puoi dividere equamente il totale della durata dell'incantesimo tra CM/2 creature consenzienti.
 
-Questo incantesimo consente  alle creature selezionate entro gittata di respirare sott'acqua per la durata concessa. Le creature soggette mantengono anche il loro normale metodo di respirazione.
+Questo incantesimo consente alle creature selezionate entro gittata di respirare sott'acqua per la durata concessa. Le creature soggette mantengono anche il loro normale metodo di respirazione.
 
 **Per ogni Successo Critico Magico** ottenuto nella Prova di Magia hai un bonus di +2 per la verifica della tua CM.
 
@@ -10374,7 +10369,7 @@ La trappola viene evidenziata alla tua vista con un segno viola.
 
 Nascondi un forziere e tutti i suoi contenuti sul Piano Etereo. Quando lanci questo incantesimo devi essere in contatto con il forziere e la replica in miniatura che serve da componente materiale. Il forziere può contenere fino a 0,25 metri cubi di materiale non vivente (1 x metro x 50 centimetri x 50 centimetri). Mentre il forziere rimane sul Piano Etereo, puoi usare un'Azione per entrare in contatto con la replica e richiamare il forziere. Esso riapparirà in uno spazio non occupato sul terreno entro 1 metro da te. Puoi rispedire il forziere nel Piano Etereo, usando un'Azione ed entrando in contatto sia col forziere che con la replica.
 
-Dopo 60 giorni, c'è una percentuale cumulativa del 5\% al giorno che l'effetto dell'incantesimo abbia termine.
+Dopo 60 giorni, c'è una percentuale cumulativa del 5
 
 L'effetto termina se l'incantesimo viene lanciato nuovamente, se la replica del forziere viene distrutta, o se decidi di terminare l'incantesimo con un'Azione. Se l'incantesimo termina e il forziere si trova sul Piano Etereo, viene irrimediabilmente perduto.
 
@@ -10403,14 +10398,12 @@ In caso l'incantesimo venisse dissolto, sia la scritta originale che l'illusione
 Puoi vedere e udire una particolare creatura a tua scelta che si trovi sul tuo stesso piano di esistenza. Il bersaglio deve effettuare un Tiro Salvezza su Volontà, modificato da quanto bene conosci il bersaglio e la tua connessione fisica a esso. Se il bersaglio sa che stai lanciando l'incantesimo, può fallire volontariamente il Tiro Salvezza, in caso desiderasse essere osservato da
 te.
 
-	
 | **Conoscenza** | **Mod. al TS** |
-| --- | --- |
+| — | — |
 | Ne hai sentito parlare | +4 |
 | Hai incontrato il bersaglio | +0 |
 | Conosci bene il bersaglio | -4 |
 
-	
 | **Connessione** | **Mod. TS** |
 | Descrizione o immagine | -2 |
 | Proprietà o indumento | -4 |
@@ -10501,7 +10494,7 @@ Se usi questo incantesimo per apparire più magro di quello che sei, la mano di 
 - **Componenti**:: V, S, M (polvere d'oro del valore di almeno 25 mo, che viene consumata dall'incantesimo)
 - **Durata**:: Fino a che dissolto
 
-Lanci l'incantesimo a contatto di una porta, finestra, portale, forziere o altro ingresso chiuso, e questo diventa chiuso a chiave per la durata. Tu e le creature che hai indicato, quando hai lanciato questo incantesimo, potete aprire l'oggetto normalmente. Puoi anche predisporre una parola d'ordine che, quando pronunciata entro 1 metro dall'oggetto, sopprime l'incantesimo per 1 minuto. Altrimenti l'apertura è invalicabile fino a che non viene distrutta o l''incantesimo è dissolto o soppresso. Lanciare scassinare sull'oggetto sopprime Serratura Magica per 10 minuti.
+Lanci l'incantesimo a contatto di una porta, finestra, portale, forziere o altro ingresso chiuso, e questo diventa chiuso a chiave per la durata. Tu e le creature che hai indicato, quando hai lanciato questo incantesimo, potete aprire l'oggetto normalmente. Puoi anche predisporre una parola d'ordine che, quando pronunciata entro 1 metro dall'oggetto, sopprime l'incantesimo per 1 minuto. Altrimenti l'apertura è invalicabile fino a che non viene distrutta o l"incantesimo è dissolto o soppresso. Lanciare scassinare sull'oggetto sopprime Serratura Magica per 10 minuti.
 
 Mentre è soggetto a questo incantesimo, l'oggetto è più difficile da distruggere o aprire a forza; la DC per romperlo o scassinare una serratura su di esso aumenta di 10.
 
@@ -10588,7 +10581,7 @@ Per la durata dell'incantesimo i tuoi occhi si tramutano in un vuoto nero infuso
 - **Componenti**:: V, S
 - **Durata**:: 10 minuti
 
-Per la durata dell'incantesimo, nessun suono può essere creato all'interno o attraversare una sfera di 6 metri di raggio centrata su di un punto a gittata, scelto da te. Qualsiasi creatura o oggetto che si trovi completamente all'interno della sfera è immune al danno da suono e le creature che sono completamente al suo interno sono assordate. È estremamente difficile (vedi Tentare magie con impedimenti, pag.  ) lanciare un incantesimo che comprende una componente verbale mentre si è al suo interno. Lanciato su una creatura è concesso un Tiro Salvezza su Volontà per annullarne gli effetti.
+Per la durata dell'incantesimo, nessun suono può essere creato all'interno o attraversare una sfera di 6 metri di raggio centrata su di un punto a gittata, scelto da te. Qualsiasi creatura o oggetto che si trovi completamente all'interno della sfera è immune al danno da suono e le creature che sono completamente al suo interno sono assordate. È estremamente difficile (vedi Tentare magie con impedimenti, pag. ) lanciare un incantesimo che comprende una componente verbale mentre si è al suo interno. Lanciato su una creatura è concesso un Tiro Salvezza su Volontà per annullarne gli effetti.
 
 **Per ogni Successo Critico Magico** ottenuto nella Prova di Magia la durata aumenta di 10 minuti.
 
@@ -10843,12 +10836,12 @@ Il Narratore tira un d100 e consulta la tabella.
 *Descrizione* è un luogo la cui posizione e aspetto conosci solo tramite la descrizione di qualcun altro, magari una mappa.
 - *Falsa destinazione* è un posto che non esiste. Magari hai cercato di scrutare il nascondiglio di un nemico ma hai invece visto un'illusione, oppure stai cercando di teletrasportarti in un posto familiare che non esiste più.
 - *Sul Bersaglio*. Tu e il tuo gruppo (o l'oggetto bersaglio) apparite dove desideri.
-- *Fuori Bersaglio*. Tu e il tuo gruppo (o l'oggetto bersaglio) apparite a una distanza casuale dalla destinazione in una direzione casuale. La distanza fuori bersaglio è 1d10 x 1d10 percento della distanza viaggiata. Per esempio, se hai provato a viaggiare per 180 chilometri, atterri fuori bersaglio e tiri 5 e 3 su due d10, allora saresti fuori bersaglio del 15\%, ovvero 27 chilometri. Il Narratore determina la direzione fuori bersaglio casualmente, tirando un d8 e indicando l'1 come nord, il 2 come nordest, il 3 come est e così via seguendo le direzioni della bussola. Se ti stai teletrasportando in una città costiera e finisci 27 chilometri al largo in mare, potresti essere nei guai!
+- *Fuori Bersaglio*. Tu e il tuo gruppo (o l'oggetto bersaglio) apparite a una distanza casuale dalla destinazione in una direzione casuale. La distanza fuori bersaglio è 1d10 x 1d10 percento della distanza viaggiata. Per esempio, se hai provato a viaggiare per 180 chilometri, atterri fuori bersaglio e tiri 5 e 3 su due d10, allora saresti fuori bersaglio del 15
 - *Area Simile*. Tu e il tuo gruppo (o l'oggetto bersaglio) finite in un'area diversa che è visualmente o tematicamente simile all'area bersaglio. Per esempio, se sei diretto al tuo laboratorio personale, potresti finire nel laboratorio di un altro incantatore o in un negozio di oggetti alchemici che possiede molti degli attrezzi e strumenti del tuo laboratorio. In genere, compari nel luogo simile più vicino, ma dato che l'incantesimo non ha limiti di gittata, potresti finire praticamente dovunque sullo stesso piano.
 - *Errore*. L'imprevedibile magia dell'incantesimo provoca un viaggio difficile. Ogni creatura teletrasportata (o l'oggetto bersaglio) subisce 3d10 danni da forza, e il Narratore ritira sulla tabella per vedere dove finiscano (possono capitare più errori, che infliggono danni ogni volta).
 
 | d100 | Errore | Area Simile | Fuori Bersaglio | Sul Bersaglio |
-| --- | --- | --- | --- | --- |
+| — | — | — | — | — |
 | Cerchio permanente | - | - | - | 01-100 |
 | Oggetto Associato | - | - | - | 01-100 |
 | Molto Familiare | 01-05 | 06-13 | 14-24 | 25-100 |
@@ -11126,7 +11119,7 @@ Quando lanci questo incantesimo, puoi specificare gli individui che ignorano qua
 
 Vigilanza e interdizione crea i seguenti effetti all'interno dell'area interdetta.
 
-- *Corridoi*. La nebbia riempie tutti i corridoi interdetti, rendendoli oscurati pesantemente. Inoltre, a ogni intersezione o biforcazione del passaggio che offre una scelta di direzione, c'è una probabilità del 50\% che una creatura, escluso te, creda di stare andando nella direzione opposta a quella che ha scelto.
+- *Corridoi*. La nebbia riempie tutti i corridoi interdetti, rendendoli oscurati pesantemente. Inoltre, a ogni intersezione o biforcazione del passaggio che offre una scelta di direzione, c'è una probabilità del 50
 - *Porte*. Tutte le porte nell'area interdetta sono chiuse magicamente, come se fossero sigillate dall'incantesimo Serratura Magica. Inoltre, puoi coprire fino a dieci porte con un'illusione (equivalente della funzione oggetto illusorio dell'incantesimo illusione minore) per farle sembrare delle semplici sezioni di muro.
 - *Scale*. Ragnatele ricoprono da cima a fondo tutte le scale nell'area interdetta, come per l'incantesimo ragnatela. Questi fili ricrescono in 10 minuti se vengono bruciati o strappati mentre vigilanza e interdizione resta attivo.
 
@@ -11237,7 +11230,7 @@ influenzare la mente del bersaglio o per ottenere informazioni su di esso.
 - **Durata**:: 10 minuti
 
 Crei una zona magica che protegge contro i raggiri in una sfera di 3 metri di raggio centrata su di un punto a gittata di tua scelta. Fino al termine dell'incantesimo, una creatura che entra nell'area dell'incantesimo per la prima volta durante un round, o inizia il suo round al suo interno, deve effettuare un Tiro Salvezza su Volontà. Se fallisce il Tiro Salvezza, la creatura non può pronunciare bugie deliberatamente mentre è nel raggio dell'incantesimo. Sei a conoscenza se una creatura ha superato o fallito il Tiro Salvezza. Una creatura soggetta all'incantesimo ne è consapevole e può quindi evitare di rispondere a domande a cui risponderebbe normalmente con una bugia. Questa creatura può dare risposte elusive purché rimanga entro i confini della verità.
----
+—
 
 ## Incantesimi per Lista con Livello e Rarita'
 
@@ -12011,7 +12004,7 @@ Fiamma Perenne, Leggendario, 2
 
 Sono elencati gli incantesimi in ordine per livello e alfabetico. Vedi Capitolo Generazione Oggetti Magici (pag. ) per generare Tomi casuali.
 
-**Livello 0 - Trucchetti** 
+**Livello 0 - Trucchetti**
 
 Artificio Druidico, Non Comune, 0
 Beffa Crudele, Comune, 0
@@ -12037,8 +12030,8 @@ Stretta Folgorante, Comune, 0
 Taumaturgia, Non Comune, 0
 Tocco Gelido, Comune, 0
 Viticci Perforanti, Non Comune, 0
-Totale incantesimi: \theinclvzero
-**Livello 1** 
+Totale incantesimi:
+**Livello 1**
 
 Allarme, Comune, 1
 Alterare Sé Stesso, Non Comune, 1
@@ -12095,8 +12088,8 @@ Sonno, Comune, 1
 Spruzzo Colorato, Comune, 1
 Unto, Comune, 1
 Vita Falsata, Comune, 1
-Totale incantesimi: \theinclvuno
-**Livello 2** 
+Totale incantesimi:
+**Livello 2**
 
 Animale Messaggero, Comune, 2
 Arma Magica, Comune, 2
@@ -12161,8 +12154,8 @@ Trucco della Corda, Comune, 2
 Vedere l'invisibile, Comune, 2
 Vincolo di Interdizione, Comune, 2
 Zona di Verità, Non Comune, 2
-Totale incantesimi: \theinclvdue
-**Livello 3**  
+Totale incantesimi:
+**Livello 3**
 
 Animare Morti, Comune, 3
 Anti-Individuazione, Non Comune, 3
@@ -12206,8 +12199,8 @@ Trama Ipnotica, Comune, 3
 Uno con la pietra, Comune, 3
 Velocità, Non Comune, 3
 Volare, Comune, 3
-Totale incantesimi: \theinclvtre
-**Livello 4**   
+Totale incantesimi:
+**Livello 4**
 
 Allucinazione Mortale, Non Comune, 4
 Blocca Persona Avanzato, Non Comune, 4
@@ -12237,8 +12230,8 @@ Segugio Fedele, Raro, 4
 Tentacoli Neri, Non Comune, 4
 Terreno Illusorio, Non Comune, 4
 Vigore, Raro, 4
-Totale incantesimi: \theinclvquattro
-**Livello 5** 
+Totale incantesimi:
+**Livello 5**
 
 Animare Oggetti, Comune, 5
 Cerchio di Teletrasporto, Non Comune, 5
@@ -12273,8 +12266,8 @@ Sembrare, Non Comune, 5
 Sogno, Non Comune, 5
 Telecinesi, Non Comune, 5
 Traslazione Arborea, Raro, 5
-Totale incantesimi: \theinclvcinque
-**Livello 6** 
+Totale incantesimi:
+**Livello 6**
 
 Bagliore Solare, Non Comune, 6
 Banchetto degli Eroi, Non Comune, 6
@@ -12307,7 +12300,7 @@ Trasformazione Furiosa di Restser, Molto Raro, 6
 Trasporto Vegetale, Molto Raro, 6
 Vigilanza e Interdizione, Non Comune, 6
 Visione del Vero, Raro, 6
-Totale incantesimi: \theinclvsei
+Totale incantesimi:
 **Livello 7**
 
 Celare, Raro, 7
@@ -12324,7 +12317,7 @@ Spada Arcana, Raro, 7
 Spruzzo Prismatico, Raro, 7
 Teletrasporto, Comune, 7
 Tempesta di Fuoco, Raro, 7
-Totale incantesimi: \theinclvsette
+Totale incantesimi:
 **Livello 8**
 
 Antipatia/Simpatia, Raro, 8
@@ -12344,8 +12337,8 @@ Parola del Potere Stordire, Non Comune, 8
 Regressione Mentale, Raro, 8
 Scudo Mentale, Non Comune, 8
 Terremoto, Molto Raro, 8
-Totale incantesimi: \theinclvotto
-**Livello 9** 
+Totale incantesimi:
+**Livello 9**
 
 Desiderio, Non Comune, 9
 Fatale, Raro, 9
@@ -12357,9 +12350,9 @@ Muro Prismatico, Raro, (9)
 Parola del Potere Uccidere, Raro, 9
 Previsione, Non Comune, 9
 Trasformazione, Raro, 9
-Totale incantesimi: \theinclvnove
+Totale incantesimi:
 
----
+—
 
 # Opzionale - Capacità Iconiche
 
@@ -12369,64 +12362,64 @@ Queste capacità rappresentano l'apice di un personaggio, non inteso come le abi
 
 Ogni personaggio può avere una sola capacità iconica, una capacità che contraddistingue gli eroi, capaci di azioni al limite e oltre l'umano. I giocatori sono invitati a creare nuove Abilità Iconiche in base allo sviluppo del personaggio.
 
-**Una Luce contro le tenebre**\normalsize
+**Una Luce contro le tenebre**
 
 **Requisiti suggeriti: Patrono Ljust, Sumkjr**
 
 Una volta al giorno emetti per 60 minuti luce sacra intorno a te che ti conferisce +1d6 ai Tiri Salvezza e Tiri per Colpire contro i Devoti e Seguaci non del tuo Patrono. Puoi convogliare 1 volta al giorno la luce e tutte le creature Seguaci o Devoti di altri Patroni in raggio di 10 metri da te devono effettuare un TS Tempra a DC 10 + somma Tratti in comune con il Patrono + Saggezza o essere storditi per 2d6 round.
-**Il Fabbro**\normalsize
+**Il Fabbro**
 
 **Requisiti suggeriti: abilità nel lavorare il metallo**
 
 Le tue capacità di lavorare con le armi ed armature sono leggendarie.
 Ogni armatura da te fatta ingombra e pesa come una categoria inferiore, le armi fanno un danno di una categoria superiore di dado.
-**L'Oracolo della Guerra**\normalsize
+**L'Oracolo della Guerra**
 
 **Requisiti suggeriti: maestro combattente di mischia**
 
 Ogni arma nelle tue mani è letale. Il dado dell'arma raddoppia come raddoppia il danno causato dalla Forza. Es. una spada lunga fa 2d8 di danno e se hai Forza +3 il danno totale diventa 2d8+6
-**L'Eroe senza paura**\normalsize
+**L'Eroe senza paura**
 
 **Requisiti suggeriti: coraggioso e risoluto**
 
 Una volta per avversario puoi ignorare (per 1d4 round) le condizioni che ti affliggono come Reazione.
-**Mindmaster**\normalsize
+**Mindmaster**
 
 **Requisiti suggeriti: una vita a avventurosa gestita con intelligenza e sangue freddo**
 
 Puoi usare il punteggio in una Caratteristica mentale (Intelligenza, Saggezza o Carisma) al posto di una fisica (Forza, Destrezza, Costituzione) per quanto riguarda tutte le prove.
-**Su un saurovallo pallido**\normalsize
+**Su un saurovallo pallido**
 
 **Requisiti suggeriti: non temere al morte, aver ucciso tantissimi avversari**
 
 Sei la cosa più simile alla morte che i tuoi nemici vedranno mai.
 Quando uccidi un nemico tutti gli avversari (che possono aver visto la scena) in 10m di raggio devono fare un TS Volontà con DC pari al Tiro per Colpire, costo una Reazione, od essere influenzati come dall'incantesimo Paura. La capacità è usabile 3 volte al giorno.
-**La Furia Magica**\normalsize
+**La Furia Magica**
 
 **Requisiti suggeriti: una vita dedicata alla magia esplosiva**
 
 Sei capace di scatenare l'inferno con la magia. La difficoltà (DC) di ogni tuo incantesimo aumenta di 2, quando fai una Prova di Magia tiri 3d6 in più ed ignori 2 dadi tirati.
-**L'Ombra**\normalsize
+**L'Ombra**
 
 **Requisiti suggeriti: una vita dedicata a nascondersi e sorprendere i nemici**
 
 Tre volte al giorno puoi teletrasportati sull'ombra di un altra creatura che sia entro 30 metri. Costo 1 Reazione.
-**La Madre**\normalsize
+**La Madre**
 
 **Requisiti suggeriti: passato più tempo in forma animale che propria**
 
 Ha la capacità innata di lasciare le orme di qualsiasi animale, compatibile con la tua taglia, anche se non sei trasformato. Puoi parlare con qualsiasi animale come se fossi sempre sotto effetto dell'incantesimo Parlare con gli Animali.
-**Il Morto**\normalsize
+**Il Morto**
 
 **Requisiti suggeriti: una vita di sempre sul baratro della morte**
 
 Tre volte al giorno quando i tuoi Punti Ferita scendono sotto 1, con una Azione di Reazione recuperi 3d12 Punti Ferita. Questa capacità può essere usata anche quando i Punti Ferita sono negativi o si dovrebbe essere direttamente morti.
-**Il Cacciatore**\normalsize
+**Il Cacciatore**
 
 **Requisiti suggeriti: una vita dedicata a cacciare ed inseguire**
 
 Le tue prove di Sopravvivenza hanno un +2d6 di bonus. Il primo colpo che va a segno contro un avversario ottiene automaticamente 2 critici.
----
+—
 
 # Cosmologia
 
@@ -12438,7 +12431,7 @@ In OBSS le divinità sono diverse dai tradizionali dei nei giochi di ruolo.
 
 Le divinità, i Patroni, amano sporcarsi le mani, partecipare nelle faccende delle creature che le adorano, per loro è una sfida continua ad avere più credenti, adepti e persone più simili, per Tratti, a loro.
 
-I Patroni sono stati creati come \href{https://www.treccani.it/vocabolario/parossismo/}{parossismo} dell'animo umano, dove tutto è un eccesso. Come spiriti liberati dal vaso di Pandora hanno il solo scopo di portare i loro Tratti al dominio rendendoli i più comuni e presenti tra le creature, specialmente tra le più potenti.
+I Patroni sono stati creati come parossismo dell'animo umano, dove tutto è un eccesso. Come spiriti liberati dal vaso di Pandora hanno il solo scopo di portare i loro Tratti al dominio rendendoli i più comuni e presenti tra le creature, specialmente tra le più potenti.
 
 In principio era il nulla che in sé conteneva il tutto.
 
@@ -12532,7 +12525,7 @@ Nella descrizione del Patrono troverete anche la sua **manifestazione**, ovvero 
 
 E' presente anche l'indicazione dell'**arma preferita** dal Patrono. Non ci sono vantaggi nell'usarla, a meno di avere la specifica Abilità (pag. ), la scelta è puramente personale e lasciata alla devozione del personaggio.
 
-Sotto l'indicazione dell'arma preferita c'è l'indicazione della Regola  ovvero il comportamento che il Devoto deve cercare di rispettare.
+Sotto l'indicazione dell'arma preferita c'è l'indicazione della Regola ovvero il comportamento che il Devoto deve cercare di rispettare.
 
 Un incantatore che si affida ad un Patrono, almeno **2 Tratti** in comune, diventa un **Devoto**. Se ha almeno **1 Tratto** in comune e si affida ad un Patrono allora si dice che è un **Seguace**. Il **Vantaggio** indicato è solo per il Devoto.
 
@@ -12544,19 +12537,19 @@ Il personaggio potrebbe anche non seguire alcun Patrono pur avendo più Tratti i
 
 Le capacità acquisite legate ai Tratti in comune sono indipendenti dall'essere un Devoto, Seguace o semplicemente ateo, rappresentano i doni del Patrono a chi segue i suoi Tratti.
 
-Nulla vieta che un personaggio riceva più poteri da Patroni diversi! Ad alti livelli quando il personaggio ha un alto punteggio nei vari Tratti posseduti questo capiterà frequentemente. 
+Nulla vieta che un personaggio riceva più poteri da Patroni diversi! Ad alti livelli quando il personaggio ha un alto punteggio nei vari Tratti posseduti questo capiterà frequentemente.
 
 >>> Il Narratore può comunque concedere l'essere Seguace o Devoto pur se i Tratti non collimano perfettamente. Su richiesta del giocatore ed a sua discrezione può valutare la somiglianza di alcuni Tratti del personaggio a quelli del Patrono e valutarli idonei per esserne un Seguace o Devoto. In queste situazioni è necessario comprendere come il giocatore inquadra il personaggio e capire non solo se i Tratti ma anche il sentimento del personaggio è affine al Patrono scelto.
 
 **Tabella Energia - Elementi**
 
 | **Positivi** (+1) | **Neutrali** (0) | **Negativi** (-1) |
-| --- | --- | --- |
+| — | — | — |
 | En. Positiva | Fuoco | En. Negativa |
 | Luce | Freddo | Vuoto |
 | Suono |
 | Elettricità | Nessun Patrono è completamente buono o completamente malvagio. Come la natura di un uomo è sfaccettata anche a seconda delle occasioni, così un Patrono potrà avere anomali slanci positivi o negativi. Ricordati che i Patroni sono Dei ma generati dalle emozioni e desideri. |
-| --- | --- |
+| — | — |
 
 ### Miracoli, Interventi e Prodigi
 
@@ -12564,7 +12557,7 @@ In un mondo dove le divinità sono così capricciose, volubili e assetati di dev
 
 Un favore chiesto ad un Patrono ha sempre un prezzo non ovvio ne scontato. Il Narratore deve valutare attentamente la supplica del personaggio e giudicare se la richiesta è pertinente con i Tratti del Patrono, in caso positivo tirare 1d100 e fare meno della metà del punteggio più alto di Tratto in comune con il Patrono. Oppure decidere autonomamente secondo il corso dell'avventura.
 
-\addcontentsline{toc}{subsection}{Elenco Patroni}
+{subsection}{Elenco Patroni}
 
 ### Ljust
 
@@ -12591,17 +12584,6 @@ Ljust può essere scelta solo da un personaggio con 4 Tratti in comune con lei, 
 **Gli 8 Passi delle Allieve**
 
 Le Allieve della Luce sono una gruppo segreto di Devote che per totale affinità con Ljust hanno intrapreso il difficile percorso del bene e dell'amore. E' tra i gruppi più antichi fondati sulla Terra. Le Allieve, 99 come numero massimo, ma purtroppo spesso meno numerose, sono Devote di Ljust e devono seguire gli 8 Passi della Luce
-
-\begin{enumerate}[leftmargin=*] 
-- Ama e proteggi con tutta te stessa, con totale e sincera dedizione chi hai attorno a te.
-- Non lasciare che la tua inazione generi sofferenza.
-- Si un punto di paragone. Fai che la tua Luce elevi le persone che hai intorno e possano vedere in te speranza, serenità, calma, protezione e sicurezza.
-- Usa l'intelligenza, la furbizia e l'arguzia. Si lungimirante e risoluta nell'azione.
-- La tua opera è per il bene comune. Fa che la tua Luce sia sempre alta ed intensa.
-- Non cercare altra Luce se non la tua e quella delle tue sorelle.
-- Sii luminosa ma non accecare chi è intorno a te.
-- Sii la differenza tra la disperazione e la speranza.
-\end{enumerate}
 
 Le Allieve hanno costruito un ballo armonioso trasformando in danza i passi della loro Regola.
 
@@ -12920,7 +12902,7 @@ Un Devoto di Krondal è tipicamente una guardia del corpo, un protettore, lo sce
 - **Arma Preferita**: Spada lunga
 - **Regola**: Non permettere soprusi
 
-### Ledyal 
+### Ledyal
 
 > L'anima di un uomo è immortale e incorruttibile. (Platone)
 
@@ -13107,7 +13089,7 @@ Tra gli umani i Devoti di Rezh diventano esploratori, tombaroli, persone sempre 
 - **Somma dei Tratti in comune a 15 punti**: Puoi tirare fuori dalle tasche 1 moneta d'oro ogni volta che vuoi. Max 10 mo al giorno. Costo 1 Azione.
 - **Somma dei Tratti in comune a 20 punti**: La tua armatura viene coperta da scintillio dorato e di gemme. Guadagni +4 alla Difesa e +2d6 Tiro Salvezza Tempra per 1 ora. Costo 2 Azioni, una volta al giorno.
 - **Energia/M**: Vuoto, Elettricità
-- **Vantaggio**: quando trovi un tesoro aumentane il valore del 1\%
+- **Vantaggio**: quando trovi un tesoro aumentane il valore del 1
 - **Liste Magia Privilegiate**: Abiurazione
 - **Arma Preferita**: Falcetto
 - **Regola**: Non lasciare un tesoro incustodito
@@ -13220,16 +13202,6 @@ Calicante, preso dall'orrore alla vista di un Patrono così fatto, lo privò del
 Le Sette regole Luminose sono un insieme di norme e comportamenti tenuti, a vario titolo, dai Devoti che vogliono seguire la strada della Luce di Ljust.
 
 I Devoti di Sumkjr devono seguirle tutte e 7, altri Devoti di altri Patroni, sempre positivi od almeno neutrali, seguono solo alcune di questi dettami, come regola per non cadere nelle braccia di Calicante.
-
-\begin{enumerate}[leftmargin=*] 
-- Proteggi i deboli e chi non sa difendersi dai soprusi
-- Ama la vita e proteggila
-- Combatti contro le ingiustizie e chi porta sofferenze e dolore
-- Lenisci le ferite ed i dolori. Placa gli animi e favorisci la pace ed armonia
-- Onestà e Lealtà sono le tua fondamenta
-- Sei un maestro di virtù. Fa che gli altri possano prendere ispirazione dalle tue gesta
-- Non lasciare che la tua inazione generi sofferenza
-\end{enumerate}
 
 ### Tàhil
 
@@ -13353,7 +13325,7 @@ I Patroni sono indicati in ordine alfabetico per Tratto maggiormente caratterizz
 
 **Erondil**: Arrogante, Vendicativo, Ambizioso, Compassionevole, Entusiasta, Leale, Avaro
 
-**\hyperlink{Rezh**}: Avaro, Indeciso, Ambizioso, Invidioso, Crudele, Cinico, Paziente
+**: Avaro, Indeciso, Ambizioso, Invidioso, Crudele, Cinico, Paziente
 
 **Sixiser**: Prudente, Indeciso, Intransigente, Impulsivo, Disonesto, Cinico, Sospettoso
 
@@ -13401,7 +13373,7 @@ I Patroni sono indicati in ordine alfabetico per Tratto maggiormente caratterizz
 
 **Tàhil**: Vendicativo, Disonesto, Arrogante, Cinico, Ambizioso, Testardo, Impulsivo
 
----
+—
 
 # Equipaggiamento
 
@@ -13411,7 +13383,7 @@ I Patroni sono indicati in ordine alfabetico per Tratto maggiormente caratterizz
 
 In questo nuova *economia* il valore delle vecchie monete è nullo se non per uno scarso valore storico numismatico.
 
-Potremmo dire che dopo la prima venuta dei Patroni, lo smantellamento e distruzione dell'infrastruttura statale ed economica, nei due secoli a venire non sono stati riproposti gli \href{https://it.wikipedia.org/wiki/Accordi_di_Bretton_Woods}{accordi di Bretton Woods} ed anzi a fatica arriviamo nelle città più importanti ad avere un \href{https://it.wikipedia.org/wiki/Sistema_aureo}{sistema aureo}.
+Potremmo dire che dopo la prima venuta dei Patroni, lo smantellamento e distruzione dell'infrastruttura statale ed economica, nei due secoli a venire non sono stati riproposti gli accordi di Bretton Woods ed anzi a fatica arriviamo nelle città più importanti ad avere un sistema aureo.
 
 L'estrema difficoltà dei trasporti internazionali, limitati tramite pericolosi Portali oppure tornati ad usare vecchie nave a vela e rarissime navi e treni a vapore, residuati storici di pezzi di alta ingegneria *moderna*, hanno portato il commercio a lavorare in maniera più semplice, più basilare.
 
@@ -13438,7 +13410,7 @@ Un personaggio che inizia a giocare generalmente ha monete d'oro sufficienti per
 **Tabella: Equivalenza delle Monete**
 
 | **Moneta** | **MR** | **MA** | **ME** | **MO** | **MP** |
-| --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — |
 | Rame | 1 | 1/10 | 1/50 | 1/100 | 1/1000 |
 | Argento | 10 | 1 | 1/5 | 1/10 | 1/100 |
 | Electrum | 50 | 5 | 1 | 1/2 | 1/10 |
@@ -13461,14 +13433,14 @@ Per farsi un'idea delle transazioni commerciali, alcune merci di scambio sono de
 | 1 mo | Cannella (0.5 kg) o capra |
 | 2 mo | Zenzero o pepe (0.5 kg) o pecora (1) |
 | 3 mo | Maiale (1) |
-| 4 mo | Lino (1 m\textsuperscript |
+| 4 mo | Lino (1 m |
 | 5 mo | Sale o argento (0.5 kg) |
 | 10 mo | Seta (1 m) o mucca (1) |
 | 15 mo | Zafferano(0.5 kg)/bue (1) |
 
-Consultate anche il capitolo sull'Ingombro (pag.  in Movimento e Trasporto.
+Consultate anche il capitolo sull'Ingombro (pag. in Movimento e Trasporto.
 
----
+—
 
 # Equipaggiamento - Armi
 
@@ -13478,12 +13450,12 @@ La spada davvero buona è quella che rimane nel suo fodero. (Sanjuro)
 
 Usare un'Arma senza l'adeguata competenza impone un -1d6 al colpire
 
-La tabella presenta il nome dell'arma, il suo costo in monete d'oro, il danno ed il tipo di danno (se da Taglio, Contundente o Perforante), la gittata, la Lista d'Arma appartenente e le caratteristiche speciali che può avere. Vedi anche \hyperref[sec:capacita-di-carico-e-trasporto-ingombro]{Capacità di Carico e Trasporto.}
+La tabella presenta il nome dell'arma, il suo costo in monete d'oro, il danno ed il tipo di danno (se da Taglio, Contundente o Perforante), la gittata, la Lista d'Arma appartenente e le caratteristiche speciali che può avere. Vedi anche [sec:capacita-di-carico-e-trasporto-ingombro]{Capacità di Carico e Trasporto.}
 
 **Tabella: Lista della Armi**
 
 | **Arma** | **Costo** | **Dim./Danno** | **Gittata, Lista, Speciale** |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | Alabarda | 10 | G/1d10 P/T | **Lance**, **Aste**, Controcarica, Arma lunga, ED9 |
 | Arco corto composito | note* | M/Frecce | 20 metri, **Archi** |
 | Arco corto | 30 | M/1d6 P | 15 metri, **Archi** |
@@ -13539,7 +13511,7 @@ Un **Arma** Piccola ha **Ingombro** 1, una Arma Media ha Ingombro 2, un Arma Gra
 **Tabella: Lista dei proiettili - Archi - Balestre - Fionde**
 
 | **Nome Proiettile** | **Numero di colpi/Costo (mo)** | **Danno / Tipo** |
-| --- | --- | --- |
+| — | — | — |
 | Dardi da balestra (una mano, leggera) | 10/1 mo | 1d6 P |
 | Dardi per balestra (pesante) | 3/1 mo | 1d10 P |
 | Frecce da caccia (Arco Corto, Arco Lungo) | 20/1 mo | 1d6 P |
@@ -13579,13 +13551,13 @@ Se il target è entro la distanza indicata non si hanno penalità al colpire, se
 
 Un giavellotto tirato entro 12 metri non ha penalità, ma tirato entro 24 metri ha un -6 al colpire, a distanza tra 24 e 36 metri un -12 al colpire, oltre non può essere tirato.
 
-Un **Proiettile che colpisce si considera distrutto**, se manca ha un 50\% (4-5-6 su un d6) di probabilità che sia ancora integra.
+Un **Proiettile che colpisce si considera distrutto**, se manca ha un 50
 
 Un Proiettile magico somma i suoi bonus a quelli del lanciatore per determinare il Tiro per Colpire ed il Danno.
 
-La **Dimensione dell'Arma** è indicata come P (piccola), M (media), G (grande) ed è riferito ad una creatura media. \hyperref[armatroppogrande]{Vedi sezione Arma troppo grande}
+La **Dimensione dell'Arma** è indicata come P (piccola), M (media), G (grande) ed è riferito ad una creatura media. [armatroppogrande]{Vedi sezione Arma troppo grande}
 
-Una **arma di dimensione superiore**  come ad esempio una Spada Lunga forgiata per un Ogre aumenta di una categoria il suo dado di danno.
+Una **arma di dimensione superiore** come ad esempio una Spada Lunga forgiata per un Ogre aumenta di una categoria il suo dado di danno.
 
 Le Armi hanno indicato una **Tipologia di danno**, ovvero T/C/P.
 
@@ -13653,7 +13625,7 @@ Le armi che potrete trovare funzionanti sono i revolver, gli shotgun, i fucili s
 
 **Regola sui proiettili**: ogni arma usa dei proiettili diversi. Non puoi utilizzare i proiettili del revolver su un fucile semi automatico o quelli del fucile automatico su uno shotgun o fucile semi automatico.
 
- Inserire un nuovo caricatore o caricare un arma usa 2 Azioni.
+Inserire un nuovo caricatore o caricare un arma usa 2 Azioni.
 
 **Tiro Critico**: per ogni Tiro Critico ottenuto si considera un danno da singolo proiettile in più.
 
@@ -13670,12 +13642,12 @@ Un eventuale costo non sarebbe inferiore alle 30 mo a proiettile.
 
 Ogni qual volta il Tiro per Colpire sia un fallimento critico c'è stato un problema con l'arma e non ha sparato con successo.
 
-**Tira e somma 2d10, consulta la tabella\#** | **Effetto**
+**Tira e somma 2d10, consulta la tabella#** | **Effetto**
 | 2 | Il proiettile è difettoso, per fortuna non ci sono altri problemi. Costa una Azione togliere il proiettile inceppato. |
 | 3 | Il proiettile si è incastrato. Costa due Azioni togliere il proiettile inceppato. |
 | 4 | L'aver mancato ti lascia esitante, perdi 1 Azione. |
 
-**\#** | **Effetto**
+**#** | **Effetto**
 | 5 | Il mirino è impreciso. Il prossimo colpo ha -2 al Tiro per Colpire. |
 | 6 | Spari inavvertitamente due colpi/raffiche. Il secondo non colpisce nessuno e fa solo consumare proiettili. |
 | 7 | L'arma non è adeguatamente lubrificata. Inserire il prossimo caricatore costa 1 round intero. |
@@ -13693,13 +13665,13 @@ Ogni qual volta il Tiro per Colpire sia un fallimento critico c'è stato un prob
 | 19 | Il proiettile è esploso nella canna danneggiandola. È necessaria una prova di Artigianato DC 21 per ripristinare l'arma, 1 turno. |
 | 20 | L'intero caricatore è esploso. Subisci danno come se metà dei proiettili rimasti nell'arma ti colpissero. L'arma e proiettili sono distrutti. |
 
----
+—
 
-# Equipaggiamento - Armature e Scudi 
+# Equipaggiamento - Armature e Scudi
 
 > Armatura (s.f.). Abito che si indossa se il proprio sarto è un fabbro. (Ambrose Bierce)
 
-Armatura Fantozzi: banderuola 4 venti in funzione di pennacchio, pauroso elmo vichingo con visibilità azzerata, sospensorio in bronzo sottratto alla statua di Pipino il Breve e, ai piedi, ferroni da stiro a carbonella di piombo fuso. Peso complessivo armatura Fantozzi: 4 quintali, 32 chili e 7 etti e mezzo. (Superfantozzi, Film)} 
+Armatura Fantozzi: banderuola 4 venti in funzione di pennacchio, pauroso elmo vichingo con visibilità azzerata, sospensorio in bronzo sottratto alla statua di Pipino il Breve e, ai piedi, ferroni da stiro a carbonella di piombo fuso. Peso complessivo armatura Fantozzi: 4 quintali, 32 chili e 7 etti e mezzo. (Superfantozzi, Film)}
 
 Le armature aiutano ad essere non colpiti (alzano la Difesa) e penalizzano la Prova di Magia e le prove di competenza di Base.
 
@@ -13708,7 +13680,7 @@ La Penalità Competenze è la penalità che si applica alle prove di competenza 
 ### Tabella Armature
 
 | **Armatura** | **Costo** | **Difesa** | **Pen. Comp.** | **Tipo** | **Mov.** | **Prova Magia** | **Ingombro** |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — | — | — |
 | Imbottita | 5 mo | 1 | 0 | L | 0 | NO | 2 |
 | Cuoio | 10 mo | 2 | 0 | L | 0 | SI | 2 |
 | Cuoio rinforzato | 25 mo | 3 | 0 | L | 0 | SI | 2 |
@@ -13749,9 +13721,9 @@ Tutte le Armature, ad esclusione dell'armatura Imbottita forzano chi lancia inca
 
 Es. Tups indossa una armatura Pettorale e lancia un incantesimo. E' obbligato dal portare l'armatura ad effettuare la Prova di Magia. Tira 3d6 +4 dadi (perché ha 9 punti in CM), ignora 2 dadi (perché ha preso 4 volte Adepto della Magia) ma aggiunge un dado che è come avesse già fatto 2 (per l'armatura Pettorale).
 
-Nella prova esce 4,5,2 / 3,4,\st,\st. Toglie i due 1 per Adepto della Magia ma aggiunge un 2 per l'armatura. Nel complesso non ha ottenuto fallimenti critici, grazie ai dadi tolti da Adepto della Magia, ne può ottenere successi critici. Riesce quindi a formulare l'incantesimo (ha ottenuto un 2 e nessun altro 2 o 1).
+Nella prova esce 4,5,2 / 3,4,,. Toglie i due 1 per Adepto della Magia ma aggiunge un 2 per l'armatura. Nel complesso non ha ottenuto fallimenti critici, grazie ai dadi tolti da Adepto della Magia, ne può ottenere successi critici. Riesce quindi a formulare l'incantesimo (ha ottenuto un 2 e nessun altro 2 o 1).
 
-Se Tups avesse indossato una Mezza armatura la prova sarebbe stata 4,5,2 / 3,4,\st,\st / 1,2 (dall'armatura). Anche togliendo i due 2 rimane un 1 e due 2, abbastanza per fare fallire la Prova di Magia e quindi fallire il lancio dell'incantesimo.
+Se Tups avesse indossato una Mezza armatura la prova sarebbe stata 4,5,2 / 3,4,, / 1,2 (dall'armatura). Anche togliendo i due 2 rimane un 1 e due 2, abbastanza per fare fallire la Prova di Magia e quindi fallire il lancio dell'incantesimo.
 
 Anche se è il giocatore a richiedere una Prova di Magia, si eseguirà la prova con i valori dovuti ad armatura e/o scudi. **Il portare l'armatura o scudo negherà qualsiasi successo magico critico ottenuto ma non impedirà i fallimenti magici critici**.
 
@@ -13842,7 +13814,7 @@ Imbracciare uno scudo occupa la mano ed il braccio.
 ### Tabella Scudi
 
 | **Scudi** | **Costo** | **Bonus Difesa** | **penalità TC** | **Prova magia** | **Tipo** | **Ingombro** |
-| --- | --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — | — |
 | Scudo leggero di legno | 3 mo | 1 | 0 | SI | L | 1 |
 | Scudo leggero di metallo | 9 mo | 1 | 0 | SI | L | 1 |
 | Scudo medio legno | 5 mo | 2 | 0 | +2 | M | 2 |
@@ -13856,7 +13828,7 @@ Indossare e togliere armature è una operazione che richiede tempo ed attenzione
 **Tabella: Tempi per indossare e togliere l'armatura**
 
 | **Tipo di Armatura** | **Indossare** | **Indossare in fretta** | **Togliere** |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | Scudo | 1 Azione | - | 1 Azione |
 | Imbottita, Cuoio, Cuoio rinforzata | 1 minuto | 3 round | - |
 | Giaco di Maglia | 1 minuto | 5 round | 5 round |
@@ -13869,7 +13841,7 @@ Indossare e togliere armature è una operazione che richiede tempo ed attenzione
 
 **Indossare un'armatura in fretta** implica una penalità di -1 alla Difesa fornita dall'Armatura ed una penalità aggiuntiva di +1 alle prove di Competenza di Base.
 
----
+—
 
 # Merci e Servizi
 
@@ -13902,7 +13874,7 @@ Sulle terre di confine, la maggior parte delle transazioni avvengono tramite bar
 **Attrezzature Perfette**
 
 Un attrezzo perfetto oltre a costare 10 volte tanto la versione normale, concede un +1 alla prova in cui si utilizza.
----
+—
 
 ### Equipaggiamento da Avventura
 
@@ -13913,7 +13885,7 @@ Come Narratore usate sempre il buon senso nelle richieste valutate bene la tipol
 In base alla tipologia di compagna potrebbero essere disponibili ulteriori oggetti quali armi da fuoco o alchemici.
 
 | **Oggetto** | **Costo** | **Ing.** |
-| --- | --- | --- |
+| — | — | — |
 | Abaco | 2 mo | L |
 | Abito da Monaco | 5 mo | 1 |
 | Abito da artigiano | 1 mo | 1 |
@@ -13929,7 +13901,7 @@ In base alla tipologia di compagna potrebbero essere disponibili ulteriori ogget
 | Acido Intenso (ampolla) | 30 mo | L |
 | Acqua santa (ampolla) | 25 mo | L |
 | Ago da cucito | 5 ma | - |
-| Agrifoglio e vischio |  | - |
+| Agrifoglio e vischio | | - |
 | Amo da pesca | 1 ma | - |
 | Ampolla (vuota) | 3 mr | L |
 | Anello con sigillo | 5 mo | - |
@@ -13956,7 +13928,7 @@ In base alla tipologia di compagna potrebbero essere disponibili ulteriori ogget
 | Borsa da cintura | 1 mo | L |
 
 | **Oggetto** | **Costo** | **Ing.** |
-| --- | --- | --- |
+| — | — | — |
 | Borsa da Guaritore | 20 mo | 1 |
 | Borsa dei Componenti | 25 mo | L |
 | Bottiglia di vetro | 2 mo | L |
@@ -14019,7 +13991,7 @@ In base alla tipologia di compagna potrebbero essere disponibili ulteriori ogget
 | Pane (a pagnotta) | 2 mr | - |
 
 | **Oggetto** | **Costo** | **Ing.** |
-| --- | --- | --- |
+| — | — | — |
 | Pasti (al giorno) Buono | 5 ma | - |
 | Pasti (al giorno) Modesto | 3 ma | - |
 | Pasti (al giorno) Povero | 6 mr | - |
@@ -14121,7 +14093,7 @@ Ogni tecnologia sufficientemente avanzata è indistinguibile dalla magia. (Arthu
 
 **Frecce**. Con la Professione Guardiaboschi o Falegname è possibile fare 1d6 frecce da caccia in un ora di lavoro, un fabbro con l'attrezzatura può preparare 1d4 frecce da guerra in 1 ora di lavoro.
 
-**Borsa da Guaritore**. 20 mo.  Questo kit è una borsa di cuoio contenente bende, unguenti e stecche. Il kit può essere usato dieci volte. Concede un +2 alle prove di Pronto Soccorso.
+**Borsa da Guaritore**. 20 mo. Questo kit è una borsa di cuoio contenente bende, unguenti e stecche. Il kit può essere usato dieci volte. Concede un +2 alle prove di Pronto Soccorso.
 
 **Kit da Pranzo**. 4 mo. Questa piccola scatola di latta contiene una ciotola e delle semplici posate. Le due parti della scatola possono essere staccate, e un lato impiegato come pentola per cucinare e l'altro come piatto o contenitore
 
@@ -14196,7 +14168,7 @@ Se il personaggio sceglie di acquistare il suo equipaggiamento di partenza, può
 ### Capienza dei Contenitori
 
 | **Oggetto** | **Capienza** | **CdC** | **Oggetto** | **Capienza** | **CdC** |
-| --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — |
 | Borsa | 1 cubo con spigolo di 30 cm/3 kg di equipaggiamento | 1 | Barile | 160 litri liquidi, 4 cubi con spigolo di 30 cm | 35 |
 | Boccale | 0,5 litri | L | Bottiglia | 1 litro di liquido | L |
 | Secchio | 12 litri liquidi, 1 cubo con spigolo di 25 cm | 3 | Canestro | 2 cubi con spigolo di 30 cm/20 kg di equipaggiamento | 5 |
@@ -14217,7 +14189,7 @@ Ad esempio una prova di *Calligrafia* si risolve con una prova di Saggezza, se i
 Se il personaggio effettua una prova utilizzando strumenti o attrezzi specifici ha un bonus di +2.
 
 | **Oggetto** | **Costo** | **Ing.** | **Oggetto** | **Costo** | **Ing.** |
-| --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — |
 | Arnesi da Scasso/da Falsario | 25 mo | 1 | Borsa da Erborista | 5 mo | 1 |
 | Dadi | 1 ma | - | Mazzo di Carte | 5 ma | - |
 | Sostanze da Avvelenatore | 50 mo | 1 | Scorte da Alchimista | 50 mo | 2 |
@@ -14254,7 +14226,7 @@ Per entrare in possesso di una cavalcatura del genere spesso è necessario rubar
 **Tabella: Cavalcature e Altri Animali**
 
 | **Cavalcatura** | **Costo** |
-| --- | --- |
+| — | — |
 | Cammello | 50 mo |
 | Elefante | 500 mo |
 | Mastino | 25 mo |
@@ -14266,7 +14238,7 @@ Per entrare in possesso di una cavalcatura del genere spesso è necessario rubar
 **Finimenti e Veicoli da Tiro**
 
 | **Oggetto** | **Costo** | **Peso** |
-| --- | --- | --- |
+| — | — | — |
 | Bardatura | x4 | x2 |
 | Biga | 250 mo | 50 kg |
 | Bisacce | 4 mo | 4 kg |
@@ -14281,7 +14253,7 @@ Per entrare in possesso di una cavalcatura del genere spesso è necessario rubar
 **Sella**
 
 | **Oggetto** | **Costo** | **Peso** |
-| --- | --- | --- |
+| — | — | — |
 | Da Carico | 15 mo | 7,5 kg |
 | Da Galoppo | 30 mo | 12,5 kg |
 | Esotica | 60 mo | 20 kg |
@@ -14290,7 +14262,7 @@ Per entrare in possesso di una cavalcatura del genere spesso è necessario rubar
 | Stallaggio (al giorno) | 1 ma | **Imbarcazioni** |
 
 | **Oggetto** | **Costo** | **Velocità** |
-| --- | --- | --- |
+| — | — | — |
 | Barca a Remi | 50 mo | 2,25 km orari |
 | Barcone | 3000 mo | 1,5 km orari |
 | Galea | 30000 mo | 6 km orari |
@@ -14306,7 +14278,7 @@ Un guerriero potrebbe commissionare a un fabbro la forgiatura di una spada speci
 **Servizi**
 
 | **Servizio** | **Costo** |
-| --- | --- |
+| — | — |
 | Carrozza all'interno di una città | 5 mr/1 km |
 | Carrozza tra due paesi | 1 ma/1 km |
 | Gregario Abile | 2 mo al giorno |
@@ -14398,7 +14370,7 @@ Quando l'effetto dell'aiuto amaro si esaurisce si aumenta di 1 grado il livello 
 
 ### Lo Zaino Standard
 
-Lo Zaino Standard\textregistered \space è una lista di oggetti che ho segnato nel tempo andando ad aggiungere ogni cosa che nel corso delle avventure mi era servito.
+Lo Zaino Standard è una lista di oggetti che ho segnato nel tempo andando ad aggiungere ogni cosa che nel corso delle avventure mi era servito.
 Prendetela come spunto per capire che oggetti avere dietro, non segnateveli tutti altrimenti il Narratore incomincerà seriamente a guardare le regole dell'Ingombro!
 
 Questo il contenuto dello zaino dell'avventuriero: cintura, 3 candele, 6 torce, Esca ed Acciarino, 7 razioni secche, tenda da 2 persone, otre per l'acqua, materasso arrotolato, sacco a pelo, cerata, tenda, 18 metri corda, rete, specchio di metallo, piede di porco, bussola, 3 olio da lanterna, inchiostro, gesso, carboncino, uncino, vanga, amo da pesca, stracci, cavo di metallo 2m, fischietto, 6 fiale da pozione vuote, biglie di marmo, campanella in ottone, 1kg di farina in sacchetto, 3 zeppe, catena di metallo 12 metri, 2 manette, 8 chiodi da rocciatore, martello, carrucola, rampino, bandoliera.
@@ -14416,12 +14388,12 @@ La scelta dello stile di vita può avere delle conseguenze. Un personaggio che m
 **Spese dello Stile di Vita, al giorno**
 
 | **Stile** | **Prezzo** | **Stile** | **Prezzo** |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | Miserabile | - | Squallido | 1 ma |
 | Povero | 2 ma | Modesto | 1 mo |
 | Agiato | 2 mo | Ricco | 4 mo |
 | Aristocratico | 10+ mo | Regale | 50 mo+ |
----
+—
 
 ### Lavorare in città
 
@@ -14429,9 +14401,9 @@ Durante le pause tra un avventura ed un altra o perché deve passare un certo la
 
 I personaggi effettuano una prova al giorno della loro competenza professionale (es Artigianato oppure Erboristeria od Intrattenere...) in base al successo guadagneranno o meno.
 
-La prova di professione eseguitela con 3d6+Saggezza+1/2 livello, se questa ottiene un valore superiore a 15 allora il personaggio ha ottenuto un compenso. Sottraete alla prova effettuata 15 ed elevate al quadrato questa differenza, saranno le monete d'argento guadagnate nel giorno ( ($(15-Prova)^2$) ).
+La prova di professione eseguitela con 3d6+Saggezza+1/2 livello, se questa ottiene un valore superiore a 15 allora il personaggio ha ottenuto un compenso. Sottraete alla prova effettuata 15 ed elevate al quadrato questa differenza, saranno le monete d'argento guadagnate nel giorno ( (`(15-Prova)^2`) ).
 
----
+—
 
 ## Materiali Speciali
 
@@ -14442,7 +14414,7 @@ Le armature e le armi si possono costruire con materiali che possiedono delle in
 ### Acciaio Vivente
 
 | **Tipo di oggetto** | **Mod. al costo** |
-| --- | --- |
+| — | — |
 | per Munizione | +40 mo |
 | Arma | +1000 mo |
 | Armatura leggera | +3000 mo |
@@ -14460,7 +14432,7 @@ L'acciaio vivente ha 35 Punti Ferita per 2,5 cm di spessore e Durezza 15.
 ### Adamantio
 
 | **Tipo di oggetto** | **Mod. al costo** |
-| --- | --- |
+| — | — |
 | per Munizione | +60 mo |
 | Arma | +1500 mo |
 | Armatura leggera | +5000 mo |
@@ -14478,7 +14450,7 @@ Armi e armature fatte normalmente d'acciaio e costruite con l'adamantio hanno un
 ### Argento Alchemico
 
 | **Tipo di Oggetto** | **Mod. al costo** |
-| --- | --- |
+| — | — |
 | per Munizione | +2 mo |
 | Arma leggera | +20 mo |
 | Arma media | +90 mo |
@@ -14495,14 +14467,14 @@ Un arma in argento alchemico mantiene la Durezza e Punti Ferita dell'arma origin
 
 Questo ferro viene estratto nelle profondità del sottosuolo ed è noto per la sua efficacia contro demoni e folletti. Viene forgiato ad una temperatura inferiore per conservare le sue delicate proprietà. Costruire armi fatte di ferro freddo costa il doppio rispetto alle loro normali controparti. Inoltre qualsiasi potenziamento magico costa 2000 mo addizionali. Questo aumento viene applicato la prima volta che l'oggetto viene potenziato, non una volta per qualità aggiunta.
 
-Gli oggetti senza parti di metallo non possono essere costruiti in ferro freddo. Una freccia potrebbe essere fatta di ferro freddo ma un randello no (tranne se tutto di metallo). Un'arma doppia che è fatta solo per metà di ferro freddo aumenta il suo costo del 50\%.
+Gli oggetti senza parti di metallo non possono essere costruiti in ferro freddo. Una freccia potrebbe essere fatta di ferro freddo ma un randello no (tranne se tutto di metallo). Un'arma doppia che è fatta solo per metà di ferro freddo aumenta il suo costo del 50
 
 Il ferro freddo ha 30 Punti Ferita per 2,5 cm di spessore e Durezza 10.
 
 ### Mithral
 
 | **Tipo di Oggetto** | **Mod. al costo** |
-| --- | --- |
+| — | — |
 | Armatura leggera | +1000 mo |
 | Armatura media | +4000 mo |
 | Armatura pesante | +9000 mo |
@@ -14525,14 +14497,14 @@ Un drago fornisce scaglie sufficiente per una singola armatura completa, equival
 Un armatura o scudo in pelle di Drago non si compra, è sempre necessario portare la materia prima, possibilmente non viva, all'artigiano che si preoccuperà di costruire l'armatura.
 
 In ogni caso, c'è sempre pelle sufficiente per produrre uno scudo leggero o pesante in aggiunta all'armatura, purché il drago sia almeno Grande.
-Se la pelle di drago proviene da un Drago che ha immunità ad un tipo di energia, anche l'armatura è immune a quel tipo di energia, sebbene non conferisca alcuna protezione a chi la indossa. Se allo scudo o all'armatura viene conferita in seguito la capacità di proteggere chi la indossa da un tipo di energia specifico, il costo di questo potenziamento viene ridotto del 25\%.
+Se la pelle di drago proviene da un Drago che ha immunità ad un tipo di energia, anche l'armatura è immune a quel tipo di energia, sebbene non conferisca alcuna protezione a chi la indossa. Se allo scudo o all'armatura viene conferita in seguito la capacità di proteggere chi la indossa da un tipo di energia specifico, il costo di questo potenziamento viene ridotto del 25
 
 Un Armatura in Pelle di Drago obbliga a fare una Prova di Magia senza dadi aggiuntivi quando lanci incantesimo, la penalità alla Competenze diminuiscono di 1 (fino a un minimo di 0), le penalità al movimento diminuiscono di 1 metro.
 
 Le armature di pelle di drago costano 10 volte un'armatura di quel tipo, ma non richiedono più tempo per essere costruite. Un armatura di drago non è mai in vendita.
 
 La pelle di drago ha 10 Punti Ferita per 2,5 cm di spessore e Durezza 10. Solitamente la pelle di drago è spessa da 1,25 a 2,5 cm.
----
+—
 
 # Sfondare ed Entrare
 
@@ -14549,7 +14521,7 @@ A seconda delle dimensioni dell'oggetto questo può essere più o meno facile da
 **Tabella: Taglia e Difesa degli Oggetti - Colpire un Oggetto**
 
 | **Taglia** | **Mod. Difesa** | **Dimensioni** |
-| --- | --- | --- |
+| — | — | — |
 | Colossale | -8 | 18m+ |
 | Mastodontica | -6 | 9-18m |
 | Enorme | -4 | 4-9m |
@@ -14572,12 +14544,12 @@ Nella Tabella seguente sono indicati materiali ed oggetti con relativa Durezza, 
 
 Quando si tenta di rompere o sfondare qualcosa con forza bruta piuttosto che infliggendo danni bisogna effettuare un Tiro Salvezza Tempra con Forza per capire se ci si riesce. Poiché la Durezza non influisce sulla DC per rompere l'oggetto, questo valore dipende più dal modo in cui è costruito l'oggetto che non dal materiale. La DC indicata è per oggetti comuni, un vetro spesso 20 cm non avrà DC 6 per rompersi.
 
-Vedi anche Tabella: Porte, pag. 
+Vedi anche Tabella: Porte, pag.
 
 **Tabella: Durezza e Punti Ferita oggetti**
 
 | **Materiale** | **Dur.** | **PF** | **DC** | **Oggetti di Esempio** |
-| --- | --- | --- | --- | --- |
+| — | — | — | — | — |
 | Carta, Vetro, Stoffa | 0 | 1 | 3 | Fogli di carta, vetro di finestra, stoffa leggera |
 | Vetro | 1 | 4 | 6 | Blocco di vetro, tavolo di vetro, vaso pesante |
 | Stoffa pesante | 1 | 4 | 12 | Armatura di stoffa, giacca pesante, sacco, tenda |
@@ -14627,13 +14599,13 @@ Creature di Taglia superiore o inferiore a quella Media hanno bonus o penalità 
 **Tabella: Modificatori prova di Forza in base alla propria taglia**
 
 | **Taglia** | **Mod.** | **Taglia** | **Mod.** |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | Piccolissima | -16 | Grande | +4 |
 | Minuta | -12 | Enorme | +8 |
 | Minuscola | -8 | Mastodontica | +12 |
 | Piccola | -4 | Colossale | +16 |
-| Media | +0 |  | Un **piede di porco** o un **ariete portatile** aumentano la probabilità del personaggio di sfondare una porta di +1d6. |
----
+| Media | +0 | | Un **piede di porco** o un **ariete portatile** aumentano la probabilità del personaggio di sfondare una porta di +1d6. |
+—
 
 # Ambiente
 
@@ -14663,15 +14635,15 @@ Molti incantesimi ed oggetti usano come durata il *tempo di gioco reale*, ovvero
 
 **Tabella: Fonti di luce**
 
-| **Fonte di** | **Raggio in metri** |  | **Durata** |
-| --- | --- | --- | --- |
+| **Fonte di** | **Raggio in metri** | | **Durata** |
+| — | — | — | — |
 | **Luce** | **Luce** | **Luce Fioca** | |
 | Candela | - | 1 m | 1 ora |
 | Torcia | 3 m | 6 m | 1 ora |
 | Lanterna | 6 m | 12 m | 3 ore |
-**Incantesimi** |  |  |
+**Incantesimi** | | |
 | Lacrima di Ljust | 1 m | - | 10 round |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | Luce | 3 m | 6 m | 30 min. |
 | Luce Diurna | 6 m | 12 m | 1 ora |
 
@@ -14689,7 +14661,7 @@ La **Luce** è la luce all'aperto sotto il sole, ma anche se si tiene una torcia
 
 - Una creatura con **Visione Normale** vede fino alla distanza, come raggio circolare intorno alla fonte di luce, indicato in Luce. Oltre è Luce Fioca e oltre ancora Oscurità.
 - Una creatura con **Visione Crepuscolare** vede senza problemi fino alla distanza, come raggio circolare intorno alla fonte di luce, indicato in Luce fioca, o indicato dalla razza se minore, oltre è oscurità.
-- Una creatura con **Scurovisione**  vede, entro il raggio indicato dalla sua Scurovisione, in condizioni di luce normale e luce fioca senza problemi, mentre nell'oscurità ha -2 Consapevolezza.
+- Una creatura con **Scurovisione** vede, entro il raggio indicato dalla sua Scurovisione, in condizioni di luce normale e luce fioca senza problemi, mentre nell'oscurità ha -2 Consapevolezza.
 La Scurovisione è una visione in bianco e nero.
 
 >> Nota sulle fonti di luce
@@ -14732,11 +14704,11 @@ Un personaggio termina una Azione di Movimento con una caduta, ma solo se non si
 
 In un round di caduta libera si precipita di 150 metri (50d6 oppure 150 di danno), al termine del primo segmento cade a 20 metri, poi a 80m poi a 150m. Un personaggio non può lanciare incantesimi mentre cade, a meno che la caduta non sia superiore o pari a 100 metri. Si è Distratti mentre si prova a lanciare un incantesimo mentre si cade.
 
- **Cadere in Acqua**
+**Cadere in Acqua**
 
 Le cadute in acqua sono gestite in modo leggermente diverso. Fino a quando l'acqua ha una profondità di almeno di 3 metri ed il tuffo è da una altezza entro 12 metri non si subiscono danni.
 
-Per determinare il danno da caduta in acqua sottraete all'altezza di caduta 12 metri, aggiungete 1d6 di danno per ogni 3 metri rimanenti ($((H-12)/3)*1d6)$).
+Per determinare il danno da caduta in acqua sottraete all'altezza di caduta 12 metri, aggiungete 1d6 di danno per ogni 3 metri rimanenti (`((H-12)/3)*1d6)`).
 
 I personaggi che si tuffano volontariamente in acqua non subiscono danni se superano una prova di Nuotare con DC 15 e se l'acqua è profonda almeno 6 metri. La DC della prova aumenta di 1 ogni metro oltre i 12 metri di altezza.
 
@@ -14774,7 +14746,7 @@ Inoltre, se l'oggetto cade da una distanza inferiore ai 3 metri, infligge la met
 **Tabella: Danno da Oggetti Cadenti**
 
 | **Taglia dell'Oggetto** | **Danno** |
-| --- | --- |
+| — | — |
 | Minuscola o più Piccola | 1d6 |
 | Piccola | 2d6 |
 | Media | 3d6 |
@@ -14785,7 +14757,7 @@ Inoltre, se l'oggetto cade da una distanza inferiore ai 3 metri, infligge la met
 
 Lasciar cadere addosso ad una creatura un oggetto richiede un attacco a tocco a distanza (vedi Attacco a Tocco, pag. ). Questi attacchi hanno di solito una gittata di 3 metri. Se un oggetto cade su una creatura la creatura deve effettuare, se colpita, un Tiro Salvezza su Riflessi con DC 15 per dimezzare il danno se è consapevole dell'oggetto che sta cadendo. Gli oggetti cadenti che sono parte di una trappola usano le regole relative alle trappole invece che quelle qui descritte.
 
-### Pericoli dell'Acqua 
+### Pericoli dell'Acqua
 
 Qualsiasi personaggio può attraversare acque relativamente calme che non abbiano una profondità maggiore alla sua altezza, senza bisogno di prove.
 
@@ -14865,7 +14837,7 @@ A volte il tempo atmosferico può giocare un ruolo importante nel corso di un'av
 
 **Tabella: Tempo Atmosferico Casuale**
 
-| **d\%** | **Meteo** | **Clima Freddo** | **Clima Temperato {***} | **Deserto** |
+| **d
 | 01-70 | Normale | Freddo, calmo | Normale per la stagione {*}{*} | Torrido, calmo |
 | 71-80 | Anormale | Ondata di Caldo (01-30) / Ondata di Freddo (31-100) | Ondata di Caldo (01-50) - Ondata di Freddo (51-100) | Torrido, ventilato |
 | 81-90 | Inclemente | Precipitazioni (neve) | Precipitazioni normali per la stagione | Torrido, ventilato |
@@ -14894,7 +14866,7 @@ A volte il tempo atmosferico può giocare un ruolo importante nel corso di un'av
 
 **Tempesta** (di Fulmini/di Neve/di Polvere): Il vento è molto forte (da 45 a 75 km/h) e la visibilità è ridotta di tre quarti. Le tempeste durano 2d4-1 ore. Vedi Tempeste, sotto, per ulteriori dettagli.
 
-**Tempesta** (Bufera/Tormenta/Uragano/Tornado): La velocità del vento è superiore ai 75 km/h (vedi Tabella: Effetti del Vento). Inoltre, le tormente sono accompagnate da pesanti nevicate (1d3 \texttimes{} 30 cm), e gli uragani sono accompagnati da acquazzoni. Le bufere durano 1d6 ore, le tormente 1d3 giorni. Gli uragani possono durare fino a una settimana, ma l'impatto maggiore per i personaggi avverrà in un periodo di tempo tra le 24 e le 48 ore, mentre il centro della tempesta si sposta nella loro zona. I tornado durano molto poco (1d6 \texttimes{} 10 minuti), e di solito si formano come parte di una tempesta di fulmini.
+**Tempesta** (Bufera/Tormenta/Uragano/Tornado): La velocità del vento è superiore ai 75 km/h (vedi Tabella: Effetti del Vento). Inoltre, le tormente sono accompagnate da pesanti nevicate (1d3 30 cm), e gli uragani sono accompagnati da acquazzoni. Le bufere durano 1d6 ore, le tormente 1d3 giorni. Gli uragani possono durare fino a una settimana, ma l'impatto maggiore per i personaggi avverrà in un periodo di tempo tra le 24 e le 48 ore, mentre il centro della tempesta si sposta nella loro zona. I tornado durano molto poco (1d6 10 minuti), e di solito si formano come parte di una tempesta di fulmini.
 
 **Torrido**: Temperatura tra i 30° e i 43° C durante il giorno e tra 6 e 11 gradi in meno di notte.
 
@@ -14909,27 +14881,27 @@ La maggior parte delle precipitazioni si manifesta come pioggia, ma nei climi fr
 **Neve**: Mentre cade, la neve ha gli stessi effetti della pioggia su visibilità, attacchi con armi a distanza e prove di Consapevolezza ed il terreno è considerato difficile. Una nevicata della durata di un giorno lascia al suolo 3d6*2.5 centimetri di neve.
 
 **Neve Fitta**: Una fitta nevicata ha gli stessi effetti di una nevicata normale, ma oscura la visibilità come la nebbia (vedi Nebbia). Un giorno di neve fitta lascia sul terreno 2d4 x 30 centimetri di neve ed il terreno viene considerato doppiamente difficile (movimento/4). Una fitta nevicata accompagnata da venti forti o molto forti può dare origine a cumuli di neve profondi 1d4 x 1 metro, specialmente sopra e intorno ad oggetti abbastanza grandi da deflettere il vento (una capanna o una grande tenda, per esempio).
-C'è una probabilità del 10\% che una nevicata fitta sia accompagnata da fulmini (vedi Tempesta di Fulmini). La neve ha gli stessi effetti del vento moderato sulle fiamme.
+C'è una probabilità del 10
 
-**Nevischio**: Si tratta fondamentalmente di pioggia congelata, che ha gli stessi effetti della pioggia quando cade (eccetto che la probabilità di estinguere fiamme protette è del 75\%) e quelli della neve una volta depositatasi.
+**Nevischio**: Si tratta fondamentalmente di pioggia congelata, che ha gli stessi effetti della pioggia quando cade (eccetto che la probabilità di estinguere fiamme protette è del 75
 
-**Grandine**: La grandine non riduce la visibilità, ma il suono della grandine che cade rende più difficili le prove di Consapevolezza basate sull'udito (penalità -1d6). A volte (probabilità del 5\%) la grandine può essere talmente grossa da infliggere 1 danno letale (per tempesta) a qualsiasi cosa si trovi all'aperto. Una volta depositata, la grandine ha lo stesso effetto della neve sul movimento.
+**Grandine**: La grandine non riduce la visibilità, ma il suono della grandine che cade rende più difficili le prove di Consapevolezza basate sull'udito (penalità -1d6). A volte (probabilità del 5
 
 ### Tempeste
 
 Gli effetti combinati delle precipitazioni (o della polvere) e del vento, che accompagnano tutte le tempeste, riducono la visibilità di tre quarti, imponendo penalità -8 a tutte le prove di Consapevolezza. Le tempeste rendono impossibili gli attacchi con le armi a distanza, tranne che con le armi da assedio, che subiscono penalità -1d6 i Tiri per Colpire.
-Estinguono automaticamente le candele, le torce o simili fiamme non protette. Le fiamme protette, come quelle delle lanterne, vengono agitate violentemente e hanno una probabilità del 50\% di estinguersi. Vedi Tabella: Effetti del Vento per le possibili conseguenze sulle creature sorprese all'esterno senza ripari.
+Estinguono automaticamente le candele, le torce o simili fiamme non protette. Le fiamme protette, come quelle delle lanterne, vengono agitate violentemente e hanno una probabilità del 50
 
 Le tempeste sono di tre tipi.
 
 **Tempesta di Polvere (grado di Sfida 3)**
 
-queste tempeste desertiche si differenziano dalle altre tempeste in quanto non hanno precipitazioni. Al contrario, le tempeste di polvere trasportano granelli di sabbia che oscurano la vista, soffocano le fiamme non protette e possono addirittura spegnere quelle protette (probabilità del 50\%). Molte tempeste di polvere sono accompagnate da venti molto forti e si lasciano alle spalle un deposito di 1d6 \texttimes{} 2.5 centimetri di sabbia.
-Esiste anche una probabilità del 10\% di incontrare grandi tempeste di polvere con bufere di vento (vedi Tabella: Effetti del Vento). Queste violente tempeste di polvere infliggono 1d3 danni non letali per round a chiunque venga sorpreso all'aperto senza riparo e pongono anche il rischio del soffocamento (vedi Annegamento, eccetto che un personaggio con una sciarpa o simile protezione sulla bocca e il naso, non inizia a soffocare se non dopo un numero di round pari 10 \texttimes{} il suo punteggio di Costituzione). Le grandi tempeste di polvere si depositano alle spalle (2d3-1) x 30 centimetri di sabbia.
+queste tempeste desertiche si differenziano dalle altre tempeste in quanto non hanno precipitazioni. Al contrario, le tempeste di polvere trasportano granelli di sabbia che oscurano la vista, soffocano le fiamme non protette e possono addirittura spegnere quelle protette (probabilità del 50
+Esiste anche una probabilità del 10
 
 **Tempesta di Neve**
 
-oltre ai venti e alle precipitazioni comuni alle altre tempeste, le tempeste di neve depositano 1d6 \texttimes{} 2.5 centimetri di neve sul terreno.
+oltre ai venti e alle precipitazioni comuni alle altre tempeste, le tempeste di neve depositano 1d6 2.5 centimetri di neve sul terreno.
 
 **Tempesta di Fulmini**
 
@@ -14937,7 +14909,7 @@ oltre ai venti e alle precipitazioni (di solito pioggia, ma a volte anche grandi
 
 **Tempeste Violente**
 
-Venti molto forti e precipitazioni torrenziali riducono la visibilità a zero, e rendono impossibile effettuare prove di Consapevolezza e compiere attacchi con armi a distanza. Le fiamme non protette vengono automaticamente spente, e c'è una probabilità del 75\% che ciò si verifichi anche per quelle protette. Le creature sorprese in queste zone devono effettuare un Tiro Salvezza su Tempra o devono affrontare effetti a seconda della propria taglia (vedi Tabella: Effetti del Vento). Le tempeste violente sono suddivise nei seguenti quattro tipi.
+Venti molto forti e precipitazioni torrenziali riducono la visibilità a zero, e rendono impossibile effettuare prove di Consapevolezza e compiere attacchi con armi a distanza. Le fiamme non protette vengono automaticamente spente, e c'è una probabilità del 75
 
 **Bufera**
 
@@ -14945,7 +14917,7 @@ Sebbene abbiano poche o nessuna precipitazione, le bufere possono provocare dann
 
 **Tormenta**
 
-La combinazione di forti venti, neve fitta (di solito 1d3 \texttimes{} 30 cm) e freddo intenso rende le tormente letali per chiunque non vi sia preparato.
+La combinazione di forti venti, neve fitta (di solito 1d3 30 cm) e freddo intenso rende le tormente letali per chiunque non vi sia preparato.
 
 **Uragano**
 
@@ -14970,7 +14942,7 @@ I venti possono creare turbini di sabbia o polvere, alimentare grossi incendi, r
 **Tabella: Effetti del Vento Forza del Vento**
 
 | **Intensità** | **Velocità** | **Attacchi a Distanza** |
-| --- | --- | --- |
+| — | — | — |
 | Leggero | 0-15km | |
 | Moderato | 16,5-30 km/h | |
 | Forte | 31.5-45 | -2 |
@@ -14985,17 +14957,17 @@ Una brezza gentile, che non ha effetti pratici sul gioco.
 
 **Vento Moderato**
 
-Un vento sostenuto, che ha una probabilità del 50\% di estinguere qualsiasi piccola fiamma non protetta, come quella di una candela.
+Un vento sostenuto, che ha una probabilità del 50
 
 **Vento forte**: Folate che spengono automaticamente le fiamme non protette (candele, torce e simili). Queste folate impongono penalità -2 ai Tiri per Colpire a distanza ed alle prove di Consapevolezza.
 
 **Vento Molto Forte**
 
-Oltre a spegnere automaticamente le fiamme non protette, i venti di questa intensità agitano violentemente le fiamme protette (come quelle di una lanterna) e hanno una probabilità del 50\% di estinguerle. Gli attacchi con le armi a distanza e le prove di Consapevolezza subiscono penalità -1d6.
+Oltre a spegnere automaticamente le fiamme non protette, i venti di questa intensità agitano violentemente le fiamme protette (come quelle di una lanterna) e hanno una probabilità del 50
 
 **Bufera**
 
-Abbastanza forti da abbattere i rami o addirittura interi alberi, le bufere estinguono automaticamente le fiamme non protette e hanno una probabilità del 75\% di estinguere quelle protette, come quelle delle lanterne. Gli attacchi con le armi a distanza sono impossibili, e anche le armi da assedio subiscono penalità -1d6 ai Tiri per Colpire. Le prove di Consapevolezza basate sull'udito subiscono penalità -2d6 per l'ululare del vento.
+Abbastanza forti da abbattere i rami o addirittura interi alberi, le bufere estinguono automaticamente le fiamme non protette e hanno una probabilità del 75
 
 **Uragano**
 
@@ -15008,7 +14980,7 @@ Estingue tutte le fiamme. Tutti gli attacchi a distanza sono impossibili (compre
 Coloro che entrano in contatto con il tornado vengono sollevati da terra e sbatacchiati per 1d10 round, subendo 6d6 danni per round, prima di venirne espulsi violentemente. La creatura viene espulsa da un altezza di 1d6 metri per round di permanenza nel tornado.
 
 Sebbene la velocità rotatoria di un tornado possa raggiungere i 450 km/h, il cono stesso si muove in avanti ad una media di 45 km/h (circa 75 metri per ogni round). Un tornado è in grado di sradicare alberi, distruggere edifici e provocare altre forme di simile devastazione.
----
+—
 
 # Avventure in Acqua
 
@@ -15058,11 +15030,11 @@ Alcuni incantesimi potrebbero funzionare diversamente sott'acqua, a discrezione 
 
 Vedi Capitolo Ambiente per le regole sul trattenere il respiro (pag. ).
 
----
+—
 
 # Avventure nei Dungeon
 
-> \st Dungeon is user friendly. It's just very picky about who its friends are. (anonimo)
+> Dungeon is user friendly. It's just very picky about who its friends are. (anonimo)
 
 Il dungeon è inclinato. Le creature sono infuriate perché non riescono a giocare a biglie (Dungeon Keeper 2, Videogioco, 1999)
 
@@ -15071,7 +15043,7 @@ Di tutti i luoghi strani che un avventuriero può esplorare, nessuno è più let
 >>> Il dungeon, caverna, catacomba, spelonca, ecosistema sotterraneo... chiamatelo come preferite è un cardine dell'avventura!
 
 | Un dungeon è una ricetta fatta di umidità, fetore, aria stantia, sporcizia, fango, resti di creature, trappole, melme, trappole (abbondate...), mostri, nemici, mostri (abbondare!), oscurità, rumori sinistri, funghi, scricchiolii, guaiti, urla, gemiti.. ma anche di paura, tensione, brivido terrore | raccapriccio, enfasi, rabbia, dolore, delusione e tesori!!! |
-| --- | --- |
+| — | — |
 
 Il vostro dungeon non è mai solo una caverna. MAI!
 
@@ -15165,20 +15137,20 @@ A volte pareti in mattoni (pietre accatastate una sopra tenute insieme con la ca
 **Tabella: Pareti**
 
 | **Tipo di Parete** | **Spessore** | **Sfondare** | **Durezza** | **Punti Ferita** | **DC Scalare** |
-| --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — |
 | Mattoni di pietra | 30 cm | 35 | 8 | 90 | 20 |
 | Mattoni di pietra superiori | 30 cm | 35 | 8 | 120 | 25 |
 | Mattoni di pietra rinforzati | 30 | 45 | 8 | 180 | 20 |
 | Pietra Scolpita | 90 | 50 | 8 | 540 | 25 |
 | Pietra grezza | 150 cm | 65 | 8 | 900 | 25 |
 | Ferro | 7.5 cm | 30 | 10 | 90 | 25 |
-| Carta | variabile | 1 | -- | 1 | 30 |
+| Carta | variabile | 1 | – | 1 | 30 |
 | Legno | 15 cm | 20 | 5 | 60 | 21 |
 
 **Tabella: Scavare un tunnel**
 
-| **Minatore** | **Materiale da Scavare (1 minuto)** |  | |
-| --- | --- | --- |
+| **Minatore** | **Materiale da Scavare (1 minuto)** | | |
+| — | — | — |
 | **Terreno** | **Pietramorbida** | **Pietra dura** |
 | Umano | 50 cm | 15 cm | 7 cm |
 | Gnomo | 45 cm | 30 cm | 15 cm |
@@ -15258,8 +15230,8 @@ Il **fallimento critico** in una prova di Forza (TS Tempra con Forza) significa 
 Le porte all'interno dei dungeon sono ben più che semplici entrate o uscite. Spesso possono essere dei veri e propri incontri. Le porte dei dungeon si presentano in tre tipi basilari: di legno, di pietra e di ferro.
 
 | **Tipo di porta** | **Spessore tipico** | **Durezza** | **Punti Ferita** | **DC per sfondare** | |
-| --- | --- | --- | --- | --- |
-| **(cm)** |  |  | **Bloccata** | **Chiusa a chiave** |
+| — | — | — | — | — |
+| **(cm)** | | | **Bloccata** | **Chiusa a chiave** |
 | Legno semplice | 2.5 | 5 | 10 | 15 | 18 |
 | Legno buono | 3.75 | 5 | 15 | 18 | 21 |
 | Legno robusto | 5 | 5 | 20 | 25 | 28 |
@@ -15288,11 +15260,11 @@ Tutti, ad eccezione dei personaggi più deboli, riusciranno a buttar giù una po
 
 **DC 13 o inferiore**: Una porta che chiunque può sfondare.
 
-**DC 13--15**: Una porta che una persona forte dovrebbe sfondare con un solo tentativo, e che una persona di forza media potrebbe avere qualche speranza di abbattere in un solo colpo.
+**DC 13–15**: Una porta che una persona forte dovrebbe sfondare con un solo tentativo, e che una persona di forza media potrebbe avere qualche speranza di abbattere in un solo colpo.
 
-**DC 16--20**: Una porta che praticamente chiunque potrebbe sfondare, avendo a disposizione il tempo necessario.
+**DC 16–20**: Una porta che praticamente chiunque potrebbe sfondare, avendo a disposizione il tempo necessario.
 
-**DC 21--25**: Una porta che solo una persona forte o molto forte ha una speranza di sfondare, e probabilmente non al primo tentativo.
+**DC 21–25**: Una porta che solo una persona forte o molto forte ha una speranza di sfondare, e probabilmente non al primo tentativo.
 
 **DC 26 o superiore**: Una porta che solo una persona dotata di una forza eccezionale può avere una qualche speranza di sfondare.
 
@@ -15414,13 +15386,13 @@ E' necessario un Tiro Salvezza su Riflessi DC 14 oppure subire 2d6 di danno da t
 **Porta schiacciante, DC 16**: questa porta appena toccata rotea su dei cardini centrali e roteando picchia il personaggio (o personaggi se un grande portone). Causa 1d6 di danni contundenti e continua a roteare per 1d6 round.
 
 **Trincia Dito, DC 14**: questa trappola è molto subdola. Si presenta con un foro di circa 1 cm di diametro e profondo 7 cm. Qualsiasi cosa che ne tocchi il fondo farà scattare la trappola, causando 2d4 di danno al dito/oggetto inserito. La lama potrebbe anche essere avvelenata.
----
+—
 
 # Pericoli in Avventura
 
 > Un'avventura è un risultato ragionevole. Due sono meglio, tre meritano di essere tramandate, e quattro... nessuno potrà mai contestare quattro avventure. (John Steinbeck)
 
-Corre meno pericoli colui che, anche se è al sicuro, sta in guardia. (Publilio Siro)} 
+Corre meno pericoli colui che, anche se è al sicuro, sta in guardia. (Publilio Siro)}
 
 Il mondo è pieno dì pericoli oltre che di draghi ed immondi famelici. I pericoli sono minacce presenti nell'ambiente e che hanno molto in comune con le trappole, ma che di solito fanno parte del posto anziché venir costruite. I pericoli si dividono in tre categorie principali: ambientali, viventi e magici.
 
@@ -15557,7 +15529,7 @@ Se il gruppo è numeroso i turni di guardia per vegliare e controllare l'ambient
 In questa tabella vengono indicate la durata dei turni di guardia ed il tempo totale di riposo del gruppo, nell'ipotesi di riposare almeno 8 ore.
 
 | **Membri** | **Durata** | **Durata** |
-| --- | --- | --- |
+| — | — | — |
 | **del gruppo** | **del Turno** | **Totale** |
 | 2 | 8 h | 16 h |
 | 3 | 4 h | 12 h |
@@ -15566,7 +15538,7 @@ In questa tabella vengono indicate la durata dei turni di guardia ed il tempo to
 | 6 | 1 h e 30 min. | 9 h e 30 min. |
 
 Un **rumore brusco** concede una prova di Consapevolezza a DC 15, oppure pari alla prova di Furtività +8 dell'avversario, per svegliarsi.
----
+—
 
 ## Avventure e Trappole
 
@@ -15619,7 +15591,7 @@ Usare la tabella DC dei Tiri Salvezza e Bonus di Attacco delle Trappole e la tab
 **Tabella: DC dei Tiri Salvezza e Bonus di Attacco delle Trappole**
 
 | Pericolosità della Trappola | DC Tiro Salvezza | Bonus di Attacco |
-| --- | --- | --- |
+| — | — | — |
 | Minima | 13-14 | +4 a +6 |
 | Pericolosa | 16-20 | +8 a +10 |
 | Mortale | 21-26 | +12 a +15 |
@@ -15784,7 +15756,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Dardo Avvelenato**
 
 | **GS:** | 1 |
-| --- | --- |
+| — | — |
 | **Tipo:** | Meccanico |
 | **Sopravviv.:** | DC 13 |
 | **Dis. Cong.:** | DC 15 |
@@ -15794,7 +15766,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Freccia**
 
 | **GS:** | 1 |
-| --- | --- |
+| — | — |
 | **Tipo:** | Meccanico |
 | **Sopravviv.:** | DC 13 |
 | **Dis. Cong.:** | DC 15 |
@@ -15804,7 +15776,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Fossa**
 
 | **GS:** | 1 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 14 |
 | **Dis. Cong.:** | DC 16 |
@@ -15814,7 +15786,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Lama Falciante**
 
 | **GS:** | 1 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 13 |
 | **Dis. Cong.:** | DC 15 |
@@ -15824,7 +15796,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Fossa con Spuntoni**
 
 | **GS:** | 2 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 16 |
 | **Dis. Cong.:** | DC 18 |
@@ -15834,7 +15806,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Onda rovente**
 
 | **GS:** | 2 |
-| --- | --- |
+| — | — |
 | **Tipo:** | magico |
 | **Sopravviv.:** | DC 16 |
 | **Dis. Cong.:** | DC 18/4 |
@@ -15844,7 +15816,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Giavellotto**
 
 | **GS:** | 2 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 15 |
 | **Dis. Cong.:** | DC 17 |
@@ -15854,7 +15826,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Fossa con non morti**
 
 | **GS:** | 2 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 14 |
 | **Dis. Cong.:** | DC 16 |
@@ -15864,7 +15836,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Freccia Acida**
 
 | **GS:** | 3 |
-| --- | --- |
+| — | — |
 | **Tipo:** | magico |
 | **Sopravviv.:** | DC 18 |
 | **Dis. Cong.:** | DC 20/4 |
@@ -15874,7 +15846,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Fossa Celata**
 
 | **GS:** | 3 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 19 |
 | **Dis. Cong.:** | DC 20 |
@@ -15884,7 +15856,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Arco Elettrico**
 
 | **GS:** | 4 |
-| --- | --- |
+| — | — |
 | **Tipo:** | magico |
 | **Sopravviv.:** | DC 21 |
 | **Dis. Cong.:** | DC 20/4 |
@@ -15894,7 +15866,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Falce a Parete**
 
 | **GS:** | 4 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 20 |
 | **Dis. Cong.:** | DC 18 |
@@ -15904,7 +15876,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Blocco in Caduta**
 
 | **GS:** | 5 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 23 |
 | **Dis. Cong.:** | DC 22 |
@@ -15914,7 +15886,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Colpo Infuocato**
 
 | **GS:** | 6 |
-| --- | --- |
+| — | — |
 | **Tipo:** | magico |
 | **Sopravviv.:** | DC 25 |
 | **Dis. Cong.:** | DC 24/4 |
@@ -15924,7 +15896,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Acque bollenti**
 
 | **GS:** | 7 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 25 |
 | **Dis. Cong.:** | DC 20/4 |
@@ -15934,7 +15906,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Trappola a Gas**
 
 | **GS:** | 8 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 28 |
 | **Dis. Cong.:** | DC 26 |
@@ -15944,7 +15916,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Raffica di Frecce**
 
 | **GS:** | 9 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 30 |
 | **Dis. Cong.:** | DC 27 |
@@ -15954,7 +15926,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Fossa Celata con Spuntoni**
 
 | **GS:** | 8 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 29 |
 | **Dis. Cong.:** | DC 20 |
@@ -15964,7 +15936,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Pavimento Elettrico**
 
 | **GS:** | 9 |
-| --- | --- |
+| — | — |
 | **Tipo:** | magico |
 | **Sopravviv.:** | DC 30 |
 | **Dis. Cong.:** | DC 26/5 |
@@ -15974,7 +15946,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Risucchio di Energia**
 
 | **GS:** | 10 |
-| --- | --- |
+| — | — |
 | **Tipo:** | magico |
 | **Sopravviv.:** | DC 34 |
 | **Dis. Cong.:** | DC 34/6 |
@@ -15984,7 +15956,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Stanza delle Lame**
 
 | **GS:** | 10 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 25 |
 | **Dis. Cong.:** | DC 20 |
@@ -15994,7 +15966,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Cono di Ghiaccio**
 
 | **GS:** | 11 |
-| --- | --- |
+| — | — |
 | **Tipo:** | magico |
 | **Sopravviv.:** | DC 30 |
 | **Dis. Cong.:** | DC 30/6 |
@@ -16004,7 +15976,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Fossa Avvelenata**
 
 | **GS:** | 11 |
-| --- | --- |
+| — | — |
 | **Tipo:** | meccanico |
 | **Sopravviv.:** | DC 25 |
 | **Dis. Cong.:** | DC 20 |
@@ -16014,7 +15986,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Galleria dei Fulmini**
 
 | **GS:** | 13 |
-| --- | --- |
+| — | — |
 | **Tipo:** | magico |
 | **Sopravviv.:** | DC 29 |
 | **Dis. Cong.:** | DC 29/5 |
@@ -16024,7 +15996,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Inferno di fuoco**
 
 | **GS:** | 15 |
-| --- | --- |
+| — | — |
 | **Tipo:** | magico |
 | **Sopravviv.:** | DC 31 |
 | **Dis. Cong.:** | DC 31/6 |
@@ -16034,7 +16006,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Distruzione**
 
 | **GS:** | 16 |
-| --- | --- |
+| — | — |
 | **Tipo:** | N/A |
 | **Sopravviv.:** | DC 34 |
 | **Dis. Cong.:** | DC 34/6 |
@@ -16045,7 +16017,7 @@ Sono qui presentate ulteriori trappole per la vostra gioia.
 **Pioggia di Meteore**
 
 | **GS:** | 19 |
-| --- | --- |
+| — | — |
 | **Tipo:** | magico |
 | **Sopravviv.:** | DC 34 |
 | **Dis. Cong.:** | DC 34/6 |
@@ -16085,10 +16057,10 @@ Prosegui nel corridoio?
 
 *Narratore*: attraversi la zona adesso in sicurezza e vedi che si apre su una piccola stanza con due porte di legno rinforzato... }
 
-Liberamente ispirato da \href{https://friendorfoe.com/d/Old%20School%20Primer.pdf}{ **Quick Primer for Old School Gaming**}
+Liberamente ispirato da **Quick Primer for Old School Gaming**
 
 >>> Una trappola visibile/ovvia obbliga i giocatori ad interagire con essa, a sforzarsi per capirne il funzionamento ed ingegnarsi per evitarla o disattivarla. Evitate quando potete risoluzioni solo basate sul tiro di dado (Cerco trappole/Disattivo trappole), piuttosto premiate l'ingegnosità anche semplice ma creativa del giocatore per evitare il pericolo... e magari prima o poi si ricorderanno di recuperare il piede di porco...!
----
+—
 
 # Veleni, Pozioni e Malattie
 
@@ -16181,7 +16153,7 @@ Un fallimento critico nella prova di Erboristeria renderà inutili i materiali u
 
 Se gli ingredienti si comprano il costo per preparare il veleno è metà del costo di vendita indicato, se si cercano in natura il costo di produzione scende ad un quarto. Il tempo per preparare queste pozioni/veleni è pari alla DC/3 in ore.
 
-Una Pozione che ***Rimuove*** una condizione è efficace se la sua DC è superiore a quella della Condizione stessa. 
+Una Pozione che ***Rimuove*** una condizione è efficace se la sua DC è superiore a quella della Condizione stessa.
 
 Gli esempi seguenti rappresentano solo alcuni dei possibili veleni. Tutti i costi sono espressi in Monete d'Oro. I Veleni sono presentati, specialmente nel Mostruario con questa dizione: Nome Veleno, Uso (I/R/F/C), tempo Insorgenza, DC del Tiro Salvezza, Effetto.
 
@@ -16195,10 +16167,10 @@ Per *trovare* gli ingredienti per preparare le **pozioni naturali** è necessari
 
 **Tabella: Veleni. (costo in Monete d'Oro)**
 
-{1\textwidth}{mlllmc}
+{1}{mlllmc}
 	
 | **Nome Veleno** | **Uso** | **Ins.** | **TS** | **Effetto (danno)** | **Costo** |
-| --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — |
 | Mistura Rossa | F | - | 13 | -1d6 TC/TS per 10 minuti | 10 |
 | Concentrato Viola | F | - | 15 | 2d6 Punti Ferita | 15 |
 | Grasso di Toporagno Viola | C | 1 r | 13 | 2d12 Punti Ferita | 15 |
@@ -16229,21 +16201,21 @@ Il Tiro Salvezza è sempre su Tempra se non specificato diversamente
 
 I punti caratteristica persi si recuperano al ritmo di 1 al giorno se non permanenti o indicato diversamente.
 
----
+—
 
 **Tabella: Pozioni Naturali (costo in monete d'oro)**
 
-{1\textwidth}{
-		>{\raggedright}p
+{1}{
 		>{}p
 		>{}p
 		>{}p
-		>{\raggedright}X
+		>{}p
+		>{}X
 		>{}p
 		>{}p
 
 | **Nome** | **Uso** | **Ins.** | **DC** | **Effetto** | **Rar.** | **Costo** |
-| --- | --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — | — |
 | Wickalim | I | 1 ora | 15 | Cura 2 Punti Ferita | 9 | 5 |
 | Darsirion | C | 1 r | 25 | Cura 1d4 Punti Ferita | 9 | 5 |
 | Harfy | C | I | 12 | -1 al sanguinamento | 10 | 3 |
@@ -16366,7 +16338,7 @@ I punti caratteristica persi si recuperano al ritmo di 1 al giorno se non perman
 **Miscela 31**: un insieme studiato di droghe per i saurovalli. Terminato l'effetto la creatura deve fare un Tiro Salvezza su Tempra DC 23 o cadere svenuto per 12 ore.
 
 **Muschio Argentato**: molto simile, per un non esperto, al Muschio Bianco. Si
- raccolgono le bacche.
+raccolgono le bacche.
 
 **Nazamuse**: Creato con tecniche avanzate dai Devoti di Atherim.
 
@@ -16403,7 +16375,7 @@ L'insorgenza è sempre immediata, la durata per le cure è immediata, per le alt
 **Tabella: delle pozioni generiche. Costo in Monete d'Oro.**
 
 | **Nome Pozione** | **Effetto** | **Costo** | **Appl.** |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | Cura | cura 1d8+1 Punti Ferita | 50 | I |
 | Cura potenziata | cura 3d8+3 Punti Ferita | 125 | I |
 | Cura maggiore | cura 3d10+15 Punti Ferita | 300 | I |
@@ -16415,10 +16387,10 @@ L'insorgenza è sempre immediata, la durata per le cure è immediata, per le alt
 | Rimuovi Veleno | concede un nuovo TS con +1d6 | 75 | I |
 | Pozione Generica* | vedi Creare Pozioni (pag. ) | Lv*Lv*50 | I |
 
-## Opzionale - Droghe 
+## Opzionale - Droghe
 
 | **Nome** | **Uso** | **Ins.** | **DC** | **Effetto** | **Rar.** | **Costo** |
-| --- | --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — | — |
 | Foglie fermentate di Luside | I | 1 T | 17 | +4 Carisma ed Intelligenza per 1d4 ore | 17 | 5 mo |
 | Ferpillon | I | 1 r | 20 | Fa dormire per 24 ore | 15 | 50 mo |
 | Unto Grigio | I | 1 r | 24 | Contrasta DC 25 effetti Lista Ammaliamento | 19 | 80 mo |
@@ -16481,7 +16453,7 @@ Esempi di Malattie:
 **Sangue Nero**: 10 minuti, TS Tempra 28, 12 ore, 1 successo, perdita metà Punti Ferita rimasti
 
 **Peste T**: 1 minuto, TS Tempra 30, 2 ore, 3 successi, esegui 3 successi consecutivi altrimenti vieni trasformato in uno zombi di pari GS. Si trasmette attraverso il contatto.
----
+—
 
 # Movimento e Trasporto
 
@@ -16507,28 +16479,28 @@ Correre come Azione di Movimento raddoppia la velocità di movimento.
 Il personaggio che corre ha penalità di 1d6 nel Tiro per Colpire e di 4 nella Difesa fino all'inizio del suo round successivo.
 Solo in situazioni di non combattimento la corsa triplica il movimento, ovvero quando si usa il Movimento locale o Via Terra.
 
-**Tabella: Movimento e Distanza e Velocità: a Piedi** 
+**Tabella: Movimento e Distanza e Velocità: a Piedi**
 
 Questa tabella mostra i valori base di movimento a terra in situazioni di non combattimento.
 
-| \multirow*{**Tipo di movimento**} | **Movimento** |  | |
-| --- | --- | --- |
-| \cmidrule(lr) | **6m** | **9m** | **12m** |
-**Movimento (Tattico)** |  |  |
+| | **Movimento** | | |
+| — | — | — |
+| (lr) | **6m** | **9m** | **12m** |
+**Movimento (Tattico)** | | |
 | Camminare | 6m | 9m | 12m |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | Correre (x2) | 12m | 18m | 24m |
-**Un minuto (Locale)** |  |  |
+**Un minuto (Locale)** | | |
 | Camminare | 36m | 54m | 72m |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | Correre (x3) | 108m | 162m | 216m |
-**Un'ora (Via Terra)** |  |  |
+**Un'ora (Via Terra)** | | |
 | Camminare | 3km | 4km | 6km |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | Correre (x3) | 9km | 12km | 18km |
-**Un giorno (Via Terra)** |  |  |
+**Un giorno (Via Terra)** | | |
 | Camminare | 24km | 32km | 54km |
-| --- | --- | --- | --- |
+| — | — | — | — |
 
 ## Movimento Tattico
 
@@ -16545,23 +16517,23 @@ Un personaggio può effettuare fino a 3 Azioni di Scatto, ovvero corre per tutto
 
 Terreno difficile, innevato, ghiacciato, con rapide salite e discese, pieno di macerie o con ostacoli o scarsa visibilità possono impedire i movimenti. Quando il movimento è ostacolato ci si muove a metà della velocità, sono necessarie 2 Azioni per coprire la propria distanza di 9 metri (se si è umano senza ingombro..), oppure con una Azione di Movimento si copre solo 4 metri.
 
-Se esiste più di una condizione particolare, aggiungere tra loro tutti i costi aggiuntivi applicabili, ovvero se un terreno è difficile e ci si muove a carponi significa muoversi di un quarto del proprio movimento. 
+Se esiste più di una condizione particolare, aggiungere tra loro tutti i costi aggiuntivi applicabili, ovvero se un terreno è difficile e ci si muove a carponi significa muoversi di un quarto del proprio movimento.
 
 In alcune situazioni il movimento è talmente ostacolato che la distanza percorribile per Azione è minima, in tal caso si possono utilizzare tutte e 3 le Azioni per muoversi di solo 1 metro in qualsiasi direzione.
 
 Non applicate questa regola per attraversare terreni impraticabili o per muoversi quando non è possibile farlo in alcun modo.
 
-Non si può **Scattare** (Correre) su un terreno difficile, il giocatore può tentare una prova di Acrobatica a DC 20 per riuscire a correre ma non a caricare, se fallisce tratta il terreno come Difficile, se Fallisce Criticamente cade prono sul posto. 
+Non si può **Scattare** (Correre) su un terreno difficile, il giocatore può tentare una prova di Acrobatica a DC 20 per riuscire a correre ma non a caricare, se fallisce tratta il terreno come Difficile, se Fallisce Criticamente cade prono sul posto.
 
 Non si può **Caricare** attraverso un terreno difficile a meno di avere l'Abilità Rinoceronte (pag. ).
 
 Muoversi da prono, Nuotare o Strisciare è considerato terreno difficile, Arrampicarsi è doppiamente difficile.
 
-Il terreno dove sono presenti dei corpi di creature si considera difficile. 
+Il terreno dove sono presenti dei corpi di creature si considera difficile.
 
 >> Tups nel cunicolo
 >>
->> %box giocatore
+>>
 Tups è con i suoi compagni in uno stretto cunicolo in fila indiana. E' alla quarta posizione.
 
 Improvvisamente un nemico si para davanti e Tups è il più veloce a reagire, usando una Azione di Movimento ***attraversa*** i 3 compagni che ha davanti rimanendo **ristretto** con il primo della fila.
@@ -16586,7 +16558,7 @@ Es. un mostro di taglia Grande può condividere il suo spazio solo con una creat
 ### Scambiarsi di posto
 Un personaggio a contatto con un altra creatura può usare **una Azione** per **scambiarsi di posto** con questa. Se la creatura è ostile è necessaria una Prova Atletica contrapposta ad un Tiro Salvezza su Tempra per riuscire a scambiarsi. Per ogni taglia di differenza chi ha quella maggiore prende +1d6 di bonus alla prova. Costa una Reazione alla creatura amichevole.
 
->>> %box narratore
+>>>
 Se volete un crudo realismo allora è terreno difficile attraversare anche zone dove ci sono creature amichevoli.
 
 ### Essere ristretti con qualcuno
@@ -16641,12 +16613,12 @@ Una cavalcatura che porta un cavaliere può muoversi con andatura veloce. Tuttav
 
 **Bardature da Cavalcatura**
 
-Una cavalcatura può essere bardata con un armatura. Un armatura leggera conferirà un bonus alla Difesa di +2, una armatura Media concederà un bonus di +4 alla Difesa riducendo il movimento del 25\%, una armatura Pesante darà un +6 alla Difesa abbassando il movimento del 33\%.
+Una cavalcatura può essere bardata con un armatura. Un armatura leggera conferirà un bonus alla Difesa di +2, una armatura Media concederà un bonus di +4 alla Difesa riducendo il movimento del 25
 
 ## Tabella: Cavalcature e Veicoli
 
-| \multirow*{**Cavalcatura o Veicolo**} | **Ingombro trasportato** | **Movimento** | **Movimento** |
-| --- | --- | --- | --- |
+| | **Ingombro trasportato** | **Movimento** | **Movimento** |
+| — | — | — | — |
 | **(CdC)** | **All'ora** | **Al giorno** |
 | Cane da Galoppo | 30 | 6km | 36km |
 | Saurovallo da Galoppo | 60 | 8km | 48km |
@@ -16655,9 +16627,9 @@ Una cavalcatura può essere bardata con un armatura. Un armatura leggera conferi
 | Saurovallo da Tiro | 70 | 5km | 30km |
 | Cammello | 50 | 8km | 48km |
 | Elefante | 160 | 6km | 36km |
-**Imbarcazione** |  |  |
+**Imbarcazione** | | |
 | Zattera o Chiatta (pertica o rimorchio) | 225 | 0.75km | 7.5km |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | Barcone a Remi** | 425 | 1.5km | 15km |
 | Barca a Remi** | 200 | 2.25km | 22.5km |
 | Nave a Vela | 800 | 3km | 72km |
@@ -16725,12 +16697,12 @@ In caso più creature spingano o trainino un carro considerate come CdC quella p
 Nella **Tabella: CdC trasportato in base alla taglia** viene riportata la Capacità di Carico in base alla taglia. Al valore dato dalla taglia vanno sommati i valori di Forza e Costituzione.
 
 | **Taglia** | **Ing.** | **Taglia** | **Ing.** |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | Piccolissima | 1/4 | Grande | 25 |
 | Minuta | 1 | Enorme | 36 |
 | Minuscola | 4 | Mastodontica | 49 |
 | Piccola | 9 | Colossale | 64 |
-| Media | 16 |  | Creature con 4 zampe o più possono trasportare carichi maggiori. |
+| Media | 16 | | Creature con 4 zampe o più possono trasportare carichi maggiori. |
 
 **Tabella: modificatori trasporto per creature con più zampe**
 
@@ -16780,7 +16752,7 @@ Una creatura volante che viene danneggiata in un singolo colpo della metà dei s
 ### Fluttuare
 
 Fluttuare è la capacità che consente di rimanere fluttuante nell'aria, all'altezza voluta, anche se non ci si muove o si è privi di sensi.
----
+—
 
 # Masterizzare
 
@@ -16791,7 +16763,7 @@ Per fare ciò che si vuole bisogna nascere re o stupidi. (*o Narratore*, NdA) (L
 "Non è compito del solo DM (*Narratore*) intrattenere i giocatori e assicurarsi che si divertano. Ogni persona che gioca è responsabile del divertimento del gioco di tutti. Tutti accelerano il gioco, aumentano il dramma, aiutano a stabilire quanto il gruppo si sente a suo agio nel gioco di ruolo e danno vita al mondo di gioco con la loro immaginazione. Tutti dovrebbero anche trattarsi reciprocamente con rispetto e considerazione: i litigi personali e le liti tra i personaggi ostacolano il divertimento.
 
 | Persone diverse hanno idee diverse su ciò che è divertente in D | D. Ricorda che il *modo giusto* di giocare a D | D è il modo in cui tu e i tuoi giocatori siete d'accordo e vi divertite. Se tutti si mettono al tavolo pronti a contribuire al gioco, tutti si divertono". (Dungeon Master Guide, 4ed) |
-| --- | --- | --- |
+| — | — | — |
 
 ## Il Narratore
 
@@ -16851,7 +16823,7 @@ Ogni qual volta il personaggio od il gruppo:
 | 8 | 120000 | 18 | 1250000 |
 | 9 | 170000 | 19 | 1470000 |
 | 10 | 220000 | 20 | 1730000 |
-| +prec*0.2 |  | Vi suggerisco anche di valutare queste azioni per premiare l'impegno del giocatore |
+| +prec*0.2 | | Vi suggerisco anche di valutare queste azioni per premiare l'impegno del giocatore |
 
 - **Sia collaborativo con gli altri giocatori** (premio al gruppo od al personaggio);
 - **Aiuti un giocatore in difficoltà** (premio al personaggio od al gruppo);
@@ -16886,7 +16858,7 @@ OBSS si rifà ai principi dell'OSR e come tale la fase di esplorazione e combatt
 
 Un incontro è un momento di tensione e speranza, paura e sfida. E' l'occasione di mostrare e manifestare le proprie capacità e di lavorare come gruppo.
 
-Un incontro non è l'occasione per fare sfoggio del proprio potere assoluto, sia come Narratore, che come Giocatore. Il Narratore saprà \st educare il giocatore che vuole essere oltre il gruppo e non parte di esso.
+Un incontro non è l'occasione per fare sfoggio del proprio potere assoluto, sia come Narratore, che come Giocatore. Il Narratore saprà educare il giocatore che vuole essere oltre il gruppo e non parte di esso.
 
 Troverete nelle pagine seguenti le istruzioni per creare delle sfide facili, medie, alte, straordinarie, mortali ed epiche.
 
@@ -16906,9 +16878,9 @@ Si noti che questa guida di riferimento alla creazione di un incontro presuppone
 
 **Tabella: Determinare gli Incontri**
 
-{@{}ll@ % @{} removes extra padding
+{@{}ll@
 | **difficoltà** | **Grado di Sfida** |
-| --- | --- |
+| — | — |
 | Facile | APL |
 | Media | APL +1 |
 | Alta | APL +2 |
@@ -16942,16 +16914,16 @@ Partendo da un grado di Sfida stabilito (9) seguite questa tabella per stabilire
 
 **Tabella: Peso grado di Sfida per calcolo incontro**
 
-| **Fattore** | **\% Peso** | **Fattore** | **\% Peso** |
-| --- | --- | --- | --- |
+| **Fattore** | **
+| — | — | — | — |
 | -7/8 | 5 | -2 | 55 |
 | -6 | 10 | -1 | 60 |
 | -5 | 15 | 0 | 75 |
 | -4 | 25 | +1 | 85 |
 | -3 | 47 | +2 | 100 |
-Per **Fattore** si intende la differenza tra il GS del mostro rispetto al Grado di Sfida scelto. Il Peso è la \% relativa che il mostro apporta per raggiungere l'obiettivo del 100\%.
+Per **Fattore** si intende la differenza tra il GS del mostro rispetto al Grado di Sfida scelto. Il Peso è la
 
-**Per raggiungere l'obiettivo dobbiamo sommare *le percentuali** di ogni singolo avversario fino a raggiungere 100, ovvero il 100\% della sfida.*
+**Per raggiungere l'obiettivo dobbiamo sommare *le percentuali** di ogni singolo avversario fino a raggiungere 100, ovvero il 100
 
 Nel nostro esempio un Gigante delle Pietre ha grado di Sfida 7, ovvero un grado di Sfida -2 rispetto al nostro obiettivo di difficoltà grado di Sfida 9, lo Xorn ha grado di Sfida 5 ovvero -4 rispetto al grado di Sfida 9, i Gargoyle hanno grado di Sfida 2 ovvero -7 rispetto al grado di Sfida 9.
 
@@ -17051,7 +17023,7 @@ Le avventure con magia rara potrebbero assegnare soltanto la metà di questo val
 
 La Tabella: Ricchezza dei Personaggi per Livello può anche essere usata per stabilire l'equipaggiamento per i personaggi che cominciano dopo il 1° livello, come un nuovo personaggio creato per sostituirne uno morto. I personaggi non dovrebbero spendere più di un terzo della loro ricchezza totale su un singolo oggetto.
 
-Per un metodo equilibrato, i personaggi che vengono creati dopo il 1° livello dovrebbero spendere il 25\% della loro ricchezza per le armi, il 25\% per armatura e oggetti di protezione, il 25\% per altri oggetti magici, il 15\% per oggetti che si consumano come bacchette, pergamene e pozioni e il 10\% per un equipaggiamento normale e monete. Tipi di personaggio differenti potrebbero spendere diversamente la loro ricchezza rispetto a come suggerito; ad esempio, gli incantatori arcani potrebbero spendere di più per oggetti magici e a consumo che per le armi.
+Per un metodo equilibrato, i personaggi che vengono creati dopo il 1° livello dovrebbero spendere il 25
 
 ## Io conosco un tizio...
 
@@ -17069,7 +17041,7 @@ Il giocatore deve sempre impersonare il personaggio, immedesimarsi e partecipare
 
 Ci possono essere situazioni di contorno, gestite velocemente, che vengono fatte in terza persona, eppure ogni volta che si renda necessario giocare allora deve essere vero, fatto dal giocatore calandosi appieno nel personaggio.
 
-**Quando un giocatore interpreta bene e descrive l'azione che va a svolgere in maniera \textbf{partecipativa**, **coinvolgente**, **ispirata**, dategli un premio, concedete un bonus di +1 all'azione che sta svolgendo}
+**Quando un giocatore interpreta bene e descrive l'azione che va a svolgere in maniera **partecipativa**, **coinvolgente**, **ispirata**, dategli un premio, concedete un bonus di +1 all'azione che sta svolgendo**
 
 Fatelo presente al giocatore che grazie alla sua interpretazione ha quel bonus.
 
@@ -17085,7 +17057,7 @@ Per quanto il sistema favorisca la libertà di costruzione e sviluppo del person
 
 OBSS usa un sistema di tiro di dadi peculiare andando a mescolare una distribuzione 3d6 ad il potenziale dei 6 che esplodono. Questo sistema riesce a garantire una buona varianza e pur se concentrando i risultati intorno ai valori centrali della distribuzione lascia aperto il limite superiore a tiri particolarmente fortunati.
 
-Se volete divertirvi a studiare la curva corrispondente vi consiglio il sito\href{https://anydice.com/}{Anydice}. Questo lo pseudo codice da inserire (o cliccate \href{https://anydice.com/program/2610e}{qui} per il codice già inserito):
+Se volete divertirvi a studiare la curva corrispondente vi consiglio il sitoAnydice. Questo lo pseudo codice da inserire (o cliccate qui per il codice già inserito):
 
 if ROLLED = 1 \{ result: 0 \}
 
@@ -17093,7 +17065,7 @@ result: ROLLED\}
 
 output 3d[explode d6]}
 
-oppure cliccate \href{https://anydice.com/program/2610e}{qui} per il codice già inserito.
+oppure cliccate qui per il codice già inserito.
 
 ### Opzionale - Variante Tiri Critici
 
@@ -17105,7 +17077,7 @@ Questi tiri critici molto legati all'aleatorietà dei dadi potrebbero non piacer
 - considerare come un **successo critico** una prova **riuscita di 8** o più.
 - per **ogni multiplo di 8** per il quale la prova è riuscita o fallita si **cumula** rispettivamente un **successo o fallimento critico addizionale**.
 
-Lo stesso principio vale per la Prova di Magia che si esegue tirando 3d6 + Competenza Magica + modificatore di caratteristica per incantesimi + 1*Adepto della Magia ed il risultato deve superare una difficoltà pari 10 + Livello di Magia manifestata*3. 
+Lo stesso principio vale per la Prova di Magia che si esegue tirando 3d6 + Competenza Magica + modificatore di caratteristica per incantesimi + 1*Adepto della Magia ed il risultato deve superare una difficoltà pari 10 + Livello di Magia manifestata*3.
 
 Questa Opzione rende molto più efficaci i personaggi nelle sfide contro avversari di basso rango.
 
@@ -17120,13 +17092,13 @@ Nella scheda a fianco a quelle risorse segna il dado da usare per il successivo 
 
 Il Narratore potrebbe decidere di tracciare in questa maniera i soli consumabili comuni e non di quelli di pregio.
 
-## Le avventure in OBSS  
+## Le avventure in OBSS
 
-Suggerisco la lettura integrale dell'articolo: \href{https://lithyscaphe.blogspot.com/p/principia-apocrypha.html} {Principia Apocrypha}
+Suggerisco la lettura integrale dell'articolo: {Principia Apocrypha}
 
 https://lithyscaphe.blogspot.com/p/principia-apocrypha.html quello che segue è un sunto da me adattato e modificato delle linee guida che seguo quando masterizzo OBSS.
 
-OBSS segue i principi dell' \href{https://it.wikipedia.org/wiki/Old_School_Renaissance}{OSR} (wikipedia). Le avventure in OBSS mirano ad essere letali, avere un mondo liberamente esplorabile, una trama abbozzata, spingere sul problem-solving ed avere un sistema di ricompense incentrato sull'esplorazione, sui tesori e sulla partecipazione al gruppo. OBSS non si cura troppo del bilanciamento degli incontri e apprezza l'intraprendenza dei giocatori e cattura le loro idee mettendole nell'avventura.
+OBSS segue i principi dell' OSR (wikipedia). Le avventure in OBSS mirano ad essere letali, avere un mondo liberamente esplorabile, una trama abbozzata, spingere sul problem-solving ed avere un sistema di ricompense incentrato sull'esplorazione, sui tesori e sulla partecipazione al gruppo. OBSS non si cura troppo del bilanciamento degli incontri e apprezza l'intraprendenza dei giocatori e cattura le loro idee mettendole nell'avventura.
 
 Per me l'OSR non sono tabelle di incontri casuali e randomizzazione caotica ne un regolamento specifico, è piuttosto lo spirito di avventura, meraviglia, paura, gloria, stupore e sfida che si sviluppa nelle avventure. Non siate troppo lineari, troppo prevedibili, aggiungete nelle avventure quel giusto mix che le rendono sempre uniche.
 
@@ -17169,9 +17141,9 @@ Se i giocatori cercano sempre e comunque lo scontro frontale allora daglielo, co
 
 Non nascondere informazioni che i personaggi devono sapere o sanno già, non dovrai fare il professore ma allo stesso modo fa in modo che siano consapevoli di ciò che hanno intorno.
 Allo stesso tempo non devi rivelare tutto subito, falli indagare, curiosare. Come una cipolla le informazioni che otterranno saranno nascoste sotto strati di altre informazioni magari di minore importanza.
-- Gli indizi creano situazioni. Lascia che i tuoi indizi, specifici e curiosi, attirino l'attenzione dei giocatori.% Come un esca su un amo attira i giocatori in situazioni di dubbio, dove indagare e capire cosa succede.
+- Gli indizi creano situazioni. Lascia che i tuoi indizi, specifici e curiosi, attirino l'attenzione dei giocatori.
 
-Non infarcire l'avventura di dettagli inutili, lascia spazio alla creatività e immaginazione dei giocatori. %, i dettagli che però fornirai dovranno non solo avere un senso ma essere necessari all'avventura.
+Non infarcire l'avventura di dettagli inutili, lascia spazio alla creatività e immaginazione dei giocatori.
 - Se i giocatori tendono a dimenticare le informazioni utili date cerca di sfruttare un PNG che abbia memoria o invitali a prendere appunti, non c'è nulla di male nell'essere preparati.
 - L'avventura non è mai statica ne tanto meno il mondo dove si muovono i personaggi.
 Il mondo ha la stessa importanza se non di più dell'avventura stessa. Azioni dei giocatori possono scatenare accadimenti a livello globale. Pensate sempre alle conseguenze dei gesti.
@@ -17214,7 +17186,7 @@ In definitiva, la Sessione Zero è fondamentale per stabilire una solida base pe
 
 Anche nel miglior gruppo già affiatato è sempre bene ricordare e condividere questi suggerimenti ad ogni inizio di campagna.
 
----
+—
 
 # I Tesori
 
@@ -17289,7 +17261,7 @@ Rispettare la Legge del Premio non significa riempire le tasche ai personaggi, a
 
 **Mappe del Tesoro e Oggetti d'Informazione** (variabili): Gli oggetti come mappe del tesoro, documenti legali di navi e case, liste di informatori o dei turni di guardia, parole d'accesso, e simili possono essere divertenti oggetti da trovare in un tesoro: potete stabilire il valore di questi oggetti come volete e possono essere di doppia utilità in quanto possono generare idee per nuove avventure.
 
-**Tesori Accidentali**: sono i tesori che la creatura ha con se o nella tana per puro caso o perché non voluti. Possono essere i resti *non digeriti* di un lauto pasto o qualcosa che ha attirato l'attenzione della creatura. Un tesoro accidentale  va valutato caso per caso a seconda dell'ambiente e creatura che lo possiede.
+**Tesori Accidentali**: sono i tesori che la creatura ha con se o nella tana per puro caso o perché non voluti. Possono essere i resti *non digeriti* di un lauto pasto o qualcosa che ha attirato l'attenzione della creatura. Un tesoro accidentale va valutato caso per caso a seconda dell'ambiente e creatura che lo possiede.
 
 ## Oggetti Magici
 
@@ -17384,32 +17356,32 @@ Ogni mostro ha assegnato una **Categoria Tesoro** (CT), questa categoria indica 
 
 Quando è indicata una percentuale significa che è necessario fare uguale o meno con il d100 per trovare il tesoro indicato. Quando è indicato +1 *oggetto* allora significa che indipendentemente dal tiro percentuale fatto ci sarà almeno 1 oggetto, pozione o pergamena, del tipo indicato.
 
-Es. una creatura è segnata come *Tesoro CT* **F** significa che nella sua tana, nascondiglio, ci sarà il 10\% di trovare 3d6 monete l'argento, il 40\% di trovare 1d6 monete d'oro ed 5 volte il 30\% di trovare un oggetto magici che non siano armi.
+Es. una creatura è segnata come *Tesoro CT* **F** significa che nella sua tana, nascondiglio, ci sarà il 10
 
 Consultate poi la Tabella Tipologia Oggetto magico (pag. ) per tirare e scoprire quale oggetti magici aveva la creatura.
 
 **Tabella: Composizione dei tesori**
 
-{\textwidth}{>{\bfseries}l|>
+{}{>{}l|>
 	
-**Tesori da tana o nascondigli di creature** |  |  |  |  |  |  |
+**Tesori da tana o nascondigli di creature** | | | | | | |
 | CT | **mr** | **ma** | **mo** | **mp** | **Gemme** | **Gioielli** | **Oggetti magici** |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| x 1000 | x 1000 | x 1000 | x 100 |  |  | |
-| A | 1d3, 25\% | 2d10, 30\% | 1d6, 40\% | 3d6, 35\% | 1d4, 60\% | 2d6, 50\% | 3 qualsiasi, 30\% |
-| B | 1d6, 50\% | 1d3, 25\% | 2d10, 25\% | 1d10, 25\% | 1d8, 30\% | 1d4, 20\% | Armature o armi, 10\% |
-| C | 1d10, 20\% | 1d6, 30\% | - | 1d6 10\% | 1d6, 25\% | 1d3, 20\% | 2 qualsiasi, 10\% |
-| D | 1d6, 10\% | 1d10, 15\% | 1d3, 50\% | 1d6, 15\% | 1d10, 30\% | 1d6, 25\% | 2 qualsiasi, 15\%, + 1 pozione |
-| E | 1d6, 5\% | 1d10, 25\% | 1d4, 25\% | 3d6, 25\% | 1d12, 15\% | 1d6, 10\% | 3 qualsiasi, 25\%, +1 pergamena |
-| F | - | 3d6, 10\% | 1d6, 40\% | 1d4, 15\% | 2d10, 20\% | 1d8, 10\% | 5 qualsiasi, non armi 30\% |
-| G | - | - | 2d10, 50\% | 1d10, 50\% | 3d6, 30\% | 1d6, 25\% | 5 qualsiasi 35\% |
-| H | 3d6, 25\% | 2d10, 40\% | 2d10, 55\% | 1d8, 40\% | 3d10, 50\% | 2d10, 50\% | 6 qualsiasi 15\% |
-| I | - | - | - | 1d6, 30\% | 2d6, 55\% | 2d4, 50\% | 1 qualsiasi 15\% |
-{\textwidth}{>{\bfseries}l|>
+| — | — | — | — | — | — | — | — |
+| x 1000 | x 1000 | x 1000 | x 100 | | | |
+| A | 1d3, 25
+| B | 1d6, 50
+| C | 1d10, 20
+| D | 1d6, 10
+| E | 1d6, 5
+| F | - | 3d6, 10
+| G | - | - | 2d10, 50
+| H | 3d6, 25
+| I | - | - | - | 1d6, 30
+{}{>{}l|>
 
-**Tesori Individuali, piccole tane, zaini e borse** |  |  |  |  |  |  |
+**Tesori Individuali, piccole tane, zaini e borse** | | | | | | |
 | CT | **mr** | **ma** | **mo** | **mp** | **Gemme** | **Gioielli** | **Oggetti magici** |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — | — | — |
 | J | 3d8 | - | - | - | - | - | - |
 | K | - | 3d6 | - | - | - | - | - |
 | L | - | - | - | 2d6 | - | - | - |
@@ -17421,17 +17393,17 @@ Consultate poi la Tabella Tipologia Oggetto magico (pag. ) per tirare e scoprire
 | R | - | - | 2d10 | 1d6*10 | 2d4 | 1d3 | - |
 | S | - | - | - | - | - | - | 1d8 pozioni |
 | T | - | - | - | - | - | - | 1d4 pergamene |
-| U | - | - | - | - | 2d8, 90\% | 1d6, 80\% | 1 qualsiasi, 70\% |
+| U | - | - | - | - | 2d8, 90
 | V | - | - | - | - | - | - | 2 qualsiasi |
-| W | - | - | 5d6 | 1d8 | 2d8, 60\% | 1d8, 50\% | 2 qualsiasi, 60\% |
+| W | - | - | 5d6 | 1d8 | 2d8, 60
 | X | - | - | - | - | - | - | 2 pozioni |
 | Y | - | - | 1d6*100 | - | - | - | - |
-| Z | 1d3*100 | 1d4*100 | 1d6*100 | 1d4*100 | 1d6, 50\% | 2d6, 50\% | 3 qualsiasi, 50\% |
+| Z | 1d3*100 | 1d4*100 | 1d6*100 | 1d4*100 | 1d6, 50
 Quando il tesoro è indicato da più lettere la creatura possiede entrambi i tesori indicati.
 
-Alcune creature particolarmente \emph potrebbero avere più volte lo stesso tesoro (2 H ovvero 2 volte il tesoro H).
+Alcune creature particolarmente potrebbero avere più volte lo stesso tesoro (2 H ovvero 2 volte il tesoro H).
 
----
+—
 
 # Generazione casuale dei Tesori
 
@@ -17440,7 +17412,6 @@ Il Narratore nella preparazione dell'avventura può posizionare gli oggetti magi
 L'approccio esclusivamente casuale non è sempre suggerito, i risultati potrebbero stravolgere l'avventura se non tutta la campagna!
 Eppure Trovare una spada ammazzadraghi al primo livello siate certi che genererà avventure a non finire per i personaggi!
 
- %box narratore
 La Terra è un mondo a *raro* profilo magico, gli oggetti magici esistono ma sono rari ed ancor di più quelli più potenti. Mentre pozioni naturali e piccoli ninnoli possono essere trovati ovunque è solo cercando attivamente, andando nelle profondità che si possono trovare i tesori migliori.
 
 ### Valore delle Gemme e Gioielli
@@ -17628,7 +17599,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 ### Pozioni, Filtri e Olii
 
 | **Pozione** | **1d8** |
-| --- | --- |
+| — | — |
 | Pozione Tipo 1 | 1-4 |
 | Pozione Tipo 2 | 5-7 |
 | Pozione Tipo 3 | 8 |
@@ -17677,7 +17648,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 ### Anelli
 
 | **Anello** | **3d6** |
-| --- | --- |
+| — | — |
 | Anello Tipo 1 | 3-16 |
 | Anello Tipo 2 | 17-18 |
 
@@ -17715,7 +17686,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 92-96 | Anello dei Tre Desideri esaurito |
 | 97-100 | Anello della Vista ai Raggi X |
 
-### Cappelli, Mantelli, Occhiali, Tuniche\hypertarget{Occhiali}{Occhiali}\hypertarget{Cappelli}{Cappelli}
+### Cappelli, Mantelli, Occhiali, Tuniche{Occhiali}{Cappelli}
 
 | **1d100** | **Cappelli, Mantelli, Occhiali, Tuniche** |
 | 1-3 | Bandana dell'Intelligenza |
@@ -17760,7 +17731,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 18 | 6 |
 
 | **Manuali, Tomi e Pergamene** | **3d6** |
-| --- | --- |
+| — | — |
 | Pergamene | 3-14 |
 | Manuali | 15-16 |
 | Tomi | 17-18 |
@@ -17895,7 +17866,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 97-98 | Zoccoli della Velocità |
 | 99-100 | Zoccoli dello Zefiro |
 
----
+—
 
 # Descrizione degli Oggetti Magici
 
@@ -17929,7 +17900,7 @@ Un'**arma** Accumula Incantesimi permette a un incantatore di immagazzinare un i
 
 Una volta che l'incantesimo viene lanciato, un incantatore può immagazzinarvi all'interno qualsiasi altro incantesimo con bersaglio, sempre fino a livello 3.
 
-L'arma rivela magicamente a chi la impugna il nome dell'incantesimo attualmente contenuto. Un'arma Accumula Incantesimi creata casualmente ha una probabilità del 50\% di avere già un incantesimo contenuto al suo interno. Questa capacità speciale può essere aggiunta solo ad armi da mischia.
+L'arma rivela magicamente a chi la impugna il nome dell'incantesimo attualmente contenuto. Un'arma Accumula Incantesimi creata casualmente ha una probabilità del 50
 
 Un'arma Accumula Incantesimi emette una forte aura della scuola Invocazione, più l'aura dell'incantesimo contenuto.
 
@@ -18082,7 +18053,7 @@ mentre indossi questo **amuleto** sei celato alla magia di divinazione. Non puoi
 
 Un'**arma** Anatema eccelle nell'attaccare certe creature. Contro il nemico prescelto, il suo bonus effettivo diventa di +2. L'arma, inoltre, infligge un danno critico automaticamente contro tale nemico. Per determinare casualmente il nemico prescelto dell'arma si usa la tabella seguente:
 
-| d\% | Nemico prescelto |
+| d
 | 01-05 | Aberrazioni |
 | 06-09 | Bestie |
 | 10-16 | Costrutti |
@@ -18132,7 +18103,7 @@ Un Anello d'**arma** maggiore può essere applicato solo ad armi da mischia ed h
 | 31-36 | Maledetta -1 | 85-90 | +2 |
 | 37-42 | Arma Titanica | 91-96 | Tonante |
 | 43-48 | Caos | 97-100 | Trasformante |
-| 49-54 | Corrosiva |  | |
+| 49-54 | Corrosiva | | |
 Quando inserito nell'elsa dell'**arma** il personaggio può due volte al giorno usare 1 Azione e aggiungere all'arma il talento tirato, per 10 round. Se l'arma non è almeno magica +1 diventa magica +1. La capacità dell'Anello d'Arma maggiore si ricarica all'alba.
 
 ## Anello degli Elementali del Fuoco
@@ -18756,7 +18727,7 @@ questo **bastone** può essere impugnato come un bastone da combattimento magico
 
 - *Colpo di Vendetta*. Puoi usare due azioni per spezzare il bastone sul tuo ginocchio o contro una superficie solida, eseguendo un colpo di vendetta. Il bastone viene distrutto e libera la sua magia rimanente in un'esplosione che si espande fino a riempire una sfera di 9 metri di raggio centrata su di esso.
 
-Hai il 50\% di probabilità di viaggiare istantaneamente in un piano di esistenza a caso, evitando così l'esplosione. Se non riesci a evitare l'effetto, subisci danni da forza pari a 16 x il numero di cariche nel bastone. Ogni altra creatura nell'area deve effettuare un Tiro Salvezza su Riflessi con DC 27. Se il Tiro Salvezza fallisce, la creatura subisce un ammontare di danno basato sulla distanza dal punto di origine dell'esplosione, come mostrato sulla tabella seguente.
+Hai il 50
 
 Se il Tiro Salvezza riesce, la creatura subisce la metà di questi danni.
 
@@ -18787,7 +18758,7 @@ Se il bastone assorbe energia in eccesso, esso esplode come nel caso di un colpo
 
 Un bastone dell'arcimago può essere usato per un colpo definitivo, il che richiede che esso venga spezzato dal suo possessore. La rottura non deve essere accidentale e deve essere dichiarata. Tutte le cariche immagazzinate nel bastone vengono rilasciate istantaneamente nel raggio di 9 m. Tutte le creature entro 3 m subiscono ferite pari a 10 volte il numero di cariche nel bastone; tra i 3 m ed i 6 m le ferite sono 6 volte il numero di cariche; e tra i 6 m ed i 9 m le ferite sono 4 volte il numero di cariche. Un Tiro Salvezza su Tempra a DC 25 riduce il danno a metà.
 
-Il personaggio che spezza il bastone ha il 50\% di probabilità di andare su un altro piano di esistenza, altrimenti il rilascio esplosivo di energia magica lo distrugge. Quando tutte le cariche sono state consumate, il bastone diviene un bastone +2. Se le cariche sono esaurite non può essere usato per un colpo definitivo.
+Il personaggio che spezza il bastone ha il 50
 
 ## Bastone dell'Avvizzimento
 
@@ -18888,7 +18859,7 @@ Il fuoco incendia gli oggetti infiammabili nell'area che non siano indossati o t
 | **d100** | **Effetto** |
 | 01 | Spuntano 5d4 funghi. Se una creatura mangia un fungo, tira un dado. Se il risultato è dispari esegui un tiro Salvezza su Tempra con DC 18 o subire 5d6 danni da veleno e restare avvelenato per 1 ora. Se il risultato è pari ottiene 5d6 Punti Ferita temporanei per 1 ora. |
 | 02-10 | Erutta un geyser che sputa acqua, birra, succo di frutta, tè, aceto, vino od olio (a discrezione del Narratore) a 9 metri in aria per 1d12 round. |
-| 11-20 | Spunta un uomo albero. C'è una probabilità del 50\% che l'uomo albero sia malvagio e ti attacchi. |
+| 11-20 | Spunta un uomo albero. C'è una probabilità del 50
 | 21-30 | Una statua di pietra animata con le tue fattezze si leva dal terreno. Essa comincerà a minacciarti verbalmente. Se dovessi andartene e altre persone giungessero sul posto, la statua ti descriverebbe come il più pericoloso dei criminali e li esorterebbe ad cercarti e attaccarti. Se ti trovi sullo stesso piano di esistenza della statua, essa saprà sempre dove sei. Dopo 24 ore la statua diventerà inanimata. |
 | 31-40 | Un fuoco da campo che produce fiamme blu spunta dal terreno e brucia per 24 ore (o finché non viene spento). |
 | 41-50 | Sputano 1d6 + 6 Fungo Stridente. |
@@ -18896,7 +18867,7 @@ Il fuoco incendia gli oggetti infiammabili nell'area che non siano indossati o t
 | 61-70 | Una bulette esce dal terreno e attacca. |
 | 71-80 | Cresce un albero da frutta. Possiede 1d10+20 frutti, ogni frutto ha la possibilità (50/50) di funzionare come un veleno potenziato o come una pozione naturale a caso. L'albero svanisce dopo 1 ora. I frutti raccolti invece rimangono e mantengono la propria magia per 30 giorni. |
 | 81-90 | Compare un nido con 1d4+3 uova. Qualsiasi creatura che mangi un uovo deve effettuare un Tiro Salvezza su Tempra con DC 28. Se riesce aumenta permanentemente il suo punteggio di caratteristica più basso di 1, |
-| {0.50\textwidth} | scegliendo casualmente in caso di parità, se fallisce subisce 10d6 danni da forza. |
+| {0.50} | scegliendo casualmente in caso di parità, se fallisce subisce 10d6 danni da forza. |
 | 91-99 | Spunta dal terreno una piramide dalla base quadrata di 18 metri. All'interno c'è un sarcofago che contiene una mummia sovrana. Il suo sarcofago contiene un tesoro a scelta del Narratore. |
 | 100 | Un enorme pianta di fagioli cresce sul posto, fino a un'altezza a scelta del Narratore. La cima conduce dovunque voglia il Narratore, che sia il castello di un gigante delle nuvole o un altro piano di esistenza. |
 
@@ -18910,7 +18881,7 @@ questa **borsa** magica funziona come una borsa conservante per 1d6 giorni. Tras
 
 **Rarità:** Raro; **Costo:** 2000 mo
 
-la **borsa** appare come una borsa conservante. Quando una parte di una creatura vivente viene posta nella borsa, c'è una probabilità del 50\% che la creatura venga trascinata dentro la borsa. Una creatura all'interno della borsa può usare due azioni per cercare di fuggirne superando un Tiro Salvezza Tempra con Forza DC 25.
+la **borsa** appare come una borsa conservante. Quando una parte di una creatura vivente viene posta nella borsa, c'è una probabilità del 50
 
 Un'altra creatura può usare due azioni per afferrare la creatura all'interno della borsa e tirarla fuori, superando un Tiro Salvezza Tempra con Forza DC 25 (e sempre che non venga a sua volta trascinata dentro la borsa). La materia animale o vegetale posta dentro la borsa viene divorata ed è persa per sempre se inizia il proprio round all'interno della borsa.
 
@@ -18945,7 +18916,7 @@ Mentre indossi questi **bracciali**, hai competenza con la Lista d'armi Archi, o
 
 ## Bracciali della Difesa
 
-**Aura:** Abiurazione; **Costo:**  Costo +6000 mo, 15000 mo, 30000 mo, 45000 mo, 60000 mo.
+**Aura:** Abiurazione; **Costo:** Costo +6000 mo, 15000 mo, 30000 mo, 45000 mo, 60000 mo.
 
 **Requisiti:** Creare Oggetti Magici 2; **Rarità:** Raro
 
@@ -18953,7 +18924,7 @@ Mentre indossi questi **bracciali**, hai un bonus di +1, +2, +3, +4+, +5 alla tu
 
 ## Bracciali della Difesa Maggiore
 
-**Aura:** Abiurazione;  **Costo:**  +12000 mo, 24000 mo, 36000 mo, 50000 mo, 75000 mo
+**Aura:** Abiurazione; **Costo:** +12000 mo, 24000 mo, 36000 mo, 50000 mo, 75000 mo
 
 **Requisiti:** Creare Oggetti Magici 2; **Rarità:** Leggendario
 
@@ -19007,7 +18978,7 @@ questa **brocca** di ceramica azzurra ha un tappo d'oro massiccio. La brocca con
 
 questo elegante **tessuto** nero, soffice come la seta, si piega fino alle dimensioni di un fazzoletto. Si dispiega in uno strato circolare di 1 metro di diametro. Puoi usare 1 round per dispiegare un buco portatile e piazzarlo sopra o contro una superficie solida, sulla quale il Buco portatile crea un foro profondo 3 metri. Qualsiasi creatura abbastanza piccola può usare il Buco Portatile per attraversare la parete o superficie su cui è appoggiato purché sia profonda meno di 3 metri.
 
-Puoi usare 1 round per chiudere un Buco portatile prendendo i margini del tessuto e ripiegandolo. Piegare il tessuto chiude il buco, e qualsiasi creatura od oggetto al suo interno viene espulso con una probabilità del 50\% di uscire da una parte o dall'altra.
+Puoi usare 1 round per chiudere un Buco portatile prendendo i margini del tessuto e ripiegandolo. Piegare il tessuto chiude il buco, e qualsiasi creatura od oggetto al suo interno viene espulso con una probabilità del 50
 
 Piazzare un buco portatile all'interno dello spazio extradimensionale creato da una borsa conservante, Vano portatile, uno zainetto pratico o simile oggetto distrugge istantaneamente entrambi gli oggetti e apre un portale verso il Piano Astrale. Il portale origina dal punto in cui un oggetto è stato piazzato all'interno dell'altro. Qualsiasi creatura entro 3 metri dal portale viene risucchiata al suo interno e depositata in un luogo casuale del Piano Astrale. Poi il portale si chiude. Il portale è a senso unico e non può essere riaperto.
 
@@ -19060,7 +19031,7 @@ mentre indossi questo **cerchietto**, puoi usare due azioni, portando due dita s
 Esistono quattro varianti di questa cinta, corrispondenti ciascuna a una specie di veri giganti. La cinta del gigante di pietra e la cinta del gigante del gelo appaiono diverse, ma hanno lo stesso effetto.
 
 | **Tipo di Gigante** | **Forza** | **Rarità** |
-| --- | --- | --- |
+| — | — | — |
 | **Collina** | 5 | Raro |
 | **Pietra/del Gelo** | 6 | Molto raro |
 | **Fuoco** | 7 | Molto raro |
@@ -19077,7 +19048,7 @@ mentre indossi questa **cintura**, ottieni i seguenti benefici:
 
 - hai +2 alle prove di Carisma effettuate per interagire con i nani.
 
-Mentre indossi la cintura hai il 50\% di probabilità ogni giorno all'alba di vederti spuntare una folta barba, se può crescerti, oppure di vedere la tua ancora più folta, se già la hai.
+Mentre indossi la cintura hai il 50
 
 Se non sei un nano, ottieni i seguenti benefici aggiuntivi quando indossi questa cintura:
 
@@ -19179,7 +19150,7 @@ puoi usare due Azioni per suonare questo **corno**. Come risposta, entro 18 metr
 
 puoi usare due azioni per pronunciare la parola di comando del **corno** e poi suonarlo, emettendo uno scoppio tonante in un cono di 9 metri e udibile fino a 180 metri di distanza. Ogni creatura all'interno del cono deve effettuare un tiro Salvezza su Tempra con DC 18. Se il Tiro Salvezza fallisce, la creatura subisce 5d6 danni da suono e resta assordata per 1 minuto. Se il Tiro Salvezza riesce, la creatura subisce la metà dei danni e non è assordata. Le creature e gli oggetti fatti di vetro o cristallo hanno -1d6 al Tiro Salvezza e subiscono 10d6 danni da suono anziché 5d6.
 
-Ogni uso della magia del corno ha il 20\% di probabilità di farlo esplodere. L'esplosione infligge 10d6 danni da fuoco a chi lo suona e distrugge il corno.
+Ogni uso della magia del corno ha il 20
 
 ## Corrosiva
 
@@ -19202,7 +19173,7 @@ Se il tuo movimento fa sì che la barriera entri a contatto con un oggetto solid
 Il cubo perde cariche quando la barriera viene presa come bersaglio da certi incantesimi o entra a contatto con certi incantesimi o effetti di oggetti magici, come indicato nella tabella seguente.
 
 | **Incantesimo o Oggetto** | **Cariche Perse** |
-| --- | --- |
+| — | — |
 | Dardo arcano (3 colpi) | 1 |
 | Disintegrazione | 1d12 |
 | Muro di fuoco | 1d4 |
@@ -19517,7 +19488,7 @@ con due azioni, puoi pronunciare la parola di comando della **gemma** e spendere
 questa **gemma** contiene una scintilla di energia elementale. Quando usi due azioni per infrangere la gemma, questa evoca un elementale come se tu avessi lanciato l'incantesimo Evoca Elementale, e la magia della gemma svanisce. Il tipo di gemma determina l'elementale evocato dall'incantesimo.
 
 | **Gemma** | **Elementale evocato** |
-| --- | --- |
+| — | — |
 | Corindone rosso | Elementale del fuoco |
 | Diamante giallo | Elementale della terra |
 | Smeraldo | Elementale dell'acqua |
@@ -19563,7 +19534,7 @@ rari, questi **guanti** impartiscono al possessore una Destrezza minima di +2 e 
 
 ## Guanti Maldestri
 
-questi **guanti** possono essere di morbido cuoio o pesante materiale protettivo adatto per l'uso con armature. Nel primo caso sembrano essere guanti della destrezza. Nel secondo caso essi sembrano essere guanti del potere orchesco. Ad ogni prova i guanti sembrano avere le funzioni di cui sopra fino a quando chi li indossa non è sotto attacco o in una situazione di vita o di morte. In quel momento la maledizione si attiva. Il personaggio diviene maldestro, con una probabilità del 50\% ad ogni round di lasciar cadere un oggetto che tiene nelle mani. I guanti riducono la Destrezza di 2 punti. Una volta che la maledizione è attiva, i guanti possono essere rimossi soltanto con un incantesimo Rimuovi Maledizione od un desiderio.
+questi **guanti** possono essere di morbido cuoio o pesante materiale protettivo adatto per l'uso con armature. Nel primo caso sembrano essere guanti della destrezza. Nel secondo caso essi sembrano essere guanti del potere orchesco. Ad ogni prova i guanti sembrano avere le funzioni di cui sopra fino a quando chi li indossa non è sotto attacco o in una situazione di vita o di morte. In quel momento la maledizione si attiva. Il personaggio diviene maldestro, con una probabilità del 50
 
 ## Guardiana
 
@@ -19757,7 +19728,7 @@ L'illusione di una o più creature si forma sopra la carta lanciata e rimane fin
 L'illusione permane finché la carta non viene mossa o l'illusione dissolta. Quando l'illusione termina, l'immagine sulla carta scompare e quella carta non potrà più essere usata.
 
 | **Carta da Gioco** | **Illusione** |
-| --- | --- |
+| — | — |
 | Asso di cuori | Drago rosso |
 | Re di cuori | Cavaliere e quattro guardie |
 | Regina di cuori | Succube o incubo |
@@ -19795,21 +19766,21 @@ L'illusione permane finché la carta non viene mossa o l'illusione dissolta. Qua
 
 **Rarità:** Leggendario; **Costo:** 100000 mo
 
-di solito lo si trova in un **borsello** o una **scatola**, che contiene delle carte fatte d'avorio o vello. La maggior parte di questi mazzi (il 75\%) ha solo tredici carte, mentre i restanti mazzi ne hanno ventidue.
+di solito lo si trova in un **borsello** o una **scatola**, che contiene delle carte fatte d'avorio o vello. La maggior parte di questi mazzi (il 75
 
 Prima di pescare una carta, devi dichiarare quante carte intendi pescare e poi pescarle casualmente (puoi usare un mazzo di carte da gioco modificato per simulare il mazzo). Qualsiasi carta pescata in eccesso di questo numero non ha effetto. Altrimenti, appena peschi una carta dal mazzo, la sua magia ha effetto.
 
 Devi pescare ciascuna carta entro 1 ora dalla pescata precedente. Se non peschi il numero scelto di carte, il numero di carte rimanenti uscirà fuori dal mazzo spontaneamente e avrà effetto in contemporanea. Una volta estratta una carta, questa svanirà dall'esistenza. A meno che la carta non sia il Matto o il Buffone, la carta ricompare nel mazzo, rendendo possibile pescare due volte la stessa carta.
 
 | **Carta da Gioco** | **Carta** |
-| --- | --- |
+| — | — |
 | Asso di quadri | Visir* |
 | Re di quadri | Sole |
 | Regina di quadri | Luna |
 | Fante di quadri | Stella |
 
 | **Carta da Gioco** | **Carta** |
-| --- | --- |
+| — | — |
 | Due di quadri | Cometa* |
 | Asso di fiori | Artigli* |
 | Re di fiori | Vuoto |
@@ -19986,7 +19957,7 @@ mentre indossi queste **lenti** di cristallo davanti agli occhi, hai +1d6 alle p
 
 ## Occhi della pietrificazione
 
-queste due **lenti** di cristallo magico si sovrappongono alle pupille degli occhi. Quando una creatura mette queste lenti, viene immediatamente pietrificata senza Tiro Salvezza. Circa un quarto di questi oggetti (probabilità del 25\%) consentono invece a chi le mette di pietrificare con lo sguardo, ma in questo caso le vittime hanno diritto a un Tiro Salvezza DC 17. Non è possibile combinare due tipi di lenti magiche.
+queste due **lenti** di cristallo magico si sovrappongono alle pupille degli occhi. Quando una creatura mette queste lenti, viene immediatamente pietrificata senza Tiro Salvezza. Circa un quarto di questi oggetti (probabilità del 25
 
 ## Occhi della Vista Dettagliata
 
@@ -20110,7 +20081,7 @@ mentre hai la **perla** con te, puoi usare due azioni per recuperare 1d4 Punti M
 
 **Rarità:** Raro; **Costo:** 20000 mo
 
-questa **perla** magica dona un punto di Saggezza extra che la tiene con sé per 4 settimane. Trascorso questo tempo la perla dovrà essere sempre portata per non perderne i benefici. C'è un 5\% di probabilità che una perla sia maledetta e sortisca l'effetto opposto. In questo caso, dopo 4 settimane, l'effetto negativo è permanente e cancellabile solo da desiderio.
+questa **perla** magica dona un punto di Saggezza extra che la tiene con sé per 4 settimane. Trascorso questo tempo la perla dovrà essere sempre portata per non perderne i benefici. C'è un 5
 
 ## Pietosa
 
@@ -20261,7 +20232,7 @@ Puoi usare due azioni per premere una faccia del cubo per lanciare tramite esso 
 
 **Rarità:** Rara; **Costo:** 500 mo
 
-questa **pozione** ha un nome quanto mai appropriato, poiché convince chi la beve di aver ingerito una pozione di un altro tipo. Per esempio, una finta "pozione di chiaraudienza" potrebbe far sentire a chi l'ha bevuta suoni che in realtà non esistono. Se più persone assaggiano questa pozione, c'è una probabilità del 90\% che concordino nel ritenerla dello stesso tipo.
+questa **pozione** ha un nome quanto mai appropriato, poiché convince chi la beve di aver ingerito una pozione di un altro tipo. Per esempio, una finta "pozione di chiaraudienza" potrebbe far sentire a chi l'ha bevuta suoni che in realtà non esistono. Se più persone assaggiano questa pozione, c'è una probabilità del 90
 
 ## Pozione dell'invulnerabilità
 
@@ -20291,7 +20262,7 @@ questa **pozione** ha lo stesso effetto dell'incantesimo levitazione.
 
 **Rarità:** Leggendaria; **Costo:** 15000 mo
 
-questa **pozione** fa ringiovanire di 1d12 anni. La giovinezza riguadagnata non annulla soltanto l'invecchiamento naturale, ma anche l'invecchiamento causato da effetti magici o creature. Esiste un pericolo nell'usare questa pozione, poiché ogni volta che si beve una pozione di longevità, c'è una probabilità cumulativa dell'1\% che tutti i benefici precedentemente guadagnati con pozioni di questo tipo siano annullati. Non è possibile consumare una dose parziale di questa pozione.
+questa **pozione** fa ringiovanire di 1d12 anni. La giovinezza riguadagnata non annulla soltanto l'invecchiamento naturale, ma anche l'invecchiamento causato da effetti magici o creature. Esiste un pericolo nell'usare questa pozione, poiché ogni volta che si beve una pozione di longevità, c'è una probabilità cumulativa dell'1
 
 ## Pozione della Metamorfosi
 
@@ -20365,7 +20336,6 @@ quando bevi questa **pozione**, per 1 ora o finché non terminerai l'effetto con
 
 quando bevi questa **pozione**, per 1 ora il tuo punteggio di Forza cambia. Il tipo di gigante determina il punteggio (vedi la tabella seguente). La pozione non ha effetto se il tuo punteggio di Forza è pari o superiore al nuovo punteggio. La pozione della forza del gigante del gelo e la pozione della forza del gigante di pietra hanno lo stesso effetto.
 
- \setlength\itemsep{0em}
 - delle colline, Forza 5 500 mo
 - di pietra o del gelo, Forza 6 1000 mo
 - del fuoco, Forza 7 2000 mo
@@ -20378,7 +20348,6 @@ quando bevi questa **pozione**, per 1 ora il tuo punteggio di Forza cambia. Il t
 
 quando bevi da **questa** pozione, recuperi un numero di Punti Ferita che varia a seconda della rarità della pozione di guarigione.
 
- \setlength\itemsep{0em}
 - **Comune**, Punti Ferita 1d8 + 1. Comune, 50 mo
 - **Potenziata**, Punti Ferita 3d8 +3. Non Comune, 125 mo
 - **Maggiore**, Punti Ferita 3d10 +30. Rara, 300 mo
@@ -20412,7 +20381,7 @@ dopo aver bevuto questa **pozione**, puoi respirare sott'acqua per 1 ora.
 
 **Rarità:** Raro; **Costo:** 300 mo
 
-quando bevi questa **pozione** per 1d4 ore ottieni l'effetto ridurre dell'incantesimo  ridurre (non richiede concentrazione).
+quando bevi questa **pozione** per 1d4 ore ottieni l'effetto ridurre dell'incantesimo ridurre (non richiede concentrazione).
 
 ## Pozione di Veleno
 
@@ -20420,7 +20389,6 @@ quando bevi questa **pozione** per 1d4 ore ottieni l'effetto ridurre dell'incant
 
 Sono presenti diversi tipi di **veleni**:
 
- \setlength\itemsep{0em}
 - **Indebolente**, DC 15 Tempra oppure -2 Tiri per Colpire e Tiri Salvezza per 1 minuto. Non comune, 35mo
 - **Indebolente potenziata**, DC 18 Tempra, -1d6 Tiri per Colpire e Tiri Salvezza per 1 Turno, 50 mo
 - **Veleno**, subisci 2d6+2 di danno. TS DC 15 Tempra. Non Comune, 30 mo
@@ -20501,7 +20469,7 @@ Un'**arma** Ritornante può teletrasportarsi nelle mani del suo possessore come 
 
 **Aura:** Invocazione forte; **Rarità:** Rara; **Costo:** 10000 mo
 
-**Requisiti:** Tratti  12; Creare Oggetti Magici 2
+**Requisiti:** Tratti 12; Creare Oggetti Magici 2
 
 Quando con essa colpisci un immondo o un non morto, quella creatura subisce 2d10 danni da Luce aggiuntivi.
 
@@ -20734,12 +20702,12 @@ puoi pronunciare la parola di comando del **tappeto** con due azioni per far flu
 Esistono quattro taglie di tappeto volante. Il Narratore sceglie la taglia del tappeto o la determina casualmente.
 
 | **d100** | **Taglia** | **Capacità** | **Velocità** |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | **(cm)** | **(Ing.)** | **di Volo** |
-| 01--20 | 90 × 150 | 100 kg / 25 | 23 metri |
-| 21--55 | 120 × 180 | 200 kg / 50 | 18 metri |
-| 56--80 | 150 × 210 | 300 kg / 75 | 12 metri |
-| 81--100 | 180 × 270 | 400 kg / 100 | 9 metri |
+| 01–20 | 90 × 150 | 100 kg / 25 | 23 metri |
+| 21–55 | 120 × 180 | 200 kg / 50 | 18 metri |
+| 56–80 | 150 × 210 | 300 kg / 75 | 12 metri |
+| 81–100 | 180 × 270 | 400 kg / 100 | 9 metri |
 Il valore di Capacità indica sia il peso trasportato che l'Ingombro. Il tappeto può trasportare fino al doppio del carico indicato sulla tabella, ma vola a velocità dimezzata se trasporta di più.
 
 ## Arma Titanica
@@ -20940,7 +20908,7 @@ Quando compie più attacchi (2 Azioni), chi impugna un'**arma** di Velocità pu�
 **Rarità:** Non Comune; **Costo:** 1500 mo
 
 mentre impugni questo **ventaglio**, puoi usare due azioni per lanciare tramite esso l'incantesimo folata di vento (DC del Tiro Salvezza 15). Una volta usato, il ventaglio
-non dovrebbe essere usato di nuovo fino alla prossima alba. Ogni volta che venga usato prima di allora, c'è una probabilità cumulativa del 20\% che non funzioni e si rompa in inutili brandelli privi di magia.
+non dovrebbe essere usato di nuovo fino alla prossima alba. Ogni volta che venga usato prima di allora, c'è una probabilità cumulativa del 20
 
 ## Verga del Colpo possente
 
@@ -21078,7 +21046,7 @@ questi **zoccoli** di ferro si trovano in set da quattro. Quando tutti e quattro
 **Rarità:** Molto Raro; **Costo:** 1500 mo
 
 questi **zoccoli** di ferro si trovano in set da quattro. Quando tutti e quattro gli zoccoli sono fissati a un saurovallo o creatura simile, permettono a quella creatura di muoversi normalmente, mentre fluttua a circa 10 centimetri dal terreno. Questo effetto vuol dire che la creatura può attraversare o passare sopra superfici non solide o instabili, come l'acqua o la lava. La creatura non lascia tracce e ignora il terreno difficile. Inoltre, la creatura può muoversi alla sua normale velocità per un massimo di 12 ore al giorno senza subire l'affaticamento a causa della marcia forzata.
----
+—
 
 # Regole su Oggetti Magici
 
@@ -21091,7 +21059,7 @@ Queste sono le indicazioni su l'utilizzo degli oggetti magici.
 - Un personaggio **non può indossare più di due anelli magici** altrimenti entrano in risonanza abbassando i Punti Ferita massimi di 1d6 (non riducibile o curabile) a round per ogni anello oltre il secondo.
 - Per **riconoscere un oggetto magico** vedi Riconoscere un oggetto magico (pag. ) e Oggetti Maledetti (pag. ).
 - Un **oggetto magico che manifesta incantesimi** non esegue alcuna Prova di Magia. Il **Tiro Salvezza** che impone, se non specificato, è pari a 12 + livello*2 dell'incantesimo che manifesta.
-- Per **Attivare delle capacità magiche** di un oggetto se non indicato diversamente  costa 2 Azioni.
+- Per **Attivare delle capacità magiche** di un oggetto se non indicato diversamente costa 2 Azioni.
 - Un oggetto magico che fornisce un **bonus (o penalità) statico** applica il suo valore anche se l'oggetto non è stato identificato, sarà il Narratore ad applicare silenziosamente questo bonus alla Difesa, Tiro per Colpire, Tiri Salvezza... informando il giocatore che percepisce come l'oggetto interagisca con la situazione.
 - Un oggetto magico che ha degli usi giornalieri si ricarica all'alba del giorno successivo all'uso.
 - Bacchette, Bastoni, Pergamene (non Isy), Verghe sono usabili solo da personaggi che abbiano il punteggio di CM pari al livello di incantesimo più alto formulabile dall'oggetto.
@@ -21122,7 +21090,7 @@ Quando un capo di vestiario o un gioiello magici vengono scoperti, il più delle
 
 Ci possono essere delle rare eccezioni, specie con gli oggetti realizzati per una razza specifica.
 
-Le armi e le armature rinvenute casualmente hanno una probabilità del 30\% di essere Piccole (01--30), del 60\% di essere Medie (31--90), e del 10\% di essere di un'altra taglia. Le armature non si adattano alla taglia del possessore se non indicato diversamente.
+Le armi e le armature rinvenute casualmente hanno una probabilità del 30
 
 ## Oggetti Magici sul Corpo
 
@@ -21183,9 +21151,9 @@ Per ricaricare una bacchetta od un bastone un incantatore deve infondere lo stes
 ## Acquisire Oggetti Magici
 
 | **Dimensioni Comunità** | **Valore Base** | **Comune** | **Non Comune** | **Raro** |
-| --- | --- | --- | --- | --- |
-| Insediamento | 20 mo | 1d2 oggetti |  | |
-| Borgo | 150 mo | 1d4 oggetti |  | |
+| — | — | — | — | — |
+| Insediamento | 20 mo | 1d2 oggetti | | |
+| Borgo | 150 mo | 1d4 oggetti | | |
 | Villaggio | 300 mo | 1d6 oggetti | 1d2 oggetti | |
 | Piccolo paese | 700 mo | 1d4 oggetti | 1d2 oggetti | |
 | Grande paese | 1500 mo | 1d6 oggetti | 1d4 oggetti | 1d2 oggetti |
@@ -21201,7 +21169,7 @@ Le linee guida seguenti aiutano i Narratori a determinare quali oggetti sono dis
 
 Il numero ed i tipi di oggetti magici disponibili in una comunità dipendono dalla sua dimensione. Ogni comunità ha un valore base legato ad essa (vedi Tabella: Oggetti Magici Disponibili).
 
-c'è una probabilità del 75\% che qualsiasi oggetto di quel valore o inferiore si possa trovare in vendita facilmente in quella comunità. Inoltre, la comunità ha un certo numero di altri oggetti in vendita. Questi oggetti sono determinati a caso e sono ripartiti in categorie (minore, medio o maggiore).
+c'è una probabilità del 75
 
 Dopo aver determinato il numero di oggetti disponibili in ogni categoria, consultate il capitolo Generazione casuale degli Oggetti Magici per determinare il tipo di ogni oggetto (pozione, pergamena, anello, arma,ecc.) prima di passare alle tabelle specifiche per stabilire l'oggetto esatto. Ritirate ogni volta che gli oggetti non si adeguano al valore base della comunità.
 
@@ -21220,13 +21188,13 @@ Potranno essere altrimenti strumenti creati negli ultimi giorni della prima era 
 Non stupiamoci allora di trovare oggetti che possano essere ricaricati, anche se per poco tempo, con *Stretta Folgorante*, o veicoli funzionanti se colpiti da un *Fulmine*.
 
 Questi oggetti saranno rari e preziosi, quasi come una dose di antibiotico ancora attiva. Sbizzarritevi nel creare oggetti *tecnomagici*, prendete ispirazione dal mondo moderno e dalla fantascienza per creare strabilianti oggetti utili alla vostra avventura.
----
+—
 
 # Creare Oggetti Magici
 
 Per Creare Oggetti Magici è necessario avere le Abilità Creazione oggetti magici ed essere capace in una competenza specifica (oreficeria, erboristeria, calligrafia...).
 
-I costi qui elencati sono quelli di produzione, il ricavo si può attestare attorno al 20\%-50\% del prezzo di produzione.
+I costi qui elencati sono quelli di produzione, il ricavo si può attestare attorno al 20
 
 La **DC**, basata sulla competenza indicata, per creare un oggetto è 15 +2*Livelli dell'incantesimo contenuto, oppure +6 per ogni +1 dell'oggetto.
 
@@ -21365,7 +21333,7 @@ Il **tempo di lancio** di un incantesimo da una pergamena è pari al tempo di la
 
 Una pergamena quando viene usata o copiata si distrugge.
 
-**Nota**: un Tomo della Magia è equivalente ad un insieme di pergamene normali. Un personaggio in situazione disperate può leggere la pagina dell'incantesimo dal Tomo della Magia e manifestare la magia come se fosse da una pergamena. Le pagine contenenti l'incantesimo si polverizzeranno e l'incantatore dovrà trovare una sorgente da dove copiare nuovamente l'incantesimo su Tomo. Non può ricopiare sul Tomo lo stesso l'incantesimo perché l'ha appreso. 
+**Nota**: un Tomo della Magia è equivalente ad un insieme di pergamene normali. Un personaggio in situazione disperate può leggere la pagina dell'incantesimo dal Tomo della Magia e manifestare la magia come se fosse da una pergamena. Le pagine contenenti l'incantesimo si polverizzeranno e l'incantatore dovrà trovare una sorgente da dove copiare nuovamente l'incantesimo su Tomo. Non può ricopiare sul Tomo lo stesso l'incantesimo perché l'ha appreso.
 
 ## Creare Pozioni
 
@@ -21412,7 +21380,7 @@ A volte la mancanza di fondi o tempo rende impossibile realizzare l'oggetto magi
 Il costo per aggiungere capacità addizionali ad un oggetto è lo stesso che se l'oggetto non fosse magico, meno il valore dell'oggetto originale. Quindi una spada lunga +1 può diventare una spada lunga vorpal +2 e il costo della creazione è uguale a quello di una spada lunga vorpal +2 meno il costo di una spada lunga +1.
 
 Quando si determina il prezzo di un oggetto magico inventato bisogna considerare molti fattori. Il modo più semplice per decidere il prezzo è confrontare il nuovo oggetto a un oggetto che ha già un prezzo, e usare tale prezzo come guida.
----
+—
 
 # Oggetti Maledetti
 
@@ -21428,7 +21396,7 @@ Il Narratore può chiedere una prova di Arcana con una DC pari a 10+giorni impie
 
 Una maledizione può manifestarsi anche a seguito dalle influenze negative od emozionali estreme che coinvolgono un oggetto.
 
-**Maledizioni Comuni degli Oggetti\%** | **Maledizione**
+**Maledizioni Comuni degli Oggetti
 | 01-15 | Inganno |
 | 16-40 | Effetto o Bersaglio Opposto |
 | 41-50 | Funzionamento Discontinuo |
@@ -21436,7 +21404,7 @@ Una maledizione può manifestarsi anche a seguito dalle influenze negative od em
 | 66-90 | Inconveniente |
 | 91-100 | Effetto completamente diverso |
 
-Gli oggetti maledetti sono \hypertarget{oggettimaledettiid}{**identificati**} come qualsiasi altro oggetto magico con una sola eccezione: a meno che non la prova di Arcana per identificare l'oggetto non superi 35 o l'incantesimo Identificare sia lanciato con una Prova di Magia ed ottenga un critico magico la maledizione non viene individuata. Se la prova è sotto 35 o senza critico magico tutto quello che viene rivelato è l'originale scopo dell'oggetto magico.
+Gli oggetti maledetti sono {**identificati**} come qualsiasi altro oggetto magico con una sola eccezione: a meno che non la prova di Arcana per identificare l'oggetto non superi 35 o l'incantesimo Identificare sia lanciato con una Prova di Magia ed ottenga un critico magico la maledizione non viene individuata. Se la prova è sotto 35 o senza critico magico tutto quello che viene rivelato è l'originale scopo dell'oggetto magico.
 
 Se si sa che l'oggetto è maledetto, la natura della maledizione può essere determinata usando la DC standard per identificare l'oggetto.
 
@@ -21484,7 +21452,7 @@ Gli oggetti discontinui funzionano esattamente come dovrebbero, quando funzionan
 
 ### Inaffidabile
 
-Ogni volta che l'oggetto viene attivato, c'è una probabilità del 5\% che non funzioni.
+Ogni volta che l'oggetto viene attivato, c'è una probabilità del 5
 
 ### Condizionato
 
@@ -21492,9 +21460,9 @@ Questo oggetto funziona solo in determinate situazioni. Per determinare quali si
 
 ### Incontrollabile
 
-Un oggetto incontrollabile tende ad attivarsi casualmente. Tirare un d\% ogni giorno. Con un risultato di 01--05 l'oggetto si attiva spontaneamente in un certo momento del giorno.
+Un oggetto incontrollabile tende ad attivarsi casualmente. Tirare un d
 
-**\%** | **Situazione**
+**
 | 01-03 | Temperatura sotto lo zero |
 | 04-05 | Temperatura sopra lo zero |
 | 06-10 | Durante il giorno |
@@ -21546,9 +21514,9 @@ Gli oggetti che hanno degli inconvenienti hanno solitamente degli effetti positi
 A meno che non sia indicato diversamente, gli inconvenienti rimangono attivi per tutto il tempo in cui l'oggetto rimane in possesso del personaggio. La DC dei Tiro Salvezza per evitare questi effetti è pari a 10 + DC della maledizione (se non avete stabilito la difficoltà impostate il Tiro Salvezza, solitamente su Volontà, a DC 25)
 
 >>> L'elenco è di esempio per poter generare casualmente degli effetti sul possessore dell'oggetto. Prendete spunto e siate creativi!Non fate però che una maledizione renda impossibile giocare il personaggio piuttosto deve essere vissuta come l'occasione per provare, fare, qualcosa di diverso. Non gettate mai un oggetto maledetto a caso nel mucchio dei tesori, pensate sempre cosa potrà accadere e quali conseguenze si genereranno. Un oggetto maledetto richiede sempre un alto livello di attenzione e pianificazione da parte del Narratore
----
+—
 
-**Tabella: Effetti degli oggetti magici maledetti\%** | **Inconveniente**
+**Tabella: Effetti degli oggetti magici maledetti
 | 01-02 | I capelli del personaggio crescono di 2,5 cm all'ora. |
 | 02-04 | Le unghie del personaggio crescono di 1 cm ogni 8 ore |
 | 05-06 | L'altezza del personaggio diminuisce di 5d10 cm |
@@ -21576,7 +21544,7 @@ A meno che non sia indicato diversamente, gli inconvenienti rimangono attivi per
 | 50 | Un Tratto viene sostituito |
 | 51 | Il metabolismo del personaggio cambia e diventa esclusivamente carnivoro |
 | 52 | Il metabolismo del personaggio cambia e diventa esclusivamente vegetariano |
-| 53-54 | II personaggio deve attaccare la creatura a lui più vicina (probabilità del 5\% ogni giorno). |
+| 53-54 | II personaggio deve attaccare la creatura a lui più vicina (probabilità del 5
 | 55-57 | II personaggio rimane Stordito per 1d4 round ogni volta che l'oggetto è servito al suo scopo |
 | 58-60 | Il personaggio diventa sordo |
 | 61-64 | I Punti Ferita massimi calano di 10 permanentemente (rimanendo con un minimo di 1). |
@@ -21592,14 +21560,14 @@ A meno che non sia indicato diversamente, gli inconvenienti rimangono attivi per
 | 90-92 | Saurovalli, cani e gatti domestici diventano ostili. |
 | 93 | Un Patrono farà di tutto per ucciderti. |
 | 94 | Il PG viene teletrasportato a 10d100 Km di distanza ogni giorno all'alba. |
-| 95 | II personaggio viene trasformato in una creatura a caso di una specie specifica (probabilità del 5\% ogni giorno). |
-| 96 | II personaggio viene trasformato in una creatura specifica (probabilità del 5\% ogni giorno). |
+| 95 | II personaggio viene trasformato in una creatura a caso di una specie specifica (probabilità del 5
+| 96 | II personaggio viene trasformato in una creatura specifica (probabilità del 5
 | 97 | II personaggio non può più usare oggetti magici o Incantesimi con livello oltre 5 |
 | 98 | II personaggio non può più usare oggetti magici o Incantesimi con livello oltre 3 |
 | 99 | II personaggio non può più usare Incantesimi |
 | 100 | Tira due volte |
 
----
+—
 
 # Licantropia
 
@@ -21640,13 +21608,13 @@ Solo dopo essersi trasformato in un mannaro completo sarà possibile attivare la
 
 La creatura maledetta dalla licantropia da un altro mannaro tramite ferita acquisisce la capacità di trasformarsi spontaneamente in mannaro completo solo dopo 1 anno dalla prima trasformazione, solo di notte e con luna presente.
 
-Figli di creature mannare hanno un 33\% di possibilità, per genitore mannaro, di essere licantrope naturali e quindi sin dalla nascita poter comandare i loro poteri.
+Figli di creature mannare hanno un 33
 
 ## Curare la licantropia
 
 La licantropia è una maledizione antica e potente e non è facile da rimuovere.
 Se ferito da un mannaro deve effettuare un Tiro Salvezza come descritto dalla descrizione del mostro. Se il Tiro Salvezza iniziale fallisce allora è necessario un Rimuovi Maledizione contrastato a DC 21 + livello della creatura stessa.
----
+—
 
 # La Terra
 
@@ -21664,7 +21632,7 @@ Passati 30 giorni Calicante decise che non bastava distruggere tutto e tutti ma 
 
 Questi attinsero alla cultura e tradizione, alla paure più recondite agli incubi più terrorizzanti e da migliaia di portali arrivarono orde demoniache, orchi, draghi e abomini come generati dalla mente fervida di qualche pazzo. I morti si sollevarono dalle tombe e presero a cacciare i vivi.
 
-Anche se durarono solo 1 anno le manifestazioni dirette di potere dei Patroni l'umanità perse oltre il 90\% della sua popolazione nel tentativo di difendersi, di sopravvivere.
+Anche se durarono solo 1 anno le manifestazioni dirette di potere dei Patroni l'umanità perse oltre il 90
 
 L'industria, la conoscenze vennero distrutte e nel secolo successivo la barbarie ed ignoranza non ci ha certo aiutato a riprenderci.
 Fu l'Editto della Dimenticanza che distrusse tutto. L'Editto emise una potente onda magica che fuse i componenti di ogni apparato elettrico e allo stesso tempo cancellò qualsiasi dato potesse essere li custodito, ma non fu questo il peggio: l'Editto confuse le parole di ogni libro scritto.
@@ -21708,7 +21676,7 @@ In un'ambientazione così complessa, le possibilità per le avventure sono prati
 - Le diverse fazioni umane e non umane sono in in guerra per il controllo delle risorse o dei territori. I personaggi potrebbero scegliere una fazione o cercare di mediare la pace
 - Proteggere un villaggio dagli attacchi di entità ostili o mostri evocati dai Portali.
 - I Patroni vogliono manipolare i leader dei paesi per obbligare il loro culto. I personaggi devono sventare complotti e tradimenti.
-- Formare alleanze con i Patroni per ottenere poteri magici o protezione, navigando tra le diverse richieste e aspettative di questi \emph.
+- Formare alleanze con i Patroni per ottenere poteri magici o protezione, navigando tra le diverse richieste e aspettative di questi .
 - Indagare sull'origine e la natura dell'Omniessenza, cercando di capire come sfruttarne i residui senza causare ulteriori catastrofi.
 - I personaggi sono apprendisti maghi che devono recuperare un qualche incantesimo fondamentale per salvare il loro villaggio/città.
 - Aiutare a ricostruire le comunità devastate, trovando risorse, costruendo infrastrutture e difendendole dalle minacce.
@@ -21800,7 +21768,7 @@ Buona parte delle terre tra Francia e Germania sono tornate ad uno spirito più 
 Le fredde terre del nord Europa si sono isolate dopo che i loro morti sono risorti. Questa volta per volontà delle persone è stato chiesto aiuto a Krondal e Nedraf perché li potessero salvare. Nedraf gli diede le armi e l'esperienza per usarle, Krondal, da vero folle fece tornare gli ancestrali ricordi di un passato guerriero fatto di miti e Dei dimenticati, o meglio ignorati, dai più.
 Così Krondal ha ricreato come suoi servitori Aegir, Alfadur, Hel, Idhunn, Norne per non citare i più noti Thor, Loki, Valchirie...
 
->>> %box narratore
+>>>
 Usate le mappe geografiche fisiche reali terrestri per aiutarvi con l'ambiente. Cercate online le mappe delle antiche città. Avete a disposizione il più grande setting mai creato, si tratta solo di popolarlo con i miti, leggende, storie, fantasia che già sono intorno a voi.
 
 Ogni città ha le sue leggende storiche, scopritele e giocatele insieme!
@@ -21819,20 +21787,19 @@ Non tutti i Portali sono pericolosi, molti fungono semplicemente da varchi di tr
 
 Potete inventare mille ed una avventura dietro ai Portali, ognuno è una possibilità di un mondo diverso e di una moltitudine di avventure.
 
- %box narratore
 Dovete intendere i portali come chiave per mille ed una avventura. Ogni portale vi condurrà in un posto diverso, fantastico come voi lo intendete. Volete un avventura in un mondo primitivo, ambientata nella società moderna, in un pianeta chissà dove? Usate i portale per spalancare le porte della vostra immaginazione.
 
 Gli stessi personaggi potrebbero essere non *terrestri* e cercare un modo per tornare a casa...
 
 >>> Usate l'ambientazione che più preferite! Questo mondo è un esempio di un mondo caotico e leggermente anarchico dominato dai continui cambiamenti di umori di divinità capricciose.
 Scegliete voi l'ambientazione, usate Greyhawk, Dark Sun, Mystara quello che preferite. Siete voi il Narratore, siete voi il mondo, siete voi a proiettare luce ed oscurità, OBSS vi fornirà gli strumenti per condurre le vostre campagne!
----
+—
 
 ## Il Calendario
 
 > Mi è capitato spesso di finire su un calendario. Ma mai per una data precisa. (Marilyn Monroe)
 
-Tutto ebbe inizio la tredicesima ora del tredicesimo giorno del tredicesimo mese... Eravamo lì per discutere degli errori di stampa dei calendari acquistati dalla scuola. (I Simpson)} 
+Tutto ebbe inizio la tredicesima ora del tredicesimo giorno del tredicesimo mese... Eravamo lì per discutere degli errori di stampa dei calendari acquistati dalla scuola. (I Simpson)}
 
 Basato sul ciclo lunare presenta 12 mesi da 28 giorni.
 
@@ -21893,7 +21860,7 @@ I Devoti e Seguaci credono che il loro spirito si riunirà con il Patrono, rende
 Altri ancora credono ancora che ogni spirito si incarni per 4 volte per essere poi giudicato dai Patroni della Genesi e mandato nel piano a lui assegnato.
 
 Quale sia la verità non è dato saperlo.
----
+—
 
 ## I Cicli Secolari
 
@@ -21935,7 +21902,7 @@ Un altra verità sconosciuta purtroppo è che in realtà il nostro pianeta è so
 
 Traccia di questi cicli passati si possono trovare negli innumerevoli ed altrimenti ingiustificati pericoli, dungeon, mostri, draghi, città sotterrane che riempiono ogni angolo della Terra.
 
----
+—
 
 # Mostruario di OBSS
 
@@ -21995,7 +21962,7 @@ Se non indicata la portata di una creatura dipende dalla taglia e dall'arma usat
 **Tabella: Categorie di Taglia, Quadretti occupati e Portata**
 
 | **Taglia** | **Dimensione** | **Esempio** | **Quadretti** | **Portata** |
-| --- | --- | --- | --- | --- |
+| — | — | — | — | — |
 | Minuscola | 25 x 25 cm | Gatto, spiritello | 1/4 | 0m |
 | Piccola | 0,5 x 0,5 m | Goblin, cane, Gnomo | 1/2 | 1m |
 | Media | 1 x 1 m | Orco, Umano, Elfo, Nano, Nibali | 1 | 1m |
@@ -22072,11 +22039,11 @@ I Punti Ferita di un mostro sono presentati con il suo valore.
 
 Anche il valore di Costituzione di un mostro influenza il numero di Punti Ferita che possiede. Il suo valore di Costituzione viene moltiplicato per il Grado di Sfida che possiede e il risultato viene sommato ai suoi Punti Ferita. Ad esempio, un mostro che ha Costituzione 1 e Grado di Sfida 2 avrà, *mediamente* (GS+1)*15+GS*Cos = 47 Punti Ferita.
 
-Capiterà che i giocatori vi chiedano ***come sta il mostro***, vi suggerisco di non scendere mai nei dettagli dicendo quanti Punti Ferita ha in tutto o ne ha persi, bensì rimanere in questi gradi: Non ferito (Punti Ferita pieni), Ferito (30\% Punti Ferita subiti), Gravemente ferito (almeno 50\% Punti Ferita subiti), ovvero dare una descrizione generica dello stato. 
+Capiterà che i giocatori vi chiedano ***come sta il mostro***, vi suggerisco di non scendere mai nei dettagli dicendo quanti Punti Ferita ha in tutto o ne ha persi, bensì rimanere in questi gradi: Non ferito (Punti Ferita pieni), Ferito (30
 
 ### Arrabbiato
 
-A discrezione del Narratore una creatura che abbia perso almeno i 50\% dei Punti Ferita totali innesca una furia che gli permette azioni particolari.
+A discrezione del Narratore una creatura che abbia perso almeno i 50
 I mostri con Grado di Sfida 5 o più possono avere una scheda **Arrabbiato**. L'abilità Arrabbiato si può usare una volta per scontro al costo, se non segnato diversamente, di 1 Azione.
 
 Creature particolarmente feroci e potenti potrebbero avere più note di Arrabbiato ed entrambe, rispettando le eventuali condizioni segnate, sono attivabili.
@@ -22121,10 +22088,10 @@ Se non indicata, ma necessaria per le prove (non al Tiro per Colpire, dove si us
 
 **Tabella: Equivalenza Armi Magiche**
 
-{lp{0.055\textwidth}p{0.06\textwidth}p{0.07\textwidth
+{lp{0.055}p{0.06}p{0.07
 	
 | **Immunità** | **Magia Arma** | **Attacco Nat. (CA)** | **Pugno Vuoto** |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | +1 | +1 | 3 | 2 |
 | +2 | +2 | 6 | 4 |
 | Ferro Freddo | +1 | 4 | 2 |
@@ -22193,7 +22160,7 @@ Il **grado di sfida** (GS) di un mostro vi dice quanto sia grande la minaccia ch
 
 I mostri che sono significativamente più deboli dei personaggi di 1° livello hanno un grado di sfida inferiore ad 1. I mostri con un grado di sfida 0 non presentano problemi eccetto in grandi numeri, quelli privi di reali attacchi non valgono punti esperienza.
 
-## Riconoscere i Mostri 
+## Riconoscere i Mostri
 
 Sapere riconoscere un mostro può essere estremamente utile ed è qualcosa che non andrebbe mai sottovalutato.
 
@@ -22228,7 +22195,7 @@ Un mostro con il privilegio Incantesimi o Incantesimi Innati è in grado di lanc
 
 La **DC è 10 + livello incantesimo x2 + Intelligenza o Saggezza a seconda della caratteristica migliore oppure indicata**. Un mostro non necessita di eseguire Prove di Magia ma può farle se ha un valore di Competenza Magica (es. Lich, Mummia, Naga...).
 
-Il Tiro per Colpire con Incantesimi è pari al valore di Competenza Magica se segnata, se non è segnata è  pari a metà del GS + Intelligenza o modificatore di caratteristica indicato. Se è necessario calcolare la Competenza Armi per l'uso di incantesimi e questa non è specificata, allora è pari alla metà del punteggio di Competenza Magica.
+Il Tiro per Colpire con Incantesimi è pari al valore di Competenza Magica se segnata, se non è segnata è pari a metà del GS + Intelligenza o modificatore di caratteristica indicato. Se è necessario calcolare la Competenza Armi per l'uso di incantesimi e questa non è specificata, allora è pari alla metà del punteggio di Competenza Magica.
 
 Un mostro con incantesimi può lanciare un numero di incantesimi segnati di quel livello pari a *slot*, scegliendoli tra quelli indicati.
 
@@ -22276,7 +22243,7 @@ Molti mostri possiedono un attacco speciale che gli permette di afferrare rapida
 
 Una creatura afferrata dal mostro segue le indicazioni di Afferrare un avversario (pag. ).
 
-Se non viene fornita una **DC di fuga** assumere che sia ia uguale a 10 + (Tiro Salvezza su Tempra  + Forza) del mostro +1d6 per Taglia di differenza.
+Se non viene fornita una **DC di fuga** assumere che sia ia uguale a 10 + (Tiro Salvezza su Tempra + Forza) del mostro +1d6 per Taglia di differenza.
 
 ### Munizioni
 
@@ -22335,8 +22302,8 @@ Questa tabella indica per GS i Punti Esperienza relativi.
 | 4 | 1100 | 16 | 15000 | 28 | 120000 |
 | 5 | 1800 | 17 | 18000 | 29 | 135000 |
 | 6 | 2300 | 18 | 20000 | 30 | 155000 |
-| 7 | 2900 | 19 | 22000 |  | |
-| 8 | 3900 | 20 | 25000 |  | ## Tipologie di Tesoro |
+| 7 | 2900 | 19 | 22000 | | |
+| 8 | 3900 | 20 | 25000 | | ## Tipologie di Tesoro |
 
 Ogni tipologia di creatura può preferire un tipo di tesoro (inteso come oggetti, monete, gemme...) diverso. Questi sono solo suggerimenti su come costruire il tesoro del mostro.
 
@@ -22371,7 +22338,7 @@ Con questo sistema ogni 1000 Punti Esperienza si passa di livello. Valgono tutte
 **Tabella: Punti Esperienza per Grado di Sfida**
 
 | **Grado di Sfida** | **PX** | **Grado di Sfida** | **PX** |
-| --- | --- | --- | --- |
+| — | — | — | — |
 | Facile | 20 | Media | 30 |
 | Alta | 50 | Straordinaria | 80 |
 | Mortale | 120 | Epica | 160 |
@@ -22380,31 +22347,7 @@ Anche per trappole o sfide superate si usa questo sistema per calcolare i PX gua
 
 ### Opzionale - Metodo alternativo per costruire gli Incontri
 
-\begin{enumerate}[leftmargin=*] 
-- **Definire l'APL (Average Party Level):** Calcolare il livello medio del gruppo. Sommare i livelli di tutti i personaggi e dividere per il numero di personaggi, come già spiegato.
-- **Stabilire la Difficoltà Desiderata:** Decidere quale livello di sfida si vuole presentare al gruppo.
-
-- \makebox[2.5cm][l]{Facile:} 75\% - 105\%
-- \makebox[2.5cm][l]{Media:} 106\% - 145\%
-- \makebox[2.5cm][l]{Impegnativa:} 146\% - 195\%
-- \makebox[2.5cm][l]{Alta:} 196\% - 255\%
-- \makebox[2.5cm][l]{Straordinaria:} 256\% - 325\%
-- \makebox[2.5cm][l]{Mortale:} 326\% - 405\%
-- \makebox[2.5cm][l]{Epica:} 406\% e oltre
-- **Assegnare un valore Percentuale ai Mostri:** Utilizzare la tabella seguente per determinare il *peso* (percentuale) di ciascun Avversario (*Avv.*) in base alla differenza tra il suo Grado di Sfida (GS) e all'APL del gruppo (*Rapp.*)
-
-| **Rapp.** | **\% per Avv.** | **Rapp.** | **\% per Avv.** |
-| --- | --- | --- | --- |
-| -6 | 3\% | 0 | 70\% |
-| -5 | 5\% | +1 | 105\% |
-| -4 | 10\% | +2 | 160\% |
-| -3 | 15\% | +3 | 240\% |
-| -2 | 25\% | +4 | 360\% |
-| -1 | 45\% | +5 | 480\% |
-Partite dai mostri con Grado di Sfida più alto e poi aggiungere mostri con GS più basso per raggiungere la percentuale desiderata.
-
-\end{enumerate}
----
+—
 
 # I Mostri
 
@@ -22430,10 +22373,10 @@ Oskar Schindler: L'avevano gli imperatori questo. Un uomo ruba qualcosa, viene p
 
 ## Aboleth
 - **Taglia/Tipo**: Grande aberrazione, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des -1 Cos 2 Int 4 Sag 2 Car 4}
-- **Punti Ferita**: 199,  **Difesa:** 24,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 5 Des -1 Cos 2 Int 4 Sag 2 Car 4}
+- **Punti Ferita**: 199, **Difesa:** 24, **Iniziativa:** +4
 - **Movimento**: 3 m, nuoto 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +12, Riflessi +9, Volontà +12
+- **Tiri Salvez.**: {!}{{!}{Tempra +12, Riflessi +9, Volontà +12
 - **Incant.**: immune incantesimi di Illusione inferiori al 2 livello
 - **Comp.**: Consapevolezza +10, Storia +12
 - **Sensi**: Scurovisione 36 m
@@ -22479,10 +22422,10 @@ Come suggerisce il loro aspetto primitivo gli aboleth sono fra le più antiche f
 
 ## Angelo Deva
 - **Taglia/Tipo**: Media celestiale, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 4 Cos 4 Int 3 Sag 5 Car 5}
-- **Punti Ferita**: 203,  **Difesa:** 29,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 4 Des 4 Cos 4 Int 3 Sag 5 Car 5}
+- **Punti Ferita**: 203, **Difesa:** 29, **Iniziativa:** +4
 - **Movimento**: 9 m, volo 27 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +14, Riflessi +14, Volontà +15
+- **Tiri Salvez.**: {!}{{!}{Tempra +14, Riflessi +14, Volontà +15
 - **Comp.**: Percepire Emozioni +9
 - **Res. Danni**: da Luce; da arma non magica
 - **Immunità**: affascinato, affaticato, spaventato
@@ -22521,10 +22464,10 @@ I deva movanici compongono i ranghi della fanteria delle armate celesti, sebbene
 
 ## Angelo Planetar
 - **Taglia/Tipo**: Grande celestiale, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 7 Des 5 Cos 7 Int 4 Sag 6 Car 7}
-- **Punti Ferita**: 325,  **Difesa:** 38,  **Iniziativa:** +5
+- **Caratt.**: {!}{For 7 Des 5 Cos 7 Int 4 Sag 6 Car 7}
+- **Punti Ferita**: 325, **Difesa:** 38, **Iniziativa:** +5
 - **Movimento**: 12 m, volo 36 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +23, Riflessi +21, Volontà +22
+- **Tiri Salvez.**: {!}{{!}{Tempra +23, Riflessi +21, Volontà +22
 - **Comp.**: Consapevolezza +13
 - **Res. Danni**: da Luce;
 - **Immunità**: affascinato, affaticato, spaventato, armi +1
@@ -22569,10 +22512,10 @@ I planetar sono i generali delle armate celestiali volti alla distruzione del ma
 
 ## Angelo Solar
 - **Taglia/Tipo**: Grande celestiale, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 6 Cos 8 Int 7 Sag 7 Car 10}
-- **Punti Ferita**: 426,  **Difesa:** 46,  **Iniziativa:** +7
+- **Caratt.**: {!}{For 8 Des 6 Cos 8 Int 7 Sag 7 Car 10}
+- **Punti Ferita**: 426, **Difesa:** 46, **Iniziativa:** +7
 - **Movimento**: 15 m, volo 45 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +29, Riflessi +27, Volontà +28
+- **Tiri Salvez.**: {!}{{!}{Tempra +29, Riflessi +27, Volontà +28
 - **Comp.**: Consapevolezza +16
 - **Res. Danni**: da Luce; Fuoco, Freddo, Elettricità
 - **Immunità**: affascinato, avvelenato, affaticato, spaventato, arma +2
@@ -22633,10 +22576,10 @@ Rispettati da tutti gli angeli, i solar a volte comandano armate contro le legio
 
 ## Ankheg
 - **Taglia/Tipo**: Grande mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 0 Cos 1 Int -5 Sag 1 Car -2}
-- **Punti Ferita**: 51,  **Difesa:** 14,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 3 Des 0 Cos 1 Int -5 Sag 1 Car -2}
+- **Punti Ferita**: 51, **Difesa:** 14, **Iniziativa:** +0
 - **Movimento**: 9 m, scavo 3 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 18 m, percezione tellurica 18 m
 - **Sfida**: 2 (450 PX)
 
@@ -22657,10 +22600,10 @@ Alcuni ankheg sono addestrabili e possono diventare animali da carico, sebbene i
 
 ## Arpia
 - **Taglia/Tipo**: Media mostruosità, Arrogante, Impulsivo
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 1 Cos 1 Int -2 Sag 0 Car 1}
-- **Punti Ferita**: 33,  **Difesa:** 14,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 1 Des 1 Cos 1 Int -2 Sag 0 Car 1}
+- **Punti Ferita**: 33, **Difesa:** 14, **Iniziativa:** +1
 - **Movimento**: 6 m, volo 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Linguaggi**: Comune
 - **Sfida**: 1 (200 PX)
 
@@ -22697,10 +22640,10 @@ Le arpie sono marcatamente differenti a seconda della regione in cui vivono. Alc
 
 ## Azer
 - **Taglia/Tipo**: Media elementale, legale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 2 Int 1 Sag 1 Car 0}
-- **Punti Ferita**: 51,  **Difesa:** 15,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 1 Cos 2 Int 1 Sag 1 Car 0}
+- **Punti Ferita**: 51, **Difesa:** 15, **Iniziativa:** +1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +3, Volontà +3}
 - **Imm. Danni**: Fuoco, Veleno
 - **Linguaggi**: Ignan
 - **Sfida**: 2 (450 PX)
@@ -22719,7 +22662,7 @@ Le arpie sono marcatamente differenti a seconda della regione in cui vivono. Alc
 
 **Ecologia**
 Ambiente: Qualsiasi terreno (Piano del Fuoco)
-Organizzazione: Solitario, coppia, gruppo (3-6), squadra (11-20 più 2 sergenti di 3° livello e 1 capo di 3°-6° livello) o clan (30-100 più 50\% di non combattenti più 1 sergente di 3° livello ogni 20 adulti, 5 tenenti di 5° livello e 3 capitani di 7° livello)
+Organizzazione: Solitario, coppia, gruppo (3-6), squadra (11-20 più 2 sergenti di 3° livello e 1 capo di 3°-6° livello) o clan (30-100 più 50
 **Categoria Tesoro**: Armatura a Scaglie Perfetta, Martello da Guerra Perfetto, Martello Leggero, N
 **Descrizione**
 Una Razza orgogliosa e industriosa proveniente dal Piano del Fuoco, gli Azer lavorano nelle loro fortezze di bronzo e d'ottone, sempre pronti a combattere la loro lunga e ribollente guerra contro gli Efreet. Gli Azer vivono in una società in cui ogni membro sa qual è il suo posto. Nati con specifici doveri, solitamente legati alle attività del padre o della madre, gli Azer si dedicano a queste occupazioni per tutta la vita. Un sistema di caste provvede a tenere ulteriormente in riga la società Azer. I nobili, che regnano senza dover rendere conto a nessuno, indossano kilt di ottone decorato come simbolo della loro casta, mentre quelli dei mercanti e dei proprietari di negozi sono in resistente bronzo. I kilt di rame sono indossati dalla casta lavoratrice, composta da servitori, artigiani e braccianti.
@@ -22732,10 +22675,10 @@ A un occhio non allenato gli Azer si somigliano tra loro in modo impressionante.
 
 ## Banshee
 - **Taglia/Tipo**: Media non morto, Arrogante, Vanitoso
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -5 Des 5 Cos 0 Int 1 Sag 1 Car 4}
-- **Punti Ferita**: 87,  **Difesa:** 22,  **Iniziativa:** +5
+- **Caratt.**: {!}{For -5 Des 5 Cos 0 Int 1 Sag 1 Car 4}
+- **Punti Ferita**: 87, **Difesa:** 22, **Iniziativa:** +5
 - **Movimento**: 0 m, volo 18 m, Fluttuare
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +9, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +9, Volontà +5}
 - **Res. Danni**: Acido, Elettricità, Fuoco, Suono; arma magica +1
 - **Imm. Danni**: da Vuoto, Veleno, Freddo, da arma non magica
 - **Immunità**: affascinato, afferrato, intralciato, paralizzato, pietrificato, prono, affaticato, sanguinamento
@@ -22770,10 +22713,10 @@ La Banshee è lo spirito infuriato di una donna che ha tradito i propri cari o �
 
 ## Basilisco
 - **Taglia/Tipo**: Media mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des -1 Cos 2 Int -4 Sag -1 Car -2}
-- **Punti Ferita**: 70,  **Difesa:** 15,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 3 Des -1 Cos 2 Int -4 Sag -1 Car -2}
+- **Punti Ferita**: 70, **Difesa:** 15, **Iniziativa:** -1
 - **Movimento**: 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 3 (700 PX)
 
@@ -22808,10 +22751,10 @@ Per motivi ignoti, le donnole, furetti e topine sono immuni allo sguardo del bas
 
 ## Behir
 - **Taglia/Tipo**: Enorme mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 3 Cos 4 Int -2 Sag 2 Car 1}
-- **Punti Ferita**: 221,  **Difesa:** 29,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 6 Des 3 Cos 4 Int -2 Sag 2 Car 1}
+- **Punti Ferita**: 221, **Difesa:** 29, **Iniziativa:** +3
 - **Movimento**: 15 m, scalata 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +15, Riflessi +14, Volontà +13
+- **Tiri Salvez.**: {!}{{!}{Tempra +15, Riflessi +14, Volontà +13
 - **Comp.**: Furtività +7
 - **Imm. Danni**: Elettricità
 - **Sensi**: Scurovisione 27 m
@@ -22847,10 +22790,10 @@ Nonostante la sua furia bestiale, il behir non è necessariamente malvagio e pu�
 
 ## Blatta Esplosiva
 - **Taglia/Tipo**: Piccolo Elementale, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 2 Cos 1 Int -5 Sag -1 Car -2}
-- **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 1 Des 2 Cos 1 Int -5 Sag -1 Car -2}
+- **Punti Ferita**: 51, **Difesa:** 16, **Iniziativa:** +2
 - **Movimento**: 4 m, salto 9 m, scavare 2 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Res. Danni**: contundenti
 - **Imm. Danni**: Fuoco
 - **Immunità**: affaticato, spaventato
@@ -22886,10 +22829,10 @@ Nel nido dove dimorano c'è almeno una regina che comanda le blatte, estremament
 
 ## B.O.C.
 - **Taglia/Tipo**: grande mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 3 Cos 2 Int -2 Sag 1 Car -1}
-- **Punti Ferita**: 88,  **Difesa:** 20,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 4 Des 3 Cos 2 Int -2 Sag 1 Car -1}
+- **Punti Ferita**: 88, **Difesa:** 20, **Iniziativa:** +3
 - **Movimento**: 13 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +7, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +7, Volontà +5}
 - **Comp.**: Furtività +8
 - **Sensi**: Scurovisione 20 m, Visione Crepuscolare 18 m
 - **Linguaggi**: Comune, può solo comprenderlo
@@ -22924,10 +22867,10 @@ Il Black Ops Cat meglio conosciuto con B.O.C. è un grande felino predatore, ovv
 
 ## Bugbear
 - **Taglia/Tipo**: Media umanoide (goblinoide), Arrogante, Impulsivo
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 2 Cos 1 Int -1 Sag 0 Car -1}
-- **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 2 Des 2 Cos 1 Int -1 Sag 0 Car -1}
+- **Punti Ferita**: 33, **Difesa:** 15, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +6, Sopravvivenza +2
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune, Goblin
@@ -22958,10 +22901,10 @@ I bugbear, quando si rivolgono alla religione, prediligono le divinità dell'omi
 
 ## Bulette
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 5 Int -4 Sag 0 Car -3}
-- **Punti Ferita**: 110,  **Difesa:** 18,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 4 Des 0 Cos 5 Int -4 Sag 0 Car -3}
+- **Punti Ferita**: 110, **Difesa:** 18, **Iniziativa:** +0
 - **Movimento**: 12 m, scavo 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +5, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +10, Riflessi +5, Volontà +5}
 - **Comp.**: Consapevolezza +6
 - **Sensi**: Scurovisione 18 m, percezione tellurica 18 m
 - **Sfida**: 5 (1800 PX)
@@ -22993,10 +22936,10 @@ Il bulette è un combattente astuto, e sorprende i nemici con agilità impressio
 
 ## Cavaliere Nero
 - **Taglia/Tipo**: Media non morto, Arrogante, Paziente
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 1 Cos 5 Int 1 Sag 2 Car 3}
-- **Punti Ferita**: 357,  **Difesa:** 37,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 5 Des 1 Cos 5 Int 1 Sag 2 Car 3}
+- **Punti Ferita**: 357, **Difesa:** 37, **Iniziativa:** +1
 - **Movimento**: 9 metri
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +23, Riflessi +19, Volontà +20
+- **Tiri Salvez.**: {!}{{!}{Tempra +23, Riflessi +19, Volontà +20
 - **Comp.**: Intimidire +12, Religione +8, Conoscenza Piani +8, Conoscenza Arcana +5
 - **Res. Danni**: Freddo, Elettricità
 - **Imm. Danni**: da Vuoto, Veleno; armi +1
@@ -23007,7 +22950,7 @@ Il bulette è un combattente astuto, e sorprende i nemici con agilità impressio
 
 ***Incantesimi.*** Il Cavaliere Nero ha CM 7. La sua caratteristica da incantatore è il Carisma. Il Cavaliere Nero conosce i seguenti incantesimi:
 
-livello 1 (4 slot): *Comando,  Dardo arcano, Onda rovente, Scudo*
+livello 1 (4 slot): *Comando, Dardo arcano, Onda rovente, Scudo*
 
 livello 2 (3 slot): *Blocca Persona, arma magica*
 
@@ -23038,10 +22981,10 @@ Dannato fin nel profondo della sua anima il Cavaliere Nero è l'antitesi del cav
 
 ## Centauro
 - **Taglia/Tipo**: Grande mostruosità, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 2 Int -1 Sag 1 Car 0}
-- **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 2 Cos 2 Int -1 Sag 1 Car 0}
+- **Punti Ferita**: 51, **Difesa:** 16, **Iniziativa:** +2
 - **Movimento**: 15 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +4, Volontà +3}
 - **Comp.**: Atletica +6, Consapevolezza +3, Sopravvivenza +3
 - **Linguaggi**: Elfico, Silvano
 - **Sfida**: 2 (450 PX)
@@ -23075,10 +23018,10 @@ La leggenda vuole che i Centauri dovessero esplodere come tutti gli equini, per 
 
 ## Chimera
 - **Taglia/Tipo**: Grande mostruosità, Arrogante, Vanitoso
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 4 Int -4 Sag 2 Car 0}
-- **Punti Ferita**: 127,  **Difesa:** 20,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 4 Des 0 Cos 4 Int -4 Sag 2 Car 0}
+- **Punti Ferita**: 127, **Difesa:** 20, **Iniziativa:** +0
 - **Movimento**: 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +6, Volontà +8}
+- **Tiri Salvez.**: {!}{Tempra +10, Riflessi +6, Volontà +8}
 - **Comp.**: Consapevolezza +8
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: comprende il Draconico ma non può parlare
@@ -23114,10 +23057,10 @@ Le chimere preferiscono la carne, ma possono sopravvivere di vegetali se necessa
 
 ## Chuul
 - **Taglia/Tipo**: Grande aberrazione, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 3 Int -3 Sag 0 Car -3}
-- **Punti Ferita**: 89,  **Difesa:** 17,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 4 Des 0 Cos 3 Int -3 Sag 0 Car -3}
+- **Punti Ferita**: 89, **Difesa:** 17, **Iniziativa:** +0
 - **Movimento**: 9 m, nuoto 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +4, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +4, Volontà +4}
 - **Comp.**: Consapevolezza +4
 - **Imm. Danni**: Veleno
 - **Sensi**: Scurovisione 18 m
@@ -23151,10 +23094,10 @@ I chuul sono sorprendentemente intelligenti e molti si impegnano in inutili spec
 
 ## Coboldo
 - **Taglia/Tipo**: Piccola umanoide (coboldo), malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 2 Cos -1 Int -1 Sag -2 Car -1}
-- **Punti Ferita**: 17,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For -2 Des 2 Cos -1 Int -1 Sag -2 Car -1}
+- **Punti Ferita**: 17, **Difesa:** 14, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune, Draconico
 - **Sfida**: 1/8 (25 PX)
@@ -23173,7 +23116,7 @@ I chuul sono sorprendentemente intelligenti e molti si impegnano in inutili spec
 
 **Ecologia**
 Ambiente: Foreste temperate o sotterranei
-Organizzazione: solitario, gruppo (2-4), nido (5-30 più un ugual numero di non combattenti, 1 sergente di 3° livello ogni 20 adulti e 1 capo di 4°-6° livello) o tribù (31-300 più di 35\% di non combattenti, 1 sergente di 3° livello ogni 20 adulti, 2 tenenti di 4° livello, 1 capo di 6°-8° livello e 5-16 Ratti Crudeli)
+Organizzazione: solitario, gruppo (2-4), nido (5-30 più un ugual numero di non combattenti, 1 sergente di 3° livello ogni 20 adulti e 1 capo di 4°-6° livello) o tribù (31-300 più di 35
 **Categoria Tesoro**: Equipaggiamento da PNG (Armatura di Cuoio, Lancia, Fionda, altro tesoro), 2d6 monete d'argento
 **Descrizione**
 I coboldi sono creature dell'oscurità, che si incontrano più facilmente in enormi dedali sotterranei o negli angoli bui delle foreste dove il sole non batte mai. A causa della somiglianza fisica i coboldi si proclamano a gran voce discendenti della stirpe draconica e destinati a governare la terra sotto l'ala dei loro grandi cugini divini, ma la maggior parte dei draghi li considera poco più che insetti fastidiosi. Codardi ed intriganti, non lottano mai apertamente se possono evitarlo tendendo invece imboscate e trappole, rintanandosi nelle loro labirintiche costruzioni dietro una coltre di rozzi ma ingegnosi trabocchetti, o rovesciandosi sul nemico in vaste orde ululanti.
@@ -23182,13 +23125,11 @@ La tonalità dei coboldi varia anche tra i fratelli della stessa covata, spazian
 
 I coboldi hanno un debole per l'argento ma essendo pessimi minatori preferiscono predare dalle monete d'argento gli avventurieri e ne mangiano come fossero biscotti al burro. I coboldi possono digerire l'argento piuttosto velocemente e più mangiano più le loro squame sono luminose ed i coboldi sembrano sani.
 
-\rule  
-
 - **Taglia/Tipo**: Piccola mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 1 Cos 1 Int -4 Sag 1 Car -3}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For -2 Des 1 Cos 1 Int -4 Sag 1 Car -3}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 6 m, volo 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -23209,10 +23150,10 @@ La strana capacità della cockatrice di trasformare le altre creature in pietra 
 
 ## Couatl
 - **Taglia/Tipo**: Media celestiale, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 5 Cos 3 Int 4 Sag 5 Car 4}
-- **Punti Ferita**: 89,  **Difesa:** 22,  **Iniziativa:** +5
+- **Caratt.**: {!}{For 3 Des 5 Cos 3 Int 4 Sag 5 Car 4}
+- **Punti Ferita**: 89, **Difesa:** 22, **Iniziativa:** +5
 - **Movimento**: 9 m, volo 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +9, Volontà +9}
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +9, Volontà +9}
 - **Res. Danni**: da Luce
 - **Imm. Danni**: da arma non magica
 - **Sensi**: visione del vero 36 m
@@ -23252,10 +23193,10 @@ Preferiscono gli stessi alimenti dei veri serpenti, come mammiferi e uccelli, an
 
 ## Cumulo Strisciante
 - **Taglia/Tipo**: Grande pianta, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des -1 Cos 3 Int -3 Sag 0 Car -3}
-- **Punti Ferita**: 108,  **Difesa:** 17,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 4 Des -1 Cos 3 Int -3 Sag 0 Car -3}
+- **Punti Ferita**: 108, **Difesa:** 17, **Iniziativa:** -1
 - **Movimento**: 6 m, nuoto 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +8, Riflessi +4, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +8, Riflessi +4, Volontà +5}
 - **Comp.**: Furtività +2
 - **Res. Danni**: Freddo, Fuoco
 - **Imm. Danni**: Elettricità
@@ -23290,10 +23231,10 @@ Di solito i cumuli striscianti conducono un'esistenza nomade e solitaria in prof
 
 ## Balor
 - **Taglia/Tipo**: Enorme demone, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 2 Cos 6 Int 5 Sag 3 Car 6}
-- **Punti Ferita**: 379,  **Difesa:** 39,  **Iniziativa:** +5
+- **Caratt.**: {!}{For 8 Des 2 Cos 6 Int 5 Sag 3 Car 6}
+- **Punti Ferita**: 379, **Difesa:** 39, **Iniziativa:** +5
 - **Movimento**: 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +25, Riflessi +21, Volontà +22
+- **Tiri Salvez.**: {!}{{!}{Tempra +25, Riflessi +21, Volontà +22
 - **Res. Danni**: Freddo, Elettricità;
 - **Imm. Danni**: Fuoco, Veleno, armi +1
 - **Vulnerabilità**: ferro freddo, Luce
@@ -23336,10 +23277,10 @@ Un Balor è alto 4,2 metri e pesa 2.250 kg. Solo le anime mortali più crudeli p
 
 ## Demogorgone
 - **Taglia/Tipo**: Enorme principe demone, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 9 Des 2 Cos 8 Int 5 Sag 3 Car 7}
-- **Punti Ferita**: 524,  **Difesa:** 48,  **Iniziativa:** +5
+- **Caratt.**: {!}{For 9 Des 2 Cos 8 Int 5 Sag 3 Car 7}
+- **Punti Ferita**: 524, **Difesa:** 48, **Iniziativa:** +5
 - **Movimento**: 15 metri, nuotare 9m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +34, Riflessi +28, Volontà +29
+- **Tiri Salvez.**: {!}{{!}{Tempra +34, Riflessi +28, Volontà +29
 - **Comp.**: tutte +15
 - **Res. Danni**: Freddo, Elettricità, Fuoco
 - **Imm. Danni**: da Vuoto, Veleno; armi +2
@@ -23398,10 +23339,10 @@ Demogorgone è un enorme demone, principe dell'abisso e della follia alto circa 
 
 ## Dretch
 - **Taglia/Tipo**: Piccolo demone, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 0 Cos 1 Int -3 Sag -1 Car -4}
-- **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 0 Des 0 Cos 1 Int -3 Sag -1 Car -4}
+- **Punti Ferita**: 19, **Difesa:** 12, **Iniziativa:** +0
 - **Movimento**: 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Res. Danni**: Freddo, Elettricità, Fuoco
 - **Imm. Danni**: Veleno
 - **Vulnerabilità**: ferro freddo, Luce
@@ -23438,10 +23379,10 @@ Un dretch è alto 1,2 metri e pesa 90 kg. I dretch solitamente si formano dalle 
 
 ## Glabrezu
 - **Taglia/Tipo**: Grande demone, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 2 Cos 5 Int 4 Sag 3 Car 3}
-- **Punti Ferita**: 186,  **Difesa:** 26,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 5 Des 2 Cos 5 Int 4 Sag 3 Car 3}
+- **Punti Ferita**: 186, **Difesa:** 26, **Iniziativa:** +4
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +14, Riflessi +11, Volontà +12
+- **Tiri Salvez.**: {!}{{!}{Tempra +14, Riflessi +11, Volontà +12
 - **Res. Danni**: Freddo, Elettricità, Fuoco; da arma non magica
 - **Imm. Danni**: Veleno
 - **Vulnerabilità**: ferro freddo, Luce
@@ -23469,7 +23410,7 @@ A volontà: *Dissolvi Magie, Individuazione del Magico, Oscurità*
 
 **Reazione: *Attacco d'opportunità***: il demone effettua un attacco ad una creatura che attraversi o esca dalla sua portata di 3 metri.
 
-***Arrabbiato:*** il glabrezu crea un duplicato di se stesso dal piano delle ombre. Questo duplicato ha le stesse caratteristiche del glabrezu ma non attacca. Quando si attacca il glabrezu si ha un 50\% di attaccare il duplicato d'ombra.
+***Arrabbiato:*** il glabrezu crea un duplicato di se stesso dal piano delle ombre. Questo duplicato ha le stesse caratteristiche del glabrezu ma non attacca. Quando si attacca il glabrezu si ha un 50
 
 **Ecologia**
 Ambiente: Qualsiasi (Abisso)
@@ -23482,10 +23423,10 @@ Un glabrezu è alto 5,3 metri e pesa poco più di 3000 kg. Questi perfidi demoni
 
 ## Hezrou
 - **Taglia/Tipo**: Grande demone, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 3 Cos 5 Int 5 Sag 1 Car 1}
-- **Punti Ferita**: 167,  **Difesa:** 25,  **Iniziativa:** +5
+- **Caratt.**: {!}{For 4 Des 3 Cos 5 Int 5 Sag 1 Car 1}
+- **Punti Ferita**: 167, **Difesa:** 25, **Iniziativa:** +5
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +13, Riflessi +11, Volontà +9}
+- **Tiri Salvez.**: {!}{Tempra +13, Riflessi +11, Volontà +9}
 - **Res. Danni**: Freddo, Elettricità, Fuoco; da arma non magica
 - **Imm. Danni**: Veleno
 - **Vulnerabilità**: ferro freddo, Luce
@@ -23524,10 +23465,10 @@ Queste mostruose e bestiali creature nascono dalle anime di mortali malvagi che 
 
 ## Marilith
 - **Taglia/Tipo**: Grande demone, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 5 Cos 5 Int 4 Sag 3 Car 5}
-- **Punti Ferita**: 319,  **Difesa:** 38,  **Iniziativa:** +5
+- **Caratt.**: {!}{For 4 Des 5 Cos 5 Int 4 Sag 3 Car 5}
+- **Punti Ferita**: 319, **Difesa:** 38, **Iniziativa:** +5
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +21, Riflessi +21, Volontà +19
+- **Tiri Salvez.**: {!}{{!}{Tempra +21, Riflessi +21, Volontà +19
 - **Res. Danni**: Freddo, Elettricità, Fuoco
 - **Imm. Danni**: Veleno, armi +1
 - **Vulnerabilità**: ferro freddo, Luce
@@ -23572,10 +23513,10 @@ Una marilith è alta da 1,8 a 2,7 metri, lunga 6 metri dalla testa alla punta de
 
 ## Nalfeshnee
 - **Taglia/Tipo**: Grande demone, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 0 Cos 6 Int 4 Sag 1 Car 2}
-- **Punti Ferita**: 264,  **Difesa:** 29,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 5 Des 0 Cos 6 Int 4 Sag 1 Car 2}
+- **Punti Ferita**: 264, **Difesa:** 29, **Iniziativa:** +4
 - **Movimento**: 6 m, volo 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +19, Riflessi +13, Volontà +14
+- **Tiri Salvez.**: {!}{{!}{Tempra +19, Riflessi +13, Volontà +14
 - **Res. Danni**: Freddo, Elettricità, Fuoco; da arma non magica
 - **Imm. Danni**: Veleno
 - **Vulnerabilità**: ferro freddo, Luce
@@ -23620,10 +23561,10 @@ I nalfeshnee sono alti 6 metri e pesano 4000 kg. Sono creati dalle anime di malv
 
 ## Orcus
 - **Taglia/Tipo**: Enorme principe demone, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 2 Cos 7 Int 5 Sag 5 Car 7}
-- **Punti Ferita**: 519,  **Difesa:** 48,  **Iniziativa:** +5
+- **Caratt.**: {!}{For 8 Des 2 Cos 7 Int 5 Sag 5 Car 7}
+- **Punti Ferita**: 519, **Difesa:** 48, **Iniziativa:** +5
 - **Movimento**: 15 metri, volare 15 metri
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +33, Riflessi +28, Volontà +31
+- **Tiri Salvez.**: {!}{{!}{Tempra +33, Riflessi +28, Volontà +31
 - **Comp.**: tutte +13
 - **Res. Danni**: Freddo, Elettricità, Fuoco
 - **Imm. Danni**: da Vuoto, Veleno; armi +2
@@ -23676,10 +23617,10 @@ Orcus è il Principe Demone dei non morti. Predilige la compagnia e servizio dei
 
 ## Silku
 - **Taglia/Tipo**: Media demone, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 2 Cos 3 Int 1 Sag 0 Car 2}
-- **Punti Ferita**: 52,  **Difesa:** 16,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 2 Des 2 Cos 3 Int 1 Sag 0 Car 2}
+- **Punti Ferita**: 52, **Difesa:** 16, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +4, Volontà +3}
 - **Comp.**: Furtività +2, Ingannare +5
 - **Res. Danni**: Freddo, Elettricità; da arma non magica o non argentata
 - **Imm. Danni**: Veleno
@@ -23710,10 +23651,10 @@ Da *Il Guardiano di Falkonia*, romanzo di Federica Angeli
 
 ## Quasit
 - **Taglia/Tipo**: Minuscola demone, mutaforma, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des 3 Cos 0 Int -2 Sag 0 Car 0}
-- **Punti Ferita**: 33,  **Difesa:** 16,  **Iniziativa:** +3
+- **Caratt.**: {!}{For -3 Des 3 Cos 0 Int -2 Sag 0 Car 0}
+- **Punti Ferita**: 33, **Difesa:** 16, **Iniziativa:** +3
 - **Movimento**: 12 m (3 m, volo 12 m in forma di pipistrello; 12 m, scalata 12 m in forma di centopiedi; 12 m, nuoto 12 m in forma di rospo)
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Comp.**: Furtività +5
 - **Res. Danni**: Freddo, Elettricità, Fuoco; da arma non magica
 - **Imm. Danni**: Veleno
@@ -23747,18 +23688,16 @@ I quasit appena creati vengono alla luce direttamente nel Piano Materiale, dove 
 
 ## Succube
 - **Taglia/Tipo**: Media demone, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -1 Des 3 Cos 1 Int 2 Sag 1 Car 5}
-- **Punti Ferita**: 87,  **Difesa:** 20,  **Iniziativa:** +3
+- **Caratt.**: {!}{For -1 Des 3 Cos 1 Int 2 Sag 1 Car 5}
+- **Punti Ferita**: 87, **Difesa:** 20, **Iniziativa:** +3
 - **Movimento**: 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +7, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +7, Volontà +5}
 - **Comp.**: Furtività +5, Percepire Emozioni +5, Consapevolezza +5, Ingannare +9
 - **Res. Danni**: Freddo, Elettricità, Fuoco, Veleno; da arma non magica
 - **Sensi**: Scurovisione 18 m
 - **Vulnerabilità**: ferro freddo, Luce
 - **Linguaggi**: Abissale, Comune, Infernale, telepatia 18 m
 - **Sfida**: 4 (1100 PX)
-
-\rule
 
 ***Legame Telepatico.*** L'immondo ignora le restrizioni di raggio di azione della sua telepatia quando comunica con una creatura che ha affascinato. I due non sono neppure costretti a trovarsi sullo stesso piano di esistenza.
 
@@ -23785,10 +23724,10 @@ Tra le orde demoniache una succube spesso può raggiungere altissimi livelli di 
 
 ## Vrock
 - **Taglia/Tipo**: Grande demone, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 2 Cos 4 Int -1 Sag 1 Car -1}
-- **Punti Ferita**: 127,  **Difesa:** 22,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 3 Des 2 Cos 4 Int -1 Sag 1 Car -1}
+- **Punti Ferita**: 127, **Difesa:** 22, **Iniziativa:** +2
 - **Movimento**: 12 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +8, Volontà +7}
+- **Tiri Salvez.**: {!}{Tempra +10, Riflessi +8, Volontà +7}
 - **Res. Danni**: Freddo, Elettricità, Fuoco; da arma non magica
 - **Imm. Danni**: Veleno
 - **Vulnerabilità**: ferro freddo, Luce
@@ -23826,10 +23765,10 @@ Un vrock tipico è alto 2,3 metri e pesa 200 kg. Queste creature solitamente si 
 
 ## Destriero dell'Incubo
 - **Taglia/Tipo**: Grande immondo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 3 Int 0 Sag 1 Car 2}
-- **Punti Ferita**: 70,  **Difesa:** 18,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 2 Cos 3 Int 0 Sag 1 Car 2}
+- **Punti Ferita**: 70, **Difesa:** 18, **Iniziativa:** +2
 - **Movimento**: 18 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +5, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +5, Volontà +4}
 - **Imm. Danni**: Fuoco
 - **Comp.**: Consapevolezza +6
 - **Vulnerabilità**: Luce
@@ -23858,10 +23797,10 @@ Gli incubi sono fiammeggianti messaggeri di morte. Permettono solo alle creature
 
 ## Diavolo Barbuto
 - **Taglia/Tipo**: Media diavolo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 2 Cos 2 Int -1 Sag 0 Car 0}
-- **Punti Ferita**: 70,  **Difesa:** 18,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 3 Des 2 Cos 2 Int -1 Sag 0 Car 0}
+- **Punti Ferita**: 70, **Difesa:** 18, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +5, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +5, Volontà +3}
 - **Res. Danni**: Freddo; da arma non magica o non argentata
 - **Imm. Danni**: Fuoco, Veleno
 - **Vulnerabilità**: argento, Luce
@@ -23898,10 +23837,10 @@ I barbazu amano effettuare attacchi di carica con i loro falcioni e cercano di m
 
 ## Diavolo delle Catene
 - **Taglia/Tipo**: Media diavolo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 4 Int 0 Sag 1 Car 2}
-- **Punti Ferita**: 165,  **Difesa:** 24,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 2 Cos 4 Int 0 Sag 1 Car 2}
+- **Punti Ferita**: 165, **Difesa:** 24, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +12, Riflessi +10, Volontà +9
+- **Tiri Salvez.**: {!}{{!}{Tempra +12, Riflessi +10, Volontà +9
 - **Res. Danni**: Freddo; da arma non magica o non argentata
 - **Imm. Danni**: Fuoco, Veleno
 - **Vulnerabilità**: argento, Luce
@@ -23938,10 +23877,10 @@ Spesso classificati dai profani tra le fila dei diavoli infernali, i Diavolo del
 
 ## Diavolo Cornuto
 - **Taglia/Tipo**: Grande diavolo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 3 Cos 5 Int 1 Sag 3 Car 3}
-- **Punti Ferita**: 224,  **Difesa:** 29,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 6 Des 3 Cos 5 Int 1 Sag 3 Car 3}
+- **Punti Ferita**: 224, **Difesa:** 29, **Iniziativa:** +3
 - **Movimento**: 6 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +16, Riflessi +14, Volontà +14
+- **Tiri Salvez.**: {!}{{!}{Tempra +16, Riflessi +14, Volontà +14
 - **Res. Danni**: Freddo;
 - **Imm. Danni**: Fuoco, Veleno, armi +1
 - **Vulnerabilità**: argento, Luce
@@ -23990,10 +23929,10 @@ Un diavolo cornuto tipico raggiunge la ragguardevole altezza di 2,7 metri, è do
 
 ## Diavolo della Fossa
 - **Taglia/Tipo**: Grande diavolo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 2 Cos 7 Int 6 Sag 4 Car 7}
-- **Punti Ferita**: 403,  **Difesa:** 40,  **Iniziativa:** +6
+- **Caratt.**: {!}{For 8 Des 2 Cos 7 Int 6 Sag 4 Car 7}
+- **Punti Ferita**: 403, **Difesa:** 40, **Iniziativa:** +6
 - **Movimento**: 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +27, Riflessi +22, Volontà +24
+- **Tiri Salvez.**: {!}{{!}{Tempra +27, Riflessi +22, Volontà +24
 - **Res. Danni**: Freddo;
 - **Imm. Danni**: Fuoco, Veleno, armi +2
 - **Vulnerabilità**: Luce
@@ -24044,10 +23983,10 @@ I diavoli della fossa radunano eserciti, trasformando i lemure in veri diavoli e
 
 ## Diavolo del Ghiaccio
 - **Taglia/Tipo**: Grande diavolo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 2 Cos 4 Int 4 Sag 2 Car 4}
-- **Punti Ferita**: 278,  **Difesa:** 32,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 5 Des 2 Cos 4 Int 4 Sag 2 Car 4}
+- **Punti Ferita**: 278, **Difesa:** 32, **Iniziativa:** +4
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +18, Riflessi +16, Volontà +16
+- **Tiri Salvez.**: {!}{{!}{Tempra +18, Riflessi +16, Volontà +16
 - **Imm. Danni**: Freddo, Fuoco, Veleno, armi +1
 - **Vulnerabilità**: argento, Luce
 - **Sensi**: Vista Cieca 18 m, Scurovisione 36 m
@@ -24097,10 +24036,10 @@ I Diavoli del Ghiaccio sono alti 3,6 metri e pesano approssimativamente 350 kg.
 
 ## Diavolo d'Ossa
 - **Taglia/Tipo**: Grande diavolo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 3 Cos 4 Int 1 Sag 2 Car 3}
-- **Punti Ferita**: 184,  **Difesa:** 27,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 4 Des 3 Cos 4 Int 1 Sag 2 Car 3}
+- **Punti Ferita**: 184, **Difesa:** 27, **Iniziativa:** +3
 - **Movimento**: 12 m, volo 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +13, Riflessi +12, Volontà +11
+- **Tiri Salvez.**: {!}{{!}{Tempra +13, Riflessi +12, Volontà +11
 - **Comp.**: Ingannare +7, Percepire Emozioni +6
 - **Res. Danni**: Freddo; da arma non magica o non argentata
 - **Imm. Danni**: Fuoco, Veleno
@@ -24140,10 +24079,10 @@ I diavoli d'ossa viaggiano spesso fino al piano mortale per servire malvagi inca
 
 ## Diavolo Spinoso
 - **Taglia/Tipo**: Piccola diavolo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 2 Cos 1 Int 0 Sag 2 Car -1}
-- **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 0 Des 2 Cos 1 Int 0 Sag 2 Car -1}
+- **Punti Ferita**: 51, **Difesa:** 16, **Iniziativa:** +2
 - **Movimento**: 6 m, volo 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +4}
 - **Res. Danni**: Freddo; da arma non magica o non argentata
 - **Imm. Danni**: Fuoco, Veleno
 - **Vulnerabilità**: argento, Luce
@@ -24184,10 +24123,10 @@ La maggior parte dei diavoli spinosi è alta dai 2,1 metri in su e pesa 150 kg, 
 
 ## Erinni
 - **Taglia/Tipo**: Media diavolo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 3 Cos 4 Int 2 Sag 2 Car 4}
-- **Punti Ferita**: 240,  **Difesa:** 31,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 4 Des 3 Cos 4 Int 2 Sag 2 Car 4}
+- **Punti Ferita**: 240, **Difesa:** 31, **Iniziativa:** +3
 - **Movimento**: 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +16, Riflessi +15, Volontà +14
+- **Tiri Salvez.**: {!}{{!}{Tempra +16, Riflessi +15, Volontà +14
 - **Res. Danni**: Freddo; da arma non magica o non argentata
 - **Imm. Danni**: Fuoco, Veleno
 - **Vulnerabilità**: argento, Luce
@@ -24228,10 +24167,10 @@ Le erinni sono alte circa 1,8 metri, pesano 70 kg e hanno ali nere con un'apertu
 
 ## Imp
 - **Taglia/Tipo**: Minuscola diavolo, mutaforma, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 3 Cos 1 Int 0 Sag 1 Car 2}
-- **Punti Ferita**: 33,  **Difesa:** 16,  **Iniziativa:** +3
+- **Caratt.**: {!}{For -2 Des 3 Cos 1 Int 0 Sag 1 Car 2}
+- **Punti Ferita**: 33, **Difesa:** 16, **Iniziativa:** +3
 - **Movimento**: 6 m, volo 12 m (6 m in forma di ratto; 6 m, volo 18 m in forma di corvo; 6 m, scalata 6 m in forma di ragno)
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Comp.**: Furtività +5, Ingannare +4, Percepire Emozioni +3
 - **Res. Danni**: Freddo; da arma non magica o non argentata
 - **Imm. Danni**: Fuoco, Veleno
@@ -24267,10 +24206,10 @@ Diversamente dagli altri diavoli, gli imp si ritrovano spesso liberi e soli nel 
 
 ## Lemure
 - **Taglia/Tipo**: Media diavolo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des -3 Cos 0 Int -5 Sag 0 Car -4}
-- **Punti Ferita**: 15,  **Difesa:** 9,  **Iniziativa:** -3
+- **Caratt.**: {!}{For 0 Des -3 Cos 0 Int -5 Sag 0 Car -4}
+- **Punti Ferita**: 15, **Difesa:** 9, **Iniziativa:** -3
 - **Movimento**: 5 metri
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Res. Danni**: Freddo
 - **Imm. Danni**: Fuoco, Veleno
 - **Immunità**: affascinato, spaventato
@@ -24300,10 +24239,10 @@ I diavoli maggiori possono riconoscere i lemure più corrotti e trasformarli in 
 
 ## Plesiosauro
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 3 Int -4 Sag 1 Car -3}
-- **Punti Ferita**: 52,  **Difesa:** 16,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 2 Cos 3 Int -4 Sag 1 Car -3}
+- **Punti Ferita**: 52, **Difesa:** 16, **Iniziativa:** +2
 - **Movimento**: 6 m, nuoto 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +4, Volontà +3}
 - **Comp.**: Furtività +4, Consapevolezza +3
 - **Sfida**: 2 (450 PX)
 
@@ -24322,10 +24261,10 @@ Il plesiosauro è un rettile acquatico dal lungo collo. Sebbene tecnicamente non
 
 ## Tirannosauro
 - **Taglia/Tipo**: Enorme bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 7 Des 0 Cos 4 Int -4 Sag 1 Car -1}
-- **Punti Ferita**: 165,  **Difesa:** 22,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 7 Des 0 Cos 4 Int -4 Sag 1 Car -1}
+- **Punti Ferita**: 165, **Difesa:** 22, **Iniziativa:** +0
 - **Movimento**: 15 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +12, Riflessi +8, Volontà +9
+- **Tiri Salvez.**: {!}{{!}{Tempra +12, Riflessi +8, Volontà +9
 - **Sfida**: 8 (3900 PX)
 
 **Azioni*Multiattacco.*** Il tirannosauro effettua due attacchi: uno con il morso e uno con la coda. Non può effettuare entrambi gli attacchi contro lo stesso bersaglio.
@@ -24355,10 +24294,10 @@ Il tirannosauro è un predatore primario che misura 12 metri di lunghezza e pesa
 
 ## Triceratopo
 - **Taglia/Tipo**: Enorme bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des -1 Cos 3 Int -4 Sag 0 Car -3}
-- **Punti Ferita**: 108,  **Difesa:** 17,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 6 Des -1 Cos 3 Int -4 Sag 0 Car -3}
+- **Punti Ferita**: 108, **Difesa:** 17, **Iniziativa:** -1
 - **Movimento**: 15 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +8, Riflessi +4, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +8, Riflessi +4, Volontà +5}
 - **Sfida**: 5 (1800 PX)
 
 ***Carica Travolgente.*** Se il triceratopo si muove di almeno 6 metri diretto verso una creatura e la colpisce con un attacco di incornata durante lo stesso round, il bersaglio deve riuscire un Tiro Salvezza su Tempra DC 19 o cadere prono. Se il bersaglio è prono, il triceratopo può effettuare un attacco di pestone contro di lui come Azione Immediata.
@@ -24382,10 +24321,10 @@ Il triceratopo è un erbivoro irascibile e caparbio. Un tipico triceratopo è lu
 
 ## Divora Cervelli
 - **Taglia/Tipo**: Piccola aberrazione, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 6 Cos 5 Int 3 Sag 0 Car 3}
-- **Punti Ferita**: 186,  **Difesa:** 30,  **Iniziativa:** +6
+- **Caratt.**: {!}{For 1 Des 6 Cos 5 Int 3 Sag 0 Car 3}
+- **Punti Ferita**: 186, **Difesa:** 30, **Iniziativa:** +6
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +14, Riflessi +15, Volontà +9
+- **Tiri Salvez.**: {!}{{!}{Tempra +14, Riflessi +15, Volontà +9
 - **Imm. Danni**: Fuoco
 - **Immunità**: incantesimi dalle liste di magia Illusione e Charme
 - **Sensi**: Vista Cieca 18 m
@@ -24433,10 +24372,10 @@ Si dice che il giardino di Shayalia sia pieno di Divora Cervelli. Un Divora Cerv
 
 ## Dobi
 - **Taglia/Tipo**: Minuscola fatata, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des -1 Cos 2 Int -2 Sag 1 Car 3}
-- **Punti Ferita**: 15,  **Difesa:** 11,  **Iniziativa:** -1
+- **Caratt.**: {!}{For -3 Des -1 Cos 2 Int -2 Sag 1 Car 3}
+- **Punti Ferita**: 15, **Difesa:** 11, **Iniziativa:** -1
 - **Movimento**: 3 m, Nuotare 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Sensi**: Visione Crepuscolare 18 m
 - **Linguaggi**: comprende il Comune, ma non lo parla
 - **Imm. Danni**: al danno delle armi non magiche
@@ -24455,10 +24394,10 @@ Da *Viaggio nel primo mondo.* Romanzo di Federica Angeli
 
 ## Doppelganger
 - **Taglia/Tipo**: Media mostruosità (mutaforma), neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 4 Cos 2 Int 0 Sag 1 Car 2}
-- **Punti Ferita**: 70,  **Difesa:** 20,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 0 Des 4 Cos 2 Int 0 Sag 1 Car 2}
+- **Punti Ferita**: 70, **Difesa:** 20, **Iniziativa:** +4
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +7, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +7, Volontà +4}
 - **Comp.**: Ingannare +6, Percepire Emozioni +3
 - **Immunità**: affascinato
 - **Sensi**: Scurovisione 18 m
@@ -24490,8 +24429,6 @@ Preferiscono infiltrarsi in società complesse per accumulare ricchezza e potere
 
 Alcuni doppelganger amano i giochi politici, mentre altri cambiano continuamente razza, sesso e partner amorosi. Sono noti per le loro capacità di cambiare forma e per evitare la cattura. I più potenti possono assumere anche abilità e ricordi delle creature che impersonano.
 
-\rule
-
 I Draghi sono creature temibili, pericolose, antiche; rappresentano il potere stesso.
 
 Ogni Drago ha pieno accesso a tutti gli incantesimi di una specifica lista di magia a seconda del proprio colore.
@@ -24512,9 +24449,8 @@ I Draghi di Ljust sono errori di trasporto, magari perché il portale di Tàhil 
 
 **Tabella: accesso Lista di Magia per Draghi**
 
-	
 | **Colore** | **Lista** |
-| --- | --- |
+| — | — |
 | Bianco | Acqua |
 | Blu | Aria |
 | Giallo | Fuoco, Evocazione |
@@ -24537,7 +24473,7 @@ Ogni Drago a seconda dell'età ha uno o più poteri speciale casuali.
 Se è un Drago Cucciolo ha 1 potere casuale, 2 se è Giovane o Adulto e 3 se è Antico. In caso di poteri ripetuti non ripetere il tiro.
 
 | **3d6** | **Potere del Drago** |
-| --- | --- |
+| — | — |
 |
 | 3 | Ricarica veloce. Il Drago ricarica il soffio con 4-6. |
 | 4 | Agilità sorprendente. La Difesa del Drago aumenta di un ulteriore +4. |
@@ -24554,16 +24490,14 @@ Oh assassini possa Sumkjir sterminarvi
 Oh devastatori possa Nedraf rompervi le ossa!
 (imprecazioni popolari contro i Draghi)
 
-\rule
-
 **Draghi di Tàhil**
 
 ## Drago Bianco Antico
 - **Taglia/Tipo**: Mastodontica drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 0 Cos 8 Int 3 Sag 1 Car 2}
-- **Punti Ferita**: 407,  **Difesa:** 38,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 8 Des 0 Cos 8 Int 3 Sag 1 Car 2}
+- **Punti Ferita**: 407, **Difesa:** 38, **Iniziativa:** +3
 - **Movimento**: 12 m, nuoto 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +28, Riflessi +20, Volontà +21
+- **Tiri Salvez.**: {!}{{!}{Tempra +28, Riflessi +20, Volontà +21
 - **Comp.**: Furtività +6, Consapevolezza +13
 - **Imm. Danni**: Freddo, armi +1
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -24626,17 +24560,17 @@ Le loro tane sono caverne ghiacciate nelle montagne o scavate nei ghiacciai più
 I Draghi Bianchi hanno +1d6 nelle prove di magia e possono ignorare un dado tirato nella prova con la Lista dell'Acqua ed è immune al freddo.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Scudo di Fuoco
 - Tempesta di Ghiaccio
 - Tempesta di Nevischio
 
 ## Drago Bianco Adulto
 - **Taglia/Tipo**: Enorme drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 0 Cos 6 Int 2 Sag 1 Car 1}
-- **Punti Ferita**: 264,  **Difesa:** 29,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 6 Des 0 Cos 6 Int 2 Sag 1 Car 1}
+- **Punti Ferita**: 264, **Difesa:** 29, **Iniziativa:** +2
 - **Movimento**: 12 m, nuoto 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +19, Riflessi +13, Volontà +14
+- **Tiri Salvez.**: {!}{{!}{Tempra +19, Riflessi +13, Volontà +14
 - **Comp.**: Furtività +5, Consapevolezza +8
 - **Imm. Danni**: Freddo
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -24689,17 +24623,17 @@ Organizzazione: Solitario
 Vedi descrizione Drago Bianco Antico.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Scudo di Fuoco
 - Tempesta di Ghiaccio
 - Tempesta di Nevischio
 
 ## Drago Bianco Giovane
 - **Taglia/Tipo**: Grande drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 4 Int -2 Sag 0 Car 1}
-- **Punti Ferita**: 127,  **Difesa:** 20,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 4 Des 0 Cos 4 Int -2 Sag 0 Car 1}
+- **Punti Ferita**: 127, **Difesa:** 20, **Iniziativa:** +0
 - **Movimento**: 12 m, nuoto 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +6, Volontà +6}
+- **Tiri Salvez.**: {!}{Tempra +10, Riflessi +6, Volontà +6}
 - **Comp.**: Furtività +3, Consapevolezza +6
 - **Imm. Danni**: Freddo
 - **Sensi**: Scurovisione 36 m, Vista Cieca 9 m
@@ -24728,17 +24662,17 @@ Organizzazione: Solitario
 Vedi descrizione Drago Bianco Antico.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Scudo di Fuoco
 - Tempesta di Ghiaccio
 - Tempesta di Nevischio
 
 ## Drago Bianco Cucciolo
 - **Taglia/Tipo**: Media drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 0 Cos 2 Int -3 Sag 0 Car 0}
-- **Punti Ferita**: 51,  **Difesa:** 14,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 2 Des 0 Cos 2 Int -3 Sag 0 Car 0}
+- **Punti Ferita**: 51, **Difesa:** 14, **Iniziativa:** +0
 - **Movimento**: 9 m, nuoto 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +2, Consapevolezza +4
 - **Imm. Danni**: Freddo
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
@@ -24760,10 +24694,10 @@ Vedi descrizione Drago Bianco Antico.
 
 ## Drago Blu Antico
 - **Taglia/Tipo**: Mastodontica drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 9 Des 0 Cos 8 Int 4 Sag 3 Car 5}
-- **Punti Ferita**: 465,  **Difesa:** 42,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 9 Des 0 Cos 8 Int 4 Sag 3 Car 5}
+- **Punti Ferita**: 465, **Difesa:** 42, **Iniziativa:** +4
 - **Movimento**: 12 m, scavo 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +31, Riflessi +23, Volontà +26
+- **Tiri Salvez.**: {!}{{!}{Tempra +31, Riflessi +23, Volontà +26
 - **Comp.**: Furtività +7, Consapevolezza +17
 - **Imm. Danni**: Elettricità, armi +1
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -24830,17 +24764,17 @@ Non vanno d'accordo con i draghi viola che disprezzano per la scelta di aver rin
 I Draghi Blu hanno +1d6 nelle prove di magia e possono ignorare un dado tirato nella prova con la Lista dell'Aria ed è immune all'elettricità.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Nebbia mortale
 - Invocare il Fulmine
 - Tempesta di Ghiaccio
 
 ## Drago Blu Adulto
 - **Taglia/Tipo**: Enorme drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 7 Des 0 Cos 6 Int 3 Sag 2 Car 4}
-- **Punti Ferita**: 322,  **Difesa:** 33,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 7 Des 0 Cos 6 Int 3 Sag 2 Car 4}
+- **Punti Ferita**: 322, **Difesa:** 33, **Iniziativa:** +3
 - **Movimento**: 12 m, scavo 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +22, Riflessi +16, Volontà +18
+- **Tiri Salvez.**: {!}{{!}{Tempra +22, Riflessi +16, Volontà +18
 - **Comp.**: Furtività +5, Consapevolezza +13
 - **Imm. Danni**: Elettricità
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -24893,17 +24827,17 @@ Organizzazione: Solitario
 Vedi Descrizione Drago Blu Antico.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Nebbia mortale
 - Invocare il Fulmine
 - Tempesta di Ghiaccio
 
 ## Drago Blu Giovane
 - **Taglia/Tipo**: Enorme drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 0 Cos 4 Int 2 Sag 1 Car 3}
-- **Punti Ferita**: 184,  **Difesa:** 24,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 5 Des 0 Cos 4 Int 2 Sag 1 Car 3}
+- **Punti Ferita**: 184, **Difesa:** 24, **Iniziativa:** +2
 - **Movimento**: 12 m, scavo 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +13, Riflessi +9, Volontà +10
+- **Tiri Salvez.**: {!}{{!}{Tempra +13, Riflessi +9, Volontà +10
 - **Comp.**: Furtività +4, Consapevolezza +9
 - **Imm. Danni**: Elettricità
 - **Sensi**: Scurovisione 36 m, Vista Cieca 9 m
@@ -24932,17 +24866,17 @@ Organizzazione: Solitario
 Vedi Descrizione Drago Blu Antico.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Nebbia mortale
 - Invocare il Fulmine
 - Tempesta di Ghiaccio
 
 ## Drago Blu Cucciolo
 - **Taglia/Tipo**: Enorme drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 0 Cos 2 Int 1 Sag 0 Car 2}
-- **Punti Ferita**: 70,  **Difesa:** 16,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 0 Cos 2 Int 1 Sag 0 Car 2}
+- **Punti Ferita**: 70, **Difesa:** 16, **Iniziativa:** +1
 - **Movimento**: 9 m, scavo 5 metri, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +2, Consapevolezza +4
 - **Imm. Danni**: Elettricità
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
@@ -24964,10 +24898,10 @@ Vedi Descrizione Drago Blu Antico.
 
 ## Drago Giallo Antico
 - **Taglia/Tipo**: Mastodontica drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 10 Des 1 Cos 8 Int 3 Sag 2 Car 4}
-- **Punti Ferita**: 465,  **Difesa:** 43,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 10 Des 1 Cos 8 Int 3 Sag 2 Car 4}
+- **Punti Ferita**: 465, **Difesa:** 43, **Iniziativa:** +3
 - **Movimento**: 12 m, scavo 24 m, scalata 24, volo 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +31, Riflessi +24, Volontà +25
+- **Tiri Salvez.**: {!}{{!}{Tempra +31, Riflessi +24, Volontà +25
 - **Comp.**: Furtività +7, Consapevolezza +17
 - **Imm. Danni**: Fuoco, armi +1
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -25010,17 +24944,17 @@ Il Drago Giallo pur se intelligente è una macchina di morte e difficilmente sce
 Un Drago Giallo hanno +1d6 nelle prove di magia e possono ignorare un dado tirato nella prova con la Lista del Fuoco ed è immune al fuoco.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Creare Cibo e Acqua
 - Muro di Fuoco
 - Scudo di Fuoco
 
 ## Drago Nero Antico
 - **Taglia/Tipo**: Mastodontica drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 2 Cos 7 Int 3 Sag 2 Car 4}
-- **Punti Ferita**: 422,  **Difesa:** 42,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 8 Des 2 Cos 7 Int 3 Sag 2 Car 4}
+- **Punti Ferita**: 422, **Difesa:** 42, **Iniziativa:** +3
 - **Movimento**: 12 m, scalata 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +28, Riflessi +23, Volontà +23
+- **Tiri Salvez.**: {!}{{!}{Tempra +28, Riflessi +23, Volontà +23
 - **Comp.**: Furtività +9, Consapevolezza +16
 - **Imm. Danni**: Acido, armi +1
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -25091,7 +25025,7 @@ Il Drago Nero rappresentano i Tratti dell'egoismo e violenza odiando ogni forma 
 I Draghi neri hanno +1d6 nelle prove di magia e possono ignorare un dado tirato nella prova con la Lista di Necromanzia ed è immune all'acido.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Animare Morti
 - Creare Non Morti
 - Scagliare Maledizione
@@ -25100,10 +25034,10 @@ Ebbene si, il Drago Nero è l'unica creatura sulla Terra che può portare in vit
 
 ## Drago Nero Adulto
 - **Taglia/Tipo**: Enorme drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 2 Cos 5 Int 2 Sag 1 Car 3}
-- **Punti Ferita**: 338,  **Difesa:** 36,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 6 Des 2 Cos 5 Int 2 Sag 1 Car 3}
+- **Punti Ferita**: 338, **Difesa:** 36, **Iniziativa:** +2
 - **Movimento**: 12 m, scalata 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +22, Riflessi +19, Volontà +18
+- **Tiri Salvez.**: {!}{{!}{Tempra +22, Riflessi +19, Volontà +18
 - **Comp.**: Furtività +7, Consapevolezza +11
 - **Imm. Danni**: Acido
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -25158,17 +25092,17 @@ Organizzazione: Solitario
 Vedi Descrizione Drago Nero Antico.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Animare Morti
 - Creare Non Morti
 - Scagliare Maledizione
 
 ## Drago Nero Giovane
 - **Taglia/Tipo**: Grande drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 3 Int 1 Sag 0 Car 2}
-- **Punti Ferita**: 145,  **Difesa:** 23,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 2 Cos 3 Int 1 Sag 0 Car 2}
+- **Punti Ferita**: 145, **Difesa:** 23, **Iniziativa:** +2
 - **Movimento**: 12 m, scalata 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +9, Volontà +7}
+- **Tiri Salvez.**: {!}{Tempra +10, Riflessi +9, Volontà +7}
 - **Comp.**: Furtività +5, Consapevolezza +6
 - **Imm. Danni**: Acido
 - **Sensi**: Scurovisione 36 m, Vista Cieca 9 m
@@ -25199,17 +25133,17 @@ Organizzazione: Solitario
 Vedi Descrizione Drago Nero Antico.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Animare Morti
 - Creare Non Morti
 - Scagliare Maledizione
 
 ## Drago Nero Cucciolo
 - **Taglia/Tipo**: Media drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 2 Cos 1 Int 0 Sag 0 Car 1}
-- **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 2 Des 2 Cos 1 Int 0 Sag 0 Car 1}
+- **Punti Ferita**: 51, **Difesa:** 16, **Iniziativa:** +2
 - **Movimento**: 9 m, scalata 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Comp.**: Furtività +4, Consapevolezza +4
 - **Imm. Danni**: Acido
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
@@ -25233,10 +25167,10 @@ Vedi Descrizione Drago Nero Antico.
 
 ## Drago Porpora Antico
 - **Taglia/Tipo**: Mastodontica drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 3 Cos 4 Int 4 Sag 4 Car 4}
-- **Punti Ferita**: 428,  **Difesa:** 44,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 8 Des 3 Cos 4 Int 4 Sag 4 Car 4}
+- **Punti Ferita**: 428, **Difesa:** 44, **Iniziativa:** +4
 - **Movimento**: 12 m, scavare 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +26, Riflessi +25, Volontà +26
+- **Tiri Salvez.**: {!}{{!}{Tempra +26, Riflessi +25, Volontà +26
 - **Comp.**: Conoscenza Dungeon +8, Intimidazione +11, Percepire Emozioni +10, Consapevolezza + 15
 - **Imm. Danni**: Suono, armi +1
 - **Sensi**: Scurovisione 36 m, Senso Tellurico 72 m
@@ -25298,17 +25232,17 @@ E' forte e coraggioso, arrogante ma non sfrontato. Non ha paura di combattere se
 Un Drago Porpora ha +1d6 nelle prove di magia e può ignorare un dado tirato nella prova con la Lista della Terra, è immune al danno ed effetti sonori.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Freccia Acida di Restser
 - Passare Senza Tracce
 - Scolpire Pietra
 
 ## Drago Rosso Antico
 - **Taglia/Tipo**: Mastodontica drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 10 Des 0 Cos 9 Int 4 Sag 2 Car 6}
-- **Punti Ferita**: 490,  **Difesa:** 44,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 10 Des 0 Cos 9 Int 4 Sag 2 Car 6}
+- **Punti Ferita**: 490, **Difesa:** 44, **Iniziativa:** +4
 - **Movimento**: 12 m, scalata 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +33, Riflessi +24, Volontà +26
+- **Tiri Salvez.**: {!}{{!}{Tempra +33, Riflessi +24, Volontà +26
 - **Comp.**: Furtività +7, Consapevolezza +16
 - **Imm. Danni**: Fuoco, armi +1
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -25368,17 +25302,17 @@ Combattono sfruttando la loro mole, le ali, il morso artigli.. insomma tutto ci�
 Un Drago Rosso hanno +1d6 nelle prove di magia e possono ignorare un dado tirato nella prova con la Lista del Fuoco ed è immune al fuoco.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Palla di Fuoco
 - Nube Incendiaria
 - Muro di Fuoco
 
 ## Drago Rosso Adulto
 - **Taglia/Tipo**: Enorme drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 0 Cos 7 Int 3 Sag 1 Car 5}
-- **Punti Ferita**: 344,  **Difesa:** 34,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 8 Des 0 Cos 7 Int 3 Sag 1 Car 5}
+- **Punti Ferita**: 344, **Difesa:** 34, **Iniziativa:** +3
 - **Movimento**: 12 m, scalata 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +24, Riflessi +17, Volontà +18
+- **Tiri Salvez.**: {!}{{!}{Tempra +24, Riflessi +17, Volontà +18
 - **Comp.**: Furtività +6, Consapevolezza +13
 - **Imm. Danni**: Fuoco
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -25433,17 +25367,17 @@ Organizzazione: Solitario
 Vedi Descrizione Drago Rosso Antico.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Palla di Fuoco
 - Nube Incendiaria
 - Muro di Fuoco
 
 ## Drago Rosso Giovane
 - **Taglia/Tipo**: Grande drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 0 Cos 5 Int 2 Sag 0 Car 4}
-- **Punti Ferita**: 205,  **Difesa:** 25,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 6 Des 0 Cos 5 Int 2 Sag 0 Car 4}
+- **Punti Ferita**: 205, **Difesa:** 25, **Iniziativa:** +2
 - **Movimento**: 12 m, scalata 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +15, Riflessi +10, Volontà +10
+- **Tiri Salvez.**: {!}{{!}{Tempra +15, Riflessi +10, Volontà +10
 - **Comp.**: Furtività +4, Consapevolezza +8
 - **Imm. Danni**: Fuoco
 - **Sensi**: Scurovisione 36 m, Vista Cieca 9 m
@@ -25473,17 +25407,17 @@ Organizzazione: Solitario
 Vedi Descrizione Drago Rosso Antico.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Palla di Fuoco
 - Nube Incendiaria
 - Muro di Fuoco
 
 ## Drago Rosso Cucciolo
 - **Taglia/Tipo**: Media drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 3 Int 1 Sag 0 Car 2}
-- **Punti Ferita**: 89,  **Difesa:** 17,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 4 Des 0 Cos 3 Int 1 Sag 0 Car 2}
+- **Punti Ferita**: 89, **Difesa:** 17, **Iniziativa:** +1
 - **Movimento**: 9 m, scalata 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +4, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +4, Volontà +4}
 - **Comp.**: Furtività +2, Consapevolezza +4
 - **Imm. Danni**: Fuoco
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
@@ -25504,10 +25438,10 @@ Vedi Descrizione Drago Rosso Antico.
 
 ## Drago Verde Antico
 - **Taglia/Tipo**: Mastodontica drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 1 Cos 7 Int 5 Sag 3 Car 4}
-- **Punti Ferita**: 441,  **Difesa:** 42,  **Iniziativa:** +5
+- **Caratt.**: {!}{For 8 Des 1 Cos 7 Int 5 Sag 3 Car 4}
+- **Punti Ferita**: 441, **Difesa:** 42, **Iniziativa:** +5
 - **Movimento**: 12 m, nuoto 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +29, Riflessi +23, Volontà +25
+- **Tiri Salvez.**: {!}{{!}{Tempra +29, Riflessi +23, Volontà +25
 - **Comp.**: Furtività +8, Ingannare +11, Percepire Emozioni +10, Consapevolezza + 15
 - **Imm. Danni**: Veleno, armi +1
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -25572,17 +25506,17 @@ Tra i tanti draghi quello verde è forse quello che farà parlare gli avventurie
 I Draghi Verdi hanno +1d6 nelle prove di magia e possono ignorare un dado tirato nella prova con la Lista di Animali e Piante ed è immune i Veleni sia a quelli magici che naturali.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Guscio Anti-Vita
 - Localizza Animali e Piante
 - Rimuovi Veleno
 
 ## Drago Verde Adulto
 - **Taglia/Tipo**: Enorme drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 1 Cos 5 Int 4 Sag 2 Car 3}
-- **Punti Ferita**: 300,  **Difesa:** 33,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 6 Des 1 Cos 5 Int 4 Sag 2 Car 3}
+- **Punti Ferita**: 300, **Difesa:** 33, **Iniziativa:** +4
 - **Movimento**: 12 m, nuoto 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +20, Riflessi +16, Volontà +17
+- **Tiri Salvez.**: {!}{{!}{Tempra +20, Riflessi +16, Volontà +17
 - **Comp.**: Furtività +6, Ingannare +8, Percepire Emozioni +7, Consapevolezza +12
 - **Imm. Danni**: Veleno
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -25637,17 +25571,17 @@ Organizzazione: Solitario
 Vedi Descrizione Drago Verde Antico.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Guscio Anti-Vita
 - Localizza Animali e Piante
 - Rimuovi Veleno
 
 ## Drago Verde Giovane
 - **Taglia/Tipo**: Grande drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 1 Cos 3 Int 3 Sag 1 Car 2}
-- **Punti Ferita**: 163,  **Difesa:** 23,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 4 Des 1 Cos 3 Int 3 Sag 1 Car 2}
+- **Punti Ferita**: 163, **Difesa:** 23, **Iniziativa:** +3
 - **Movimento**: 12 m, nuoto 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +11, Riflessi +9, Volontà +9
+- **Tiri Salvez.**: {!}{{!}{Tempra +11, Riflessi +9, Volontà +9
 - **Comp.**: Furtività +4, Ingannare +5, Consapevolezza +7
 - **Imm. Danni**: Veleno
 - **Sensi**: Scurovisione 36 m, Vista Cieca 9 m
@@ -25678,17 +25612,17 @@ Organizzazione: Solitario
 Vedi Descrizione Drago Verde Antico.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Guscio Anti-Vita
 - Localizza Animali e Piante
 - Rimuovi Veleno
 
 ## Drago Verde Cucciolo
 - **Taglia/Tipo**: Media drago, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 1 Cos 1 Int 2 Sag 0 Car 1}
-- **Punti Ferita**: 51,  **Difesa:** 15,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 2 Des 1 Cos 1 Int 2 Sag 0 Car 1}
+- **Punti Ferita**: 51, **Difesa:** 15, **Iniziativa:** +2
 - **Movimento**: 9 m, nuoto 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +3, Consapevolezza +4
 - **Imm. Danni**: Veleno
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
@@ -25710,8 +25644,6 @@ Organizzazione: Solitario
 **Descrizione**
 Vedi Descrizione Drago Verde Antico.
 
-\rule
-
 **Draghi di Ljust**
 
 Pochissimi draghi buoni o di Ljust come vengono chiamati, sono presenti nella Terra.
@@ -25719,10 +25651,10 @@ Elysan è probabilmente il più noto e potente, un antico drago d'argento.
 
 ## Drago di Argento Antico
 - **Taglia/Tipo**: Mastodontica drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 10 Des 0 Cos 9 Int 4 Sag 2 Car 6}
-- **Punti Ferita**: 470,  **Difesa:** 42,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 10 Des 0 Cos 9 Int 4 Sag 2 Car 6}
+- **Punti Ferita**: 470, **Difesa:** 42, **Iniziativa:** +4
 - **Movimento**: 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +32, Riflessi +23, Volontà +25
+- **Tiri Salvez.**: {!}{{!}{Tempra +32, Riflessi +23, Volontà +25
 - **Comp.**: Arcana +11, Furtività +7, Consapevolezza +16, Storia +11
 - **Imm. Danni**: Freddo, armi +1
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -25781,17 +25713,17 @@ Organizzazione: Solitario
 Tra tutti i draghi, quelli d'argento sono i più coraggiosi, e si attengono ad un codice cavalleresco che impone loro di aiutare i deboli, sconfiggere il male e comportarsi in modo onorevole.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Lentezza
 - Fabbricare
 - Sogno
 
 ## Drago di Argento Adulto
 - **Taglia/Tipo**: Enorme drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 0 Cos 7 Int 3 Sag 1 Car 5}
-- **Punti Ferita**: 325,  **Difesa:** 33,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 8 Des 0 Cos 7 Int 3 Sag 1 Car 5}
+- **Punti Ferita**: 325, **Difesa:** 33, **Iniziativa:** +3
 - **Movimento**: 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +23, Riflessi +16, Volontà +17
+- **Tiri Salvez.**: {!}{{!}{Tempra +23, Riflessi +16, Volontà +17
 - **Comp.**: Arcana +8, Furtività +5, Consapevolezza +11, Storia +8
 - **Imm. Danni**: Freddo
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -25850,17 +25782,17 @@ Organizzazione: Solitario
 Tra tutti i draghi, quelli d'argento sono i più coraggiosi, e si attengono ad un codice cavalleresco che impone loro di aiutare i deboli, sconfiggere il male e comportarsi in modo onorevole.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Lentezza
 - Fabbricare
 - Sogno
 
 ## Drago di Argento Giovane
 - **Taglia/Tipo**: Grande drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 0 Cos 5 Int 2 Sag 0 Car 4}
-- **Punti Ferita**: 186,  **Difesa:** 24,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 6 Des 0 Cos 5 Int 2 Sag 0 Car 4}
+- **Punti Ferita**: 186, **Difesa:** 24, **Iniziativa:** +2
 - **Movimento**: 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +14, Riflessi +9, Volontà +9
+- **Tiri Salvez.**: {!}{{!}{Tempra +14, Riflessi +9, Volontà +9
 - **Comp.**: Arcana +6, Furtività +4, Consapevolezza +8, Storia +6
 - **Imm. Danni**: Freddo
 - **Sensi**: Scurovisione 36 m, Vista Cieca 9 m
@@ -25893,17 +25825,17 @@ Organizzazione: Solitario
 Tra tutti i draghi, quelli d'argento sono i più coraggiosi, e si attengono ad un codice cavalleresco che impone loro di aiutare i deboli, sconfiggere il male e comportarsi in modo onorevole.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Lentezza
 - Fabbricare
 - Sogno
 
 ## Drago di Argento Cucciolo
 - **Taglia/Tipo**: Media drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 3 Int 1 Sag 0 Car 2}
-- **Punti Ferita**: 52,  **Difesa:** 14,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 4 Des 0 Cos 3 Int 1 Sag 0 Car 2}
+- **Punti Ferita**: 52, **Difesa:** 14, **Iniziativa:** +1
 - **Movimento**: 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +2, Consapevolezza +4
 - **Imm. Danni**: Freddo
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
@@ -25929,10 +25861,10 @@ Tra tutti i draghi, quelli d'argento sono i più coraggiosi, e si attengono ad u
 
 ## Drago di Bronzo Antico
 - **Taglia/Tipo**: Mastodontica drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 9 Des 0 Cos 8 Int 4 Sag 3 Car 5}
-- **Punti Ferita**: 446,  **Difesa:** 41,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 9 Des 0 Cos 8 Int 4 Sag 3 Car 5}
+- **Punti Ferita**: 446, **Difesa:** 41, **Iniziativa:** +4
 - **Movimento**: 12 m, nuoto 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +30, Riflessi +22, Volontà +25
+- **Tiri Salvez.**: {!}{{!}{Tempra +30, Riflessi +22, Volontà +25
 - **Comp.**: Furtività +7, Percepire Emozioni +10, Consapevolezza +17
 - **Imm. Danni**: Elettricità, armi +1
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -25991,16 +25923,16 @@ Organizzazione: Solitario
 I draghi di bronzo sono noti per allearsi con viaggiatori ed avventurieri se causa e ricompensa sono giuste e adeguate
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Globo di Invulnerabilità
 - Libertà di Movimento
 
 ## Drago di Bronzo Adulto
 - **Taglia/Tipo**: Enorme drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 7 Des 0 Cos 6 Int 3 Sag 2 Car 4}
-- **Punti Ferita**: 303,  **Difesa:** 32,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 7 Des 0 Cos 6 Int 3 Sag 2 Car 4}
+- **Punti Ferita**: 303, **Difesa:** 32, **Iniziativa:** +3
 - **Movimento**: 12 m, nuoto 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +21, Riflessi +15, Volontà +17
+- **Tiri Salvez.**: {!}{{!}{Tempra +21, Riflessi +15, Volontà +17
 - **Comp.**: Furtività +5, Percepire Emozioni +7, Consapevolezza +12
 - **Imm. Danni**: Elettricità
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -26061,16 +25993,16 @@ Organizzazione: Solitario
 I draghi di bronzo sono noti per allearsi con viaggiatori ed avventurieri se causa e ricompensa sono giuste e adeguate
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Globo di Invulnerabilità
 - Libertà di Movimento
 
 ## Drago di Bronzo Giovane
 - **Taglia/Tipo**: Grande drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 0 Cos 4 Int 2 Sag 1 Car 3}
-- **Punti Ferita**: 165,  **Difesa:** 22,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 5 Des 0 Cos 4 Int 2 Sag 1 Car 3}
+- **Punti Ferita**: 165, **Difesa:** 22, **Iniziativa:** +2
 - **Movimento**: 12 m, nuoto 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +12, Riflessi +8, Volontà +9
+- **Tiri Salvez.**: {!}{{!}{Tempra +12, Riflessi +8, Volontà +9
 - **Comp.**: Furtività +3, Percepire Emozioni +4, Consapevolezza +7
 - **Imm. Danni**: Elettricità
 - **Sensi**: Scurovisione 36 m, Vista Cieca 9 m
@@ -26105,16 +26037,16 @@ Organizzazione: Solitario
 I draghi di bronzo sono noti per allearsi con viaggiatori ed avventurieri se causa e ricompensa sono giuste e adeguate
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Globo di Invulnerabilità
 - Libertà di Movimento
 
 ## Drago di Bronzo Cucciolo
 - **Taglia/Tipo**: Media drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 0 Cos 2 Int 1 Sag 0 Car 2}
-- **Punti Ferita**: 51,  **Difesa:** 14,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 0 Cos 2 Int 1 Sag 0 Car 2}
+- **Punti Ferita**: 51, **Difesa:** 14, **Iniziativa:** +1
 - **Movimento**: 9 m, nuoto 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +2, Consapevolezza +4
 - **Imm. Danni**: Elettricità
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
@@ -26143,10 +26075,10 @@ I draghi di bronzo sono noti per allearsi con viaggiatori ed avventurieri se cau
 
 ## Drago d'Oro Antico
 - **Taglia/Tipo**: Mastodontica drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 10 Des 2 Cos 9 Int 4 Sag 3 Car 9}
-- **Punti Ferita**: 490,  **Difesa:** 46,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 10 Des 2 Cos 9 Int 4 Sag 3 Car 9}
+- **Punti Ferita**: 490, **Difesa:** 46, **Iniziativa:** +4
 - **Movimento**: 12 m, nuoto 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +33, Riflessi +26, Volontà +27
+- **Tiri Salvez.**: {!}{{!}{Tempra +33, Riflessi +26, Volontà +27
 - **Comp.**: Furtività +9, Percepire Emozioni +10, Consapevolezza +17, Ingannare +16
 - **Imm. Danni**: Fuoco, armi +1
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -26205,17 +26137,17 @@ Organizzazione: Solitario
 I draghi d'oro sono l'emblema della virtù. Gli altri draghi di Ljust li riveriscono come agenti delle potenze divine e membri esemplari della razza draconica, e spesso li cercano per consigli o aiuto.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Guarigione
 - Ristorare Superiore
 - Tentacoli Neri
 
 ## Drago d'Oro Adulto
 - **Taglia/Tipo**: Enorme drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 2 Cos 7 Int 3 Sag 2 Car 7}
-- **Punti Ferita**: 344,  **Difesa:** 36,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 8 Des 2 Cos 7 Int 3 Sag 2 Car 7}
+- **Punti Ferita**: 344, **Difesa:** 36, **Iniziativa:** +3
 - **Movimento**: 12 m, nuoto 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +24, Riflessi +19, Volontà +19
+- **Tiri Salvez.**: {!}{{!}{Tempra +24, Riflessi +19, Volontà +19
 - **Comp.**: Furtività +8, Percepire Emozioni +8, Consapevolezza +14, Ingannare +13
 - **Imm. Danni**: Fuoco
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -26278,17 +26210,17 @@ Organizzazione: Solitario
 I draghi d'oro sono l'emblema della virtù. Gli altri draghi di Ljust li riveriscono come agenti delle potenze divine e membri esemplari della razza draconica, e spesso li cercano per consigli o aiuto.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Guarigione
 - Ristorare Superiore
 - Tentacoli Neri
 
 ## Drago d'Oro Giovane
 - **Taglia/Tipo**: Grande drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 2 Cos 5 Int 3 Sag 1 Car 5}
-- **Punti Ferita**: 205,  **Difesa:** 27,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 6 Des 2 Cos 5 Int 3 Sag 1 Car 5}
+- **Punti Ferita**: 205, **Difesa:** 27, **Iniziativa:** +3
 - **Movimento**: 12 m, nuoto 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +15, Riflessi +12, Volontà +11
+- **Tiri Salvez.**: {!}{{!}{Tempra +15, Riflessi +12, Volontà +11
 - **Comp.**: Furtività +6, Percepire Emozioni +5, Consapevolezza +9, Ingannare +9
 - **Imm. Danni**: Fuoco
 - **Sensi**: Scurovisione 36 m, Vista Cieca 9 m
@@ -26323,17 +26255,17 @@ Organizzazione: Solitario
 I draghi d'oro sono l'emblema della virtù. Gli altri draghi di Ljust li riveriscono come agenti delle potenze divine e membri esemplari della razza draconica, e spesso li cercano per consigli o aiuto.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Guarigione
 - Ristorare Superiore
 - Tentacoli Neri
 
 ## Drago d'Oro Cucciolo
 - **Taglia/Tipo**: Media drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 3 Int 2 Sag 0 Car 3}
-- **Punti Ferita**: 70,  **Difesa:** 18,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 2 Cos 3 Int 2 Sag 0 Car 3}
+- **Punti Ferita**: 70, **Difesa:** 18, **Iniziativa:** +2
 - **Movimento**: 9 m, nuoto 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +5, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +5, Volontà +3}
 - **Comp.**: Furtività +4, Consapevolezza +4
 - **Imm. Danni**: Fuoco
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
@@ -26361,10 +26293,10 @@ I draghi d'oro sono l'emblema della virtù. Gli altri draghi di Ljust li riveris
 
 ## Drago di Ottone Antico
 - **Taglia/Tipo**: Mastodontica drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 0 Cos 7 Int 3 Sag 2 Car 4}
-- **Punti Ferita**: 403,  **Difesa:** 38,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 8 Des 0 Cos 7 Int 3 Sag 2 Car 4}
+- **Punti Ferita**: 403, **Difesa:** 38, **Iniziativa:** +3
 - **Movimento**: 12 m, scavo 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +27, Riflessi +20, Volontà +22
+- **Tiri Salvez.**: {!}{{!}{Tempra +27, Riflessi +20, Volontà +22
 - **Imm. Danni**: Fuoco, armi +1
 - **Comp.**: Consapevolezza +14
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -26421,17 +26353,17 @@ Organizzazione: Solitario
 Ottimi conversatori, i draghi d'ottone preferiscono parlare invece che combattere. I draghi d'ottone fanno la tana vicino agli insediamenti umanoidi, dove possono udire le notizie e i pettegolezzi più recenti.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Visione del Vero
 - Conoscenza delle Leggende
 - Scrutare
 
 ## Drago d'Ottone Adulto
 - **Taglia/Tipo**: Enorme drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 0 Cos 5 Int 2 Sag 1 Car 3}
-- **Punti Ferita**: 262,  **Difesa:** 29,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 6 Des 0 Cos 5 Int 2 Sag 1 Car 3}
+- **Punti Ferita**: 262, **Difesa:** 29, **Iniziativa:** +2
 - **Movimento**: 12 m, scavo 9 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +18, Riflessi +13, Volontà +14
+- **Tiri Salvez.**: {!}{{!}{Tempra +18, Riflessi +13, Volontà +14
 - **Imm. Danni**: Fuoco
 - **Comp.**: Furtività +5, Consapevolezza +11, Ingannare +8, Storia +7
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -26486,17 +26418,17 @@ Organizzazione: Solitario
 Ottimi conversatori, i draghi d'ottone preferiscono parlare invece che combattere. I draghi d'ottone fanno la tana vicino agli insediamenti umanoidi, dove possono udire le notizie e i pettegolezzi più recenti.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Visione del Vero
 - Conoscenza delle Leggende
 - Scrutare
 
 ## Drago d'Ottone Giovane
 - **Taglia/Tipo**: Grande drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 3 Int 1 Sag 0 Car 2}
-- **Punti Ferita**: 126,  **Difesa:** 20,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 4 Des 0 Cos 3 Int 1 Sag 0 Car 2}
+- **Punti Ferita**: 126, **Difesa:** 20, **Iniziativa:** +1
 - **Movimento**: 12 m, scavo 6 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +9, Riflessi +6, Volontà +6}
+- **Tiri Salvez.**: {!}{Tempra +9, Riflessi +6, Volontà +6}
 - **Imm. Danni**: Fuoco
 - **Comp.**: Furtività +3, Consapevolezza +6, Ingannare +5
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
@@ -26527,17 +26459,17 @@ Organizzazione: Solitario
 Ottimi conversatori, i draghi d'ottone preferiscono parlare invece che combattere. I draghi d'ottone fanno la tana vicino agli insediamenti umanoidi, dove possono udire le notizie e i pettegolezzi più recenti.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Visione del Vero
 - Conoscenza delle Leggende
 - Scrutare
 
 ## Drago di Ottone Cucciolo
 - **Taglia/Tipo**: Media drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 0 Cos 1 Int 0 Sag 0 Car 1}
-- **Punti Ferita**: 33,  **Difesa:** 13,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 2 Des 0 Cos 1 Int 0 Sag 0 Car 1}
+- **Punti Ferita**: 33, **Difesa:** 13, **Iniziativa:** +0
 - **Movimento**: 9 m, scavo 5 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Imm. Danni**: Fuoco
 - **Comp.**: Furtività +2, Consapevolezza +4
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
@@ -26563,10 +26495,10 @@ Ottimi conversatori, i draghi d'ottone preferiscono parlare invece che combatter
 
 ## Drago di Rame Antico
 - **Taglia/Tipo**: Mastodontica drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 1 Cos 7 Int 5 Sag 3 Car 4}
-- **Punti Ferita**: 422,  **Difesa:** 41,  **Iniziativa:** +5
+- **Caratt.**: {!}{For 8 Des 1 Cos 7 Int 5 Sag 3 Car 4}
+- **Punti Ferita**: 422, **Difesa:** 41, **Iniziativa:** +5
 - **Movimento**: 12 m, scalata 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +28, Riflessi +22, Volontà +24
+- **Tiri Salvez.**: {!}{{!}{Tempra +28, Riflessi +22, Volontà +24
 - **Comp.**: Furtività +8, Ingannare +11, Consapevolezza +17
 - **Imm. Danni**: Acido, armi +1
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -26625,17 +26557,17 @@ Organizzazione: Solitario
 Questo drago capriccioso durante il combattimento cerca di ostacolare e frustrare i suoi nemici.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Barriera di Lame
 - Muro di Forza
 - Scudo di Fuoco
 
 ## Drago di Rame Adulto
 - **Taglia/Tipo**: Enorme drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 1 Cos 5 Int 4 Sag 2 Car 3}
-- **Punti Ferita**: 281,  **Difesa:** 31,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 6 Des 1 Cos 5 Int 4 Sag 2 Car 3}
+- **Punti Ferita**: 281, **Difesa:** 31, **Iniziativa:** +4
 - **Movimento**: 12 m, scalata 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +19, Riflessi +15, Volontà +16
+- **Tiri Salvez.**: {!}{{!}{Tempra +19, Riflessi +15, Volontà +16
 - **Comp.**: Furtività +6, Ingannare +8, Consapevolezza +12
 - **Imm. Danni**: Acido
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -26690,17 +26622,17 @@ Organizzazione: Solitario
 Questo drago capriccioso durante il combattimento cerca di ostacolare e frustrare i suoi nemici.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Barriera di Lame
 - Muro di Forza
 - Scudo di Fuoco
 
 ## Drago di Rame Giovane
 - **Taglia/Tipo**: Grande drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 1 Cos 3 Int 3 Sag 1 Car 2}
-- **Punti Ferita**: 145,  **Difesa:** 22,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 4 Des 1 Cos 3 Int 3 Sag 1 Car 2}
+- **Punti Ferita**: 145, **Difesa:** 22, **Iniziativa:** +3
 - **Movimento**: 12 m, scalata 12 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +8, Volontà +8}
+- **Tiri Salvez.**: {!}{Tempra +10, Riflessi +8, Volontà +8}
 - **Comp.**: Furtività +4, Ingannare +5, Consapevolezza +7
 - **Imm. Danni**: Acido
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -26733,17 +26665,17 @@ Organizzazione: Solitario
 Questo drago capriccioso durante il combattimento cerca di ostacolare e frustrare i suoi nemici.
 **Incantesimi**
 | Gli incantesimi preferiti di questo Drago sono: |
-| --- |
+| — |
 - Barriera di Lame
 - Muro di Forza
 - Scudo di Fuoco
 
 ## Drago di Rame Cucciolo
 - **Taglia/Tipo**: Media drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 1 Cos 1 Int 2 Sag 0 Car 1}
-- **Punti Ferita**: 33,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 2 Des 1 Cos 1 Int 2 Sag 0 Car 1}
+- **Punti Ferita**: 33, **Difesa:** 14, **Iniziativa:** +2
 - **Movimento**: 9 m, scalata 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +3, Ingannare +3, Consapevolezza +4
 - **Imm. Danni**: Acido
 - **Sensi**: Scurovisione 36 m, Vista Cieca 18 m
@@ -26771,10 +26703,10 @@ Questo drago capriccioso durante il combattimento cerca di ostacolare e frustrar
 
 ## Tàhil
 - **Taglia/Tipo**: Colossale drago, Patrono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 10 Des 0 Cos 10 Int 8 Sag 8 Car 9}
-- **Punti Ferita**: 615,  **Difesa:** 52,  **Iniziativa:** +8
+- **Caratt.**: {!}{For 10 Des 0 Cos 10 Int 8 Sag 8 Car 9}
+- **Punti Ferita**: 615, **Difesa:** 52, **Iniziativa:** +8
 - **Movimento**: 20 metri, volare 20 metri
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +40, Riflessi +30, Volontà +38
+- **Tiri Salvez.**: {!}{{!}{Tempra +40, Riflessi +30, Volontà +38
 - **Comp.**: tutte +18
 - **Imm. Danni**: Freddo, Elettricità, Fuoco, Acido, Veleno, Suono, armi +3
 - **Immunità**: affascinato, paralizzato, affaticato, spaventato
@@ -26839,10 +26771,10 @@ Tàhil è il Patrono dei Draghi incarnato. Nulla resiste alla sua furia, follia,
 
 ## Drider
 - **Taglia/Tipo**: Grande mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 3 Cos 4 Int 1 Sag 2 Car 1}
-- **Punti Ferita**: 127,  **Difesa:** 23,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 3 Des 3 Cos 4 Int 1 Sag 2 Car 1}
+- **Punti Ferita**: 127, **Difesa:** 23, **Iniziativa:** +3
 - **Movimento**: 9 m, scalata 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +9, Volontà +8
+- **Tiri Salvez.**: {!}{{!}{Tempra +10, Riflessi +9, Volontà +8
 - **Comp.**: Furtività +9, Consapevolezza +5
 - **Sensi**: Scurovisione 36 m
 - **Linguaggi**: Elfico, Linguaggio delle Profondità
@@ -26888,10 +26820,10 @@ I drider sono sessualmente dimorfici. La parte inferiore da ragno del corpo di u
 
 ## Driade
 - **Taglia/Tipo**: Media fatato, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 1 Cos 0 Int 2 Sag 2 Car 4}
-- **Punti Ferita**: 33,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 0 Des 1 Cos 0 Int 2 Sag 2 Car 4}
+- **Punti Ferita**: 33, **Difesa:** 14, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +5, Consapevolezza +4
 - **Sensi**: Scurovisione 18
 - **Linguaggi**: Elfico, Silvano
@@ -27023,10 +26955,10 @@ Se il Tiro Salvezza riesce, il bersaglio subisce la metà del danno contundente 
 
 ## Ettercap
 - **Taglia/Tipo**: Media mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 2 Cos 1 Int -2 Sag 1 Car -2}
-- **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 2 Des 2 Cos 1 Int -2 Sag 1 Car -2}
+- **Punti Ferita**: 51, **Difesa:** 16, **Iniziativa:** +2
 - **Movimento**: 9 m, scalata 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Comp.**: Furtività +4, Consapevolezza +3, Sopravvivenza +3
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 2 (450 PX)
@@ -27062,10 +26994,10 @@ Gli ettercap non sono coraggiosi, ma le loro trappole spesso impediscono al nemi
 
 ## Ettin
 - **Taglia/Tipo**: Grande gigante, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des -1 Cos 3 Int -2 Sag 0 Car -1}
-- **Punti Ferita**: 89,  **Difesa:** 16,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 5 Des -1 Cos 3 Int -2 Sag 0 Car -1}
+- **Punti Ferita**: 89, **Difesa:** 16, **Iniziativa:** -1
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +3, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +3, Volontà +4}
 - **Comp.**: Consapevolezza +4
 - **Sensi**: percezione tellurica 18 m
 - **Linguaggi**: Gigante, Goblinoide
@@ -27101,10 +27033,10 @@ In genere formano delle coppie riproduttive per allevare la prole solo per brevi
 
 ## Fantasma
 - **Taglia/Tipo**: Media non morto, qualsiasi tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 1 Cos 0 Int 0 Sag 1 Car 3}
-- **Punti Ferita**: 87,  **Difesa:** 18,  **Iniziativa:** +1
+- **Caratt.**: {!}{For -2 Des 1 Cos 0 Int 0 Sag 1 Car 3}
+- **Punti Ferita**: 87, **Difesa:** 18, **Iniziativa:** +1
 - **Movimento**: 0 m, volo 12 m, Fluttuare
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +5, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +5, Volontà +5}
 - **Res. Danni**: Acido, Elettricità, Fuoco, Suono, Veleno; da armi non magiche
 - **Immunità**: affascinato, afferrato, intralciato, paralizzato, pietrificato, prono, affaticato, spaventato, sanguinamento
 - **Sensi**: Scurovisione 18 m
@@ -27144,10 +27076,10 @@ Gli oggetti originali vengono lasciati indietro, proprio come le spoglie fisiche
 
 ## Fauci Gorgoglianti
 - **Taglia/Tipo**: Media aberrazione, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des -1 Cos 3 Int -4 Sag 0 Car -2}
-- **Punti Ferita**: 52,  **Difesa:** 13,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 0 Des -1 Cos 3 Int -4 Sag 0 Car -2}
+- **Punti Ferita**: 52, **Difesa:** 13, **Iniziativa:** -1
 - **Movimento**: 3 m, nuoto 3 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +3}
 - **Immunità**: prono
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 2 (450 PX)
@@ -27175,10 +27107,10 @@ Disgustosa, nauseante e affamata: queste sono le uniche parole che descrivono in
 
 ## Fenice
 - **Taglia/Tipo**: Mastodontica celestiale, Coraggioso, Protettivo, Buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 6 Cos 5 Int 5 Sag 6 Car 6}
-- **Punti Ferita**: 300,  **Difesa:** 38,  **Iniziativa:** +6
+- **Caratt.**: {!}{For 8 Des 6 Cos 5 Int 5 Sag 6 Car 6}
+- **Punti Ferita**: 300, **Difesa:** 38, **Iniziativa:** +6
 - **Movimento**: 9 m, volare 27 m (buono)
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +20, Riflessi +21, Volontà +21
+- **Tiri Salvez.**: {!}{{!}{Tempra +20, Riflessi +21, Volontà +21
 - **Imm. Danni**: Fuoco, Luce, Veleno, armi +1
 - **Immunità**: afferrato, intralciato, paralizzato, pietrificato, prono, privo di sensi, affaticato, sanguinamento
 - **Sensi**: Scurovisione 18 m, Visione Crepuscolare 18 m
@@ -27229,10 +27161,10 @@ La leggenda racconta che le fenici si generino quando un Cavaliere di Sumkjir o 
 
 ## Fioritura Ossea
 - **Taglia/Tipo**: Grande non morto, non allineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 2 Cos 4 Int -2 Sag -2 Car -3}
-- **Punti Ferita**: 127,  **Difesa:** 22,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 3 Des 2 Cos 4 Int -2 Sag -2 Car -3}
+- **Punti Ferita**: 127, **Difesa:** 22, **Iniziativa:** +2
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +8, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +10, Riflessi +8, Volontà +4}
 - **Imm. Danni**: Veleno
 - **Res. Danni**: perforante, tagliente, Veleno, da Luce
 - **Immunità**: affaticato, sanguinamento, rallentato, lentezza
@@ -27267,10 +27199,10 @@ Le Fioriture Ossee sono creature morte nel fitto della foresta per i più dispar
 
 ## Fungo Stridente
 - **Taglia/Tipo**: Media pianta, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -5 Des -5 Cos 0 Int -5 Sag -4 Car -5}
-- **Punti Ferita**: 15,  **Difesa:** 7,  **Iniziativa:** -5
+- **Caratt.**: {!}{For -5 Des -5 Cos 0 Int -5 Sag -4 Car -5}
+- **Punti Ferita**: 15, **Difesa:** 7, **Iniziativa:** -5
 - **Movimento**: 0 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Immunità**: accecato, assordato, spaventato
 - **Sensi**: Vista Cieca 9 m (cieco oltre questo raggio)
 - **Sfida**: 0 (10 PX)
@@ -27290,10 +27222,10 @@ Si racconta di cuochi delle profondità specializzati nel cuocere questi funghi 
 
 ## Fungo Violetto
 - **Taglia/Tipo**: Media pianta, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des -5 Cos 0 Int -5 Sag -4 Car -5}
-- **Punti Ferita**: 19,  **Difesa:** 7,  **Iniziativa:** -5
+- **Caratt.**: {!}{For -4 Des -5 Cos 0 Int -5 Sag -4 Car -5}
+- **Punti Ferita**: 19, **Difesa:** 7, **Iniziativa:** -5
 - **Movimento**: 2 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Immunità**: accecato, assordato, spaventato
 - **Sensi**: Vista Cieca 9 m (cieco oltre questo raggio)
 - **Sfida**: 1/4 (50 PX)
@@ -27323,10 +27255,10 @@ Un fungo viola è alto 1,2 metri e pesa 25 kg.
 
 ## Fuoco Fatuo
 - **Taglia/Tipo**: Minuscola non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -5 Des 9 Cos 0 Int 1 Sag 2 Car 0}
-- **Punti Ferita**: 51,  **Difesa:** 23,  **Iniziativa:** +9
+- **Caratt.**: {!}{For -5 Des 9 Cos 0 Int 1 Sag 2 Car 0}
+- **Punti Ferita**: 51, **Difesa:** 23, **Iniziativa:** +9
 - **Movimento**: 0 m, volo 15 m, Fluttuare
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +11, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +11, Volontà +4}
 - **Res. Danni**: Acido, Veleno, Freddo, Fuoco, da Vuoto, Suono; armi che non siano magiche
 - **Immunità**: afferrato, intralciato, paralizzato, privo di sensi, prono, affaticato, sanguinamento
 - **Sensi**: Scurovisione 36 m
@@ -27366,10 +27298,10 @@ I fuochi fatui non hanno età e sono di fatto immortali, a meno che non muoiano 
 
 ## Fustigatore
 - **Taglia/Tipo**: Grande mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des -1 Cos 3 Int 3 Sag 3 Car -2}
-- **Punti Ferita**: 108,  **Difesa:** 17,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 4 Des -1 Cos 3 Int 3 Sag 3 Car -2}
+- **Punti Ferita**: 108, **Difesa:** 17, **Iniziativa:** +3
 - **Movimento**: 3 m, scalata 3 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +8, Riflessi +4, Volontà +8}
+- **Tiri Salvez.**: {!}{Tempra +8, Riflessi +4, Volontà +8}
 - **Comp.**: Furtività +5, Consapevolezza +6
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: comune, lingue antiche (latino, greco, celtico..)
@@ -27411,10 +27343,10 @@ Un fustigatore è alto 2,7 metri e pesa 1.100 kg.
 
 ## Gablin
 - **Taglia/Tipo**: Piccolo immondo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 1 Cos 1 Int -2 Sag -1 Car -2}
-- **Punti Ferita**: 19,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 2 Des 1 Cos 1 Int -2 Sag -1 Car -2}
+- **Punti Ferita**: 19, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: comprendono il Comune ma non lo parlano, Abissale
 - **Sfida**: 1/4 (50 PX)
@@ -27444,10 +27376,10 @@ Anche se singolarmente non sono particolarmente temibili i Gablin si muovono sem
 
 ## Campione Gablin
 - **Taglia/Tipo**: Media immondo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 3 Int 1 Sag 0 Car -1}
-- **Punti Ferita**: 70,  **Difesa:** 18,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 2 Cos 3 Int 1 Sag 0 Car -1}
+- **Punti Ferita**: 70, **Difesa:** 18, **Iniziativa:** +2
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +5, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +5, Volontà +3}
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune, Abissale
 - **Sfida**: 3 (700 PX)
@@ -27468,10 +27400,10 @@ Non hanno remore a mandare al massacro i Gablin o ad uccidere qualsiasi cosa che
 
 ## Paladino Gablin
 - **Taglia/Tipo**: Grande immondo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 2 Cos 3 Int 2 Sag 3 Car 3}
-- **Punti Ferita**: 126,  **Difesa:** 22,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 5 Des 2 Cos 3 Int 2 Sag 3 Car 3}
+- **Punti Ferita**: 126, **Difesa:** 22, **Iniziativa:** +2
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +9, Riflessi +8, Volontà +9
+- **Tiri Salvez.**: {!}{{!}{Tempra +9, Riflessi +8, Volontà +9
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune, Abissale
 - **Sfida**: 6 (2300 PX)
@@ -27497,10 +27429,10 @@ I Paladini Gablin sono tra i più potenti gablin che si conoscano, i veri eletti
 
 ## Gargoyle
 - **Taglia/Tipo**: Media elementale, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 0 Cos 3 Int -2 Sag 0 Car -2}
-- **Punti Ferita**: 52,  **Difesa:** 14,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 2 Des 0 Cos 3 Int -2 Sag 0 Car -2}
+- **Punti Ferita**: 52, **Difesa:** 14, **Iniziativa:** +0
 - **Movimento**: 9 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +3}
 - **Res. Danni**: Veleno, da arma non magica o che non siano di adamantio
 - **Immunità**: pietrificato, affaticato
 - **Sensi**: Scurovisione 18 m
@@ -27540,10 +27472,10 @@ Un'insolita variante del gargoyle non abita tra edifici e rovine ma sotto le ond
 
 ## G.E.C.
 - **Taglia/Tipo**: Grande aberrazione, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 1 Cos 5 Int 3 Sag 1 Car -1}
-- **Punti Ferita**: 205,  **Difesa:** 26,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 6 Des 1 Cos 5 Int 3 Sag 1 Car -1}
+- **Punti Ferita**: 205, **Difesa:** 26, **Iniziativa:** +3
 - **Movimento**: 9 m, scavare 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +15, Riflessi +11, Volontà +11
+- **Tiri Salvez.**: {!}{{!}{Tempra +15, Riflessi +11, Volontà +11
 - **Comp.**: Consapevolezza +10
 - **Sensi**: Scurovisione 18 m, senso tellurico 18 m
 - **Sfida**: 10 (5900 PX)
@@ -27577,10 +27509,10 @@ Probabilmente frutto di una qualche incantesimo di trasformazione andato a male 
 
 ## Djinni
 - **Taglia/Tipo**: Grande elementale, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 2 Cos 6 Int 2 Sag 3 Car 5}
-- **Punti Ferita**: 226,  **Difesa:** 28,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 5 Des 2 Cos 6 Int 2 Sag 3 Car 5}
+- **Punti Ferita**: 226, **Difesa:** 28, **Iniziativa:** +2
 - **Movimento**: 9 m, volo 27 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +17, Riflessi +13, Volontà +14
+- **Tiri Salvez.**: {!}{{!}{Tempra +17, Riflessi +13, Volontà +14
 - **Imm. Danni**: Elettricità, Suono
 - **Sensi**: Scurovisione 36 m
 - **Linguaggi**: Ictun
@@ -27621,10 +27553,10 @@ Verso gli altri Geni, i Djinn vanno d'accordo con gli Janni e i Marid. Sono freq
 
 ## Efreeti
 - **Taglia/Tipo**: Grande elementale, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 1 Cos 7 Int 3 Sag 2 Car 3}
-- **Punti Ferita**: 228,  **Difesa:** 27,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 6 Des 1 Cos 7 Int 3 Sag 2 Car 3}
+- **Punti Ferita**: 228, **Difesa:** 27, **Iniziativa:** +3
 - **Movimento**: 12 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +18, Riflessi +12, Volontà +13
+- **Tiri Salvez.**: {!}{{!}{Tempra +18, Riflessi +12, Volontà +13
 - **Imm. Danni**: Fuoco
 - **Sensi**: Scurovisione 36 m
 - **Linguaggi**: Ignan
@@ -27663,10 +27595,10 @@ Gli Efreet hanno pochi alleati tra gli altri Geni: odiano i Djinni e li attaccan
 
 ## Ghast
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 3 Cos 0 Int 0 Sag 0 Car -1}
-- **Punti Ferita**: 51,  **Difesa:** 17,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 3 Des 3 Cos 0 Int 0 Sag 0 Car -1}
+- **Punti Ferita**: 51, **Difesa:** 17, **Iniziativa:** +3
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +5, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +5, Volontà +3}
 - **Res. Danni**: da Vuoto
 - **Imm. Danni**: Veleno
 - **Immunità**: affascinato, affaticato
@@ -27699,10 +27631,10 @@ I ghast sono Ghoul con un legame più profondo con il Vuoto. La paralisi di un g
 
 ## Ghoul
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 2 Cos 0 Int -2 Sag 0 Car -2}
-- **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 1 Des 2 Cos 0 Int -2 Sag 0 Car -2}
+- **Punti Ferita**: 33, **Difesa:** 15, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3
+- **Tiri Salvez.**: {!}{{!}{Tempra +3, Riflessi +3, Volontà +3
 - **Imm. Danni**: Veleno
 - **Immunità**: affascinato, affaticato
 - **Sensi**: Scurovisione 18 m
@@ -27730,10 +27662,10 @@ Anche se molti ghoul di superficie vivono in modo primitivo, delle voci parlano 
 
 ## Ghoul, Nero
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 2 Int 0 Sag 1 Car -2}
-- **Punti Ferita**: 125,  **Difesa:** 22,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 2 Cos 2 Int 0 Sag 1 Car -2}
+- **Punti Ferita**: 125, **Difesa:** 22, **Iniziativa:** +2
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +8, Riflessi +8, Volontà +7}
+- **Tiri Salvez.**: {!}{Tempra +8, Riflessi +8, Volontà +7}
 - **Imm. Danni**: Veleno, da Vuoto, da critico, sanguinamento,
 - **Immunità**: affascinato, affaticato,
 - **Res. Danni**: armi non magiche o d'argento
@@ -27764,10 +27696,10 @@ Il Ghoul Nero rappresenta una delle elite evolutive dei Ghoul. Solitamente a cap
 
 ## Ghoul, Madre
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 3 Cos 2 Int 2 Sag 1 Car 2}
-- **Punti Ferita**: 107,  **Difesa:** 21,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 0 Des 3 Cos 2 Int 2 Sag 1 Car 2}
+- **Punti Ferita**: 107, **Difesa:** 21, **Iniziativa:** +3
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +8, Volontà +6}
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +8, Volontà +6}
 - **Imm. Danni**: Veleno, Vuoto, da critico, sanguinamento
 - **Immunità**: affascinato, affaticato
 - **Res. Danni**: armi non magiche
@@ -27792,10 +27724,10 @@ La Madre Ghoul è solitamente a capo di un clan di ghoul che può raggiungere an
 
 ## Ghoul, putrescente
 - **Taglia/Tipo**: Grande non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 2 Cos 3 Int -1 Sag 0 Car -2}
-- **Punti Ferita**: 89,  **Difesa:** 19,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 1 Des 2 Cos 3 Int -1 Sag 0 Car -2}
+- **Punti Ferita**: 89, **Difesa:** 19, **Iniziativa:** +2
 - **Movimento**: 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +6, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +6, Volontà +4}
 - **Imm. Danni**: Veleno, sanguinamento, da critico, da Vuoto
 - **Immunità**: affascinato, affaticato
 - **Res. Danni**: armi non magiche o d'argento
@@ -27826,10 +27758,10 @@ I Ghoul Putrescenti sono una delle tante l'evoluzione dei Ghoul. Il contatto con
 
 ## Gigante delle Colline
 - **Taglia/Tipo**: Enorme gigante, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des -1 Cos 4 Int -3 Sag -1 Car -2}
-- **Punti Ferita**: 109,  **Difesa:** 17,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 5 Des -1 Cos 4 Int -3 Sag -1 Car -2}
+- **Punti Ferita**: 109, **Difesa:** 17, **Iniziativa:** -1
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +9, Riflessi +4, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +9, Riflessi +4, Volontà +4}
 - **Linguaggi**: Gigante
 - **Sfida**: 5 (1800 PX)
 
@@ -27847,7 +27779,7 @@ I Ghoul Putrescenti sono una delle tante l'evoluzione dei Ghoul. Il contatto con
 
 **Ecologia**
 Ambiente: Colline Temperate
-Organizzazione: Solitario, gruppo (2-5), banda (6-8), gruppo di razzia (9-12 più 1d4 Lupi Crudeli) o tribù (13-30 più 35\% non combattente più 1 capo combattente di 4°-6° livello, 11-16 Lupi Crudeli, 1-4 Ogre e 13-20 schiavi orchi)
+Organizzazione: Solitario, gruppo (2-5), banda (6-8), gruppo di razzia (9-12 più 1d4 Lupi Crudeli) o tribù (13-30 più 35
 **Categoria Tesoro**: Armatura di Pelle, Randello Pesante, B
 **Descrizione**
 I giganti di Collina hanno pelle che varia dal marrone chiaro al rossastro, capelli castani o neri, ed occhi dello stesso colore. Indossano strati di pelli rozzamente conciate con ancora il pelo. Raramente lavano o riparano i propri indumenti, e preferiscono semplicemente aggiungere nuovi strati man mano che i vecchi si logorano. Gli adulti sono alti circa 3 metri e pesano più o meno 550 kg. I giganti di Collina possono vivere fino a 200 anni, anche se raramente raggiungono quest'età.
@@ -27860,10 +27792,10 @@ I giganti di Collina solitari e non malvagi sono molto rari, ma li si può trova
 
 ## Gigante del Fuoco
 - **Taglia/Tipo**: Enorme gigante, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 7 Des -1 Cos 6 Int 0 Sag 2 Car 1}
-- **Punti Ferita**: 187,  **Difesa:** 23,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 7 Des -1 Cos 6 Int 0 Sag 2 Car 1}
+- **Punti Ferita**: 187, **Difesa:** 23, **Iniziativa:** +0
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +15, Riflessi +8, Volontà +11
+- **Tiri Salvez.**: {!}{{!}{Tempra +15, Riflessi +8, Volontà +11
 - **Comp.**: Atletica +11, Consapevolezza +6
 - **Linguaggi**: Gigante
 - **Sfida**: 9 (5000 PX)
@@ -27886,7 +27818,7 @@ I giganti di Collina solitari e non malvagi sono molto rari, ma li si può trova
 
 **Ecologia**
 Ambiente: Montagne calde
-Organizzazione: Solitario, gruppo (2-5), banda (6-12 più un 35\% non combattenti e 1 adepto o Devoto di 1°-2° livello), gruppo di razziatori (6-12 più 1 adepto o mago di 3°-5° livello, 2-5 Segugi Infernali e 2-3 Troll o Ettin) o tribù (20-30 più 1 adepto, mago o Devoto di 6°-7° livello; 1 re Guerriero o guardiaboschi di 8°-9° livello; e 17-38 Segugi Infernali, 12-22 Troll, 7-12 Ettin e 1-2 Draghi Rossi Giovani)
+Organizzazione: Solitario, gruppo (2-5), banda (6-12 più un 35
 **Categoria Tesoro**: Mezza Armatura, Spadone, P
 **Descrizione**
 I giganti del fuoco sono i giganti più rigidi e marziali, sempre pronti alla guerra e a trattare brutalmente chiunque incontrino. La loro rigida struttura di comando prevede soldati, ufficiali e persino generali, e che tutti obbediscano agli ordini del loro re senza discutere.
@@ -27899,10 +27831,10 @@ I giganti del fuoco preferiscono i luoghi caldi: più caldi sono meglio è. Si p
 
 ## Gigante del Gelo
 - **Taglia/Tipo**: Enorme gigante, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des -1 Cos 5 Int -1 Sag 0 Car 1}
-- **Punti Ferita**: 167,  **Difesa:** 21,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 6 Des -1 Cos 5 Int -1 Sag 0 Car 1}
+- **Punti Ferita**: 167, **Difesa:** 21, **Iniziativa:** -1
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +13, Riflessi +7, Volontà +8
+- **Tiri Salvez.**: {!}{{!}{Tempra +13, Riflessi +7, Volontà +8
 - **Comp.**: Atletica +9
 - **Linguaggi**: Gigante
 - **Sfida**: 8 (3900 PX)
@@ -27925,7 +27857,7 @@ I giganti del fuoco preferiscono i luoghi caldi: più caldi sono meglio è. Si p
 
 **Ecologia**
 Ambiente: Montagne fredde
-Organizzazione: Solitario, banda (3-5), gruppo (6-12 più 35\% non combattenti e 1 mago o Devoto di 1°-2° livello), gruppo di razziatori (6-12 più 35\% non combattenti, 1 Devoto o mago di 3°-5° livello, 1-4 Lupi Invernali e 2-3 Ogre) o tribù (21-30 più 1 adepto, mago o Devoto di 6°-7° livello; 1 jarl Barbaro o guardiaboschi 7°-9° livello; e 15-36 Lupi Invernali, 13-22 Ogre e 1-2 Draghi Bianchi Giovani)
+Organizzazione: Solitario, banda (3-5), gruppo (6-12 più 35
 **Categoria Tesoro**: Giaco di Maglia, Ascia Bipenne, R
 **Descrizione**
 Un gigante del gelo ha capelli azzurri o giallo sporco, e occhi in genere dello stesso colore. Si vestono con pelli e pellicce, adornandosi con qualsiasi gioiello possiedano. I giganti del gelo combattenti indossano anche giachi di maglia ed elmi di metallo decorati con corna e piume. Un maschio adulto è alto 5 metri e pesa circa 1.400 kg. Le femmine sono leggermente più basse e snelle, ma per il resto sono identiche ai maschi. I giganti del gelo possono vivere fino a 250 anni.
@@ -27937,11 +27869,11 @@ I giganti del gelo sopravvivono cacciando e razziando da soli, dato che vivono i
 I giganti del gelo amano prendere prigionieri e li usano sia come schiavi che come materia prima. Di solito ogni gruppo di giganti del gelo tiene 1-2 schiavi umanoidi incatenati ad un addestratore di schiavi: il più meschino e crudele del gruppo dopo lo jarl. Hanno anche una certa passione per gli animali domestici mostruosi: Draghi Bianchi e Lupi Invernali sono scelte popolari, ma nella tana di un gigante del gelo si possono trovare anche Remorhaz e Yeti.
 
 ## Gigante delle Nuvole
-- **Taglia/Tipo**: Enorme gigante, buono (50\%) o malvagio (50\%)
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 8 Des 0 Cos 6 Int 1 Sag 3 Car 3}
-- **Punti Ferita**: 187,  **Difesa:** 24,  **Iniziativa:** +1
+- **Taglia/Tipo**: Enorme gigante, buono (50
+- **Caratt.**: {!}{For 8 Des 0 Cos 6 Int 1 Sag 3 Car 3}
+- **Punti Ferita**: 187, **Difesa:** 24, **Iniziativa:** +1
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +15, Riflessi +9, Volontà +12
+- **Tiri Salvez.**: {!}{{!}{Tempra +15, Riflessi +9, Volontà +12
 - **Comp.**: Percepire Emozioni +7
 - **Linguaggi**: Comune, Gigante
 - **Sfida**: 9 (5000 PX)
@@ -27974,7 +27906,7 @@ A volontà: *Individuazione del Magico, Luce, Nube di Nebbia*
 
 **Ecologia**
 Ambiente: Montagne Temperate
-Organizzazione: Solitario, gruppo (2-5), famiglia (2-5 più 35\% non combattenti più 1 mago o Devoto di 4°-7° livello e 2-5 Grifoni) o tribù (6-20 più 1 oracolo mago o Devoto di 7°-12° livello e 2-5 Grifoni)
+Organizzazione: Solitario, gruppo (2-5), famiglia (2-5 più 35
 **Categoria Tesoro**: Giaco di Maglia, Mazza chiodata, U
 **Descrizione**
 Il colore pelle dei giganti delle nuvole varia dal bianco latte al blu polvere. I maschi adulti sono alti circa 5,3 metri e pesano approssimativamente 2.500 kg. Le femmine sono leggermente più basse e snelle. I giganti delle nuvole possono vivere fino a 400 anni, vestono con abiti preziosi e gioielli. Per molti l'aspetto indica lo status. Migliori sono i vestiti e più raffinati i gioielli, più importante è chi li indossa. Inoltre apprezzano la musica, e la maggioranza suona uno o più strumenti (l'arpa è uno dei preferiti).
@@ -27985,10 +27917,10 @@ Sono molte le leggende che parlano di magiche città dei giganti delle nuvole si
 
 ## Gigante di Pietra
 - **Taglia/Tipo**: Enorme gigante, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 2 Cos 5 Int 0 Sag 1 Car -1}
-- **Punti Ferita**: 148,  **Difesa:** 23,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 6 Des 2 Cos 5 Int 0 Sag 1 Car -1}
+- **Punti Ferita**: 148, **Difesa:** 23, **Iniziativa:** +2
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +12, Riflessi +9, Volontà +8
+- **Tiri Salvez.**: {!}{{!}{Tempra +12, Riflessi +9, Volontà +8
 - **Comp.**: Atletica +12
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Gigante
@@ -28016,7 +27948,7 @@ Sono molte le leggende che parlano di magiche città dei giganti delle nuvole si
 
 **Ecologia**
 Ambiente: Montagne temperate
-Organizzazione: Solitario, gruppo (2-5), banda (4-8), gruppo di caccia (9-12 più 1 Anziano) o tribù (13-30 più 35\% non combattenti, 1-3 Anziani e 4-6 Orsi Crudeli)
+Organizzazione: Solitario, gruppo (2-5), banda (4-8), gruppo di caccia (9-12 più 1 Anziano) o tribù (13-30 più 35
 **Categoria Tesoro**: Randello Pesante Gigante, P
 **Descrizione**
 I giganti di Pietra preferiscono spessi indumenti di cuoio, tinti con tonalità di marrone e grigio per confondersi con la pietra che li circonda. Gli adulti sono alti circa 3,6 metri, pesano circa 750 kg e possono vivere fino a 800 anni.
@@ -28029,10 +27961,10 @@ I giganti di Pietra più vecchi tendono ad allontanarsi dalla tribù per molto t
 
 ## Gigante delle Tempeste
 - **Taglia/Tipo**: Enorme gigante, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 9 Des 2 Cos 5 Int 3 Sag 4 Car 4}
-- **Punti Ferita**: 262,  **Difesa:** 31,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 9 Des 2 Cos 5 Int 3 Sag 4 Car 4}
+- **Punti Ferita**: 262, **Difesa:** 31, **Iniziativa:** +3
 - **Movimento**: 15 m, nuoto 15 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +18, Riflessi +15, Volontà +17
+- **Tiri Salvez.**: {!}{{!}{Tempra +18, Riflessi +15, Volontà +17
 - **Comp.**: Arcana +8, Atletica +14, Storia +8
 - **Res. Danni**: Freddo
 - **Imm. Danni**: Elettricità, Suono
@@ -28080,10 +28012,10 @@ I giganti delle tempeste vivono in belle torri, castelli o in insediamenti cinti
 
 ## Gnoll
 - **Taglia/Tipo**: Media umanoide (gnoll), malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 1 Cos 0 Int -2 Sag 0 Car -2}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 2 Des 1 Cos 0 Int -2 Sag 0 Car -2}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Gnoll
 - **Sfida**: 1/2 (100 PX)
@@ -28108,7 +28040,7 @@ I giganti delle tempeste vivono in belle torri, castelli o in insediamenti cinti
 
 **Ecologia**
 Ambiente: Pianure calde, deserti
-Organizzazione: Solitario, coppia, gruppo di caccia (2-5 e 1-2 Iene), banda (10-100 adulti più 50\% piccoli non combattenti, 1 sergente di 3° livello ogni 20 adulti, 1 capo di 4°-6° livello e 5-8 Iene) o tribù (20-200 più 1 sergente di 3° livello ogni 20 adulti, 1 o 2 luogotenenti di 4° o 5° livello, 1 capo di 6°-8° livello, 7-12 Iene e 4-7 ienodonti)
+Organizzazione: Solitario, coppia, gruppo di caccia (2-5 e 1-2 Iene), banda (10-100 adulti più 50
 **Categoria Tesoro**: equipaggiamento da PNG (Armatura di Cuoio, Scudo Pesante di Legno, Lancia, K)
 **Descrizione**
 Gli gnoll sono umanoidi grandi e massicci, simili alle iene non solo nell'aspetto, ma anche nei comportamenti. Spesso tengono le iene come animali da compagnia e riflettono molti dei loro comportamenti. Pur essendo abili cacciatori, preferiscono trafugare o ripulire carcasse piuttosto che cacciare prede.
@@ -28123,10 +28055,10 @@ I capi gnoll hanno competenze da guardiaboschi, e alcuni sono devoti a famelici 
 
 ## Gnomo delle Profondità
 - **Taglia/Tipo**: Piccola umanoide (gnomo), buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 2 Cos 2 Int 1 Sag 0 Car -1}
-- **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 2 Des 2 Cos 2 Int 1 Sag 0 Car -1}
+- **Punti Ferita**: 24, **Difesa:** 14, **Iniziativa:** +2
 - **Movimento**: 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +4, Consapevolezza +2
 - **Sensi**: Scurovisione 36 m
 - **Linguaggi**: Gnomica, Linguaggio delle Profondità, Tremun
@@ -28159,10 +28091,10 @@ I gnomi delle profondità, sono una branca della razza gnomesca. Dimorano nel so
 
 ## Globulo
 - **Taglia/Tipo**: Piccola aberrazione, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 2 Cos 0 Int 3 Sag 1 Car 3}
-- **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +3
+- **Caratt.**: {!}{For -2 Des 2 Cos 0 Int 3 Sag 1 Car 3}
+- **Punti Ferita**: 33, **Difesa:** 15, **Iniziativa:** +3
 - **Movimento**: volare 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Imm. Danni**: da Vuoto, Freddo, Veleno
 - **Immunità**: prono
 - **Sensi**: Scurovisione 36 m
@@ -28191,10 +28123,10 @@ Intelligenti e furbe preferiscono attaccare rimanendo in volo e fiaccando l'avve
 
 ## Goblin
 - **Taglia/Tipo**: Piccola umanoide (goblinoide), malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 0 Cos 1 Int -1 Sag -2 Car -1}
-- **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 0 Des 0 Cos 1 Int -1 Sag -2 Car -1}
+- **Punti Ferita**: 19, **Difesa:** 12, **Iniziativa:** +0
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune, Goblin
 - **Sfida**: 1/4 (50 PX)
@@ -28209,7 +28141,7 @@ Intelligenti e furbe preferiscono attaccare rimanendo in volo e fiaccando l'avve
 
 **Ecologia**
 Ambiente: Qualsiasi Temperate
-Organizzazione: Gruppo (4-9), banda da guerra (10-24) o tribù (50+ più 50\% non combattenti
+Organizzazione: Gruppo (4-9), banda da guerra (10-24) o tribù (50+ più 50
 **Categoria Tesoro**: K
 **Descrizione**
 I goblin sono selvaggi, imprevedibili, rumorosi.
@@ -28221,10 +28153,10 @@ I goblin sono famelici e possono mangiare enormi quantità di cibo. un goblin no
 
 ## Golem di Argilla
 - **Taglia/Tipo**: Grande costrutto, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des -1 Cos 4 Int -4 Sag -1 Car -5}
-- **Punti Ferita**: 184,  **Difesa:** 23,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 5 Des -1 Cos 4 Int -4 Sag -1 Car -5}
+- **Punti Ferita**: 184, **Difesa:** 23, **Iniziativa:** -1
 - **Movimento**: 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +13, Riflessi +8, Volontà +8
+- **Tiri Salvez.**: {!}{{!}{Tempra +13, Riflessi +8, Volontà +8
 - **Imm. Danni**: Acido, Veleno
 - **Immunità**: affascinato, paralizzato, pietrificato, affaticato, spaventato
 - **Sensi**: Scurovisione 18 m
@@ -28269,10 +28201,10 @@ Un golem d'argilla può essere scolpito a partire da un unico blocco d'argilla d
 
 ## Golem di Carne
 - **Taglia/Tipo**: Media costrutto, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des -1 Cos 4 Int -2 Sag 0 Car -3}
-- **Punti Ferita**: 109,  **Difesa:** 17,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 4 Des -1 Cos 4 Int -2 Sag 0 Car -3}
+- **Punti Ferita**: 109, **Difesa:** 17, **Iniziativa:** -1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +9, Riflessi +4, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +9, Riflessi +4, Volontà +5}
 - **Imm. Danni**: Elettricità, Veleno
 - **Immunità**: affascinato, paralizzato, pietrificato, affaticato, spaventato
 - **Sensi**: Scurovisione 18 m
@@ -28316,10 +28248,10 @@ Anche se molti golem di carne sono privi di ragione, si narra di golem ecceziona
 
 ## Golem di Ferro
 - **Taglia/Tipo**: Grande costrutto, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 7 Des -1 Cos 5 Int -4 Sag 0 Car -5}
-- **Punti Ferita**: 319,  **Difesa:** 32,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 7 Des -1 Cos 5 Int -4 Sag 0 Car -5}
+- **Punti Ferita**: 319, **Difesa:** 32, **Iniziativa:** -1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +21, Riflessi +15, Volontà +16
+- **Tiri Salvez.**: {!}{{!}{Tempra +21, Riflessi +15, Volontà +16
 - **Imm. Danni**: Fuoco, Veleno
 - **Immunità**: affascinato, paralizzato, pietrificato, affaticato, spaventato
 - **Sensi**: Scurovisione 36 m
@@ -28370,10 +28302,10 @@ Per costruire un golem di ferro occorrono 2.500 kg di ferro, fuso con tinture ra
 
 ## Golem di Pietra
 - **Taglia/Tipo**: Grande costrutto, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des -1 Cos 5 Int -4 Sag 0 Car -5}
-- **Punti Ferita**: 205,  **Difesa:** 24,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 6 Des -1 Cos 5 Int -4 Sag 0 Car -5}
+- **Punti Ferita**: 205, **Difesa:** 24, **Iniziativa:** -1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +15, Riflessi +9, Volontà +10
+- **Tiri Salvez.**: {!}{{!}{Tempra +15, Riflessi +9, Volontà +10
 - **Imm. Danni**: Veleno
 - **Immunità**: affascinato, paralizzato, pietrificato, affaticato, spaventato
 - **Sensi**: Scurovisione 36 m
@@ -28416,10 +28348,10 @@ Il corpo di un golem di pietra viene scolpito da un unico blocco di pietra dura,
 
 ## Gorgone
 - **Taglia/Tipo**: Grande mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 0 Cos 4 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 109,  **Difesa:** 18,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 5 Des 0 Cos 4 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 109, **Difesa:** 18, **Iniziativa:** +0
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +9, Riflessi +5, Volontà +6}
+- **Tiri Salvez.**: {!}{Tempra +9, Riflessi +5, Volontà +6}
 - **Comp.**: Consapevolezza +4
 - **Immunità**: Pietrificato
 - **Sensi**: Scurovisione 18 m
@@ -28452,10 +28384,10 @@ La loro carne è dura e muscolosa (una volta che viene rimossa l'armatura), e pe
 
 ## Grick
 - **Taglia/Tipo**: Media mostruosità, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 2 Cos 0 Int -4 Sag 2 Car -3}
-- **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 2 Des 2 Cos 0 Int -4 Sag 2 Car -3}
+- **Punti Ferita**: 51, **Difesa:** 16, **Iniziativa:** +2
 - **Movimento**: 9 m, scalata 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +4}
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 2 (450 PX)
 
@@ -28486,10 +28418,10 @@ I grick si mimetizzano grazie al loro colore scuro e alla capacità di scalare i
 
 ## Grifone
 - **Taglia/Tipo**: Grande mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 3 Int -3 Sag 1 Car 0}
-- **Punti Ferita**: 52,  **Difesa:** 16,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 2 Cos 3 Int -3 Sag 1 Car 0}
+- **Punti Ferita**: 52, **Difesa:** 16, **Iniziativa:** +2
 - **Movimento**: 9 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +4, Volontà +3}
 - **Comp.**: Consapevolezza +5
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 2 (450 PX)
@@ -28525,10 +28457,10 @@ I grifoni possono portare fino a 25 di Ingombro come carico leggero, 50 come car
 
 ## Grimlock
 - **Taglia/Tipo**: Media umanoide (grimlock), malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 1 Int -1 Sag -1 Car -2}
-- **Punti Ferita**: 19,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 1 Cos 1 Int -1 Sag -1 Car -2}
+- **Punti Ferita**: 19, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Atletica +5, Furtività +3, Consapevolezza +3
 - **Immunità**: accecato
 - **Sensi**: Vista Cieca 9 m o 3 m se assordato (cieco oltre questo raggio)
@@ -28556,10 +28488,10 @@ I Grimlock sono creature umane cieche e selvagge che abitano nel regno delle ter
 
 ## Guardiano Protettore
 - **Taglia/Tipo**: Grande costrutto, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des -1 Cos 4 Int -2 Sag 0 Car -4}
-- **Punti Ferita**: 146,  **Difesa:** 20,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 4 Des -1 Cos 4 Int -2 Sag 0 Car -4}
+- **Punti Ferita**: 146, **Difesa:** 20, **Iniziativa:** -1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +11, Riflessi +6, Volontà +7}
+- **Tiri Salvez.**: {!}{Tempra +11, Riflessi +6, Volontà +7}
 - **Imm. Danni**: Veleno
 - **Immunità**: affascinato, paralizzato, affaticato, spaventato
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
@@ -28584,10 +28516,10 @@ I Grimlock sono creature umane cieche e selvagge che abitano nel regno delle ter
 
 ## Hobgoblin
 - **Taglia/Tipo**: Media umanoide (goblinoide), malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 1 Cos 1 Int 0 Sag 0 Car -1}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 1 Des 1 Cos 1 Int 0 Sag 0 Car -1}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune, Goblin
 - **Sfida**: 1/2 (100 PX)
@@ -28604,7 +28536,7 @@ I Grimlock sono creature umane cieche e selvagge che abitano nel regno delle ter
 
 **Ecologia**
 Ambiente: Colline Temperate
-Organizzazione: Gruppo (4-9), banda da guerra (10-24) o tribù (25+ più 50\% non combattenti, 1 sergente di 3° livello per 20 adulti, 1 o 2 luogotenenti di 4° o 5° livello, 1 capo di 6°-8° livello, 6-12 Leopardi e 1-4 Ogre o 1-2 Troll)
+Organizzazione: Gruppo (4-9), banda da guerra (10-24) o tribù (25+ più 50
 **Categoria Tesoro**: Equipaggiamento da PNG (Corazza di Cuoio Borchiato, Scudo Leggero di Metallo, Spada Lunga, Arco Lungo con 20 Frecce, O)
 **Descrizione**
 Gli Hobgoblin sono una razza militarista e prolifica, rendendoli molto pericolosi in alcune regioni. Procreano rapidamente, sostituendo i membri caduti con nuovi soldati, mantenendo il loro numero costante nonostante le guerre. Dichiarano guerra facilmente, spesso per catturare nuovi schiavi, la cui vita è brutale e breve. Gli schiavi sono necessari per rimpiazzare quelli che muoiono o vengono mangiati.
@@ -28617,10 +28549,10 @@ Gli Hobgoblin disprezzano la magia e diffidano dei maghi. I loro sciamani, temut
 
 ## Idra
 - **Taglia/Tipo**: Enorme mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 1 Cos 5 Int -4 Sag 0 Car -2}
-- **Punti Ferita**: 167,  **Difesa:** 23,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 5 Des 1 Cos 5 Int -4 Sag 0 Car -2}
+- **Punti Ferita**: 167, **Difesa:** 23, **Iniziativa:** +1
 - **Movimento**: 9 m, nuoto 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +13, Riflessi +9, Volontà +8
+- **Tiri Salvez.**: {!}{{!}{Tempra +13, Riflessi +9, Volontà +8
 - **Comp.**: Consapevolezza +6
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 8 (3900 PX)
@@ -28654,10 +28586,10 @@ L'idra è un drago a più teste, ma stupido e con grossi problemi di digestione.
 
 ## Ippogrifo
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 1 Int -4 Sag 1 Car -1}
-- **Punti Ferita**: 33,  **Difesa:** 14,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 1 Cos 1 Int -4 Sag 1 Car -1}
+- **Punti Ferita**: 33, **Difesa:** 14, **Iniziativa:** +1
 - **Movimento**: 12 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Consapevolezza +5
 - **Sfida**: 1 (200 PX)
 
@@ -28692,10 +28624,10 @@ Gli ippogrifi sono ovipari e il loro nido contiene solitamente un solo uovo, che
 
 ## Kraken
 - **Taglia/Tipo**: Mastodontica mostruosità (titano), malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 10 Des 0 Cos 7 Int 6 Sag 4 Car 5}
-- **Punti Ferita**: 461,  **Difesa:** 42,  **Iniziativa:** +6
+- **Caratt.**: {!}{For 10 Des 0 Cos 7 Int 6 Sag 4 Car 5}
+- **Punti Ferita**: 461, **Difesa:** 42, **Iniziativa:** +6
 - **Movimento**: 6 m, nuoto 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +30, Riflessi +23, Volontà +27
+- **Tiri Salvez.**: {!}{{!}{Tempra +30, Riflessi +23, Volontà +27
 - **Imm. Danni**: Elettricità, armi +1
 - **Immunità**: paralizzato, spaventato
 - **Sensi**: visione del vero 36 m
@@ -28745,10 +28677,10 @@ Un kraken è lungo quasi 30 metri e pesa 20000 kg.
 
 ## Lamia
 - **Taglia/Tipo**: Grande mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 2 Int 2 Sag 2 Car 3}
-- **Punti Ferita**: 88,  **Difesa:** 18,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 3 Des 1 Cos 2 Int 2 Sag 2 Car 3}
+- **Punti Ferita**: 88, **Difesa:** 18, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +5, Volontà +6}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +5, Volontà +6}
 - **Comp.**: Furtività +3, Ingannare +7, Percepire Emozioni +4,
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Abissale, Comune
@@ -28789,10 +28721,10 @@ Le lamie venerano le femmine anziane del loro gruppo, considerandole capi, madri
 
 ## Lich
 - **Taglia/Tipo**: Media non morto, tratti malvagi
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 3 Cos 3 Int 5 Sag 2 Car 3}
-- **Punti Ferita**: 405,  **Difesa:** 43,  **Iniziativa:** +5
+- **Caratt.**: {!}{For 0 Des 3 Cos 3 Int 5 Sag 2 Car 3}
+- **Punti Ferita**: 405, **Difesa:** 43, **Iniziativa:** +5
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +24, Riflessi +24, Volontà +23
+- **Tiri Salvez.**: {!}{{!}{Tempra +24, Riflessi +24, Volontà +23
 - **Res. Danni**: Freddo, Elettricità, da Vuoto
 - **Imm. Danni**: Veleno; da arma non magica
 - **Immunità**: affascinato, paralizzato, affaticato, spaventato, sanguinamento
@@ -28863,10 +28795,10 @@ Esistono anche rarissimi Lich buoni, ma come dice il detto sono più rari di un 
 
 ## Lucertoloide
 - **Taglia/Tipo**: Media umanoide (lucertoloide), neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 0 Cos 1 Int -2 Sag 1 Car -2}
-- **Punti Ferita**: 24,  **Difesa:** 12,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 2 Des 0 Cos 1 Int -2 Sag 1 Car -2}
+- **Punti Ferita**: 24, **Difesa:** 12, **Iniziativa:** +0
 - **Movimento**: 9 m, nuoto 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +4, Consapevolezza +3, Sopravvivenza +5
 - **Linguaggi**: Draconico
 - **Sfida**: 1/2 (100 PX)
@@ -28906,10 +28838,10 @@ I lucertoloidi presentati qui vivono in ambienti paludosi. Le tribù lucertoloid
 
 ## Maledetto immortale
 - **Taglia/Tipo**: Media aberrazione (umano), tendenzialmente folle
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 2 Int -1 Sag -2 Car -2}
-- **Punti Ferita**: 88,  **Difesa:** 18,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 1 Cos 2 Int -1 Sag -2 Car -2}
+- **Punti Ferita**: 88, **Difesa:** 18, **Iniziativa:** +1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +5, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +5, Volontà +3}
 - **Comp.**: Consapevolezza +3, professione che aveva in vita
 - **Imm. Danni**: Freddo, Veleno, Fuoco, da Vuoto
 - **Immunità**: affascinato, pietrificato, spaventato
@@ -28936,10 +28868,10 @@ Con lo scopo di farsi definitivamente uccidere si getta in ogni scontro sperando
 
 ## Monete affamate
 - **Taglia/Tipo**: Minuscola aberrazione, fortemente malvagia
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des 1 Cos 3 Int -2 Sag 0 Car -1}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For -3 Des 1 Cos 3 Int -2 Sag 0 Car -1}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 3 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Consapevolezza +3
 - **Imm. Danni**: Freddo, Veleno, Elettricità, da Vuoto
 - **Immunità**: affascinato, pietrificato, spaventato
@@ -28968,10 +28900,10 @@ Monete affamate di Oro o Platino sono solitamente più robuste ed ancora più af
 
 ## Cinghiale Mannaro
 - **Taglia/Tipo**: Media umanoide , mutaforma, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 0 Cos 2 Int 0 Sag 0 Car -1}
-- **Punti Ferita**: 88,  **Difesa:** 17,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 3 Des 0 Cos 2 Int 0 Sag 0 Car -1}
+- **Punti Ferita**: 88, **Difesa:** 17, **Iniziativa:** +0
 - **Movimento**: 9 m (12 m in forma di cinghiale)
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +4, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +4, Volontà +4}
 - **Imm. Danni**: da arma non magica o che non sia argentata
 - **Linguaggi**: Comune (non può parlare in forma di cinghiale)
 - **Sfida**: 4 (1100 PX)
@@ -29001,10 +28933,10 @@ Nella loro forma umanoide, i cinghiali mannari tendono a essere tozzi, con nasi 
 
 ## Lupo Mannaro
 - **Taglia/Tipo**: Media umanoide (umano, mutaforma), malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 1 Cos 2 Int 0 Sag 0 Car 0}
-- **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 2 Des 1 Cos 2 Int 0 Sag 0 Car 0}
+- **Punti Ferita**: 70, **Difesa:** 17, **Iniziativa:** +1
 - **Movimento**: 9 m (12 m in forma di lupo)
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +4, Volontà +3}
 - **Comp.**: Furtività +3, Consapevolezza +4
 - **Imm. Danni**: da arma non magica o che non sia argentata
 - **Linguaggi**: Comune (non può parlare in forma di lupo)
@@ -29037,10 +28969,10 @@ Nella forma umana i lupi mannari somigliano a persone normali, anche se alcuni t
 
 ## Orso Mannaro
 - **Taglia/Tipo**: Media umanoide (umano, mutaforma), buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 3 Int 0 Sag 1 Car 1}
-- **Punti Ferita**: 108,  **Difesa:** 18,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 4 Des 0 Cos 3 Int 0 Sag 1 Car 1}
+- **Punti Ferita**: 108, **Difesa:** 18, **Iniziativa:** +0
 - **Movimento**: 9 m (12 m, scalata 9 m in forma di orso o forma ibrida)
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +8, Riflessi +5, Volontà +6}
+- **Tiri Salvez.**: {!}{Tempra +8, Riflessi +5, Volontà +6}
 - **Comp.**: Consapevolezza +7
 - **Imm. Danni**: da arma non magica o che non sia argentata
 - **Linguaggi**: Comune (non può parlare in forma di orso)
@@ -29073,10 +29005,10 @@ Nelle loro forme umanoidi, gli orsi mannari tendono a essere muscolosi e con spa
 
 ## Ratto Mannaro
 - **Taglia/Tipo**: Media umanoide (umano, mutaforma), malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 2 Cos 1 Int 0 Sag 0 Car -1}
-- **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 0 Des 2 Cos 1 Int 0 Sag 0 Car -1}
+- **Punti Ferita**: 51, **Difesa:** 16, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Comp.**: Furtività +4, Consapevolezza +2
 - **Imm. Danni**: da arma non magica o che non sia argentata
 - **Sensi**: Scurovisione 18 m (solo in forma di ratto)
@@ -29110,10 +29042,10 @@ I ratti mannari naturali sono bassi, asciutti e muscolosi, con occhi attenti e v
 
 ## Tigre Mannara
 - **Taglia/Tipo**: Media umanoide (umano, mutaforma), neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 2 Cos 3 Int 0 Sag 1 Car 0}
-- **Punti Ferita**: 89,  **Difesa:** 19,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 3 Des 2 Cos 3 Int 0 Sag 1 Car 0}
+- **Punti Ferita**: 89, **Difesa:** 19, **Iniziativa:** +2
 - **Movimento**: 9 m (12 m in forma di tigre)
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +6, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +6, Volontà +5}
 - **Comp.**: Furtività +4, Consapevolezza +5
 - **Imm. Danni**: da arma non magica che non siano argentati
 - **Sensi**: Scurovisione 18 m
@@ -29155,10 +29087,10 @@ Le tigri mannare in forma umanoide hanno grandi occhi, nasi allungati, zigomi sp
 
 ## Manticora
 - **Taglia/Tipo**: Grande mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 3 Cos 3 Int -2 Sag 1 Car -1}
-- **Punti Ferita**: 70,  **Difesa:** 19,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 3 Des 3 Cos 3 Int -2 Sag 1 Car -1}
+- **Punti Ferita**: 70, **Difesa:** 19, **Iniziativa:** +3
 - **Movimento**: 9 m, volo 15 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +6, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +6, Volontà +4}
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune
 - **Sfida**: 3 (700 PX)
@@ -29192,10 +29124,10 @@ Anche se le manticore sono simili a delle creazioni magiche, sono da tempo annov
 
 ## Manto Assassino
 - **Taglia/Tipo**: Grande aberrazione, caotico
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 2 Cos 1 Int 1 Sag 1 Car 2}
-- **Punti Ferita**: 160,  **Difesa:** 24,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 3 Des 2 Cos 1 Int 1 Sag 1 Car 2}
+- **Punti Ferita**: 160, **Difesa:** 24, **Iniziativa:** +2
 - **Movimento**: 3 m, volo 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +9, Riflessi +10, Volontà +9
+- **Tiri Salvez.**: {!}{{!}{Tempra +9, Riflessi +10, Volontà +9
 - **Comp.**: Furtività +5
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Linguaggio delle Profondità
@@ -29239,10 +29171,10 @@ Le loro motivazioni sono misteriose e confuse, e diffidano perfino dei loro simi
 
 ## Mantoscuro
 - **Taglia/Tipo**: Piccola mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 1 Int -4 Sag 0 Car -3}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 1 Cos 1 Int -4 Sag 0 Car -3}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 3 m, volo 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +3
 - **Sensi**: Vista Cieca 18 m
 - **Sfida**: 1/2 (100 PX)
@@ -29276,10 +29208,10 @@ Mantooscuro e Manto Assassino per quanto simili non appartengono alla stessa spe
 
 ## Medusa
 - **Taglia/Tipo**: Media mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 2 Cos 3 Int 1 Sag 1 Car 2}
-- **Punti Ferita**: 126,  **Difesa:** 22,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 0 Des 2 Cos 3 Int 1 Sag 1 Car 2}
+- **Punti Ferita**: 126, **Difesa:** 22, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +9, Riflessi +8, Volontà +7}
+- **Tiri Salvez.**: {!}{Tempra +9, Riflessi +8, Volontà +7}
 - **Comp.**: Furtività +5, Ingannare +5, Percepire Emozioni +4
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune
@@ -29320,10 +29252,10 @@ Tutte le meduse sono femmine. Raramente, una medusa decide di prendere un maschi
 
 ## Mefito di Ghiaccio
 - **Taglia/Tipo**: Piccola elementale, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 1 Cos 0 Int -1 Sag 0 Car 1}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For -2 Des 1 Cos 0 Int -1 Sag 0 Car 1}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 9 m, volo 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +3, Consapevolezza +2
 - **Imm. Danni**: Veleno
 - **Sensi**: Scurovisione 18 m
@@ -29356,10 +29288,10 @@ I mephit del ghiaccio comunemente si trovano sul Piano dell'Aria. Questi mephit 
 
 ## Mefito di Magma
 - **Taglia/Tipo**: Piccola elementale, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -1 Des 1 Cos 1 Int -2 Sag 0 Car 0}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For -1 Des 1 Cos 1 Int -2 Sag 0 Car 0}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 9 m, volo 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +3
 - **Imm. Danni**: Veleno
 - **Sensi**: Scurovisione 18 m
@@ -29391,10 +29323,10 @@ I mephit del magma comunemente si trovano sul Piano del Fuoco. Questi mephit son
 
 ## Mefito di Polvere
 - **Taglia/Tipo**: Piccola elementale, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des 2 Cos 0 Int -1 Sag 0 Car 0}
-- **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For -3 Des 2 Cos 0 Int -1 Sag 0 Car 0}
+- **Punti Ferita**: 24, **Difesa:** 14, **Iniziativa:** +2
 - **Movimento**: 9 m, volo 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +4, Consapevolezza +2
 - **Imm. Danni**: Veleno
 - **Sensi**: Scurovisione 18 m
@@ -29424,10 +29356,10 @@ I mephit della polvere comunemente si trovano sul Piano dell'Aria. Questi mephit
 
 ## Mefito di Vapore
 - **Taglia/Tipo**: Piccola elementale, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des 0 Cos 0 Int 0 Sag 0 Car 1}
-- **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
+- **Caratt.**: {!}{For -3 Des 0 Cos 0 Int 0 Sag 0 Car 1}
+- **Punti Ferita**: 19, **Difesa:** 12, **Iniziativa:** +0
 - **Movimento**: 9 m, volo 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Imm. Danni**: Veleno
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Aquan, Ignan
@@ -29456,10 +29388,10 @@ I mephit del vapore comunemente si trovano sul Piano del Fuoco. Questi mephit so
 
 ## Megera Marina
 - **Taglia/Tipo**: Media fatato, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 3 Int 1 Sag 1 Car 1}
-- **Punti Ferita**: 52,  **Difesa:** 15,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 1 Cos 3 Int 1 Sag 1 Car 1}
+- **Punti Ferita**: 52, **Difesa:** 15, **Iniziativa:** +1
 - **Movimento**: 9 m, nuoto 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Aquan, Comune, Gigante
 - **Sfida**: 2 (450 PX)
@@ -29493,10 +29425,10 @@ Le megere marine formano congreghe simili a quelle delle altre megere, ma la lor
 
 ## Megera Notturna
 - **Taglia/Tipo**: Media immondo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 3 Int 3 Sag 2 Car 3}
-- **Punti Ferita**: 108,  **Difesa:** 20,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 4 Des 2 Cos 3 Int 3 Sag 2 Car 3}
+- **Punti Ferita**: 108, **Difesa:** 20, **Iniziativa:** +3
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +8, Riflessi +7, Volontà +7}
+- **Tiri Salvez.**: {!}{Tempra +8, Riflessi +7, Volontà +7}
 - **Comp.**: Furtività +6, Ingannare +7, Percepire Emozioni +6
 - **Res. Danni**: Freddo, Fuoco; da arma non magica o non siano argentati
 - **Sensi**: Scurovisione 36 m
@@ -29523,10 +29455,10 @@ A volontà: *Dardo arcano, Individuazione del Magico* 2/giorno ciascuno: *Raggio
 
 ## Megera Verde
 - **Taglia/Tipo**: Media fatato, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 1 Cos 3 Int 1 Sag 2 Car 2}
-- **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 4 Des 1 Cos 3 Int 1 Sag 2 Car 2}
+- **Punti Ferita**: 70, **Difesa:** 17, **Iniziativa:** +1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +4, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +4, Volontà +5}
 - **Comp.**: Arcana +3, Furtività +3, Ingannare +4
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune, Draconico, Silvano
@@ -29559,10 +29491,10 @@ Terrificanti vecchie rugose che frequentano ripugnanti paludi e foreste intricat
 
 ## Ameba Paglierina
 - **Taglia/Tipo**: Grande melma, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des -2 Cos 2 Int -4 Sag -2 Car -5}
-- **Punti Ferita**: 51,  **Difesa:** 12,  **Iniziativa:** -2
+- **Caratt.**: {!}{For 2 Des -2 Cos 2 Int -4 Sag -2 Car -5}
+- **Punti Ferita**: 51, **Difesa:** 12, **Iniziativa:** -2
 - **Movimento**: 3 m, scalata 3 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +3, Volontà +3}
 - **Res. Danni**: Acido
 - **Imm. Danni**: Elettricità, tagliente
 - **Immunità**: accecato, affascinato, assordato, prono, affaticato, spaventato
@@ -29598,10 +29530,10 @@ Anche se la tipica Ameba Paglierina ha le statistiche qui presentate, nelle prof
 
 ## Cubo Gelatinoso
 - **Taglia/Tipo**: Grande melma, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des -4 Cos 5 Int -5 Sag -2 Car -5}
-- **Punti Ferita**: 53,  **Difesa:** 10,  **Iniziativa:** -4
+- **Caratt.**: {!}{For 2 Des -4 Cos 5 Int -5 Sag -2 Car -5}
+- **Punti Ferita**: 53, **Difesa:** 10, **Iniziativa:** -4
 - **Movimento**: 5 metri
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +3, Volontà +3}
 - **Imm. Danni**: armi da taglio non magiche, da danno
 - **Immunità**: accecato, affascinato, assordato, prono, affaticato, spaventato
 - **Sensi**: Vista Cieca 18 m (cieco oltre questo raggio)
@@ -29644,10 +29576,10 @@ I cubi gelatinosi in genere hanno uno spigolo di 3 metri e pesano più di 7.500 
 
 ## Melma Grigia
 - **Taglia/Tipo**: Media melma, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des -2 Cos 3 Int -5 Sag -2 Car -4}
-- **Punti Ferita**: 24,  **Difesa:** 10,  **Iniziativa:** -2
+- **Caratt.**: {!}{For 1 Des -2 Cos 3 Int -5 Sag -2 Car -4}
+- **Punti Ferita**: 24, **Difesa:** 10, **Iniziativa:** -2
 - **Movimento**: 3 m, scalata 3 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Res. Danni**: Acido, Freddo, Fuoco
 - **Immunità**: accecato, affascinato, assordato, prono, affaticato, spaventato
 - **Sensi**: Vista Cieca 18 m (cieca oltre questo raggio)
@@ -29678,10 +29610,10 @@ Alcuni saggi credono che le melme grigie siano il risultato di un esperimento al
 
 ## Protoplasma Nero
 - **Taglia/Tipo**: Grande melma, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des -3 Cos 3 Int -5 Sag -2 Car -5}
-- **Punti Ferita**: 89,  **Difesa:** 14,  **Iniziativa:** -3
+- **Caratt.**: {!}{For 3 Des -3 Cos 3 Int -5 Sag -2 Car -5}
+- **Punti Ferita**: 89, **Difesa:** 14, **Iniziativa:** -3
 - **Movimento**: 6 m, scalata 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +3, Volontà +3}
 - **Imm. Danni**: Acido, Freddo, Elettricità, tagliente, da critico
 - **Immunità**: accecato, affascinato, assordato, prono, affaticato, spaventato
 - **Sensi**: Vista Cieca 18 m (cieco oltre questo raggio)
@@ -29712,10 +29644,10 @@ I protoplasmi neri sono gli spazzini del mondo sotterraneo, costantemente alla r
 
 ## Mimic
 - **Taglia/Tipo**: Media mostruosità (mutaforma), neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 2 Int -2 Sag 1 Car -1}
-- **Punti Ferita**: 51,  **Difesa:** 15,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 1 Cos 2 Int -2 Sag 1 Car -1}
+- **Punti Ferita**: 51, **Difesa:** 15, **Iniziativa:** +1
 - **Movimento**: 5 metri
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +5
 - **Imm. Danni**: Acido
 - **Immunità**: prono
@@ -29751,10 +29683,10 @@ Un tipico mimic ha un volume di 2 metri cubi (1 m per 1 m per 2 m) e pesa circa 
 
 ## Minotauro
 - **Taglia/Tipo**: Grande mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 3 Int -2 Sag 3 Car -1}
-- **Punti Ferita**: 70,  **Difesa:** 16,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 4 Des 0 Cos 3 Int -2 Sag 3 Car -1}
+- **Punti Ferita**: 70, **Difesa:** 16, **Iniziativa:** +0
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +3, Volontà +6}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +3, Volontà +6}
 - **Comp.**: Consapevolezza +7
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Abissale
@@ -29789,10 +29721,10 @@ I minotauri sono combattenti diretti, usando le loro corna per incornare orribil
 
 ## Mummia
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des -1 Cos 2 Int -2 Sag 0 Car 1}
-- **Punti Ferita**: 70,  **Difesa:** 15,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 3 Des -1 Cos 2 Int -2 Sag 0 Car 1}
+- **Punti Ferita**: 70, **Difesa:** 15, **Iniziativa:** -1
 - **Movimento**: 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +3}
 - **Res. Danni**: da arma non magica
 - **Imm. Danni**: da Vuoto, Veleno
 - **Immunità**: affascinato, paralizzato, affaticato, spaventato, sanguinamento
@@ -29812,10 +29744,10 @@ I minotauri sono combattenti diretti, usando le loro corna per incornare orribil
 
 ## Mummia Sovrana
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 3 Int 0 Sag 4 Car 3}
-- **Punti Ferita**: 294,  **Difesa:** 32,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 4 Des 0 Cos 3 Int 0 Sag 4 Car 3}
+- **Punti Ferita**: 294, **Difesa:** 32, **Iniziativa:** +0
 - **Movimento**: 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +18, Riflessi +15, Volontà +19
+- **Tiri Salvez.**: {!}{{!}{Tempra +18, Riflessi +15, Volontà +19
 - **Comp.**: Religione +5, Storia +5
 - **Imm. Danni**: da Vuoto, Veleno; armi +1
 - **Immunità**: affascinato, paralizzato, affaticato, spaventato
@@ -29884,10 +29816,10 @@ Molte culture praticano l'arte sacra della mummificazione, anche se le sinistre 
 
 ## Naga Guardiano
 - **Taglia/Tipo**: Grande mostruosità, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 4 Cos 3 Int 3 Sag 4 Car 4}
-- **Punti Ferita**: 201,  **Difesa:** 29,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 4 Des 4 Cos 3 Int 3 Sag 4 Car 4}
+- **Punti Ferita**: 201, **Difesa:** 29, **Iniziativa:** +4
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +13, Riflessi +14, Volontà +14
+- **Tiri Salvez.**: {!}{{!}{Tempra +13, Riflessi +14, Volontà +14
 - **Imm. Danni**: Veleno
 - **Immunità**: affascinato
 - **Sensi**: Scurovisione 18 m
@@ -29933,10 +29865,10 @@ Mentre alcuni naga guardiani aderiscono a pratiche esotiche di divinità antiche
 
 ## Naga Spirituale
 - **Taglia/Tipo**: Grande mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 3 Cos 2 Int 3 Sag 2 Car 3}
-- **Punti Ferita**: 162,  **Difesa:** 25,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 4 Des 3 Cos 2 Int 3 Sag 2 Car 3}
+- **Punti Ferita**: 162, **Difesa:** 25, **Iniziativa:** +3
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +11, Volontà +10
+- **Tiri Salvez.**: {!}{{!}{Tempra +10, Riflessi +11, Volontà +10
 - **Imm. Danni**: Veleno
 - **Immunità**: affascinato
 - **Sensi**: Scurovisione 18 m
@@ -29967,10 +29899,10 @@ livello 5 (2 slot): *Dominare Persone*
 
 ## Nano Oscuro
 - **Taglia/Tipo**: Media umanoide (nano), malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 0 Cos 2 Int 0 Sag 0 Car -1}
-- **Punti Ferita**: 33,  **Difesa:** 13,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 2 Des 0 Cos 2 Int 0 Sag 0 Car -1}
+- **Punti Ferita**: 33, **Difesa:** 13, **Iniziativa:** +0
 - **Movimento**: 8 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 36 m
 - **Linguaggi**: Nanico, Linguaggio delle Profondità
 - **Sfida**: 1 (200 PX)
@@ -29994,17 +29926,17 @@ perforanti quando ingrandito.
 
 **Ecologia**
 Ambiente: Qualsiasi sotterraneo
-Organizzazione: solitario, gruppo (2-5), squadra (6-12 più 3 sergenti di 3° livello e 1 capo di 3°-8° livello), o clan (13-80 più 25\% di bambini non combattenti più 1 sergente di 3° livello ogni 5 adulti, 3-6 tenenti di 3°-6° livello, e 1-4 capitani di 9° livello)
+Organizzazione: solitario, gruppo (2-5), squadra (6-12 più 3 sergenti di 3° livello e 1 capo di 3°-8° livello), o clan (13-80 più 25
 **Categoria Tesoro**: equipaggiamento da PNG (Cotta di Maglia, Scudo Pesante di Metallo, Martello da Guerra, Balestra Leggera con 20 Quadrelli, 3d6 mo)
 **Descrizione**
 Lontani parenti dei Nani, più cupi e deformi, i Nani Oscuro sono creature dal pessimo carattere che odiano gli intrusi nei loro reami sotterranei, ma mai più dei Nani. Vivono in comunità nelle profondità del sottosuolo. Hanno pelle grigio opaco, come fosse sporca di polvere o cenere, ma questa tonalità naturale permette di mimetizzarsi meglio nelle zone sotterranee. Sono una Razza di schiavisti, ma mentre costringono i prigionieri non Nani a lavori massacranti, uccidono senza remore i Nani catturati. In combattimento, i Nani Oscuro tirano di balestra, e poi passano al Martello da Guerra qualche round dopo. Se in inferiorità numerica, o se c'è un pericolo (e spazio) adeguato, un Nano Oscuro userà la sua capacità Ingrandire ed attaccherà.
 
 ## Armatura Animata
 - **Taglia/Tipo**: Media costrutto, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 0 Cos 1 Int -5 Sag -4 Car -5}
-- **Punti Ferita**: 33,  **Difesa:** 13,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 2 Des 0 Cos 1 Int -5 Sag -4 Car -5}
+- **Punti Ferita**: 33, **Difesa:** 13, **Iniziativa:** +0
 - **Movimento**: 7 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Imm. Danni**: Veleno
 - **Immunità**: accecato, affascinato, assordato, paralizzato, pietrificato, affaticato, spaventato
 - **Sensi**: Vista Cieca 18 m (cieco oltre questo raggio)
@@ -30022,10 +29954,10 @@ Lontani parenti dei Nani, più cupi e deformi, i Nani Oscuro sono creature dal p
 
 ## Spada Volante
 - **Taglia/Tipo**: Piccola costrutto, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 2 Cos 0 Int -5 Sag -3 Car -5}
-- **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 1 Des 2 Cos 0 Int -5 Sag -3 Car -5}
+- **Punti Ferita**: 19, **Difesa:** 14, **Iniziativa:** +2
 - **Movimento**: 0 m, volo 15 m, Fluttuare
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Imm. Danni**: Veleno
 - **Immunità**: accecato, affascinato, assordato, paralizzato, pietrificato, spaventato
 - **Sensi**: Vista Cieca 18 m (cieco oltre questo raggio)
@@ -30041,10 +29973,10 @@ Lontani parenti dei Nani, più cupi e deformi, i Nani Oscuro sono creature dal p
 
 ## Tappeto del Soffocamento
 - **Taglia/Tipo**: Grande costrutto, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 2 Cos 0 Int -5 Sag -4 Car -5}
-- **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 3 Des 2 Cos 0 Int -5 Sag -4 Car -5}
+- **Punti Ferita**: 51, **Difesa:** 16, **Iniziativa:** +2
 - **Movimento**: 3 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Imm. Danni**: Veleno
 - **Immunità**: accecato, affascinato, assordato, paralizzato, pietrificato, spaventato
 - **Sensi**: Vista Cieca 18 m (cieco oltre questo raggio)
@@ -30062,10 +29994,10 @@ Lontani parenti dei Nani, più cupi e deformi, i Nani Oscuro sono creature dal p
 
 ## Ogre
 - **Taglia/Tipo**: Grande gigante, sadico malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des -1 Cos 3 Int -3 Sag -2 Car -2}
-- **Punti Ferita**: 52,  **Difesa:** 13,  **Iniziativa:** -1
+- **Caratt.**: {!}{For 4 Des -1 Cos 3 Int -3 Sag -2 Car -2}
+- **Punti Ferita**: 52, **Difesa:** 13, **Iniziativa:** -1
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune, Gigante
 - **Sfida**: 2 (450 PX)
@@ -30104,10 +30036,10 @@ Un ogre adulto è alto sui 3 metri e pesa circa 325 kg.
 
 ## Ombra
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 2 Cos 1 Int -2 Sag 0 Car -1}
-- **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For -2 Des 2 Cos 1 Int -2 Sag 0 Car -1}
+- **Punti Ferita**: 24, **Difesa:** 14, **Iniziativa:** +2
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +4 (+6 a luce fioca o oscurità)
 - **Res. Danni**: Acido, Freddo, Elettricità, Fuoco, Suono; da arma non magica
 - **Imm. Danni**: da Vuoto, Veleno
@@ -30142,10 +30074,10 @@ La malvagia ombra si muove lungo il confine tra il buio delle tenebre e la dura 
 
 ## Omuncolo
 - **Taglia/Tipo**: Minuscola costrutto, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des 2 Cos 0 Int 0 Sag 0 Car -2}
-- **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For -3 Des 2 Cos 0 Int 0 Sag 0 Car -2}
+- **Punti Ferita**: 15, **Difesa:** 14, **Iniziativa:** +2
 - **Movimento**: 6 m, volo 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Imm. Danni**: Veleno
 - **Immunità**: affascinato
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
@@ -30162,10 +30094,10 @@ La malvagia ombra si muove lungo il confine tra il buio delle tenebre e la dura 
 
 ## Oni
 - **Taglia/Tipo**: Grande gigante, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 3 Int 2 Sag 1 Car 2}
-- **Punti Ferita**: 145,  **Difesa:** 21,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 0 Cos 3 Int 2 Sag 1 Car 2}
+- **Punti Ferita**: 145, **Difesa:** 21, **Iniziativa:** +2
 - **Movimento**: 9 m, volo 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +7, Volontà +8}
+- **Tiri Salvez.**: {!}{Tempra +10, Riflessi +7, Volontà +8}
 - **Comp.**: Arcana +5, Ingannare +8
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune, Gigante
@@ -30199,10 +30131,10 @@ A volontà: *Invisibilità, Oscurità*
 
 ## Orchetto
 - **Taglia/Tipo**: Media umanoide (orco), caotico
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 1 Cos 2 Int 0 Sag 0 Car 0}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 2 Des 1 Cos 2 Int 0 Sag 0 Car 0}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Intimidire +1
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune, Goblinoide
@@ -30227,10 +30159,10 @@ Un orchetti maschio adulto è alto 1,6 metri e pesa circa 60 kg. Caratteristica 
 
 ## Orco
 - **Taglia/Tipo**: Media umanoide (orco), malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 3 Int -2 Sag 0 Car 0}
-- **Punti Ferita**: 33,  **Difesa:** 14,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 1 Cos 3 Int -2 Sag 0 Car 0}
+- **Punti Ferita**: 33, **Difesa:** 14, **Iniziativa:** +1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +3, Volontà +3}
 - **Comp.**: Intimidire +2
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Comune, Goblinoide
@@ -30261,10 +30193,10 @@ Per quanto la vulgata dica che gli orchi siano stati creati da Cattalm per distr
 
 ## Orrore Arrampicamuri
 - **Taglia/Tipo**: Grande mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 2 Int -2 Sag 1 Car -2}
-- **Punti Ferita**: 70,  **Difesa:** 16,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 4 Des 0 Cos 2 Int -2 Sag 1 Car -2}
+- **Punti Ferita**: 70, **Difesa:** 16, **Iniziativa:** +0
 - **Movimento**: 9 m, scalare 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +4}
 - **Sensi**: Scurovisione 3 m, Vista Cieca 18 m
 - **Linguaggi**: Orrore Arrampicamuri
 - **Sfida**: 3 (700 PX)
@@ -30293,10 +30225,10 @@ Gli Orrore Arrampicamuri comunicano colpendo il loro esoscheletro o le superfici
 
 ## Orsogufo
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 1 Cos 3 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 5 Des 1 Cos 3 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 70, **Difesa:** 17, **Iniziativa:** +1
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +4, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +4, Volontà +4}
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 3 (700 PX)
 
@@ -30331,10 +30263,10 @@ Questo Orsogufo è presente nelle regioni artiche o montane innevate. A differen
 
 ## Orsogufo Saggio
 - **Taglia/Tipo**: Grande mostruosità, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 2 Int 3 Sag 3 Car 1}
-- **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 3 Des 1 Cos 2 Int 3 Sag 3 Car 1}
+- **Punti Ferita**: 70, **Difesa:** 17, **Iniziativa:** +3
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +4, Volontà +6}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +4, Volontà +6}
 - **Comp.**: Consapevolezza +9
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: comprende e legge i seguenti: Comune, Druidico,Celestiale, Infernale, Nanico, Elfico, Orchesco, Gigante, Expiran, lingue Elementali
@@ -30371,10 +30303,10 @@ L'incantesimo Mano Magica è solitamente usato per sfogliare i tomi più delicat
 
 ## Otyugh
 - **Taglia/Tipo**: Grande aberrazione, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 0 Cos 4 Int 3 Sag 1 Car -2}
-- **Punti Ferita**: 109,  **Difesa:** 18,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 3 Des 0 Cos 4 Int 3 Sag 1 Car -2}
+- **Punti Ferita**: 109, **Difesa:** 18, **Iniziativa:** +3
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +9, Riflessi +5, Volontà +6}
+- **Tiri Salvez.**: {!}{Tempra +9, Riflessi +5, Volontà +6}
 - **Imm. Danni**: Veleno
 - **Immunità**: malattie
 - **Sensi**: Scurovisione 36 m
@@ -30414,10 +30346,10 @@ Un otyugh mangiando gli escrementi o parte di una creatura può capire quale mal
 
 ## Panoptikhan
 - **Taglia/Tipo**: Grande aberrazione, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 1 Cos 2 Int 3 Sag 2 Car 2}
-- **Punti Ferita**: 235,  **Difesa:** 29,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 0 Des 1 Cos 2 Int 3 Sag 2 Car 2}
+- **Punti Ferita**: 235, **Difesa:** 29, **Iniziativa:** +3
 - **Movimento**: 1 m, volo 10 metri, fluttuare
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +14, Riflessi +13, Volontà +14
+- **Tiri Salvez.**: {!}{{!}{Tempra +14, Riflessi +13, Volontà +14
 - **Sensi**: Scurovisione 36 m, visione del vero 18m
 - **Linguaggi**: telepatia 50 m
 - **Sfida**: 12 (8400 PX)
@@ -30467,10 +30399,10 @@ I Panoptikhan hanno una lunghissima vita, nell'ordine dei mille anni ma risultan
 
 ## Pegaso
 - **Taglia/Tipo**: Grande celestiale, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 3 Int 0 Sag 2 Car 1}
-- **Punti Ferita**: 52,  **Difesa:** 16,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 2 Cos 3 Int 0 Sag 2 Car 1}
+- **Punti Ferita**: 52, **Difesa:** 16, **Iniziativa:** +2
 - **Movimento**: 18 m, volo 27 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +4, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +4, Volontà +4}
 - **Comp.**: Consapevolezza +6
 - **Linguaggi**: comprende Celestiale, Comune, Elfico e Silvano ma non può parlare
 - **Sfida**: 2 (450 PX)
@@ -30500,10 +30432,10 @@ Pegasi ed Unicorni sono stati salvati dalla furia di Calicante verso i *cavalli*
 
 ## Persecutore Invisibile
 - **Taglia/Tipo**: Media elementale, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 4 Cos 2 Int 0 Sag 2 Car 0}
-- **Punti Ferita**: 125,  **Difesa:** 24,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 3 Des 4 Cos 2 Int 0 Sag 2 Car 0}
+- **Punti Ferita**: 125, **Difesa:** 24, **Iniziativa:** +4
 - **Movimento**: 15 m, volo 15 m, Fluttuare
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +8, Riflessi +10, Volontà +8
+- **Tiri Salvez.**: {!}{{!}{Tempra +8, Riflessi +10, Volontà +8
 - **Comp.**: Furtività +10, Consapevolezza +8
 - **Res. Danni**: da arma non magica
 - **Imm. Danni**: Veleno
@@ -30541,10 +30473,10 @@ A causa delle continue evocazioni, molti cacciatori invisibili avversano gli abi
 
 ## Pseudodrago
 - **Taglia/Tipo**: Minuscola drago, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 2 Cos 1 Int 0 Sag 1 Car 0}
-- **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For -2 Des 2 Cos 1 Int 0 Sag 1 Car 0}
+- **Punti Ferita**: 19, **Difesa:** 14, **Iniziativa:** +2
 - **Movimento**: 5 metri, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +4, Consapevolezza +3
 - **Sensi**: Scurovisione 18 m, Vista Cieca 3 m
 - **Linguaggi**: comprende il Comune e il Draconico ma non parla
@@ -30577,10 +30509,10 @@ Raggiunta l'età adulta, il corpo di uno pseudodrago è lungo 30 centimetri con 
 
 ## Rakshasa
 - **Taglia/Tipo**: Media immondo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 3 Cos 4 Int 1 Sag 3 Car 5}
-- **Punti Ferita**: 259,  **Difesa:** 32,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 2 Des 3 Cos 4 Int 1 Sag 3 Car 5}
+- **Punti Ferita**: 259, **Difesa:** 32, **Iniziativa:** +3
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +17, Riflessi +16, Volontà +16
+- **Tiri Salvez.**: {!}{{!}{Tempra +17, Riflessi +16, Volontà +16
 - **Comp.**: Ingannare +10, Percepire Emozioni +8
 - **Imm. Danni**: contundenti, armi +1
 - **Sensi**: Scurovisione 18 m
@@ -30618,10 +30550,10 @@ Un rakshasa è alto 1,8 metri e pesa 90 kg.
 
 ## Razziamorti
 - **Taglia/Tipo**: Grande costrutto, non morto, non allineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 0 Cos 4 Int -4 Sag -2 Car -5}
-- **Punti Ferita**: 127,  **Difesa:** 20,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 5 Des 0 Cos 4 Int -4 Sag -2 Car -5}
+- **Punti Ferita**: 127, **Difesa:** 20, **Iniziativa:** +0
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +6, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +10, Riflessi +6, Volontà +4}
 - **Imm. Danni**: Veleno
 - **Immunità**: affascinato, affaticato, paralizzato, pietrificato, sanguinamento, malattie
 - **Sensi**: Scurovisione 30 m
@@ -30664,10 +30596,10 @@ Solitamente un Razziamorto è sempre accompagnato da diversi guardiani (altre cr
 
 ## Remorhaz
 - **Taglia/Tipo**: Enorme mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 7 Des 1 Cos 5 Int -3 Sag 0 Car -3}
-- **Punti Ferita**: 224,  **Difesa:** 27,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 7 Des 1 Cos 5 Int -3 Sag 0 Car -3}
+- **Punti Ferita**: 224, **Difesa:** 27, **Iniziativa:** +1
 - **Movimento**: 9 m, scavo 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +16, Riflessi +12, Volontà +11
+- **Tiri Salvez.**: {!}{{!}{Tempra +16, Riflessi +12, Volontà +11
 - **Sensi**: Scurovisione 18 m, senso tellurico 18 m
 - **Sfida**: 11 (7200 PX)
 
@@ -30675,7 +30607,7 @@ Solitamente un Razziamorto è sempre accompagnato da diversi guardiani (altre cr
 
 **Azioni*Morso.** Attacco in mischia con arma*: +11 a colpire, portata 3 m, un bersaglio.
 
-*Colpisce:* 40 (6d10 + 7) danni perforanti più 10 (3d6) danni da fuoco. Se il bersaglio è una creatura, è afferrato (DC 17 per fuggire). Fino al termine dell'afferrare  il remorhaz non può attaccare con il morso un altro bersaglio.
+*Colpisce:* 40 (6d10 + 7) danni perforanti più 10 (3d6) danni da fuoco. Se il bersaglio è una creatura, è afferrato (DC 17 per fuggire). Fino al termine dell'afferrare il remorhaz non può attaccare con il morso un altro bersaglio.
 
 ***Inghiottire.*** Il remorhaz effettua una attacco di morso contro un bersaglio di taglia Media o inferiore che sta afferrando. Se l'attacco colpisce, la creatura subisce il danno da morso ed è inghiottita, e l'afferrare ha termine. Il bersaglio inghiottito è accecato e intralciato, ha copertura completa contro gli attacchi e altri effetti all'esterno del remorhaz, e subisce 21 (6d6) danni da acido all'inizio di ciascun round del remorhaz.
 
@@ -30696,10 +30628,10 @@ Intelligenti nonostante l'apparenza, i remorhaz capiscono il linguaggio dei Giga
 
 ## Rugginofago
 - **Taglia/Tipo**: Media Mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 1 Cos 1 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 1 Des 1 Cos 1 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -30730,10 +30662,10 @@ Fortunatamente, è spesso possibile sfuggire alle attenzioni di un rugginofago l
 
 ## Sahuagin
 - **Taglia/Tipo**: Media umanoide (sahuagin), malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 0 Cos 1 Int 1 Sag 1 Car -1}
-- **Punti Ferita**: 24,  **Difesa:** 12,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 1 Des 0 Cos 1 Int 1 Sag 1 Car -1}
+- **Punti Ferita**: 24, **Difesa:** 12, **Iniziativa:** +1
 - **Movimento**: 9 m, nuoto 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Consapevolezza +5
 - **Sensi**: Scurovisione 36 m
 - **Linguaggi**: Sahuagin
@@ -30761,7 +30693,7 @@ Fortunatamente, è spesso possibile sfuggire alle attenzioni di un rugginofago l
 
 **Ecologia**
 Ambiente: Oceani Temperati o Caldi
-Organizzazione: Solitario, coppia, squadra (5-8), pattuglia (11-20 più 1 tenente di 3° livello e 1-2 Squali), banda (20-80 più 100\% non combattenti, 1 tenente di 3° livello e 1 capitano di 4° livello ogni 20 adulti, e 1-2 Squali) o tribù (70-160 più 100\% non combattenti, 1 tenente di 3° livello ogni 20 adulti, 1 capitano di 4° livello ogni 40 adulti, 9 guardie di 4° livello, 1-4 novizie di 3°-6° livello, 1 sacerdotessa di 7° livello, 1 barone di 6°-8° livello, e 5-8 Squali)
+Organizzazione: Solitario, coppia, squadra (5-8), pattuglia (11-20 più 1 tenente di 3° livello e 1-2 Squali), banda (20-80 più 100
 **Categoria Tesoro**: Equipaggiamento da PNG (Tridente, Balestra Pesante con 10 Quadrelli, L)
 **Descrizione**
 Famelici e crudeli, i sahuagin sono, sfortunatamente, tra le razze oceaniche più prosperose. Grandi città sono state costruite da questa razza nelle buie profondità delle fosse oceaniche, e alcune fortezze sorgono nei pressi delle coste da dove lanciano assalti continui contro i nemici che respirano aria che vivono vicino alla riva. Orgogliosi e bellicosi, i sahuagin si alleano raramente con altri, e vedono le altre razze acquatiche, come aboleth, marinidi e simili come concorrenti. Le sole creature che sembrano rispettare oltre ai loro simili sono gli squali; in questi implacabili predatori, infatti, i sahuagin rivedono molto di loro stessi. Un sahuagin è alto 2,1 metro e pesa circa 125 kg.
@@ -30770,10 +30702,10 @@ I sahuagin sono soggetti a mutazioni genetiche e quando nasce un mutante assurge
 
 ## Salamandra
 - **Taglia/Tipo**: Grande elementale, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 2 Int 0 Sag 0 Car 1}
-- **Punti Ferita**: 107,  **Difesa:** 20,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 2 Cos 2 Int 0 Sag 0 Car 1}
+- **Punti Ferita**: 107, **Difesa:** 20, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +7, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +7, Volontà +5}
 - **Res. Danni**: da arma non magica
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Ignan
@@ -30812,10 +30744,10 @@ Abitando zone così estreme, le Salamandre posseggono solo tesori che resistono 
 
 ## Satiro
 - **Taglia/Tipo**: Media fatato, caotico
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 3 Cos 0 Int 1 Sag 0 Car 2}
-- **Punti Ferita**: 24,  **Difesa:** 15,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 1 Des 3 Cos 0 Int 1 Sag 0 Car 2}
+- **Punti Ferita**: 24, **Difesa:** 15, **Iniziativa:** +3
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +5, Intrattenere +6, Consapevolezza +2
 - **Linguaggi**: Comune, Elfico, Silvano
 - **Sfida**: 1/2 (100 PX)
@@ -30849,10 +30781,10 @@ I bambini nati da questi incontri sono sempre satiri di sangue puro e vengono ge
 
 ## Scheletro
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 2 Cos 2 Int -2 Sag -1 Car -3}
-- **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 0 Des 2 Cos 2 Int -2 Sag -1 Car -3}
+- **Punti Ferita**: 19, **Difesa:** 14, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Res. Danni**: perforante, tagliente
 - **Imm. Danni**: Veleno
 - **Immunità**: affaticato, sanguinamento
@@ -30877,10 +30809,10 @@ Gli scheletri sono ossa di morti animate, portate alla non vita da magie sacrile
 
 ## Scheletro Campione
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 1 Cos 3 Int -2 Sag -1 Car -3}
-- **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 4 Des 1 Cos 3 Int -2 Sag -1 Car -3}
+- **Punti Ferita**: 70, **Difesa:** 17, **Iniziativa:** +1
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +4, Volontà +3}
 - **Imm. Danni**: Veleno
 - **Res. Danni**: perforante, tagliente, Elettricità, Fuoco
 - **Immunità**: affaticato, sanguinamento
@@ -30896,10 +30828,10 @@ Gli scheletri sono ossa di morti animate, portate alla non vita da magie sacrile
 
 ## Scheletro di Saurovallo da Guerra
 - **Taglia/Tipo**: Grande non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 1 Cos 2 Int -4 Sag -1 Car -3}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 4 Des 1 Cos 2 Int -4 Sag -1 Car -3}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Res. Danni**: perforante, tagliente
 - **Imm. Danni**: Veleno
 - **Immunità**: affaticato, sanguinamento
@@ -30914,10 +30846,10 @@ Gli scheletri sono ossa di morti animate, portate alla non vita da magie sacrile
 
 ## Segugio Infernale
 - **Taglia/Tipo**: Media immondo, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 2 Int -2 Sag 1 Car -2}
-- **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 1 Cos 2 Int -2 Sag 1 Car -2}
+- **Punti Ferita**: 70, **Difesa:** 17, **Iniziativa:** +1
 - **Movimento**: 15 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +4, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +4, Volontà +4}
 - **Comp.**: Consapevolezza +5
 - **Imm. Danni**: Fuoco
 - **Sensi**: Scurovisione 18 m
@@ -30936,10 +30868,10 @@ Gli scheletri sono ossa di morti animate, portate alla non vita da magie sacrile
 
 ## Androsfinge
 - **Taglia/Tipo**: Grande mostruosità, legale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 0 Cos 5 Int 3 Sag 4 Car 6}
-- **Punti Ferita**: 338,  **Difesa:** 34,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 6 Des 0 Cos 5 Int 3 Sag 4 Car 6}
+- **Punti Ferita**: 338, **Difesa:** 34, **Iniziativa:** +3
 - **Movimento**: 12 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +22, Riflessi +17, Volontà +21
+- **Tiri Salvez.**: {!}{{!}{Tempra +22, Riflessi +17, Volontà +21
 - **Comp.**: Arcana +9, Religione +15
 - **Imm. Danni**: da arma non magica
 - **Immunità**: affascinato, spaventato
@@ -31009,10 +30941,10 @@ Le androsfingi sono alte 3,6 metri e pesano 500 kg.
 
 ## Ginosfinge
 - **Taglia/Tipo**: Grande mostruosità, legale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 3 Int 4 Sag 4 Car 4}
-- **Punti Ferita**: 219,  **Difesa:** 28,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 4 Des 2 Cos 3 Int 4 Sag 4 Car 4}
+- **Punti Ferita**: 219, **Difesa:** 28, **Iniziativa:** +4
 - **Movimento**: 12 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +14, Riflessi +13, Volontà +15
+- **Tiri Salvez.**: {!}{{!}{Tempra +14, Riflessi +13, Volontà +15
 - **Comp.**: Arcana +14, Religione +9, Storia +14
 - **Res. Danni**: da arma non magica
 - **Immunità**: affascinato, spaventato
@@ -31071,10 +31003,10 @@ Una tipica sfinge è lunga 3 metri e pesa circa 400 kg. Anche se le loro ali pos
 
 ## Sibilante
 - **Taglia/Tipo**: Grande mostruosità, caotico
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 1 Cos 1 Int -3 Sag 0 Car -2}
-- **Punti Ferita**: 51,  **Difesa:** 15,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 2 Des 1 Cos 1 Int -3 Sag 0 Car -2}
+- **Punti Ferita**: 51, **Difesa:** 15, **Iniziativa:** +1
 - **Movimento**: 6 m, arrampicarsi 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +4, Consapevolezza +3
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 2 (450 PX)
@@ -31102,10 +31034,10 @@ Di colore grigio scuro, marrone, preferiscono nascondersi nell'oscurità ed atta
 
 ## Spettro
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -5 Des 2 Cos 0 Int 0 Sag 0 Car 2}
-- **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
+- **Caratt.**: {!}{For -5 Des 2 Cos 0 Int 0 Sag 0 Car 2}
+- **Punti Ferita**: 33, **Difesa:** 15, **Iniziativa:** +2
 - **Movimento**: 0 m, volo 16 m, fluttuare
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Furtività +8,Consapevolezza +3
 - **Res. Danni**: Acido, Freddo, Fuoco, Elettricità, Suono, da Vuoto, da arma non magica
 - **Immunità**: affascinato, spaventato, affaticato, afferrato, paralizzato, pietrificato, veleno, prono, ristretto
@@ -31132,10 +31064,10 @@ Uno spettro assomiglia molto a come era in vita e può essere facilmente riconos
 
 ## Spiritello
 - **Taglia/Tipo**: Minuscola fatato, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des 4 Cos 0 Int 2 Sag 1 Car 0}
-- **Punti Ferita**: 19,  **Difesa:** 16,  **Iniziativa:** +4
+- **Caratt.**: {!}{For -4 Des 4 Cos 0 Int 2 Sag 1 Car 0}
+- **Punti Ferita**: 19, **Difesa:** 16, **Iniziativa:** +4
 - **Movimento**: 3 m, volo 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Comp.**: Furtività +8 (la prova è fatta con -1d6 se lo spiritello sta volando),Consapevolezza +3
 - **Linguaggi**: Comune, Elfico, Silvano
 - **Sfida**: 1/4 (50 PX)
@@ -31164,10 +31096,10 @@ Sebbene gli spiritelli di per sé abbiano una natura incolta e selvaggia, hanno 
 
 ## Strige (Uccello Stigeo)
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des 3 Cos 0 Int -4 Sag -1 Car -2}
-- **Punti Ferita**: 17,  **Difesa:** 15,  **Iniziativa:** +3
+- **Caratt.**: {!}{For -3 Des 3 Cos 0 Int -4 Sag -1 Car -2}
+- **Punti Ferita**: 17, **Difesa:** 15, **Iniziativa:** +3
 - **Movimento**: 3 m, volo 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 1/8 (25 PX)
 
@@ -31190,10 +31122,10 @@ Di solito gli strige sono lunghi circa 30 centimetri, con un'apertura alare di c
 
 ## Tarrasque
 - **Taglia/Tipo**: Colossale mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 10 Des 0 Cos 10 Int -2 Sag 0 Car 0}
-- **Punti Ferita**: 615,  **Difesa:** 52,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 10 Des 0 Cos 10 Int -2 Sag 0 Car 0}
+- **Punti Ferita**: 615, **Difesa:** 52, **Iniziativa:** +0
 - **Movimento**: 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +40, Riflessi +30, Volontà +30
+- **Tiri Salvez.**: {!}{{!}{Tempra +40, Riflessi +30, Volontà +30
 - **Imm. Danni**: Fuoco, Veleno, Elettricità; armi +2
 - **Immunità**: affascinato, paralizzato, spaventato, affaticato
 - **Sensi**: Vista Cieca 36 m
@@ -31256,10 +31188,10 @@ La leggenda dice che il Tarrasque sia l'animale da compagnia di Cattalm.
 
 ## Teschio Fiammeggiante
 - **Taglia/Tipo**: Piccolo non morto, Tratti malvagi
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 1 Cos 1 Int 1 Sag 0 Car 0}
-- **Punti Ferita**: 51,  **Difesa:** 15,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 0 Des 1 Cos 1 Int 1 Sag 0 Car 0}
+- **Punti Ferita**: 51, **Difesa:** 15, **Iniziativa:** +1
 - **Movimento**: volo 10 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Res. Danni**: da Vuoto
 - **Imm. Danni**: Fuoco, Veleno, da arma non magica
 - **Immunità**: affascinato, paralizzato, affaticato, spaventato, sanguinamento
@@ -31287,10 +31219,10 @@ Usati come custodi e torce rappresentano spesso una prima linea di difesa nei du
 
 ## Testuggine Dragona
 - **Taglia/Tipo**: Mastodontica drago, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 7 Des 0 Cos 5 Int 0 Sag 1 Car 1}
-- **Punti Ferita**: 338,  **Difesa:** 34,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 7 Des 0 Cos 5 Int 0 Sag 1 Car 1}
+- **Punti Ferita**: 338, **Difesa:** 34, **Iniziativa:** +0
 - **Movimento**: 6 m, nuoto 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +22, Riflessi +17, Volontà +18
+- **Tiri Salvez.**: {!}{{!}{Tempra +22, Riflessi +17, Volontà +18
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Aquan, Draconico
 - **Sfida**: 17 (18000 PX)
@@ -31329,10 +31261,10 @@ Si nutrono di grandi pesci e alghe marine, e non disdegnano i passeggeri delle n
 
 ## Topi, La
 - **Taglia/Tipo**: Minuscola fatata, indifferente. Patrono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -1 Des 4 Cos 0 Int 6 Sag 1 Car 10}
-- **Punti Ferita**: 15,  **Difesa:** 16,  **Iniziativa:** +6
+- **Caratt.**: {!}{For -1 Des 4 Cos 0 Int 6 Sag 1 Car 10}
+- **Punti Ferita**: 15, **Difesa:** 16, **Iniziativa:** +6
 - **Movimento**: 6 m, volare 18 m, fluttuare
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +30, Riflessi +34, Volontà +30
+- **Tiri Salvez.**: {!}{{!}{Tempra +30, Riflessi +34, Volontà +30
 - **Comp.**: tutte +20
 - **Immunità**: al danno delle armi con bonus magico inferiore a +6
 - **Immunità**: a qualsiasi effetto, danno, condizione non faccia piacere alla Topi
@@ -31349,7 +31281,7 @@ Si nutrono di grandi pesci e alghe marine, e non disdegnano i passeggeri delle n
 **Azioni*Musetto*** ogni bersaglio a scelta di Topi, entro 30 metri, subisce un Musetto. Il bersaglio viene allontanato di 2d6 metri e subisce 3d6 danni
 ***Morso topetto** Attacco con Arma da Mischia*: +26 al colpire, portata 0 m, un bersaglio.
 *Colpisce:* 6 danno perforante.
-***Graffiotto** fino a 8 Attacchi con Arma da Mischia*: colpisce  automaticamente, portata 0 m, fino a 4 bersagli.
+***Graffiotto** fino a 8 Attacchi con Arma da Mischia*: colpisce automaticamente, portata 0 m, fino a 4 bersagli.
 *Colpisce:* 1 danno perforante.
 ***Appoggia nasino** una creatura*. La Topi appoggia il nasino sulla creatura scelta e questa viene guarita da ogni malattia, condizione o ferita in essere.
 ***Arrabbiato:*** la Topi fa quello che vuole (Desiderio illimitato). Costo 1 Reazione.
@@ -31364,10 +31296,10 @@ Potrebbe essere scambiata per una piccola topina bianca, ma La Topi è molto di 
 
 ## Torciascura
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 2 Int 0 Sag -1 Car -2}
-- **Punti Ferita**: 88,  **Difesa:** 18,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 1 Cos 2 Int 0 Sag -1 Car -2}
+- **Punti Ferita**: 88, **Difesa:** 18, **Iniziativa:** +1
 - **Movimento**: 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +5, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +5, Volontà +3}
 - **Res. Danni**: da Vuoto; da arma non magica o che non sia argentata
 - **Imm. Danni**: Veleno
 - **Immunità**: affaticato, sanguinamento
@@ -31395,10 +31327,10 @@ Un Torciascura quando viene distrutto lascia a terra la sua torcia. Questa torci
 
 ## Troll
 - **Taglia/Tipo**: Grande gigante, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 1 Cos 5 Int -2 Sag -1 Car -2}
-- **Punti Ferita**: 110,  **Difesa:** 19,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 5 Des 1 Cos 5 Int -2 Sag -1 Car -2}
+- **Punti Ferita**: 110, **Difesa:** 19, **Iniziativa:** +1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +6, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +10, Riflessi +6, Volontà +4}
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Gigante
 - **Sfida**: 5 (1800 PX)
@@ -31432,10 +31364,10 @@ E' universalmente conosciuto che i troll possono naturalmente mutare acquisendo 
 
 ## Uomo Acquatico
 - **Taglia/Tipo**: Media umanoide (uomo acquatico), neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 1 Cos 1 Int 0 Sag 0 Car 1}
-- **Punti Ferita**: 17,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 0 Des 1 Cos 1 Int 0 Sag 0 Car 1}
+- **Punti Ferita**: 17, **Difesa:** 13, **Iniziativa:** +1
 - **Movimento**: 3 m, nuoto 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Comp.**: Consapevolezza +2
 - **Linguaggi**: Aquan, Comune
 - **Sfida**: 1/8 (25 PX)
@@ -31455,10 +31387,10 @@ Fisicamente, gli Uomini Pesce somigliano ai loro antenati, con fronti espressive
 
 ## Uomo Albero (Arborom)
 - **Taglia/Tipo**: Enorme pianta, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des -1 Cos 5 Int 1 Sag 3 Car 1}
-- **Punti Ferita**: 186,  **Difesa:** 23,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 6 Des -1 Cos 5 Int 1 Sag 3 Car 1}
+- **Punti Ferita**: 186, **Difesa:** 23, **Iniziativa:** +1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +14, Riflessi +8, Volontà +12
+- **Tiri Salvez.**: {!}{{!}{Tempra +14, Riflessi +8, Volontà +12
 - **Res. Danni**: contundente, perforante
 - **Linguaggi**: Comune, Druidico, Elfico, Silvano
 - **Sfida**: 9 (5000 PX)
@@ -31498,10 +31430,10 @@ Gli Arborom si dice che siano creati per volere di Efrem.
 
 ## Uomo Magma
 - **Taglia/Tipo**: Piccola elementale, caotico
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 2 Cos 1 Int -1 Sag 0 Car 0}
-- **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For -2 Des 2 Cos 1 Int -1 Sag 0 Car 0}
+- **Punti Ferita**: 24, **Difesa:** 14, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Res. Danni**: da arma non magica
 - **Imm. Danni**: Fuoco
 - **Sensi**: Scurovisione 18 m
@@ -31533,10 +31465,10 @@ Alla maturità, gli Ignim sono alti 1,2 metri e pesano 150 kg grazie alla loro d
 
 ## Unicorno
 - **Taglia/Tipo**: Grande celestiale, buono
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 2 Int 0 Sag 3 Car 3}
-- **Punti Ferita**: 107,  **Difesa:** 20,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 4 Des 2 Cos 2 Int 0 Sag 3 Car 3}
+- **Punti Ferita**: 107, **Difesa:** 20, **Iniziativa:** +2
 - **Movimento**: 15 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +7, Volontà +8}
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +7, Volontà +8}
 - **Imm. Danni**: Veleno
 - **Immunità**: affascinato, paralizzato
 - **Sensi**: Scurovisione 18 m
@@ -31592,10 +31524,10 @@ Il corno dell'unicorno è la fonte dei suoi poteri magici, e le creature malvagi
 
 ## Vampiro
 - **Taglia/Tipo**: Media non morto (mutaforma), malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 4 Cos 4 Int 3 Sag 2 Car 4}
-- **Punti Ferita**: 259,  **Difesa:** 33,  **Iniziativa:** +4
+- **Caratt.**: {!}{For 4 Des 4 Cos 4 Int 3 Sag 2 Car 4}
+- **Punti Ferita**: 259, **Difesa:** 33, **Iniziativa:** +4
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +17, Riflessi +17, Volontà +15
+- **Tiri Salvez.**: {!}{{!}{Tempra +17, Riflessi +17, Volontà +15
 - **Comp.**: Furtività +9, Consapevolezza +17
 - **Imm. Danni**: da Vuoto; Veleno, da arma non magica
 - **Immunità**: affascinato, assordato, sanguinamento
@@ -31670,9 +31602,9 @@ I vampiri sono creature umanoidi non morte che si nutrono del sangue dei viventi
 ## Progenie Vampirica
 - **Taglia/Tipo**: Media non morto, malvagio
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +9, Riflessi +9, Volontà +6}
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 3 Cos 3 Int 0 Sag 0 Car 1}
-- **Punti Ferita**: 126,  **Difesa:** 23,  **Iniziativa:** +3
+- **Tiri Salvez.**: {!}{Tempra +9, Riflessi +9, Volontà +6}
+- **Caratt.**: {!}{For 3 Des 3 Cos 3 Int 0 Sag 0 Car 1}
+- **Punti Ferita**: 126, **Difesa:** 23, **Iniziativa:** +3
 - **Comp.**: Furtività +6
 - **Res. Danni**: da Vuoto; da arma non magica
 - **Sensi**: Scurovisione 18 m
@@ -31716,10 +31648,10 @@ Un Vampiro può decidere di creare da una vittima una progenie vampirica anzich�
 
 ## Vermi delle carne
 - **Taglia/Tipo**: minuscola mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des 0 Cos -2 Int -4 Sag 0 Car -4}
-- **Punti Ferita**: 32,  **Difesa:** 13,  **Iniziativa:** +0
+- **Caratt.**: {!}{For -4 Des 0 Cos -2 Int -4 Sag 0 Car -4}
+- **Punti Ferita**: 32, **Difesa:** 13, **Iniziativa:** +0
 - **Movimento**: 1 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Sensi**: vista tellurica 3 m
 - **Sfida**: 1 (200 PX)
 
@@ -31738,10 +31670,10 @@ I vermi della carne sono tra i più temuti parassiti dagli avventurieri. Si trov
 
 ## Verme Purpureo
 - **Taglia/Tipo**: Mastodontica mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 9 Des -2 Cos 6 Int -5 Sag -1 Car -3}
-- **Punti Ferita**: 303,  **Difesa:** 30,  **Iniziativa:** -2
+- **Caratt.**: {!}{For 9 Des -2 Cos 6 Int -5 Sag -1 Car -3}
+- **Punti Ferita**: 303, **Difesa:** 30, **Iniziativa:** -2
 - **Movimento**: 15 m, scavo 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +21, Riflessi +13, Volontà +14
+- **Tiri Salvez.**: {!}{{!}{Tempra +21, Riflessi +13, Volontà +14
 - **Sensi**: Vista Cieca 9 m, senso tellurico 18 m
 - **Sfida**: 15 (13000 PX)
 
@@ -31776,10 +31708,10 @@ Un verme purpureo generalmente reclama una grande caverna sotterranea come sua t
 
 ## Verme Strisciante Tentacolato
 - **Taglia/Tipo**: Grande mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 1 Cos 3 Int -4 Sag 1 Car -3}
-- **Punti Ferita**: 89,  **Difesa:** 18,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 4 Des 1 Cos 3 Int -4 Sag 1 Car -3}
+- **Punti Ferita**: 89, **Difesa:** 18, **Iniziativa:** +1
 - **Movimento**: 9 m, scalare 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +5, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +5, Volontà +5}
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 4 (1000 PX)
 
@@ -31810,10 +31742,10 @@ Le origini dei Vermi Striscianti Tentacolato sono piuttosto speculative, alcuni 
 
 ## Viverna
 - **Taglia/Tipo**: Grande drago, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 3 Int -3 Sag 1 Car -2}
-- **Punti Ferita**: 126,  **Difesa:** 20,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 4 Des 0 Cos 3 Int -3 Sag 1 Car -2}
+- **Punti Ferita**: 126, **Difesa:** 20, **Iniziativa:** +0
 - **Movimento**: 6 m, volo 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +9, Riflessi +6, Volontà +7}
+- **Tiri Salvez.**: {!}{Tempra +9, Riflessi +6, Volontà +7}
 - **Sensi**: Scurovisione 18 m
 - **Sfida**: 6 (2300 PX)
 
@@ -31852,10 +31784,10 @@ Una viverna è lunga circa 4,8 metri e la coda rappresenta da sola circa metà d
 
 ## Wight
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 2 Cos 3 Int 0 Sag 1 Car 2}
-- **Punti Ferita**: 70,  **Difesa:** 18,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 2 Des 2 Cos 3 Int 0 Sag 1 Car 2}
+- **Punti Ferita**: 70, **Difesa:** 18, **Iniziativa:** +2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +5, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +5, Volontà +4}
 - **Comp.**: Furtività +4, Consapevolezza +3
 - **Res. Danni**: da Vuoto; da arma non magica o che non sia argentata
 - **Imm. Danni**: Veleno
@@ -31895,10 +31827,10 @@ Essendo non morti, i wight non hanno bisogno di respirare, così a volte si poss
 
 ## Wraith
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 3 Cos 3 Int 1 Sag 2 Car 2}
-- **Punti Ferita**: 108,  **Difesa:** 21,  **Iniziativa:** +3
+- **Caratt.**: {!}{For -2 Des 3 Cos 3 Int 1 Sag 2 Car 2}
+- **Punti Ferita**: 108, **Difesa:** 21, **Iniziativa:** +3
 - **Movimento**: 0 m, volo 18 m, Fluttuare
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +8, Riflessi +8, Volontà +7}
+- **Tiri Salvez.**: {!}{Tempra +8, Riflessi +8, Volontà +7}
 - **Res. Danni**: Acido, Freddo, Elettricità, Fuoco, Suono; da arma non magica o che non sia argentata
 - **Imm. Danni**: da Vuoto, Veleno
 - **Immunità**: affascinato, afferrato, intralciato, paralizzato, pietrificato, prono, affaticato, sanguinamento
@@ -31931,10 +31863,10 @@ I wraith sono creature nate dal male e dall'oscurità. Detestano la luce e le cr
 
 ## Xorn
 - **Taglia/Tipo**: Media elementale, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 0 Cos 6 Int 0 Sag 0 Car 0}
-- **Punti Ferita**: 111,  **Difesa:** 18,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 3 Des 0 Cos 6 Int 0 Sag 0 Car 0}
+- **Punti Ferita**: 111, **Difesa:** 18, **Iniziativa:** +0
 - **Movimento**: 6 m, scavo 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +11, Riflessi +5, Volontà +5}
+- **Tiri Salvez.**: {!}{Tempra +11, Riflessi +5, Volontà +5}
 - **Comp.**: Furtività +3, Consapevolezza +6
 - **Res. Danni**: perforante e tagliente di armi non magiche o che non siano di adamantio
 - **Sensi**: Scurovisione 18 m, senso tellurico 18 m
@@ -31972,10 +31904,10 @@ Gli xorn non sono molto religiosi, ma quelli fra loro che trovano la fede sono s
 
 ## Zombi
 - **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des -2 Cos 3 Int -4 Sag -2 Car -3}
-- **Punti Ferita**: 19,  **Difesa:** 10,  **Iniziativa:** -2
+- **Caratt.**: {!}{For 1 Des -2 Cos 3 Int -4 Sag -2 Car -3}
+- **Punti Ferita**: 19, **Difesa:** 10, **Iniziativa:** -2
 - **Movimento**: 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Imm. Danni**: Veleno
 - **Immunità**: sanguinamento
 - **Sensi**: Scurovisione 18 m
@@ -32005,10 +31937,10 @@ Sebbene siano in grado di seguire gli ordini, gli zombi vengono spesso lasciati 
 
 ## Zombi Ogre
 - **Taglia/Tipo**: Grande non morto, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des -2 Cos 4 Int -4 Sag -2 Car -3}
-- **Punti Ferita**: 52,  **Difesa:** 12,  **Iniziativa:** -2
+- **Caratt.**: {!}{For 4 Des -2 Cos 4 Int -4 Sag -2 Car -3}
+- **Punti Ferita**: 52, **Difesa:** 12, **Iniziativa:** -2
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +3, Volontà +3}
 - **Imm. Danni**: Veleno
 - **Immunità**: sanguinamento
 - **Sensi**: Scurovisione 18 m
@@ -32032,10 +31964,10 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Albero Risvegliato
 - **Taglia/Tipo**: Enorme pianta, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des -2 Cos 2 Int 0 Sag 0 Car -2}
-  - **Punti Ferita**: 51,  **Difesa:** 12,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 4 Des -2 Cos 2 Int 0 Sag 0 Car -2}
+- **Punti Ferita**: 51, **Difesa:** 12, **Iniziativa:** +0
 - **Movimento**: 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +3, Volontà +3}
 - **Vul. al Danno**: Fuoco
 - **Res. al Danno**: contundente, perforante
 - **Comp.**: Storia +2
@@ -32051,9 +31983,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Alce
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 0 Cos 1 Int -4 Sag 0 Car -2}
-- **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 0 Cos 1 Int -4 Sag 0 Car -2}
+- **Punti Ferita**: 19, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 15 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -32069,9 +32001,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Alce Gigante
 - **Taglia/Tipo**: Enorme bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 3 Cos 2 Int -2 Sag 2 Car 0}
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +5, Volontà +4}
-- **Punti Ferita**: 51,  **Difesa:** 17,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 4 Des 3 Cos 2 Int -2 Sag 2 Car 0}
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +5, Volontà +4}
+- **Punti Ferita**: 51, **Difesa:** 17, **Iniziativa:** +3
 - **Movimento**: 18 m
 - **Sfida**: 2 (450 PX)
 
@@ -32087,9 +32019,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Aquila
 - **Taglia/Tipo**: Piccola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 2 Cos 0 Int -4 Sag 2 Car -2}
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
-- **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For -2 Des 2 Cos 0 Int -4 Sag 2 Car -2}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Punti Ferita**: 15, **Difesa:** 14, **Iniziativa:** +2
 - **Movimento**: 3 m, volo 18 m
 - **Sfida**: 0 (10 PX)
 
@@ -32101,9 +32033,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Aquila Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 3 Cos 1 Int -1 Sag 2 Car 0}
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
-- **Punti Ferita**: 33,  **Difesa:** 16,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 3 Des 3 Cos 1 Int -1 Sag 2 Car 0}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Punti Ferita**: 33, **Difesa:** 16, **Iniziativa:** +3
 - **Movimento**: 3 m, volo 24 m
 - **Linguaggi**: Aquila Gigante, comprende il Comune e l'Ictun ma non può parlarli
 - **Sfida**: 1 (200 PX)
@@ -32122,9 +32054,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Avvoltoio
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 0 Cos 1 Int -4 Sag 1 Car -3}
-- **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -2 Des 0 Cos 1 Int -4 Sag 1 Car -3}
+- **Punti Ferita**: 15, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 3 m, volo 15 m
 - **Sfida**: 0 (10 PX)
 
@@ -32138,9 +32070,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Avvoltoio Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 0 Cos 2 Int -2 Sag 1 Car -2}
-- **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 0 Cos 2 Int -2 Sag 1 Car -2}
+- **Punti Ferita**: 15, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 3 m, volo 18 m
 - **Sfida**: 0 (10 PX)
 
@@ -32160,9 +32092,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Babbuino
 - **Taglia/Tipo**: Piccola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -1 Des 2 Cos 0 Int -3 Sag 1 Car -2}
-- **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -1 Des 2 Cos 0 Int -3 Sag 1 Car -2}
+- **Punti Ferita**: 15, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 6 m
 - **Sfida**: 0 (10 PX)
 
@@ -32174,9 +32106,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Balena Assassina (Orca)
 - **Taglia/Tipo**: Enorme bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 1 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 69,  **Difesa:** 16,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +3, Volontà +4}
+- **Caratt.**: {!}{For 4 Des 0 Cos 1 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 69, **Difesa:** 16, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +3, Volontà +4}
 - **Movimento**: 0 m, nuoto 18 m
 - **Sfida**: 3 (700 PX)
 
@@ -32192,9 +32124,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Becco d'Ascia
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 1 Cos 1 Int -4 Sag 0 Car -3}
-- **Punti Ferita**: 19,  **Difesa:** 13,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 1 Cos 1 Int -4 Sag 0 Car -3}
+- **Punti Ferita**: 19, **Difesa:** 13, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 15 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -32204,9 +32136,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Cane della Morte
 - **Taglia/Tipo**: Media mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 2 Cos 2 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 2 Cos 2 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 33, **Difesa:** 15, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 1 (200 PX)
 
@@ -32220,10 +32152,10 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Cane Intermittente
 - **Taglia/Tipo**: Media mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 3 Cos 1 Int 0 Sag 1 Car 0}
-- **Punti Ferita**: 19,  **Difesa:** 15,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 1 Des 3 Cos 1 Int 0 Sag 1 Car 0}
+- **Punti Ferita**: 19, **Difesa:** 15, **Iniziativa:** +3
 - **Vul. al Danno**: ferro freddo
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -32237,9 +32169,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Caprone
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 0 Cos 0 Int -4 Sag 0 Car -3}
-- **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 1 Des 0 Cos 0 Int -4 Sag 0 Car -3}
+- **Punti Ferita**: 15, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Sfida**: 0 (10 PX)
 
@@ -32253,9 +32185,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Caprone Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 0 Cos 1 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 24,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 0 Cos 1 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 24, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -32269,9 +32201,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Cavallo Marino Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 2 Cos 0 Int -4 Sag 1 Car -3}
-- **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 1 Des 2 Cos 0 Int -4 Sag 1 Car -3}
+- **Punti Ferita**: 24, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 0 m, nuoto 12 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -32285,9 +32217,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Cervo
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 3 Cos 0 Int -4 Sag 2 Car -3}
-- **Punti Ferita**: 15,  **Difesa:** 15,  **Iniziativa:** +3
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 0 Des 3 Cos 0 Int -4 Sag 2 Car -3}
+- **Punti Ferita**: 15, **Difesa:** 15, **Iniziativa:** +3
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 0 (10 PX)
 
@@ -32297,9 +32229,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Cinghiale
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 0 Cos 1 Int -4 Sag -1 Car -3}
-- **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 1 Des 0 Cos 1 Int -4 Sag -1 Car -3}
+- **Punti Ferita**: 19, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -32313,9 +32245,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Cinghiale Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 0 Cos 3 Int -4 Sag -2 Car -3}
-- **Punti Ferita**: 52,  **Difesa:** 14,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 0 Cos 3 Int -4 Sag -2 Car -3}
+- **Punti Ferita**: 52, **Difesa:** 14, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 2 (450 PX)
 
@@ -32329,9 +32261,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Coccodrillo
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 0 Cos 1 Int -4 Sag 0 Car -3}
-- **Punti Ferita**: 24,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 0 Cos 1 Int -4 Sag 0 Car -3}
+- **Punti Ferita**: 24, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 6 m, nuoto 9 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -32343,9 +32275,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Coccodrillo Gigante
 - **Taglia/Tipo**: Enorme bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des -1 Cos 3 Int -4 Sag 0 Car -2}
-- **Punti Ferita**: 108,  **Difesa:** 17,  **Iniziativa:** -1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +8, Riflessi +4, Volontà +5}
+- **Caratt.**: {!}{For 5 Des -1 Cos 3 Int -4 Sag 0 Car -2}
+- **Punti Ferita**: 108, **Difesa:** 17, **Iniziativa:** -1
+- **Tiri Salvez.**: {!}{Tempra +8, Riflessi +4, Volontà +5}
 - **Movimento**: 9 m, nuoto 15 m
 - **Sfida**: 5 (1800 PX)
 
@@ -32363,9 +32295,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Corvo
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des 2 Cos -1 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -4 Des 2 Cos -1 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 15, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 3 m, volo 15 m
 - **Sfida**: 0(10 PX)
 
@@ -32377,9 +32309,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Donnola Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 3 Cos 0 Int -3 Sag 1 Car -3}
-- **Punti Ferita**: 17,  **Difesa:** 15,  **Iniziativa:** +3
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 0 Des 3 Cos 0 Int -3 Sag 1 Car -3}
+- **Punti Ferita**: 17, **Difesa:** 15, **Iniziativa:** +3
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 1/8 (25 PX)
 
@@ -32391,9 +32323,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Elefante
 - **Taglia/Tipo**: Enorme bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des -1 Cos 3 Int -4 Sag 0 Car -2}
-- **Punti Ferita**: 89,  **Difesa:** 16,  **Iniziativa:** -1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +7, Riflessi +3, Volontà +4}
+- **Caratt.**: {!}{For 6 Des -1 Cos 3 Int -4 Sag 0 Car -2}
+- **Punti Ferita**: 89, **Difesa:** 16, **Iniziativa:** -1
+- **Tiri Salvez.**: {!}{Tempra +7, Riflessi +3, Volontà +4}
 - **Movimento**: 12 m
 - **Sfida**: 4 (1000 PX)
 
@@ -32409,9 +32341,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Falco
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des 3 Cos -1 Int -4 Sag 2 Car -2}
-- **Punti Ferita**: 15,  **Difesa:** 15,  **Iniziativa:** +3
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -3 Des 3 Cos -1 Int -4 Sag 2 Car -2}
+- **Punti Ferita**: 15, **Difesa:** 15, **Iniziativa:** +3
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 3 m, volo 18 m
 - **Sfida**: 0(10 PX)
 
@@ -32423,9 +32355,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Falco di Sangue
 - **Taglia/Tipo**: Piccola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 2 Cos 0 Int -4 Sag 2 Car -3}
-- **Punti Ferita**: 17,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -2 Des 2 Cos 0 Int -4 Sag 2 Car -3}
+- **Punti Ferita**: 17, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 3 m, volo 18 m
 - **Sfida**: 1/8 (25 PX)
 
@@ -32439,9 +32371,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Pirana
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des 3 Cos -1 Int -5 Sag -2 Car -4}
-- **Punti Ferita**: 15,  **Difesa:** 15,  **Iniziativa:** +3
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -4 Des 3 Cos -1 Int -5 Sag -2 Car -4}
+- **Punti Ferita**: 15, **Difesa:** 15, **Iniziativa:** +3
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 0 m, nuoto 12 m
 - **Sfida**: 0(10 PX)
 
@@ -32455,9 +32387,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Gatto
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des 2 Cos 0 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -4 Des 2 Cos 0 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 15, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m, scalata 9 m
 - **Sfida**: 0(10 PX)
 
@@ -32469,9 +32401,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Granchio Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 2 Cos 0 Int -5 Sag -1 Car -4}
-- **Punti Ferita**: 17,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 1 Des 2 Cos 0 Int -5 Sag -1 Car -4}
+- **Punti Ferita**: 17, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m, nuoto 9 m
 - **Sfida**: 1/8 (25 PX)
 
@@ -32483,9 +32415,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Gufo
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des 1 Cos -1 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 15,  **Difesa:** 13,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -4 Des 1 Cos -1 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 15, **Difesa:** 13, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 1 m, volo 18 m
 - **Sfida**: 0(10 PX)
 
@@ -32499,9 +32431,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Gufo Gigante
 - **Taglia/Tipo**: Grande bestia, neutrale
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 2 Cos 1 Int -1 Sag 1 Car 0}
-- **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 1 Des 2 Cos 1 Int -1 Sag 1 Car 0}
+- **Punti Ferita**: 19, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 1 m, volo 18 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -32515,9 +32447,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Iena
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 1 Cos 1 Int -4 Sag 1 Car -3}
-- **Punti Ferita**: 15,  **Difesa:** 13,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 0 Des 1 Cos 1 Int -4 Sag 1 Car -3}
+- **Punti Ferita**: 15, **Difesa:** 13, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 15 m
 - **Sfida**: 0(10 PX)
 
@@ -32529,9 +32461,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Iena Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 2 Cos 2 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 2 Cos 2 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 33, **Difesa:** 15, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 15 m
 - **Sfida**: 1 (200 PX)
 
@@ -32543,9 +32475,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Leone
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 2 Cos 1 Int -4 Sag 1 Car -1}
-- **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 2 Cos 1 Int -4 Sag 1 Car -1}
+- **Punti Ferita**: 33, **Difesa:** 15, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 15 m
 - **Sfida**: 1 (200 PX)
 
@@ -32567,9 +32499,9 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ## Lucertola Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 1 Cos 1 Int -4 Sag 0 Car -3}
-- **Punti Ferita**: 19,  **Difesa:** 13,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 1 Cos 1 Int -4 Sag 0 Car -3}
+- **Punti Ferita**: 19, **Difesa:** 13, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m, scalata 9 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -32587,9 +32519,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Lupo
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 2 Cos 1 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 1 Des 2 Cos 1 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 19, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -32603,9 +32535,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Dinolupo (Metalupo)
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 2 Cos 2 Int -2 Sag 1 Car -2}
-- **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 2 Cos 2 Int -2 Sag 1 Car -2}
+- **Punti Ferita**: 33, **Difesa:** 15, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 15 m
 - **Sfida**: 1 (200 PX)
 
@@ -32619,9 +32551,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Lupo Invernale
 - **Taglia/Tipo**: Grande mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 1 Cos 2 Int -2 Sag 1 Car -1}
-- **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +4, Volontà +4}
+- **Caratt.**: {!}{For 4 Des 1 Cos 2 Int -2 Sag 1 Car -1}
+- **Punti Ferita**: 70, **Difesa:** 17, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +4, Volontà +4}
 - **Movimento**: 15 m
 - **Sfida**: 3 (700 PX)
 
@@ -32639,9 +32571,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Mammut
 - **Taglia/Tipo**: Enorme bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 7 Des -1 Cos 5 Int -4 Sag 0 Car -2}
-- **Punti Ferita**: 129,  **Difesa:** 19,  **Iniziativa:** -1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +11, Riflessi +5, Volontà +6}
+- **Caratt.**: {!}{For 7 Des -1 Cos 5 Int -4 Sag 0 Car -2}
+- **Punti Ferita**: 129, **Difesa:** 19, **Iniziativa:** -1
+- **Tiri Salvez.**: {!}{Tempra +11, Riflessi +5, Volontà +6}
 - **Movimento**: 12 m
 - **Sfida**: 6 (2300 PX)
 
@@ -32657,9 +32589,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Mastino
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 2 Cos 1 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 17,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 1 Des 2 Cos 1 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 17, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 1/8 (25 PX)
 
@@ -32671,9 +32603,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Orso Bruno
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 3 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 33,  **Difesa:** 13,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 4 Des 0 Cos 3 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 33, **Difesa:** 13, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m, scalata 9 m
 - **Sfida**: 1 (200 PX)
 
@@ -32691,9 +32623,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Orso Nero
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 0 Cos 2 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 24,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 0 Cos 2 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 24, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m, scalata 9 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -32711,9 +32643,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Orso Polare
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des 0 Cos 3 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 52,  **Difesa:** 14,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 5 Des 0 Cos 3 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 52, **Difesa:** 14, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m, nuoto 9 m
 - **Sfida**: 2 (450 PX)
 
@@ -32731,9 +32663,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Orso Corazzato
 - **Taglia/Tipo**: Enorme bestia, corrotta da Cattalm
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 7 Des 2 Cos 4 Int 1 Sag 1 Car 1}
-- **Punti Ferita**: 90,  **Difesa:** 19,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +8, Riflessi +6, Volontà +5}
+- **Caratt.**: {!}{For 7 Des 2 Cos 4 Int 1 Sag 1 Car 1}
+- **Punti Ferita**: 90, **Difesa:** 19, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +8, Riflessi +6, Volontà +5}
 - **Movimento**: 12 m, nuoto 9 m
 - **Sfida**: 4 (450 PX)
 
@@ -32751,9 +32683,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Pantera
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 2 Cos 0 Int -4 Sag 2 Car -2}
-- **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 2 Cos 0 Int -4 Sag 2 Car -2}
+- **Punti Ferita**: 19, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 15 m, scalata 12 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -32771,9 +32703,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Ragno
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 (-5) Des 2 Cos -1 Int -5 Sag 0 Car -4}
-- **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 2 (-5) Des 2 Cos -1 Int -5 Sag 0 Car -4}
+- **Punti Ferita**: 15, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 6 m, scalata 6 m
 - **Sfida**: 0(10 PX)
 
@@ -32789,9 +32721,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Ragno Fase
 - **Taglia/Tipo**: Grande mostruosità, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 2 Cos 1 Int -2 Sag 0 Car -2}
-- **Punti Ferita**: 69,  **Difesa:** 18,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +5, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 2 Cos 1 Int -2 Sag 0 Car -2}
+- **Punti Ferita**: 69, **Difesa:** 18, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +5, Volontà +3}
 - **Movimento**: 9 m, scalata 9 m
 - **Sfida**: 3 (700 PX)
 
@@ -32807,9 +32739,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Ragno Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 3 Cos 1 Int -4 Sag 0 Car -3}
-- **Punti Ferita**: 33,  **Difesa:** 16,  **Iniziativa:** +3
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 3 Cos 1 Int -4 Sag 0 Car -3}
+- **Punti Ferita**: 33, **Difesa:** 16, **Iniziativa:** +3
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Movimento**: 9 m, scalata 9 m
 - **Sfida**: 1 (200 PX)
 
@@ -32831,9 +32763,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Ragno Lupo Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 3 Cos 1 Int -4 Sag 1 Car -3}
-- **Punti Ferita**: 19,  **Difesa:** 15,  **Iniziativa:** +3
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 1 Des 3 Cos 1 Int -4 Sag 1 Car -3}
+- **Punti Ferita**: 19, **Difesa:** 15, **Iniziativa:** +3
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m, scalata 12 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -32849,9 +32781,9 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ## Rana
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -5 Des 1 Cos -1 Int -5 Sag -1 Car -4}
-- **Punti Ferita**: 15,  **Difesa:** 13,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -5 Des 1 Cos -1 Int -5 Sag -1 Car -4}
+- **Punti Ferita**: 15, **Difesa:** 13, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 6 m, nuoto 6 m
 - **Sfida**: 0(0 PX)
 
@@ -32863,9 +32795,9 @@ Una **rana** è sprovvista di attacchi. Si nutre di piccoli insetti e di solito 
 
 ## Rana Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 1 Cos 0 Int -4 Sag 0 Car -4}
-- **Punti Ferita**: 19,  **Difesa:** 13,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 1 Des 1 Cos 0 Int -4 Sag 0 Car -4}
+- **Punti Ferita**: 19, **Difesa:** 13, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m, nuoto 9 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -32881,9 +32813,9 @@ Una **rana** è sprovvista di attacchi. Si nutre di piccoli insetti e di solito 
 
 ## Ratto
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des 0 Cos -1 Int -4 Sag 0 Car -3}
-- **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -4 Des 0 Cos -1 Int -4 Sag 0 Car -3}
+- **Punti Ferita**: 15, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 6 m
 - **Sfida**: 0(10 PX)
 
@@ -32895,9 +32827,9 @@ Una **rana** è sprovvista di attacchi. Si nutre di piccoli insetti e di solito 
 
 ## Ratto Gigante
 - **Taglia/Tipo**: Piccola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 2 Cos 0 Int -4 Sag 0 Car -3}
-- **Punti Ferita**: 17,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -2 Des 2 Cos 0 Int -4 Sag 0 Car -3}
+- **Punti Ferita**: 17, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Sfida**: 1/8 (25 PX)
 
@@ -32919,9 +32851,9 @@ Alcuni ratti giganti recano una terribile malattia che diffondono tramite il mor
 
 ## Rinoceronte
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 5 Des -1 Cos 2 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 51,  **Difesa:** 13,  **Iniziativa:** -1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 5 Des -1 Cos 2 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 51, **Difesa:** 13, **Iniziativa:** -1
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 2 (450 PX)
 
@@ -32933,9 +32865,9 @@ Alcuni ratti giganti recano una terribile malattia che diffondono tramite il mor
 
 ## Rospo Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 1 Cos 1 Int -4 Sag 0 Car -4}
-- **Punti Ferita**: 33,  **Difesa:** 14,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 1 Cos 1 Int -4 Sag 0 Car -4}
+- **Punti Ferita**: 33, **Difesa:** 14, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 6 m, nuoto 12 m
 - **Sfida**: 1 (200 PX)
 
@@ -32955,9 +32887,9 @@ Se il rospo muore, una creatura inghiottita non è più intralciata da esso e pu
 
 ## Saurovallo da Galoppo
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 0 Cos 1 Int -3 Sag 0 Car -2}
-- **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 0 Cos 1 Int -3 Sag 0 Car -2}
+- **Punti Ferita**: 19, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 18 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -32965,9 +32897,9 @@ Se il rospo muore, una creatura inghiottita non è più intralciata da esso e pu
 
 ## Saurovallo da Guerra
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 1 Cos 1 Int -2 Sag 1 Car -2}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 4 Des 1 Cos 1 Int -2 Sag 1 Car -2}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 18 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -32993,9 +32925,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Saurovallo da Tiro
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 0 Cos 1 Int -3 Sag 0 Car -2}
-- **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 4 Des 0 Cos 1 Int -3 Sag 0 Car -2}
+- **Punti Ferita**: 19, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -33005,9 +32937,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Saurovallo nano
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 0 Cos 1 Int -3 Sag 0 Car -2}
-- **Punti Ferita**: 17,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 0 Cos 1 Int -3 Sag 0 Car -2}
+- **Punti Ferita**: 17, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 1/8 (25 PX)
 
@@ -33017,9 +32949,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Scarabeo di Fuoco Gigante
 - **Taglia/Tipo**: Piccola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -1 Des 0 Cos 1 Int -5 Sag -2 Car -4}
-- **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -1 Des 0 Cos 1 Int -5 Sag -2 Car -4}
+- **Punti Ferita**: 15, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Sfida**: 0(10 PX)
 
@@ -33031,9 +32963,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Sciacallo
 - **Taglia/Tipo**: Piccola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -1 Des 2 Cos 0 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -1 Des 2 Cos 0 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 15, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 0 (10 PX)
 
@@ -33047,10 +32979,10 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Sciame di Centopiedi
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des 1 Cos 0 Int -5 Sag -2 Car -5}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For -4 Des 1 Cos 0 Int -5 Sag -2 Car -5}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Resistenze al danno**: contundente, perforante, tagliente
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 6 m, scalata 6 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -33062,10 +32994,10 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Sciame di Corvi
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -2 Des 2 Cos -1 Int -4 Sag 1 Car -2}
-- **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For -2 Des 2 Cos -1 Int -4 Sag 1 Car -2}
+- **Punti Ferita**: 19, **Difesa:** 14, **Iniziativa:** +2
 - **Resistenze al danno**: contundente, perforante, tagliente
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 3 m, volo 15 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -33077,10 +33009,10 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Sciame di Pirana
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 3 Cos -1 Int -5 Sag -2 Car -4}
-- **Punti Ferita**: 32,  **Difesa:** 16,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 1 Des 3 Cos -1 Int -5 Sag -2 Car -4}
+- **Punti Ferita**: 32, **Difesa:** 16, **Iniziativa:** +3
 - **Resistenze al danno**: contundente, perforante, tagliente
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Movimento**: 0 m, nuoto 12 m
 - **Sfida**: 1 (200 PX)
 
@@ -33096,10 +33028,10 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Sciame di Insetti
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des 1 Cos 0 Int -5 Sag -2 Car -5}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For -4 Des 1 Cos 0 Int -5 Sag -2 Car -5}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Resistenze al danno**: contundente, perforante, tagliente
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 6 m, scalata 6 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -33111,10 +33043,10 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Sciame di Pipistrelli
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des 2 Cos 0 Int -4 Sag 1 Car -3}
-- **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For -3 Des 2 Cos 0 Int -4 Sag 1 Car -3}
+- **Punti Ferita**: 19, **Difesa:** 14, **Iniziativa:** +2
 - **Resistenze al danno**: contundente, perforante, tagliente
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 0 m, volo 9 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -33130,10 +33062,10 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Sciame di Ragni
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des 1 Cos 0 Int -5 Sag -2 Car -5}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For -4 Des 1 Cos 0 Int -5 Sag -2 Car -5}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
 - **Resistenze al danno**: contundente, perforante, tagliente
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 6 m, scalata 6 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -33151,10 +33083,10 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Sciame di Ratti
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -1 Des 0 Cos -1 Int -4 Sag 0 Car -4}
-- **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
+- **Caratt.**: {!}{For -1 Des 0 Cos -1 Int -4 Sag 0 Car -4}
+- **Punti Ferita**: 19, **Difesa:** 12, **Iniziativa:** +0
 - **Resistenze al danno**: contundente, perforante, tagliente
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -33174,10 +33106,10 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Sciame di Serpenti Velenosi
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -1 Des 4 Cos 0 Int -5 Sag 0 Car -4}
-- **Punti Ferita**: 19,  **Difesa:** 16,  **Iniziativa:** +4
+- **Caratt.**: {!}{For -1 Des 4 Cos 0 Int -5 Sag 0 Car -4}
+- **Punti Ferita**: 19, **Difesa:** 16, **Iniziativa:** +4
 - **Resistenze al danno**: contundente, perforante, tagliente
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Movimento**: 9 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -33189,9 +33121,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Sciame di Vespe
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -1 Des 1 Cos 0 Int -5 Sag -2 Car -5}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -1 Des 1 Cos 0 Int -5 Sag -2 Car -5}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 1m, volo 9 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -33203,10 +33135,10 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Scimmia
 - **Taglia/Tipo**: Piccola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des 2 Cos 0 Int -3 Sag 1 Car -2}
-- **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For -3 Des 2 Cos 0 Int -3 Sag 1 Car -2}
+- **Punti Ferita**: 19, **Difesa:** 14, **Iniziativa:** +2
 - **Comp.**: Acrobatica +6, Consapevolezza +3
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m, scalata 9 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -33220,9 +33152,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Scimmione
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 2 Cos 2 Int -2 Sag 1 Car -2}
-- **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 2 Cos 2 Int -2 Sag 1 Car -2}
+- **Punti Ferita**: 24, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m, scalata 9 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -33238,9 +33170,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Scimmione Gigante
 - **Taglia/Tipo**: Enorme bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 2 Cos 4 Int -2 Sag 1 Car -2}
-- **Punti Ferita**: 146,  **Difesa:** 23,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +11, Riflessi +9, Volontà +8}
+- **Caratt.**: {!}{For 6 Des 2 Cos 4 Int -2 Sag 1 Car -2}
+- **Punti Ferita**: 146, **Difesa:** 23, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +11, Riflessi +9, Volontà +8}
 - **Movimento**: 12 m, scalata 12 m
 - **Sfida**: 7 (2900 PX)
 
@@ -33256,9 +33188,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Scorpione
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des 0 Cos -1 Int -5 Sag -1 Car -4}
-- **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -4 Des 0 Cos -1 Int -5 Sag -1 Car -4}
+- **Punti Ferita**: 15, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 3 m
 - **Sfida**: 0(10 PX)
 
@@ -33268,9 +33200,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Scorpione Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 1 Cos 2 Int -5 Sag -1 Car -4}
-- **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +4, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 1 Cos 2 Int -5 Sag -1 Car -4}
+- **Punti Ferita**: 70, **Difesa:** 17, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +4, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 3 (700 PX)
 
@@ -33286,9 +33218,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Serpente Costrittore
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 2 Cos 1 Int -5 Sag 0 Car -4}
-- **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 2 Cos 1 Int -5 Sag 0 Car -4}
+- **Punti Ferita**: 19, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m, nuoto 9 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -33302,9 +33234,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Serpente Costrittore Gigante
 - **Taglia/Tipo**: Enorme bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 1 Int -5 Sag 0 Car -4}
-- **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Caratt.**: {!}{For 4 Des 2 Cos 1 Int -5 Sag 0 Car -4}
+- **Punti Ferita**: 51, **Difesa:** 16, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Movimento**: 9 m, nuoto 9 m
 - **Sfida**: 2 (450 PX)
 
@@ -33318,9 +33250,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Serpente Velenoso
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -4 Des 3 Cos 0 Int -5 Sag 0 Car -4}
-- **Punti Ferita**: 17,  **Difesa:** 15,  **Iniziativa:** +3
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -4 Des 3 Cos 0 Int -5 Sag 0 Car -4}
+- **Punti Ferita**: 17, **Difesa:** 15, **Iniziativa:** +3
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m, nuoto 9 m
 - **Sfida**: 1/8 (25 PX)
 
@@ -33330,9 +33262,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Serpente Velenoso Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 4 Cos 1 Int -4 Sag 0 Car -4}
-- **Punti Ferita**: 19,  **Difesa:** 16,  **Iniziativa:** +4
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Caratt.**: {!}{For 0 Des 4 Cos 1 Int -4 Sag 0 Car -4}
+- **Punti Ferita**: 19, **Difesa:** 16, **Iniziativa:** +4
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Movimento**: 9 m, nuoto 9 m
 - **Sfida**: 1/4 (50 PX)
 
@@ -33342,9 +33274,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Serpente Volante
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des 4 Cos 0 Int -4 Sag 1 Car -3}
-- **Punti Ferita**: 17,  **Difesa:** 16,  **Iniziativa:** +4
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +4, Volontà +3}
+- **Caratt.**: {!}{For -3 Des 4 Cos 0 Int -4 Sag 1 Car -3}
+- **Punti Ferita**: 17, **Difesa:** 16, **Iniziativa:** +4
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +4, Volontà +3}
 - **Movimento**: 9 m, nuoto 9 m, volo 18 m
 - **Sfida**: 1/8 (25 PX)
 
@@ -33356,9 +33288,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Squalo Cacciatore
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 1 Cos 2 Int -5 Sag 0 Car -3}
-- **Punti Ferita**: 51,  **Difesa:** 15,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 4 Des 1 Cos 2 Int -5 Sag 0 Car -3}
+- **Punti Ferita**: 51, **Difesa:** 15, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +3, Volontà +3}
 - **Movimento**: 0 m, nuoto 12 m
 - **Sfida**: 2 (450 PX)
 
@@ -33372,9 +33304,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Squalo Corallino
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 1 Cos 1 Int -5 Sag 0 Car -3}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 2 Des 1 Cos 1 Int -5 Sag 0 Car -3}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 0 m, nuoto 12 m
 - **Sfida**: 1/2 (100 PX)
 \
@@ -33389,9 +33321,9 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 ## Squalo Gigante
 - **Taglia/Tipo**: Enorme bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 6 Des 0 Cos 5 Int -5 Sag 0 Car -3}
-- **Punti Ferita**: 110,  **Difesa:** 18,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +5, Volontà +5}
+- **Caratt.**: {!}{For 6 Des 0 Cos 5 Int -5 Sag 0 Car -3}
+- **Punti Ferita**: 110, **Difesa:** 18, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +10, Riflessi +5, Volontà +5}
 - **Movimento**: 0 m, nuoto 15 m
 - **Sfida**: 5 (1800 PX)
 \
@@ -33408,9 +33340,9 @@ in mischia contro qualsiasi creatura che non sia al massimo dei Punti Ferita.
 
 ## Strige
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des 3 Cos 0 Int -4 Sag -1 Car -2}
-- **Punti Ferita**: 17,  **Difesa:** 15,  **Iniziativa:** +3
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -3 Des 3 Cos 0 Int -4 Sag -1 Car -2}
+- **Punti Ferita**: 17, **Difesa:** 15, **Iniziativa:** +3
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 3 m, volo 12 m
 - **Sfida**: 1/8 (25 PX)
 \
@@ -33423,9 +33355,9 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 ## Tasso
 - **Taglia/Tipo**: Minuscola bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -3 Des 0 Cos 1 Int -4 Sag 1 Car -3}
-- **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For -3 Des 0 Cos 1 Int -4 Sag 1 Car -3}
+- **Punti Ferita**: 15, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 6 m, scavo 1 m
 - **Sfida**: 0(10 PX)
 \
@@ -33438,9 +33370,9 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 ## Tasso Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 0 Cos 2 Int -4 Sag 1 Car -3}
-- **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 1 Des 0 Cos 2 Int -4 Sag 1 Car -3}
+- **Punti Ferita**: 19, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m, scavo 3 m
 - **Sfida**: 1/4 (50 PX)
 \
@@ -33459,9 +33391,9 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 ## Tigre
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 2 Cos 2 Int -4 Sag 1 Car -1}
-- **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 2 Cos 2 Int -4 Sag 1 Car -1}
+- **Punti Ferita**: 33, **Difesa:** 15, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 1 (200 PX)
 \
@@ -33480,9 +33412,9 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 ## Tigre dai Denti a Sciabola
 - **Taglia/Tipo**: Grande bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 4 Des 2 Cos 2 Int -3 Sag 1 Car 0}
-- **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +4, Volontà +3}
+- **Caratt.**: {!}{For 4 Des 2 Cos 2 Int -3 Sag 1 Car 0}
+- **Punti Ferita**: 51, **Difesa:** 16, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +4, Volontà +3}
 - **Movimento**: 12 m
 - **Sfida**: 2 (450 PX)
 \
@@ -33501,9 +33433,9 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 ## Vespa Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 2 Cos 0 Int -5 Sag 0 Car -4}
-- **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 0 Des 2 Cos 0 Int -5 Sag 0 Car -4}
+- **Punti Ferita**: 24, **Difesa:** 14, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 3 m, volo 15 m
 - **Sfida**: 1/2 (100 PX)
 \
@@ -33514,9 +33446,9 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 ## Worg
 - **Taglia/Tipo**: Grande mostruosità, malvagio
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 1 Int -2 Sag 0 Car -1}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 1 Cos 1 Int -2 Sag 0 Car -1}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 15 m
 - **Sfida**: 1/2 (100 PX)
 \
@@ -33527,7 +33459,7 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 *Colpisce:* 10 (2d6 + 3) danni perforanti. Se il bersaglio è una creatura, deve riuscire un Tiro Salvezza di Tempra DC 13 o cadere prona.
 
-## Appendice B: Personaggi Non Giocanti\rule 
+## Appendice B: Personaggi Non Giocanti
 
 Questa appendice contiene le statistiche di vari personaggi non giocanti (PNG) umanoidi che gli avventurieri possono incontrare nel corso di una campagna, da infimi popolani a potenti arcimaghi. Queste statistiche possono essere utilizzate per rappresentare PNG umani e non.
 
@@ -33550,9 +33482,9 @@ I combattenti sono individui che si guadagnano da vivere mettendo la loro spada 
 
 ## Guardia
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 1 Cos 1 Int 0 Sag 0 Car 0}
-- **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 1 Des 1 Cos 1 Int 0 Sag 0 Car 0}
+- **Punti Ferita**: 24, **Difesa:** 13, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Sfida**: 1/2 (100 PX)
 
@@ -33564,10 +33496,10 @@ Le guardie comprendono membri della ronda cittadina, sentinelle di una cittadell
 
 ## Veterano
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 2 Int 0 Sag 0 Car 0}
-- **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 3 Des 1 Cos 2 Int 0 Sag 0 Car 0}
+- **Punti Ferita**: 70, **Difesa:** 17, **Iniziativa:** +1
 - **Comp.**: Atletica +5
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +4, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +4, Volontà +3}
 - **Movimento**: 9 m
 - **Linguaggi**: Comune
 - **Sfida**: 3 (700 PX)
@@ -33590,9 +33522,9 @@ Guerrieri sopravvissuti a lungo, guadagnandosi una grande fama di esperti e abil
 
 ## Cavaliere
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 0 Cos 2 Int 0 Sag 0 Car 2}
-- **Punti Ferita**: 70,  **Difesa:** 16,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 0 Cos 2 Int 0 Sag 0 Car 2}
+- **Punti Ferita**: 70, **Difesa:** 16, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Sfida**: 3 (700 PX)
 
@@ -33614,17 +33546,15 @@ I cavalieri sono combattenti che giurano fedeltà a sovrani, ordini religiosi, e
 
 **Reazioni*Parata.*** Il cavaliere può aggiungere 2 alla sua Difesa contro un attacco da mischia che lo colpirebbe. Per farlo, il cavaliere deve vedere l'attaccante e star impugnando un'arma da mischia.
 
-\rule 
-
 In questa categoria rientrano quegli individui che si occupano di mandare avanti il mondo, svolgendo le mansioni necessarie affinché i campi vengano coltivati, le città amministrate, il cibo coltivato e
 nuovi territori esplorati.
 
 ## Nobile
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 1 Cos 0 Int 1 Sag 2 Car 3}
-- **Punti Ferita**: 17,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 0 Des 1 Cos 0 Int 1 Sag 2 Car 3}
+- **Punti Ferita**: 17, **Difesa:** 13, **Iniziativa:** +1
 - **Comp.**: Percepire Emozioni +4, Ingannare +5
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Linguaggi**: due lingue qualsiasi
 - **Sfida**: 1/8 (25 PX)
@@ -33639,9 +33569,9 @@ I nobili comandano sulla popolazione, in virtù di un diritto di nascita o per l
 
 ## Popolano
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 0 Cos 0 Int 0 Sag 0 Car 0}
-- **Punti Ferita**: 17,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 0 Des 0 Cos 0 Int 0 Sag 0 Car 0}
+- **Punti Ferita**: 17, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Linguaggi**: Comune
 - **Sfida**: 1/8 (25 PX)
@@ -33658,9 +33588,9 @@ I criminali sono individui che vivono al margine della legalità, procurandosi i
 
 ## Bandito/Pirata
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 1 Cos 1 Int 0 Sag 0 Car 0}
-- **Punti Ferita**: 17,  **Difesa:** 13,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 0 Des 1 Cos 1 Int 0 Sag 0 Car 0}
+- **Punti Ferita**: 17, **Difesa:** 13, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Linguaggi**: Comune
 - **Sfida**: 1/8 (25 PX)
@@ -33677,9 +33607,9 @@ Che siano uomini di strada o di mare (pirati) costoro guadagnano da vivere depre
 
 ## Spia
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 2 Cos 0 Int 1 Sag 2 Car 3}
-- **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 0 Des 2 Cos 0 Int 1 Sag 2 Car 3}
+- **Punti Ferita**: 33, **Difesa:** 15, **Iniziativa:** +2
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Linguaggi**: due lingue qualsiasi
 - **Sfida**: 1 (200 PX)
@@ -33702,12 +33632,12 @@ Una spia è un individuo addestramento nel reperire segreti per conto di qualcun
 
 ## Capitano dei Banditi o Pirata
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 2 Des 3 Cos 2 Int 2 Sag 0 Car 2}
-- **Punti Ferita**: 51,  **Difesa:** 17,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 2 Des 3 Cos 2 Int 2 Sag 0 Car 2}
+- **Punti Ferita**: 51, **Difesa:** 17, **Iniziativa:** +3
 - **Comp.**: Atletica +4, Ingannare +4
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +4, Riflessi +5, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +4, Riflessi +5, Volontà +3}
 - **Movimento**: 9 m
-- **Linguaggi**:  due lingue qualsiasi
+- **Linguaggi**: due lingue qualsiasi
 - **Sfida**: 2 (450 PX)
 
 Che viva in terra o in mare, è un individuo munito di una grande personalità che riesce a tenere in riga la marmaglia che risponde ai suoi ordini.
@@ -33726,10 +33656,10 @@ Che viva in terra o in mare, è un individuo munito di una grande personalità c
 
 ## Assassino
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 3 Cos 2 Int 1 Sag 0 Car 0}
-- **Punti Ferita**: 162,  **Difesa:** 25,  **Iniziativa:** +3
+- **Caratt.**: {!}{For 0 Des 3 Cos 2 Int 1 Sag 0 Car 0}
+- **Punti Ferita**: 162, **Difesa:** 25, **Iniziativa:** +3
 - **Comp.**: Acrobazia +6, Furtività +9, Ingannare +3
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +10, Riflessi +11, Volontà +8}
+- **Tiri Salvez.**: {!}{Tempra +10, Riflessi +11, Volontà +8}
 - **Movimento**: 9 m
 - **Linguaggi**: Comune più due altre lingue
 - **Sfida**: 8 (3900 PX)
@@ -33760,10 +33690,10 @@ Il mago trascorre la vita nello studio e la pratica della magia.
 
 ## Mago Avventuriero
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -1 Des 2 Cos 0 Int 2 Sag 1 Car 0}
-- **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +3
+- **Caratt.**: {!}{For -1 Des 2 Cos 0 Int 2 Sag 1 Car 0}
+- **Punti Ferita**: 33, **Difesa:** 15, **Iniziativa:** +3
 - **Comp.**: Arcana +5, Storia +5
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Linguaggi**: quattro lingue qualsiasi
 - **Sfida**: 1 (200 PX)
@@ -33774,7 +33704,7 @@ Un Mago novizio, che ha superato con successo le sue prime avventure e ha inizia
 
 Trucchetti (a volontà): *Luce, Mano Magica, Stretta Folgorante*
 
-livello 1 (4 slot): *Charme su Persone,  Dardo arcano*
+livello 1 (4 slot): *Charme su Persone, Dardo arcano*
 
 livello 2 (3 slot): *Blocca Persona, Passo Velato*
 
@@ -33784,10 +33714,10 @@ livello 2 (3 slot): *Blocca Persona, Passo Velato*
 
 ## Grande Mago
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For -1 Des 2 Cos 0 Int 3 Sag 1 Car 0}
-- **Punti Ferita**: 122,  **Difesa:** 22,  **Iniziativa:** +3
+- **Caratt.**: {!}{For -1 Des 2 Cos 0 Int 3 Sag 1 Car 0}
+- **Punti Ferita**: 122, **Difesa:** 22, **Iniziativa:** +3
 - **Comp.**: Arcana +6, Storia +6
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +6, Riflessi +8, Volontà +7}
+- **Tiri Salvez.**: {!}{Tempra +6, Riflessi +8, Volontà +7}
 - **Movimento**: 9 m
 - **Linguaggi**: quattro lingue qualsiasi
 - **Sfida**: 6 (2300 PX)
@@ -33816,10 +33746,10 @@ livello 5 (1 slot): *Cono di Freddo*
 
 ## Arcimago
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 2 Cos 1 Int 5 Sag 2 Car 3}
-- **Punti Ferita**: 233,  **Difesa:** 30,  **Iniziativa:** +5
+- **Caratt.**: {!}{For 0 Des 2 Cos 1 Int 5 Sag 2 Car 3}
+- **Punti Ferita**: 233, **Difesa:** 30, **Iniziativa:** +5
 - **Comp.**: Arcana +13, Storia +13
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{\resizebox{0.5\linewidth+1.8cm}{!}{Tempra +13, Riflessi +14, Volontà +14
+- **Tiri Salvez.**: {!}{{!}{Tempra +13, Riflessi +14, Volontà +14
 - **Movimento**: 9 m
 - **Linguaggi**: sei lingue qualsiasi
 - **Sfida**: 12 (8400 PX)
@@ -33864,10 +33794,10 @@ I sacerdoti sono devoti di una divinità o una fede che si prendono cura di impa
 
 ## Cultista
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 1 Cos 0 Int 0 Sag 0 Car 0}
-- **Punti Ferita**: 17,  **Difesa:** 13,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 0 Des 1 Cos 0 Int 0 Sag 0 Car 0}
+- **Punti Ferita**: 17, **Difesa:** 13, **Iniziativa:** +1
 - **Comp.**: Ingannare +2, Religione +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Linguaggi**: Comune
 - **Sfida**: 1/8 (25 PX)
@@ -33882,10 +33812,10 @@ I cultisti giurano fedeltà ai poteri oscuri, e nelle loro credenze e pratiche m
 
 ## Accolito
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 0 Cos 0 Int 0 Sag 2 Car 0}
-- **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
+- **Caratt.**: {!}{For 0 Des 0 Cos 0 Int 0 Sag 2 Car 0}
+- **Punti Ferita**: 19, **Difesa:** 12, **Iniziativa:** +0
 - **Comp.**: Pronto Soccorso +4, Religione +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Linguaggi**: Comune
 - **Sfida**: 1/4 (50 PX)
@@ -33904,10 +33834,10 @@ livello 1 (3 slot): *Benedizione, Cura Ferite, Santuario*
 
 ## Accolito
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 2 Cos 1 Int 0 Sag 1 Car 2}
-- **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 0 Des 2 Cos 1 Int 0 Sag 1 Car 2}
+- **Punti Ferita**: 33, **Difesa:** 15, **Iniziativa:** +2
 - **Comp.**: Ingannare +4, Religione +2
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Linguaggi**: Comune ed un altra lingua
 - **Sfida**: 1 (200 PX)
@@ -33932,9 +33862,9 @@ livello 2 (3 slot): *Arma Spirituale, Blocca Persona*
 
 ## Gran Sacerdote
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 0 Cos 1 Int 1 Sag 3 Car 1}
-- **Punti Ferita**: 51,  **Difesa:** 14,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +5}
+- **Caratt.**: {!}{For 0 Des 0 Cos 1 Int 1 Sag 3 Car 1}
+- **Punti Ferita**: 51, **Difesa:** 14, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +5}
 - **Movimento**: 7 m
 - **Linguaggi**: due lingue qualsiasi
 - **Sfida**: 2 (450 PX)
@@ -33963,9 +33893,9 @@ Questi individui vivono ai margini della civiltà, a volte entrandovi raramente 
 
 ## Berserker
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 3 Des 1 Cos 3 Int -1 Sag 0 Car -1}
-- **Punti Ferita**: 52,  **Difesa:** 15,  **Iniziativa:** +1
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +5, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 3 Des 1 Cos 3 Int -1 Sag 0 Car -1}
+- **Punti Ferita**: 52, **Difesa:** 15, **Iniziativa:** +1
+- **Tiri Salvez.**: {!}{Tempra +5, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Linguaggi**: Comune
 - **Sfida**: 2 (450 PX)
@@ -33980,9 +33910,9 @@ Provenienti da terre selvagge, gli imprevedibili berserker si radunano in compag
 
 ## Combattente Tribale
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 1 Des 0 Cos 1 Int -1 Sag 0 Car -1}
-- **Punti Ferita**: 17,  **Difesa:** 12,  **Iniziativa:** +0
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Caratt.**: {!}{For 1 Des 0 Cos 1 Int -1 Sag 0 Car -1}
+- **Punti Ferita**: 17, **Difesa:** 12, **Iniziativa:** +0
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Linguaggi**: Comune
 - **Sfida**: 1/8 (25 PX)
@@ -33997,10 +33927,10 @@ Sono i difensori delle tribù che vivono ai margini della civiltà.
 
 ## Druido
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 1 Cos 1 Int 1 Sag 2 Car 0}
-- **Punti Ferita**: 51,  **Difesa:** 15,  **Iniziativa:** +1
+- **Caratt.**: {!}{For 0 Des 1 Cos 1 Int 1 Sag 2 Car 0}
+- **Punti Ferita**: 51, **Difesa:** 15, **Iniziativa:** +1
 - **Comp.**: Pronto Soccorso +4, Natura +3, Consapevolezza +4
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +4}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +4}
 - **Movimento**: 9 m
 - **Linguaggi**: Druidico più due altre lingue
 - **Sfida**: 2 (450 PX)
@@ -34021,10 +33951,10 @@ livello 2 (3 slot): *Animale Messaggero, Pelle di Corteccia*
 
 ## Esploratore
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
-- **Caratt.**: \resizebox{0.5\linewidth+1.8cm}{!}{For 0 Des 2 Cos 1 Int 0 Sag 1 Car 0}
-- **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
+- **Caratt.**: {!}{For 0 Des 2 Cos 1 Int 0 Sag 1 Car 0}
+- **Punti Ferita**: 24, **Difesa:** 14, **Iniziativa:** +2
 - **Comp.**: Furtività +6, Natura +4, Consapevolezza +5, Sopravvivenza +5
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm}{!}{Tempra +3, Riflessi +3, Volontà +3}
+- **Tiri Salvez.**: {!}{Tempra +3, Riflessi +3, Volontà +3}
 - **Movimento**: 9 m
 - **Linguaggi**: Comune
 - **Sfida**: 1/2 (100 PX)
@@ -34043,25 +33973,23 @@ Abili cacciatori e battitori di piste.
 
 *Colpisce:* 6 (1d8 + 2) danni perforanti.
 
-}  %chiude {
-
-\rule
+}
 
 ## Conversioni dalla 5e
 
 Per convertire i mostri del famoso Gioco di Ruolo:
 
-- **Difesa** uguale a 12+GS+(GS/3)+Destrezza $\pm4$\
-- **Tiri Salvezza** da GS+Caratteristica $\pm2$\
-- **Punti Ferita** da (GS+1+(GS/5))*15 + COS*(GS/5) $\pm GS*2$\
-- **Tiro per Colpire** da 3-18 (oppure GS*0.7+Forza / Destrezza $\pm3$\ )
-- **DC per Tiri Salvezza** da abilità da 10+GS+(GS/5) + Caratteristica correlata  $\pm2$\
-- **Iniziativa** uguale a Destrezza o Intelligenza  $\pm2$\
+- **Difesa** uguale a 12+GS+(GS/3)+Destrezza `4`\
+- **Tiri Salvezza** da GS+Caratteristica `2`\
+- **Punti Ferita** da (GS+1+(GS/5))*15 + COS*(GS/5) ` GS*2`\
+- **Tiro per Colpire** da 3-18 (oppure GS*0.7+Forza / Destrezza `3`\ )
+- **DC per Tiri Salvezza** da abilità da 10+GS+(GS/5) + Caratteristica correlata `2`\
+- **Iniziativa** uguale a Destrezza o Intelligenza `2$\
 - **Danno x Round** circa 5*GS
 
 Arrotondate il GS per eccesso nei calcoli.
 
----
+—
 
 ## Template e suggerimenti per i Mostri
 
@@ -34149,7 +34077,7 @@ Il template Scheletro conferisce alla creatura un aspetto *scheletrico*
 
 **Sensi**: Scurovisione 18 m
 
-**Resistenza ai danni**:  perforante, tagliente, Elettricità, Fuoco
+**Resistenza ai danni**: perforante, tagliente, Elettricità, Fuoco
 
 **Immunità ai danni**: Veleno
 
@@ -34170,7 +34098,7 @@ Il template Infuso di Magia conferisce alla creatura un aspetto *brillante*
 
 **Sensi**: Scurovisione 18 m
 
-**Resistenza ai danni**:  Elettricità, Fuoco, Luce, Vuoto
+**Resistenza ai danni**: Elettricità, Fuoco, Luce, Vuoto
 
 **Resistenza alla Magia**: +1d6 ai Tiri Salvezza contro Incantesimi
 
@@ -34185,7 +34113,7 @@ Il template Oozekin conferisce alla creatura un aspetto *gelatinoso* e fluido
 
 **Difesa**: aumenta di 4
 
-**Resistenza ai danni**:  perforante, tagliente
+**Resistenza ai danni**: perforante, tagliente
 
 **Movimento**: -1 m
 
@@ -34200,7 +34128,7 @@ Il template Oozekin conferisce alla creatura un aspetto *gelatinoso* e fluido
 **Attacco**: +3
 
 **Danno**: +1d8 da Acido
----
+—
 
 ## Lista Mostri per Grado di Sfida
 
@@ -34237,13 +34165,13 @@ Dopo 1 ora di completo riposo (o Ristorare Inferiore), un personaggio Affaticato
 **Tabella: Livelli Affaticamento**
 
 | **Condizioni** | **Pen./Mov/Comp.** | **Recupero** |
-| --- | --- | --- |
+| — | — | — |
 | Affaticato | 1/-/- | 1h |
 | Affaticato 2 | 2/2m/-4 | 1h |
 | Affaticato 3 | 4/3m/-6 | 8h |
 | Affaticato 4 | 6/6m/-8 | 12h |
 | Affaticato 5 | Svenuto | 6h |
-| Affaticato 6 | Morte | -- |
+| Affaticato 6 | Morte | – |
 
 Dopo 8 ore di riposo una creatura passa da Affaticato 3 ad Affaticato 2 e dopo un altra ora passa ad Affaticato, purché non subisca ulteriori affaticamenti.
 
@@ -34255,7 +34183,7 @@ La condizione vale su chi è afferrato e su chi afferra.
 
 **Amichevole**: Una creatura amichevole non attaccherà il personaggio se non minacciata esplicitamente.
 
-**Annegare/Trattenere il fiato**:  Qualsiasi personaggio può trattenere il fiato per un numero di round pari 6 round per il suo punteggio di Costituzione, con un minimo di 3 round. Per ogni Azione compiuta la durata restante diminuisce di 1 round. Trascorso questo periodo di tempo, il personaggio deve effettuare un Tiro Salvezza su Tempra con DC 12 ogni round per continuare a trattenere il fiato. Ogni round, la DC aumenta di 2. Vedi pag. 
+**Annegare/Trattenere il fiato**: Qualsiasi personaggio può trattenere il fiato per un numero di round pari 6 round per il suo punteggio di Costituzione, con un minimo di 3 round. Per ogni Azione compiuta la durata restante diminuisce di 1 round. Trascorso questo periodo di tempo, il personaggio deve effettuare un Tiro Salvezza su Tempra con DC 12 ogni round per continuare a trattenere il fiato. Ogni round, la DC aumenta di 2. Vedi pag.
 
 **Assordato**: Un personaggio assordato non può ascoltare. Fallisce automaticamente tutte le prove di Consapevolezza basate sul suono e si considera Distratto nel lancio degli incantesimi con componenti almeno verbali.
 
@@ -34331,7 +34259,7 @@ Chi attacca una creatura per lei invisibile ha un -1d6 al Tiro per Colpire, la c
 
 **Morto**: L'anima del personaggio abbandona permanentemente il suo corpo. I personaggi morti non possono beneficiare delle cure normali o magiche, e non possono essere riportati in vita da un incantesimo. Solo un Patrono ha sufficiente potere per riportare l'anima nel corpo e riportare in vita la creatura. La Scuola di Necromanzia ha incantesimi per rianimare un corpo come non morto.
 
-**Paralizzato**:  Un personaggio paralizzato non può compiere Azioni o Reazioni ne parlare, gli attacchi in mischia contro di lei hanno +1d6 di bonus e perde il bonus alla Difesa dato dalla Destrezza. La creatura è consapevole di ciò che ha intorno, non lascia cadere gli oggetti. La creatura fallisce automaticamente i Tiri Salvezza su Riflessi.
+**Paralizzato**: Un personaggio paralizzato non può compiere Azioni o Reazioni ne parlare, gli attacchi in mischia contro di lei hanno +1d6 di bonus e perde il bonus alla Difesa dato dalla Destrezza. La creatura è consapevole di ciò che ha intorno, non lascia cadere gli oggetti. La creatura fallisce automaticamente i Tiri Salvezza su Riflessi.
 
 Una creatura alata in volo, nel momento in cui viene paralizzata non può più battere le ali e precipita. Un nuotatore paralizzato non può più Nuotare e potrebbe annegare.
 
@@ -34376,7 +34304,7 @@ Quando sei prono puoi strisciare o muoverti a carponi. Il terreno si considera d
 
 - Se l'oggetto è una Bacchetta o un Bastone, utilizzate il doppio delle cariche necessarie ogni volta che viene usato.
 
-- Se l'oggetto non rientra in nessuna delle precedenti categorie, la condizione rotto non ha effetto sul suo uso. Gli oggetti con condizione rotto, a prescindere dal tipo, valgono il 25\% del loro costo normale. Se l'oggetto è magico, può essere riparato soltanto con l'incantesimo Fabbricare utilizzata da un incantatore di livello uguale o superiore a quello che ha creato dell'oggetto.
+- Se l'oggetto non rientra in nessuna delle precedenti categorie, la condizione rotto non ha effetto sul suo uso. Gli oggetti con condizione rotto, a prescindere dal tipo, valgono il 25
 
 **Sanguinante**: Una creatura che sta subendo danni da sanguinamento subisce la quantità di danno indicata all'inizio del suo round. La Riduzione del danno (DR) non funziona sul danno da sanguinamento. Il sanguinamento può essere ridotto di un punto superando una prova di Pronto Soccorso con DC 12, 2 Azioni.
 Per ogni valore di Sanguinamento sopra 1 la difficoltà aumenta di 2.
@@ -34391,7 +34319,7 @@ Se la creatura diventa morente, va a Punti Feriti negativi, e poi viene riportat
 
 **Vulnerabilità**: funziona al contrario della Resistenza. Il danno viene raddoppiato prima dell'eventuale Tiro Salvezza.
 
-\rule{\textwidth}{0.4pt}
+{0.4pt}
 
 ## Tabelle per tiri casuali
 
@@ -34420,8 +34348,7 @@ Se la creatura diventa morente, va a Punti Feriti negativi, e poi viene riportat
 
 **Generatore di nomi**
 
-	
-| \# | 1d8 | 1d8 | 1d8 |
+| # | 1d8 | 1d8 | 1d8 |
 | 1 | An | la | mo |
 | 2 | Vi | ca | ta |
 | 3 | Lan | da | to |
@@ -34433,244 +34360,42 @@ Se la creatura diventa morente, va a Punti Feriti negativi, e poi viene riportat
 
 **Tabella: generazione casuali armi**
 
-\resizebox{
-		
-| **1d100** | **Arma** | **1d100** | **Arma** | **1d100** | **Arma** | **1d100** | **Arma** |
-| 1-2 | Arma rotta | 26-27 | Alabarda | 51-52 | Spada corta | 76-77 | Spada lunga |
-| 3-4 | Arco lungo | 28-29 | Arco corto | 53-54 | Spada a due lame | 78-79 | Spada bastarda |
-| 5-6 | Ascia da battaglia | 30-31 | Ascia ad una mano | 55-56 | Picca pesante | 80-81 | Spada larga |
-| 7-8 | Balestra ad una mano | 32-33 | Bastone | 57-58 | Pugnale | 82-83 | Spadone a due mani |
-| 9-10 | Balestra leggera | 34-35 | Falce | 59-60 | Scimitarra | 84-85 | Stocco |
-| 11-12 | Balestra pesante | 36-37 | Flagello doppio | 61-62 | Mazza leggera | 86-87 | Tridente |
-| 13-14 | Catena chiodata | 38-39 | Frusta | 63-64 | Mazza flangiata | 88-89 | Urgrosh |
-| 15-16 | Estoc | 40-41 | Giavellotto | 65-66 | Mazza chiodata | 90-91 | Katana |
-| 17-18 | Falcetto | 42-43 | Machete | 67-68 | Picca leggera | 92-93 | Manganello |
-| 19-20 | Falcione in asta | 44-45 | Martello da guerra | 69-70 | Lancia | 94-95 | Guanto chiodato |
-| 21-22 | Arco lungo composito | 46-47 | Flagello pesante | 71-72 | Flagello | 96-97 | Ascia martello |
-| 23-24 | Arco corto composito | 48-49 | Lancia da fante | 73-74 | Grande ascia doppia | 98-99 | Maglio da guerra |
-| 25 | Falcione | 50 | Randello | 75 | Lancia corta | 100 | Arma speciale |
-
-**Tabella: forme degli incantesimi - Sfera e Cono**
-
-\begin{tikzpicture}[scale=0.5]
-
-\fill[orange] (1,17) rectangle (4,20);
-\fill[blue] (2.5,18.5) circle (0.3);
-\node at (3,16) [above] {raggio 1 metro};
-
-\fill[orange] (6,15) rectangle (11,20);
-\fill[white] (5,20) rectangle (6,21);
-\fill[white] (6,19) rectangle (7,20);
-\fill[white] (10,15) rectangle (11,16);
-\fill[white] (6,15) rectangle (7,16);
-\fill[white] (10,19) rectangle (11,20);
-\fill[blue] (8.5,17.5) circle (0.3);
-\node at (8.5,14) [above] {raggio 2 metri};
-
-\fill[orange] (12,13) rectangle (19,20);
-\fill[white] (12,19) rectangle (13,20);
-\fill[white] (18,13) rectangle (19,14);
-\fill[white] (12,13) rectangle (13,14);
-\fill[white] (18,19) rectangle (19,20);
-\fill[blue] (15.5,16.5) circle (0.3);
-\node at (16,12) [above] {raggio 3 metri};
-
-\fill[orange] (2,8) -- (7.5,10.5) -- (2,13) -- cycle;
-\fill[blue] (7.5,10.5) circle (0.3);
-\node at (4.5,7) [above] {cono di 5 metri};
-
-\fill[orange] (17,8) -- (20.5,9.5) -- (17,11) -- cycle;
-\fill[blue] (20.5,9.5) circle (0.3);
-\node at (18,7) [above] {cono di 3 metri};
-
-\fill[orange] (9,7) -- (15.5,10) -- (9,13) -- cycle;
-\fill[blue] (15.5,10.5) circle (0.3); % Punto blu sulla punta destra
-\node at (12,6.5) [above] {cono di 6 metri};
-
-\foreach \x in {0,...,20}
-\foreach \y in {5,...,20}
-\draw[gray!30] (\x,\y) grid (\x+1,\y+1);
-
-\end{tikzpicture}
-
-Il punto blu determina l'origine dell'incantesimo
-
-**Esempi portata dei nemici**
-
-\begin{tikzpicture}[scale=0.5]
-
-\fill[orange] (1,18) rectangle (2,19);
-\node at (1.5,18.5) ;
-
-\foreach \x in {-1,...,1} {
-\node at (\x+1.5,17.5) {A};
-\node at (\x+1.5,19.5) {A};
-
-\foreach \y in  { \node at (+0.5,\y+0.5) {A};
-\node at (2.5,\y+0.5) {A}; }
-
-\node at (1.5,16) [above] {Portata 1m};
-
-\fill[orange] (5,17) rectangle (7,19);
-\node at (5.5,17.5) ;
-\node at (5.5,18.5) ;
-\node at (6.5,17.5) ;
-\node at (6.5,18.5) ;
-
-\foreach \x in {3,...,6} {
-\node at (\x+1.5,19.5) {A}; % Sopra
-\node at (\x+1.5,16.5) {A}; % Sotto
-
-\foreach \y in {9,...,10} {
-\node at (4.5,\y+8.5) {A}; % Sinistra
-\node at (7.5,\y+8.5) {A}; % Destra
-
-\node at (6,15) [above] {Portata 1m};
-
-\fill[orange] (11,15) rectangle (14,18);
-\node at (11.5,17.5) ;
-\node at (12.5,17.5) ;
-\node at (13.5,17.5) ;
-
-\node at (11.5,16.5) ;
-\node at (12.5,16.5) ;
-\node at (13.5,16.5) ;
-
-\node at (11.5,15.5) ;
-\node at (12.5,15.5) ;
-\node at (13.5,15.5) ;
-
-\foreach \x in {10,...,14} {
-\node at (\x+0.5,14.5) {A};
-\node at (\x+0.5,18.5) {A};
-
-\foreach \y in {13,...,17} {
-\node at (10.5,\y+1.5) {A};
-\node at (14.5,\y+1.5) {A};
-
-\foreach \x in {9,...,15} {
-\node at (\x+0.5,19.5) {B};
-\node at (\x+0.5,13.5) {B};
-
-\foreach \y in {13,...,18} {
-\node at (9.5,\y+0.5) {B};
-\node at (15.5,\y+0.5) {B};
-
-\node at (12.5,12) [above] {Portata 2m};
-
-\foreach \x in {-1,...,19}
-\foreach \y in {12,...,19}
-\draw[gray!30] (\x,\y) grid (\x+1,\y+1);
-
-\end{tikzpicture}
----
-
-# Autore e Contributi
-
-**Autore**: Andres Zanzani - azanzani@gmail.com
-
-**Contributi**: Federica Angeli
-
-# Materiale per giocare
-
-Siete invitati a scaricare da GitHub **Old Bell School System** liberamente e senza vincoli se non quelli espressi dalla licenza.
-Il sito principale è \href{https://github.com/buzzqw/TUS}{https://github.com/buzzqw/TUS}
-
-* **Manuale di OBSS**:
-\href{https://github.com/buzzqw/TUS/blob/master/OBSS/OBSSv2.pdf}{OBSSv2.pdf}
-
-https://github.com/buzzqw/TUS/blob/master/OBSS/OBSSv2.pdf
-
-* **Scheda**:
-\href{https://github.com/buzzqw/TUS/blob/master/OBSS/OBSS-scheda.pdf}{OBSS-Scheda.pdf}
-
-https://github.com/buzzqw/TUS/blob/master/OBSS/OBSS-scheda.pdf
-
-Versione su 3 pagine
-\href{https://github.com/buzzqw/TUS/blob/master/OBSS/OBSS-scheda-v3.pdf}{OBSS-scheda-v3.pdf}
-
-https://github.com/buzzqw/TUS/blob/master/OBSS/OBSS-scheda-v3.pdf
-
-* **Schermo del Narratore**:
-\href{https://github.com/buzzqw/TUS/blob/master/OBSS/screenv2.pdf}{screenv2.pdf}
-
-https://github.com/buzzqw/TUS/blob/master/OBSS/screenv2.pdf
-
-* **Info sui personaggi**:
-\href{https://github.com/buzzqw/TUS/blob/master/OBSS/OBSS-schema-narratore-personaggi.pdf}{OBSS-schema-narratore-personaggi.pdf}
-
-https://github.com/buzzqw/TUS/blob/master/OBSS/OBSS-schema-narratore-personaggi.pdf
-
-* **Changelog** \href{https://github.com/buzzqw/TUS/blob/master/OBSS/changelog.md}{changelog.md}
-
-https://github.com/buzzqw/TUS/blob/master/OBSS/changelog.md
-
-* **Segnalazioni**
-
-Per qualsiasi segnalazione o consiglio aprite una issue su GitHub, oppure mandatemi una mail all'indirizzo azanzani@gmail.com% o contattatemi sul gruppo OBSS su Telegram \href{https://t.me/obssgdr}{https://t.me/obssgdr}
-
-# Ringraziamenti
-
-Parte del materiale è adattato da  \href{https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1_IT.pdf}{SRD\_CC\_v5.1\_IT.pdf} rilasciato dalla Wizard of the Coast.
-
-Link https://media.wizards.com/2023/downloads/dnd/SRD\_CC\_v5.1\_IT.pdf
-
-Ringrazio \href{https://www.brailleinstitute.org/freefont/}{Braille Institute} per il font usato. Atkinson Hyperlegible Font è un font dall'alta leggibilità anche per persone con difficoltà di lettura.
-
-# Licenza
-
-**Old Bell School System (OBSS)** © 2021 by Andres Zanzani is licensed under \hyperref{https://creativecommons.org/licenses/by-sa/4.0/legalcode}{CC BY-SA 4.0}
+{CC BY-SA 4.0}
 
 Le immagine presenti nel manuali sono senza licenza o in pubblico dominio. Le immagini segnate con *B.I.C.* e la copertina sono state create con Bing Image Creator. In caso di inclusione di immagini protette da diritto d'autore si prega di comunicarle per poter procedere alla rimozione.
 
 Prima di qualsiasi utilizzo di OBSS o di sue parti siete pregati di contattarmi.
 
----
+—
 
 # Le mie Opzioni
-
-\normalsize
 
 Anche io sono un Narratore e per quanto abbia costruito OBSS in base alle mie preferenze ci sono alcune Opzioni, che rendono il gioco più *unico* che mi piace rendere disponibili ai personaggi.
 
 Al mio tavolo da gioco solitamente propongo queste Opzioni, da decidere in Sessione Zero:
 
-- Successo Parziale pag. 
-- Variante Iniziativa, solo se ho giocatori esperti. Pag. 
-- Partendo con Variante Tiro Critico, Tiro Critico Variante, Azioni Tiro Critico, Variante Attacchi multipli sono a scelta del giocatore se usarli o meno. Pag. , pag. , pag.  e pag. . Sono Opzioni suggerite per giocatori già con esperienza.
+- Successo Parziale pag.
+- Variante Iniziativa, solo se ho giocatori esperti. Pag.
+- Partendo con Variante Tiro Critico, Tiro Critico Variante, Azioni Tiro Critico, Variante Attacchi multipli sono a scelta del giocatore se usarli o meno. Pag. , pag. , pag. e pag. . Sono Opzioni suggerite per giocatori già con esperienza.
 - Opzionale - Elenco Manovre d'Arme (pag. ) per rendere meno *noiso* il fumbolare...
 - Un solo credo o Abilità di Lista, a scelta del giocatore.
-- Componenti come offerta per una magia personale, diversa e unica, sempre legata al personaggio. Pag. 
-- Abilità Iconiche in caso di lunghe campagne. Pag. 
-- Droghe **NO**. Solo in caso di gruppi composti da persone mature ed adulte di testa. Pag. 
+- Componenti come offerta per una magia personale, diversa e unica, sempre legata al personaggio. Pag.
+- Abilità Iconiche in caso di lunghe campagne. Pag.
+- Droghe **NO**. Solo in caso di gruppi composti da persone mature ed adulte di testa. Pag.
 - **No all'utilizzo del cronometro sulle Luci**: se le vostre avventure non sono ambientate in dungeon o volete una gestione più snella non gestite la durata delle luci in tempo reale.
 
-\TotalBox{OBSSv2}
+—
 
----
+—
 
-\TotalBox{Tabelle}
+—
 
----
+—
 
-\TotalBox{Incantesimi}
+—
 
----
-
-\TotalBox{OggettiMagici}
-
----
-
-\TotalBox{Abilita}
-
----
-
-\TotalBox{Mostruario}
-
----
+—
 
 # Appendice N
 
-		\printbibliography
-
-\end{document
+{document
