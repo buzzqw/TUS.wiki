@@ -1,6 +1,4 @@
-Welcome to the TUS wiki!
+# Wiki TUS
 
-## OBSSv2 - Caricamenti
+Benvenuto nella wiki del progetto TUS.
 
-- 2025-06-06 - [OBSSv2](2025-06-06-OBSSv2)
-- 2025-06-06 - [OBSSv2-eng](2025-06-06-OBSSv2-eng)
