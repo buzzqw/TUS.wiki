@@ -69,6 +69,7 @@ Environment: Any Aquatic
 Organization: Solitary, pair, brood (3-6), or shoal (7-19)
 
 **Treasure Category**: F
+
 **Description**
 As their primitive appearance suggests, aboleths are among the oldest life forms in the world. An aboleth is 7 meters long and weighs about 3.2 tons. Aboleths dwell at the bottom of the seas in their vast cities, served by countless slaves.
 
@@ -131,6 +132,7 @@ Environment: Warm Swamps
 Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | See Ancient Black Dragon Description. |
@@ -202,6 +204,7 @@ Environment: Mountain peaks
 Organization: Solitary
 
 **Treasure Category**: E
+
 **Description**
 
 | See Ancient Blue Dragon Description. |
@@ -275,6 +278,7 @@ Environment: Hot Deserts
 Organization: Solitary
 
 **Treasure Category**: E
+
 **Description**
 
 | Excellent conversationalists, brass dragons prefer to talk rather than fight. Brass dragons make their lairs near humanoid settlements, where they can hear the latest news and gossip. |
@@ -354,6 +358,7 @@ Environment: Temperate Coastal Areas
 Organization: Solitary
 
 **Treasure Category**: E
+
 **Description**
 
 | Bronze dragons are known to ally with travelers and adventurers if the cause and reward are just and adequate |
@@ -426,6 +431,7 @@ Environment: Warm Hills
 Organization: Solitary
 
 **Treasure Category**: E
+
 **Description**
 
 | This capricious dragon tries to hamper and frustrate its enemies during combat. |
@@ -507,6 +513,7 @@ Environment: Warm Plains
 Organization: Solitary
 
 **Treasure Category**: E
+
 **Description**
 
 | Gold dragons are the epitome of virtue. Other dragons of Ljust revere them as agents of divine powers and exemplary members of the draconic race, and often seek them for advice or aid. |
@@ -580,6 +587,7 @@ Environment: Temperate Forests
 Organization: Solitary
 
 **Treasure Category**: E
+
 **Description**
 
 | See Ancient Green Dragon Description. |
@@ -653,6 +661,7 @@ Environment: Warm mountains
 Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 
 | See Ancient Red Dragon Description. |
@@ -730,6 +739,7 @@ Environment: Temperate Mountains
 Organization: Solitary
 
 **Treasure Category**: E
+
 **Description**
 
 | Among all dragons, silver dragons are the most courageous, and adhere to a chivalric code that requires them to help the weak, defeat evil, and behave honorably. |
@@ -801,6 +811,7 @@ Environment: Cold Mountains
 Organization: Solitary
 
 **Treasure Category**: E
+
 **Description**
 
 | See Ancient White Dragon description. |
@@ -870,6 +881,7 @@ Environment: Warm Swamps
 Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 Black Dragons are violent and aggressive, living in swamps and marshes that they generally rule as undisputed masters.
 
@@ -958,6 +970,7 @@ Environment: Mountain peaks
 Organization: Solitary
 
 **Treasure Category**: H
+
 **Description**
 Blue Dragons live among the clouds, flying (and levitating) among storms.
 
@@ -1050,6 +1063,7 @@ Environment: Hot Deserts
 Organization: Solitary
 
 **Treasure Category**: H
+
 **Description**
 
 | Excellent conversationalists, brass dragons prefer to talk rather than fight. Brass dragons make their lairs near humanoid settlements, where they can hear the latest news and gossip. |
@@ -1127,6 +1141,7 @@ Environment: Temperate Coastal Areas
 Organization: Solitary
 
 **Treasure Category**: H
+
 **Description**
 
 | Bronze dragons are known to ally with travelers and adventurers if the cause and reward are just and adequate |
@@ -1203,6 +1218,7 @@ Environment: Warm Hills
 Organization: Solitary
 
 **Treasure Category**: H
+
 **Description**
 
 | This capricious dragon tries to hamper and frustrate its enemies during combat. |
@@ -1280,6 +1296,7 @@ Environment: Warm Plains
 Organization: Solitary
 
 **Treasure Category**: H
+
 **Description**
 
 | Gold dragons are the epitome of virtue. Other dragons of Ljust revere them as agents of divine powers and exemplary members of the draconic race, and often seek them for advice or aid. |
@@ -1349,6 +1366,7 @@ Environment: Temperate Forests
 Organization: Solitary
 
 **Treasure Category**: H
+
 **Description**
 Green Dragons love forests and unspoiled nature where they consider themselves the undisputed masters and kings.
 
@@ -1431,6 +1449,7 @@ Environment: Caverns
 Organization: Solitary, subterranean creatures
 
 **Treasure Category**: E
+
 **Description**
 Purple Dragons live underground and have perfectly adapted to subterranean life.
 Capable of seeing in the dark as if it were broad daylight, equipped with Tremorsense, they have lost the ability to fly but acquired the ability to burrow as quickly as if they were running.
@@ -1510,6 +1529,7 @@ Environment: Warm mountains
 Organization: Solitary
 
 **Treasure Category**: H
+
 **Description**
 The Red Dragon believes itself to be the King of Dragons due to its physical power and breath capable of melting stone.
 
@@ -1595,6 +1615,7 @@ Environment: Temperate Mountains
 Organization: Solitary
 
 **Treasure Category**: H
+
 **Description**
 
 | Among all dragons, silver dragons are the most courageous, and adhere to a chivalric code that requires them to help the weak, defeat evil, and behave honorably. |
@@ -1664,6 +1685,7 @@ Environment: Cold Mountains
 Organization: Solitary
 
 **Treasure Category**: H
+
 **Description**
 White Dragons are among the most savage and animal-like of all dragons.
 They love cold and icy places, finding refuge in the coldest valleys like the icy peaks of mountains and frozen steppes.
@@ -1729,6 +1751,7 @@ Environment: Hot Deserts
 Organization: Solitary
 
 **Treasure Category**: H
+
 **Description**
 Yellow Dragons have scales of various shades of yellow that, as they grow, increasingly resemble the color of the sands where they dwell, from light yellow to brick red ocher.
 
@@ -1821,6 +1844,7 @@ Environment: Hills or Hot Deserts
 Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 Androsphinxes, the most powerful of common sphinxes, believe they represent all that is worthy and noble in their species and act as if the weight of the entire world rested on their good example. They look at Criosphinxes with paternalistic condescension, Hieracosphinxes with ill-concealed disgust, and Gynosphinxes as the only other sphinxes worthy of their time.
 
@@ -1871,6 +1895,7 @@ Environment: Temperate or warm plains
 Organization: Solitary, pair, or nest (3-6)
 
 **Treasure Category**: C
+
 **Description**
 Ankhegs are burrowing monsters that prefer countryside areas due to the soft ground that facilitates their movement. They usually avoid densely populated areas, but their preference for the flesh of livestock and humans keeps them away from uninhabited areas. In remote deserts, larger ankhegs can be found that feed on scorpions and camels.
 
@@ -1899,6 +1924,7 @@ Environment: Temperate oceans
 Organization: Solitary, patrol (2-6), band (6-10 plus one 3rd-level lieutenant, company (11-60 plus 3 3rd-level lieutenants, 2 5th-level commanders, 1 7th-level commodore and 3-12 Squids
 
 **Treasure Category**: NPC Equipment (Trident, Light Crossbow with 10 Bolts, N)
+
 **Description**
 Physically, the Fish Men resemble their ancestors, with expressive foreheads, pale skin, dark hair, and purple eyes. They have three thin gills on their neck, but can pass for Humans for short periods, if they wish.
 
@@ -1931,6 +1957,7 @@ Environment: Any terrain (Plane of Fire)
 Organization: Solitary, pair, team (3-6), squad (11-20 plus 2 sergeants of 3rd level and 1 leader of 3rd-6th level), or clan (30-100 plus 50\% noncombatants plus 1 sergeant of 3rd level per 20 adults, 5 lieutenants of 5th level, and 3 captains of 7th level)
 
 **Treasure Category**: Perfect Scale Armor, Perfect Warhammer, Light Hammer, N
+
 **Description**
 A proud and industrious race from the Plane of Fire, the Azer work in their fortresses of bronze and brass, always ready to fight their long and boiling war against the Efreet. The Azer live in a society where each member knows their place. Born with specific duties, usually related to the activities of their father or mother, the Azer devote themselves to these occupations for life. A caste system further keeps Azer society in line. The nobles, who rule without having to answer to anyone, wear decorated brass kilts as a symbol of their caste, while those of merchants and shop owners are made of sturdy bronze. Copper kilts are worn by the working caste, composed of servants, craftsmen, and laborers.
 
@@ -1978,6 +2005,7 @@ Environment: Hills and forests
 Organization: Solitary, pair, or pack (2d4)
 
 **Treasure Category**: I
+
 **Description**
 The Black Ops Cat, better known as B.O.C., is a large predatory feline, obviously black in color. Fierce, insatiable, it kills for the pleasure of hunting. It usually operates in packs and is extremely loyal to the group.
 
@@ -2023,6 +2051,7 @@ Environment: Any (Abyss)
 Organization: Solitary or war band (1 Balor and 2-5 Glabrezu)
 
 **Treasure Category**: Standard (Unholy Longsword+1, Flaming Whip+1, R)
+
 **Description**
 When people whisper terrifying tales of demonic creatures, they mostly imagine an imposing figure of fire and flesh, a horned nightmare armed with flaming whip and sword, flying through the night in search of its prey. The demon these people fear is the Balor, and this fear is fully justified, since few demons can match the mighty Balor in strength or brutality.
 
@@ -2068,6 +2097,7 @@ Environment: Any
 Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 The Banshee is the enraged spirit of a woman who betrayed her loved ones or was herself betrayed. Driven mad with grief, the Banshee unleashes her vengeance on every living creature (innocent or guilty) with her dreadful touch and her deadly screams.
 
@@ -2099,6 +2129,7 @@ Environment: Any
 Organization: Solitary, pair, or colony (3-6)
 
 **Treasure Category**: F
+
 **Description**
 The basilisk, often called the *King of Serpents*, is an eight-legged reptile with an aggressive disposition that has the ability to turn creatures to stone with its gaze. Legend has it that, like the Cockatrice, the first basilisks were born from eggs laid by snakes and incubated by roosters, but very little in the basilisk's physiology supports this theory.
 
@@ -2150,6 +2181,7 @@ Environment: Any (Hell)
 Organization: Solitary, pair, squad (3-10) or troop (10-40)
 
 **Treasure Category**: Glaive, L
+
 **Description**
 Chosen warriors of the infernal legions, bearded devils, or barbazus, fight savagely in the name of their infernal lords and command brutal hordes of the damned in battle. They gather and train with their hell-forged glaives among the vaults of the third circle of Hell, Erebus, but inevitably return to the first circle, Avernus, to serve alongside the fearsome lord Barbatos.
 
@@ -2192,6 +2224,7 @@ Environment: Hills and Hot Deserts
 Organization: Solitary or pair
 
 **Treasure Category**: U
+
 **Description**
 The behir is a territorial creature that crawls through sandy hills and desert rocks, hunting all creatures that dare to enter its territory. With an average length of 12 meters and weighing about 1800 kg, the behir is equipped with six pairs of clawed limbs that it uses in combat to grab enemies, run, or climb.
 
@@ -2224,6 +2257,7 @@ Environment: Warm Swamps
 Organization: Solitary
 
 **Treasure Category**: H
+
 **Description**
 See Ancient Black Dragon Description.
 
@@ -2272,6 +2306,7 @@ Environment: Any
 Organization: Solitary
 
 **Treasure Category**: longsword +3 or full plate armor +3, the rest of the equipment disappears with the death of the Black Knight.
+
 **Description**
 Damned to the depths of his soul, the Black Knight is the antithesis of the knight of Sumkjr, and often arises from the corruption of a knight of Sumkjr. A formidable adversary, cunning, tactical, he loves to behave and reason maliciously, like a person still alive. His tactic is to cast Fireball as soon as possible and then consume the victim with Branding Smite.
 
@@ -2309,6 +2344,7 @@ Environment: Any underground
 Organization: Solitary
 
 **Treasure Category**: None
+
 **Description**
 Black puddings are the scavengers of the underground world, constantly searching for food. They can sense organic or metallic bodies within 60 feet and instinctively attack such objects or beings until they dissolve them, or until the ooze is killed. A black pudding reproduces by breaking off a piece of its body and forming a smaller new pudding that reaches adulthood within a month. Some of the more intelligent creatures in the underground world use black puddings for natural garbage disposal, creating stone cavities designed to house the pudding, and then throwing in organic waste or enemies.
 
@@ -2337,6 +2373,7 @@ Environment: Mountain peaks
 Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 See Ancient Blue Dragon Description.
 
@@ -2378,6 +2415,7 @@ Environment: Any forest
 Organization: Solitary, groups (2d12)
 
 **Treasure Category**: Incidental
+
 **Description**
 Bone Blooms are creatures that died in the depths of the forest for various reasons. Nature, not wanting to waste anything, animates the creature to make it its defender. At first glance, a Bone Bloom is not different from a trunk covered with colorful lichens, small mushrooms, and grassy mantle, so one is it with nature.
 
@@ -2422,6 +2460,7 @@ Environment: Any (Hell)
 Organization: Solitary, squad (2-3), council (4-10) or contingent (1-3 ice devils, 2-6 horned devils and 1-4 bone devils
 
 **Treasure Category**: I
+
 **Description**
 Bone devils are inquisitors of the diabolical races, known for their passion for torturing mortals, souls, and other devils. Born in the marshes of Stygia, in the fifth circle of Hell, they enforce the orders of the archdevils with absolute devotion.
 
@@ -2472,6 +2511,7 @@ Environment: Any underground
 Organization: Solitary, clutch (2-6) or tribe (7-16)
 
 **Treasure Category**: G
+
 **Description**
 A Brain Eater is nothing more than a brain of about 50 cm equipped with 4 powerful clawed legs.
 
@@ -2510,6 +2550,7 @@ Environment: Hot Deserts
 Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 Excellent conversationalists, brass dragons prefer to talk rather than fight. Brass dragons make their lairs near humanoid settlements, where they can hear the latest news and gossip.
 
@@ -2545,6 +2586,7 @@ Environment: Temperate Coastal Areas
 Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 Bronze dragons are known to ally with travelers and adventurers if the cause and reward are just and adequate.
 
@@ -2578,6 +2620,7 @@ Environment: Temperate mountains
 Organization: Solitary, pair, group (3-6), or war band (7-12 plus 2 Warriors of 1st level and 1 captain of 3rd-5th level)
 
 **Treasure Category**: NPC Equipment (Leather Armor, Light Wooden Shield, Morningstar, 3 Javelins, O)
+
 **Description**
 The bugbear is the largest of the Goblinoid race, a brute with heavy movements that stands at least a head taller than most Humans. They are solitary creatures who prefer to live and kill alone rather than in tribes, although it is not unusual to find a small band of Bugbears that collaborates with or lives with a tribe of Goblins or Hobgoblins, serving as elite guards or executioners.
 
@@ -2614,6 +2657,7 @@ Environment: Temperate Hills
 Organization: Solitary or pair
 
 **Treasure Category**: None
+
 **Description**
 Creation of an unknown wizard of the past, the bulette has now become a fierce hill predator. Burrowing rapidly beneath the ground, it cleaves the surface with its dorsal fin, leaving behind a characteristic trail. The bulette leaps out, freeing itself from rocks and soil, to tear its prey to pieces without remorse, thus giving rise to its nickname of *land shark*.
 
@@ -2656,6 +2700,7 @@ Environment: Temperate plains and forests
 Organization: Solitary, pair, band (3-10), tribe (11-30 plus 3 hunters of 3rd level and 1 leader of 6th level)
 
 **Treasure Category**: B
+
 **Description**
 Legendary hunters and skilled warriors, centaurs are part human and part horse. Generally located at the edges of civilization, this stoic population varies enormously in appearance: usually the skin color is very tanned but similar to that of humans in neighboring regions, while the lower part of the body has the shades of local equines. They have dark hair and eyes and rather marked facial features, while their total size depends on the size of the horse of which they have the lower part of the body. So, while an average centaur stands 2.1 meters tall and weighs more than 1000 kg, there are multiple regional variants, from the slender plains runners to the massive mountain hunters.
 
@@ -2703,6 +2748,7 @@ Environment: Any
 Organization: Solitary, pair, gang (3-6) or chain (7-20)
 
 **Treasure Category**: R
+
 **Description**
 Often classified by the uninitiated among the ranks of infernal devils, Chain Devils are not true devils. Although some are known to live in Hell, they exist outside the hierarchies established by the gods of the underworld and its archdevils, and can sometimes be found on other planes, particularly on the Plane of Shadows. Many suggest they are native to Hell that existed before the advent of the diabolic lineage, although others hypothesize they were brought to the plane by some sadistic power. Regardless of their origins, they wander the planes indulging their desire to cause and receive suffering, seeking pain through violent kidnappings and sadistic depravities.
 
@@ -2763,6 +2809,7 @@ Environment: Temperate Hills
 Organization: Solitary, pair, pack (3-6) or flight (7-12)
 
 **Treasure Category**: F
+
 **Description**
 
 | Chimeras are monstrous creatures born of primeval evil. Hateful and ravenous, they hunt both on land and in the air. A chimera's dragon head can be of any type of evil dragon, with the corresponding breath and wings generally having the same scales as the head. Chimeras speak with three overlapping voices, but they rarely do so, typically only to flatter a more powerful creature. A chimera is 1 meter tall at the shoulder, reaching a length of 4 meters and weighing 350 kg. |
@@ -2803,6 +2850,7 @@ Environment: Temperate Marshes
 Organization: Solitary, pair or pack (3-6)
 
 **Treasure Category**: U (B)
+
 **Description**
 Chuuls are armored predators resembling crustaceans, always lurking beneath the surface of shallow ponds and swamps, emerging from their hiding places to grab their prey with their claws and then paralyze them with mouth tentacles before eating them alive.
 
@@ -2855,6 +2903,7 @@ Environment: Any
 Organization: Solitary or group (2-4)
 
 **Treasure Category**: None
+
 **Description**
 Clay golems don't wear clothing, except for a treated leather or metal garment around the waist. They are typically over 2.3 meters tall and weigh 300 kilograms.
 
@@ -2906,6 +2955,7 @@ Environment: Underground
 Organization: Solitary, pair, squad (3-6) or flock (7-12)
 
 **Treasure Category**: R
+
 **Description**
 Resembling flying, hideously evil manta rays, cloakers are mysterious, paranoid creatures. A typical specimen has a wingspan of 2.3 meters and weighs 50 kg.
 
@@ -2954,6 +3004,7 @@ Environment: Temperate Mountains
 Organization: Solitary, group (2-5), family (2-5 plus 35\% noncombatants plus 1 wizard or Devotee of 4th-7th level and 2-5 Griffons) or tribe (6-20 plus 1 oracle wizard or Devotee of 7th-12th level and 2-5 Griffons)
 
 **Treasure Category**: Chain Mail, Morningstar, U
+
 **Description**
 Cloud giants' skin color varies from milky white to powder blue. Adult males are about 5.3 meters tall and weigh approximately 2,500 kg. Females are slightly shorter and slimmer. Cloud giants can live up to 400 years, dress in expensive clothing and jewelry. For many, appearance indicates status. The better the clothes and the more refined the jewelry, the more important the wearer. They also appreciate music, and the majority play one or more instruments (the harp is one of their favorites).
 
@@ -2980,6 +3031,7 @@ Environment: Temperate plains
 Organization: Solitary, pair, flight (3-5) or flock (6-12)
 
 **Treasure Category**: D
+
 **Description**
 Stupid, malevolent, and repulsive, cockatrices are avoided by other creatures for their ability to turn flesh to stone. Males are distinguishable only by wattles and combs. A typical cockatrice is just over 60 centimeters tall and weighs 2.5 kg.
 
@@ -3016,6 +3068,7 @@ Environment: Warm Hills
 Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 This capricious dragon tries to hamper and frustrate its enemies during combat.
 
@@ -3062,6 +3115,7 @@ Environment: warm forests
 Organization: Solitary, pair or flight (3-6)
 
 **Treasure Category**: I
+
 **Description**
 Respected and admired for their wisdom and beauty, they seek to lead mortals on the right path and use their powers to fight evil, especially those known for traveling between planes. A couatl is about 3.6 meters long, with a wingspan of about 5 meters and weighs 900 kg.
 
@@ -3094,6 +3148,7 @@ Environment: Dungeons
 Organization: Solitary, group 2d4
 
 **Treasure Category**: Special
+
 **Description**
 A Darklight was once an adventurer, like you, who died in terror after the last torch went out. A Darklight is an undead, usually humanoid, with a vaguely undefined appearance, wielding a torch that emanates pure darkness. Its purpose is to kill new adventurers by engulfing them in eternal darkness.
 
@@ -3132,6 +3187,7 @@ Environment: Any (underground)
 Organization: Solitary, pair or clutch (3-12)
 
 **Treasure Category**: O
+
 **Description**
 A darkmantle's tentacle-lined maw has an opening just under 1 m wide; when it hangs from a cavern roof, disguised as a stalactite, its length ranges between 60 and 90 cm. A typical darkmantle specimen weighs 20 kg. The head and body of the creature are usually the color of basalt or dark granite, but its tentacled membrane can change color to match the surrounding environment.
 
@@ -3177,6 +3233,7 @@ Environment: Any underground
 Organization: Solitary, company (2-4), squad (5-20 plus 1 leader 3rd-6th and two sergeants of 3rd level), or band (30-50 plus 1 sergeant of 3rd level per 20 adults, 5 lieutenants of 5th level, 3 captains of 7th level, and 2-5 Medium Earth Elementals)
 
 **Treasure Category**: NPC Equipment (Heavy Pick, Light Crossbow with 10 Bolts, M)
+
 **Description**
 Deep gnomes are a branch of the gnome race. They dwell underground in hidden cities, safe from dark elves and other subterranean races. Their skin is the color of rock, usually grey or brown. Males are bald and females have sparse grey hair.
 
@@ -3287,6 +3344,7 @@ Environment: Any plane with good Traits
 Organization: Solitary, pair, or squad (3-6)
 
 **Treasure Category**: (Flaming Greatsword +1, other treasure)
+
 **Description**
 Deva movanics make up the ranks of the celestial armies' infantry, though they spend most of their time patrolling the Positive Plane, the Negative Plane, and the Material Plane. On the Positive Plane, they watch over wandering good souls. On the Negative Plane, they fight undead and other strange beings that hunt in the hungry void. Their rare times on the Material Plane are usually to bring aid to powerful mortals when a great danger threatens to plunge an entire realm into the hands of evil.
 
@@ -3330,6 +3388,7 @@ Environment: Any (Plane of Air)
 Organization: Solitary, pair, company (3-6), or band (7-10)
 
 **Treasure Category**: Perfect Scimitar, U
+
 **Description**
 The Djinn (singular djinni) are Genies from the Elemental Plane of Air. They are said to be made of clouds and have the strength of the most powerful storms. A Djinni is about 3 meters tall and weighs about 500 kg.
 
@@ -3358,6 +3417,7 @@ Environment: Swamps
 Organization: group
 
 **Treasure Category**: Incidental
+
 **Description**
 
 From *Journey to the First World.* Novel by Federica Angeli
@@ -3395,6 +3455,7 @@ Environment: Any
 Organization: Solitary, pair or band (3-6)
 
 **Treasure Category**: NPC Equipment
+
 **Description**
 Doppelgangers are beings that can take the form of anyone they meet. In their natural form, they look like slim and fragile humanoids, with facial features not completely formed and pale complexion.
 
@@ -3505,6 +3566,7 @@ Environment: Temperate aquatic
 Organization: Solitary
 
 **Treasure Category**: A
+
 **Description**
 Dragon turtles are creatures of fresh and salt waters, greatly feared by sailors. They are known to expect offerings in gold and magic from sailors for safe passage. Ignoring a dragon turtle can make it very dangerous.
 
@@ -3546,6 +3608,7 @@ Environment: Any (Abyss)
 Organization: Solitary, pair, gang (3-5), group (6-12) or mob (13+)
 
 **Treasure Category**: None
+
 **Description**
 Even the lowliest demon of the Abyss is dangerous and possesses the urgent need to spread ruin and dismay. The wretched dretch is as horrifying and fetid as it is cruel, though it lacks the strength and power to satisfy its craving to brutalize others in its native realm. The purpose of the dretch's existence is to serve more powerful demons as expendable victims, and only a lucky few manage to survive long enough to evolve.
 
@@ -3603,6 +3666,7 @@ Environment: Any underground
 Organization: Solitary, pair, or group (3-8)
 
 **Treasure Category**: Perfect Flange Mace, Perfect Composite Longbow [Strength +2] with 20 Arrows, Y
+
 **Description**
 
 | Created from the body of an elf, altered and mutated through special poisons and elixirs to take on the characteristics of a giant spider, the drider is a dangerous creature. |
@@ -3656,6 +3720,7 @@ Environment: Temperate Forests
 Organization: Solitary, pair, or grove (3-8)
 
 **Treasure Category**: Perfect Longbow with 20 Arrows, Dagger, D
+
 **Description**
 Dryads are nature spirits who love secluded woodlands away from humanoids in need of timber. The primary concern of dryads is their own survival and that of their beloved forests, and they are known to magically compel travelers to help with tasks that they cannot perform.
 They are friendly with druids and rangers who aren't evil, as they recognize their empathy or respect for nature.
@@ -3694,6 +3759,7 @@ Environment: Any underground
 Organization: solitary, group (2-5), squad (6-12 plus 3 sergeants of 3rd level and 1 leader of 3rd-8th level), or clan (13-80 plus 25\% non-combatant children plus 1 sergeant of 3rd level per 5 adults, 3-6 lieutenants of 3rd-6th level, and 1-4 captains of 9th level)
 
 **Treasure Category**: NPC equipment (Chain Mail, Heavy Metal Shield, War Hammer, Light Crossbow with 20 Bolts, 3d6 gp)
+
 **Description**
 Distant relatives of Dwarves, darker and more misshapen, Duergar are creatures with a terrible temper who hate intruders in their underground realms, but never more than Dwarves. They live in communities deep underground. They have dull gray skin, as if dirty with dust or ash, but this natural tone allows them to blend better in underground areas. They are a Race of slavers, but while they force non-Dwarf prisoners to do grueling work, they kill captured Dwarves without remorse. In combat, Duergar fire crossbows, and then switch to War Hammers a few rounds later. If outnumbered, or if there is an adequate danger (and space), a Duergar will use its Enlarge ability and attack.
 
@@ -3728,6 +3794,7 @@ Environment: Any (elemental plane of air)
 Organization: Solitary, pair, group (3-6) or swarm (7-12)
 
 **Treasure Category**: J
+
 **Description**
 Mephits are the servants of powerful elemental creatures. The key sites and locations of the elemental planes are filled with mephits bustling to perform an important duty or task.
 
@@ -3773,6 +3840,7 @@ Environment: Any (Plane of Fire)
 Organization: Solitary, pair, company (3-6), or band (7-12)
 
 **Treasure Category**: Perfect Glaive, U
+
 **Description**
 The Efreet (singular Efreeti) are Genies from the Plane of Fire. They are 3.6 meters tall and weigh about 1000 kg.
 
@@ -3818,6 +3886,7 @@ Environment: Any (Hell)
 Organization: Solitary or trio
 
 **Treasure Category**: Composite Flaming Longbow +1 [Strength +5], rope, Longsword +1
+
 **Description**
 The erinyes, also known as Fallen, Ashen Wings, and Furies, are devils that insult their angelic form with their thirst for vengeance and bloody justice. They hover over the cornices of Dis, the second circle of Hell, always ready for battle to defend hell or for the whims of their diabolic lords.
 
@@ -3862,6 +3931,7 @@ Environment: Temperate Forests
 Organization: solitary, pair, or nest (3-6 plus 2-8 giant spiders)
 
 **Treasure Category**: C
+
 **Description**
 
 | Ettercaps are humanoids usually 6 feet tall and weighing about 200 pounds, with elongated arms reaching to the ground and a horrible face with spider-like features. They are solitary and rarely join others of their kind, except for mating. When they do group together, they tend to attract various species of spiders, forming a strange partnership of ettercaps and arachnids. |
@@ -3902,6 +3972,7 @@ Environment: Cold hills
 Organization: Solitary, pair, group (3-6), troop (1-2 plus 1-2 Brown Bears, band (3-6 plus 1-2 Brown Bears) or colony (3-6 plus 1-2 Brown Bears and 7-12 Orcs, or 9-16 Goblins)
 
 **Treasure Category**: Leather Armor, 2 Light Flails, 4 Javelins, P
+
 **Description**
 
 | Ettins, or two-headed giants, are malevolent and unpredictable nocturnal hunters. Their two heads grant them unparalleled powers of perception, making them excellent guardians. |
@@ -3950,6 +4021,7 @@ Environment: warm caves
 Organization: Solitary, nest (8-64)
 
 **Treasure Category**: Diamond 1d4x1d50gp
+
 **Description**
 Explosive Roaches are native creatures between the elemental plane of fire and earth. They are usually attracted to environments rich in flames, stone, or at least heat and earth.
 Proportioned like a common roach but about 40 cm long and weighing about 4 kg, it is a creature completely devoid of intellect, acting only on pure instinct.
@@ -3990,6 +4062,7 @@ Environment: Hot Mountains
 Organization: Solitary, group (2-5), band (6-12 plus 35\% noncombatants and 1 adept or Devotee of 1st-2nd level), raiding party (6-12 plus 1 adept or wizard of 3rd-5th level, 2-5 Hell Hounds and 2-3 Trolls or Ettins) or tribe (20-30 plus 1 adept, wizard or Devotee of 6th-7th level; 1 Warrior or ranger king of 8th-9th level; and 17-38 Hell Hounds, 12-22 Trolls, 7-12 Ettins and 1-2 Young Red Dragons)
 
 **Treasure Category**: Half Plate, Greatsword, P
+
 **Description**
 Fire giants are the most rigid and martial of giants, always ready for war and for treating brutally anyone they encounter. Their rigid command structure includes soldiers, officers, and even generals, with everyone obeying their king's orders without question.
 
@@ -4028,6 +4101,7 @@ Environment: Any
 Organization: Solitary, pair, patrol (2d4)
 
 **Treasure Category**: none
+
 **Description**:
 Flameskulls are created from the corpses of spellcasters specialized in the Fire Magic List and necromancy.
 
@@ -4076,6 +4150,7 @@ Environment: Any
 Organization: Solitary or group (2-4)
 
 **Treasure Category**: None
+
 **Description**
 A flesh golem is a monstrous collection of humanoid body parts stolen and stitched together. Its cadaverous flesh has a pale green or yellowish tone. A flesh golem wears whatever clothing its creator desires, normally just a ragged pair of trousers. It has no Equipment or weapons. A flesh golem stands over 2.3 meters tall and weighs 250 kg.
 
@@ -4105,6 +4180,7 @@ Environment: rotting trees, putrid flesh
 Organization: groups 3d6
 
 **Treasure Category**: None
+
 **Description**
 Flesh worms are among the most feared parasites by adventurers. They are found in damp piles of leaves or rotting logs, in decomposing corpses, in turbid waters. Pale, slimy, equipped with very sharp teeth, just over 4 millimeters long, they penetrate exposed flesh very easily and perceive the heartbeat where they head. While they dig into the flesh, they can be perceived and even seen crawling under the skin.
 
@@ -4160,6 +4236,7 @@ Environment: Cold Mountains
 Organization: Solitary, band (3-5), group (6-12 plus 35\% noncombatants and 1 wizard or Devotee of 1st-2nd level), raiding party (6-12 plus 35\% noncombatants, 1 Devotee or wizard of 3rd-5th level, 1-4 Winter Wolves and 2-3 Ogres) or tribe (21-30 plus 1 adept, wizard or Devotee of 6th-7th level; 1 Barbarian or ranger jarl 7th-9th level; and 15-36 Winter Wolves, 13-22 Ogres and 1-2 Young White Dragons)
 
 **Treasure Category**: Chain Mail, Greataxe, R
+
 **Description**
 A frost giant has blue or dirty yellow hair, and eyes usually of the same color. They dress in furs and pelts, adorning themselves with whatever jewelry they may possess. Fighting frost giants also wear chain mail and metal helmets decorated with horns and feathers. An adult male stands 5 meters tall and weighs about 1,400 kg. Females are slightly shorter and slimmer, but otherwise identical to males. Frost giants can live up to 250 years.
 
@@ -4204,6 +4281,7 @@ Environment: Underground
 Organization: solitary, group (2-4)
 
 **Treasure Category**: Incidental
+
 **Description**
 The Great Chitinous Being, or G.C.B, is an insect with a vague humanoid appearance almost 3 meters tall, powerful and equipped with two very strong and resistant claws capable of digging and severing any material. 4 small, central, multi-faceted eyes emit a faint, shifting luminescence that confounds creatures that cross their gaze.
 
@@ -4236,6 +4314,7 @@ Environment: Anywhere
 Organization: Group (8-12), war band (10-24) or tribe (50+, 1 sergeant of 3rd level per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 chief of 6th-8th level, 6-12 wild wolves and 1-4 Ogres or 1-2 Gablin Champions)
 
 **Treasure Category**: Incidental
+
 **Description**
 Gablins are the scum of the scum; it's said that a Gablin is born from every evil thought, and they are certainly very numerous.
 Gablins are small humanoids with dark skin and green streaks, initially generated by the will of Cattalm with the sole purpose of bringing destruction, death, and suffering.
@@ -4268,6 +4347,7 @@ Environment: Any
 Organization: leading a group of Gablins
 
 **Treasure Category**: Leather Armor, Heavy Club, B
+
 **Description**
 Gablin Champions are spontaneously generated when the number of Gablins present reaches 20 units. Enormously larger, stronger, and more intelligent than a Gablin, the Champions are the leaders of the group, those who plan battles and confrontations.
 They have no qualms about sending Gablins to slaughter or killing anything that breathes. Pervaded by the spirit of Cattalm, their purpose is always and only to destroy and kill.
@@ -4301,6 +4381,7 @@ Environment: Any
 Organization: leading an army of Gablins
 
 **Treasure Category**: Field Plate, Bastard Sword +1, S
+
 **Description**
 Gablin Paladins are among the most powerful gablins known, the true elect of Cattalm. Summoned by more powerful followers of Cattalm, they can alone lead hundreds of Gablins and, thanks to their acumen, prepare accurate plans and bring havoc and destruction to entire regions.
 
@@ -4339,6 +4420,7 @@ Environment: Any
 Organization: Solitary, pair, or wing (3-12)
 
 **Treasure Category**: Q
+
 **Description**
 Gargoyles often appear to be winged stone statues, as they can remain motionless indefinitely to then surprise enemies. Gargoyles tend to have obsessive-compulsive behaviors, as diverse as their species is abundant. Books, stolen trinkets, weapons, and trophies collected from fallen enemies are just a few examples of the types of objects a gargoyle might collect to decorate its lair and territory.
 
@@ -4392,6 +4474,7 @@ Environment: Any underground
 Organization: Solitary
 
 **Treasure Category**: Incidental
+
 **Description**
 Among the most unusual and peculiar dungeon predators, gelatinous cubes spend their existence wandering aimlessly through underground tunnels and dark caverns, engulfing organic materials such as plants, refuse, carrion, and even living creatures. Matter that the cube cannot digest, such as metals and stone, fills the creature's volume with debris, and sometimes it can expel some of it from its body. Often, the treasure and belongings of past victims remain inside the gelatinous cube: a spectral image of their material remains.
 
@@ -4519,6 +4602,7 @@ Environment: Any terrain
 Organization: Solitary, group (2-4) or pack (7-12)
 
 **Treasure Category**: B
+
 **Description**
 Ghasts are Ghouls with a deeper connection to the Void. A ghast's paralysis affects Elves as well. Ghasts roam in packs or command groups of common Ghouls. The stench of death and decay that surrounds these creatures is overwhelming.
 
@@ -4559,6 +4643,7 @@ Environment: any
 Organization: solitary
 
 **Treasure Category**: None
+
 **Description**
 When a soul is denied rest due to some grave injustice, real or perceived, it sometimes returns as a ghost. These beings are eternally distressed, without substance and unable to set things right. Although ghosts can have any Trait, many cling to the world of the living with a strong sense of hatred and anger, and as a result become evil; even a good creature after death can become a hateful and cruel ghost.
 
@@ -4595,6 +4680,7 @@ Environment: Any terrain
 Organization: Solitary, group (2-4) or pack (7-12)
 
 **Treasure Category**: K
+
 **Description**
 Ghouls are undead that haunt graveyards and eat corpses. Legends claim that the first ghouls were cannibalistic humans brought back from death by an unnatural hunger, or humans who in life fed on the rotting remains of their kin and died (and then were reborn) from a terrible disease; the true origin of these necrophagous undead is uncertain.
 
@@ -4636,6 +4722,7 @@ Environment: Any terrain
 Organization: Group (4-8) or pack (14-24)
 
 **Treasure Category**: B
+
 **Description**
 The Black Ghoul represents one of the elite evolutionary forms of Ghouls. Typically in charge of a group of at least one putrid ghoul of about 18 ghouls.
 
@@ -4667,6 +4754,7 @@ Environment: Any terrain
 Organization: Clan (7-12+)
 
 **Treasure Category**: I
+
 **Description**
 The Mother Ghoul is usually the head of a clan of ghouls that can reach even several dozen members. Respected and feared, she is usually among the most intelligent evolved ghouls and highly appreciated for her ability to transform the living into ghouls. Their tactic involves wounding rather than killing several people so that when they return home and then transform, they can attack and kill the entire village.
 
@@ -4704,6 +4792,7 @@ Environment: Any terrain
 Organization: Group (4-8) or pack (10-18)
 
 **Treasure Category**: None
+
 **Description**
 Putrid Ghouls are one of the many evolutions of Ghouls. Continuous contact with negative energy and feeding on corpses of all kinds for centuries have made it larger, stronger and capable of inflicting and causing the most dangerous wounds.
 
@@ -4738,6 +4827,7 @@ Environment: Any Underground
 Organization: Solitary
 
 **Treasure Category**: incidental (O)
+
 **Description**
 Disgusting, nauseating, and hungry: these are the only words that appropriately describe the gibbering mouther. Repulsive beasts that hide in caves, sewers, and nightmares, mouthers have no other social, ecological, or religious purpose beyond their ability to drive those who listen to them mad. Some scholars believe that gibbering mouthers are a smaller variant of the much more dangerous shoggoth, while others theorize that it is a punishment of Orudjs inflicted on those who have offended her.
 
@@ -4783,6 +4873,7 @@ Environment: Any (Abyss)
 
 Organization: Solitary or troop (1 glabrezu, 1 Succubus and 2-5 Vrock)
 **Treasure Category**: U
+
 **Description**
 While the Succubus is a demon that lures its prey by exploiting its desires and carnal needs, the glabrezu is a tempter of another kind. Fierce and bestial in form, the glabrezu is actually a master of deception and lies. With its ability to hide its true form behind pleasing illusions, it uses its magic to fulfill the wishes of mortal humanoids as a form of reward for those who succumb to its tricks and deceptions. A wish fulfilled by a glabrezu satisfies the need of whoever expresses it in the most ruinous way possible, although these consequences may not immediately reveal themselves as such. A smith who struggles to establish himself might wish for fame and skill in his chosen profession, only to discover that his best patron is a cruel and sadistic murderer who uses weapons to promote his own destructive desires. A lonely man who expresses the wish to have a companion might see his wish come true with an old flame returned to life in the form of a vampire, and other examples of this type. The glabrezu is highly creative in fulfilling a mortal's wishes.
 
@@ -4819,6 +4910,7 @@ Environment: Any, desert, nocturnal
 Organization: Solitary, groups 2d4
 
 **Treasure Category**: None
+
 **Description**
 Globules are magical aberrations coming from some portal opened to the Beyond. Creatures of cold and void, they look like small stars that only yearn to suck the life out of creatures they encounter.
 Intelligent and clever, they prefer to attack while staying airborne and wearing down the opponent until they are mortally fatigued. Once killed, all that remains of a Globule is a small star-shaped creature with a large central eye, completely white.
@@ -4858,6 +4950,7 @@ Environment: Warm plains, deserts
 Organization: Solitary, pair, hunting party (2-5 and 1-2 Hyenas), band (10-100 adults plus 50\% noncombatant young, 1 sergeant of 3rd level per 20 adults, 1 leader of 4th-6th level and 5-8 Hyenas) or tribe (20-200 plus 1 sergeant of 3rd level per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 leader of 6th-8th level, 7-12 Hyenas and 4-7 hyaenodons)
 
 **Treasure Category**: NPC equipment (Leather Armor, Heavy Wooden Shield, Spear, K)
+
 **Description**
 Gnolls are large, stocky humanoids that resemble hyenas not only in appearance but also in behavior. They often keep hyenas as companion animals and reflect many of their behaviors. Though skilled hunters, they prefer to steal or scavenge carcasses rather than hunt prey.
 
@@ -4894,6 +4987,7 @@ Environment: Any Temperate
 Organization: Group (4-9), war band (10-24) or tribe (50+ plus 50\% noncombatants
 
 **Treasure Category**: K
+
 **Description**
 Goblins are wild, unpredictable, and noisy.
 Goblins prefer to live in caves, dense forests, and when available in abandoned ancient structures. Goblins don't like to build as much as they like to destroy and then complain that there is nothing useful.
@@ -4933,6 +5027,7 @@ Environment: Warm Plains
 Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 Gold dragons are the epitome of virtue. Other dragons of Ljust revere them as agents of divine powers and exemplary members of the draconic race, and often seek them for advice or aid.
 
@@ -4968,6 +5063,7 @@ Environment: Temperate Plains, Rocky Hills, and Underground
 Organization: Solitary, pair, pack (3-4) or herd (5-12)
 
 **Treasure Category**: None
+
 **Description**
 Gorgons are magical and irascible creatures: although at first glance they may appear to be constructs, under the artificial-looking metal plates they are made of flesh and bone. Like aggressive bulls, they challenge any unknown creature they encounter, often running over their opponent's corpse or shattering their petrified remains until the creature is no longer recognizable. Females are as dangerous as males, and the two sexes have identical appearance. A typical gorgon is 1.8 meters tall and 2.3 meters long. It weighs about 2000 kg.
 
@@ -5007,6 +5103,7 @@ Environment: Cold swamps and underground
 Organization: Solitary
 
 **Treasure Category**: None
+
 **Description**
 Crawling through cold swamps and misty wetlands or, sometimes, in underground passages and caverns, gray oozes consume any organic material they encounter. Although lacking intelligence, the gray ooze presents numerous problems due to its transparency. Even though it cannot easily climb walls or swim, its habit of hiding in mud often along marshy shores or remaining motionless in innocent-looking puddles on the gray floor of a dungeon, makes it very difficult to notice and avoid.
 
@@ -5039,6 +5136,7 @@ Environment: Temperate Forests
 Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 See Ancient Green Dragon Description.
 
@@ -5078,6 +5176,7 @@ Environment: Temperate swamps
 Organization: Solitary or coven (3 hags of any type)
 
 **Treasure Category**: R (C)
+
 **Description**
 Terrifying wrinkled crones who haunt repugnant swamps and tangled forests, green hags harbor intense hatred for everything beautiful and pure. Using their various illusory capabilities, these hags delight in killing innocents, upsetting noble minds, and demoralizing pure hearts. They love using Disguise Self to take the forms of young and attractive girls to seduce and tear young men from their loved ones and relatives, and to corrupt noble and honest citizens with all sorts of depravity and scandal. Some green hags prefer to reveal their true nature to their loved ones in a carefully architected moment to drive the man mad with horror and shame. Others prolong their courtship and do everything to completely ruin the lives of the men they seduce before showing them the truth. Finally, the luckiest of these unfortunate men end up being devoured by their green hag lover: for the unlucky ones, the final fate can be much worse, as the cruel imagination of the green hag is immense. A typical green hag stands between 5 and 6 feet tall and weighs just under 175 pounds.
 
@@ -5109,6 +5208,7 @@ Environment: Any Underground
 Organization: Solitary or cluster (2-5)
 
 **Treasure Category**: Incidental
+
 **Description**
 The grick, a worm-like creature, is the terror of the caves and tunnels in which it resides. Lurking near trafficked tunnels or underground cities, it springs out of the darkness to capture its prey. It usually does not consume prey on the spot but carries them to its lair, a narrow tunnel or a ledge in a cave, where it can eat them peacefully.
 
@@ -5149,6 +5249,7 @@ Environment: Temperate Hills
 Organization: Solitary, pair, or pack (6-10)
 
 **Treasure Category**: Incidental
+
 **Description**
 Griffins are powerful aerial predators that swoop down from their nests to grab prey with beak and talons. Aggressive and territorial, they are astute fighters and loyal to those who earn their respect, protecting them to the death. They weigh over 250 kg and are 2.3 meters long, with an imposing profile often used in heraldry as a symbol of power, authority, and justice. Despite this, they are more interested in hunting and defending themselves.
 
@@ -5241,6 +5342,7 @@ Environment: Temperate Plains
 Organization: Solitary, pair, or nest (3-6)
 
 **Treasure Category**: R
+
 **Description**
 Although they have a fierce appearance, with bright scales, cobra-like hoods, and powerful serpentine bodies, guardian nagas serve as conscientious protectors of places of exceptional power and sacredness. Often their scales display elaborate patterns similar to those of exotic jungle snakes. A typical guardian naga reaches a length of 14 feet and weighs approximately 375 pounds.
 
@@ -5300,6 +5402,7 @@ Environment: Hot deserts and hills
 Organization: Solitary, pair, or cult (3-6)
 
 **Treasure Category**: C
+
 **Description**
 Although there are several types of sphinx, the one scholars refer to as the Gynosphinx (a name many sphinxes find offensive) is a wise and majestic creature but also terrifying when angered. Less moralistic than their male counterparts (Androsphinxes, creatures totally different from the one presented here), sphinxes are cautious and methodical when making decisions, and are proud of their cold logic and impartiality.
 
@@ -5345,6 +5448,7 @@ Environment: Temperate Swamps
 Organization: Solitary, pair, or flight (3-12)
 
 **Treasure Category**: R (C)
+
 **Description**
 Often seen as evil and corrupt creatures, harpies know how others think and act. This perceptive ability gives them an advantage in finding their preferred meals. Although wild creatures easily fall victim to the luring song, these evil bird-women prefer meals seasoned with complex sentient thoughts. Easy prey makes for a boring meal.
 
@@ -5416,6 +5520,7 @@ Environment: Any (Abyss)
 Organization: Solitary or gang (2-4)
 
 **Treasure Category**: W
+
 **Description**
 The hezrou lives in the vast swamps, wetlands, and watercourses of the Abyss. It is at ease both in water and on land. The presence of a hezrou has a damaging effect on flora, causing mutations and making the waters foul-smelling and brackish in taste. Often entire isolated communities of deformed mutants owe their twisted appearance not so much to their depraved customs as to the proximity of a hezrou.
 
@@ -5449,6 +5554,7 @@ Environment: Temperate Hills
 Organization: Solitary, group (2-5), band (6-8), raiding party (9-12 plus 1d4 Dire Wolves) or tribe (13-30 plus 35\% noncombatant plus 1 fighter chief of 4th-6th level, 11-16 Dire Wolves, 1-4 Ogres and 13-20 orc slaves)
 
 **Treasure Category**: Hide Armor, Greatclub, B
+
 **Description**
 Hill giants have skin that ranges from light tan to reddish brown, with brown or black hair, and eyes of the same color. They wear multiple layers of crudely tanned hides with the fur still attached. They rarely wash or repair their clothing, preferring to simply add new layers as the old ones wear out. Adults are about 3 meters tall and weigh roughly 550 kg. Hill giants can live up to 200 years, though they rarely reach this age.
 
@@ -5488,6 +5594,7 @@ Environment: Temperate Hills or Plains
 Organization: Solitary, pair, or flock (7-12)
 
 **Treasure Category**: None
+
 **Description**
 The hippogriff is a fascinating creature with wings, front legs, and head of a large raptor, and body and tail of a magnificent horse.
 
@@ -5528,6 +5635,7 @@ Environment: Caverns
 Organization: Solitary, pair, or nest (2-4)
 
 **Treasure Category**: Incidental
+
 **Description**
 Hissers, so called because of the noise their tail makes when swinging, are very peculiar creatures. At first glance, they resemble a crocodile, about 16 feet long with 13 feet of tail, but they have 8 legs and a short, flattened snout. The extremely robust tail ends with a kind of hook that the Hisser uses to strike, kill, and grab enemies almost as if it were an additional limb.
 
@@ -5560,6 +5668,7 @@ Environment: Temperate Hills
 Organization: Gang (4-9), war band (10-24) or tribe (25+ plus 50\% non-combatants, 1 sergeant of 3rd level per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 leader of 6th-8th level, 6-12 Leopards and 1-4 Ogres or 1-2 Trolls)
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, Light Metal Shield, Longsword, Longbow with 20 Arrows, O)
+
 **Description**
 Hobgoblins are a militaristic and prolific race, making them very dangerous in some regions. They breed quickly, replacing fallen members with new soldiers, keeping their numbers constant despite wars. They declare war easily, often to capture new slaves, whose life is brutal and short. Slaves are necessary to replace those who die or are eaten.
 
@@ -5637,6 +5746,7 @@ Environment: Any (Hell)
 Organization: Solitary, pair, or flock (3-10)
 
 **Treasure Category**: Unholy Spiked Chain +1, P
+
 **Description**
 Among the most deadly warriors of the archdevils and skilled commanders of lesser devils, horned devils spread the rules of Hell wherever they pass. These greater devils are trained, forged, and reforged to be among the most relentless and obedient warriors of the multiverse. The horned devils of the troops of the infernal armies are known as cornugons, while the greatest among them are called malebranche.
 
@@ -5674,6 +5784,7 @@ Environment: Any
 Organization: Groups (3d12)
 
 **Treasure Category**: M, N, O
+
 **Description**
 The Hungry Coin is indistinguishable from a normal coin until observed very carefully.
 Voracious and hungry, they like to hide in piles of coins they feed on to absorb the metals that give them the and appearance of ordinary coins. They always attack in groups, usually waiting for someone to hold them for counting. For every 10 Hungry Coins, if *emptied and melted down*, it's possible to obtain enough metal for a real coin.
@@ -5716,6 +5827,7 @@ Environment: Temperate Marshes
 Organization: Solitary
 
 **Treasure Category**: E
+
 **Description**
 The hydra is a multi-headed dragon, but stupid and with major digestive problems.
 
@@ -5768,6 +5880,7 @@ Environment: Any (Hell)
 Organization: Solitary, squad (2-3), council (4-10) or contingent (1-3 ice devils, 2-6 horned devils and 1-4 bone devils
 
 **Treasure Category**: Icy Spear +1, R
+
 **Description**
 Enlightened strategists of Hell's armies, the insectoid ice devils are among the most ingenious and cruel minds of the inferno. An ice devil hides in its chest a frozen heart stolen from a mortal, which allows it to make decisions free from emotions. Born in the frozen circle of Cocytus, the seventh circle of Hell, most ice devils migrate to Caina, the eighth circle, where they plot to damn the world. Although they have the most alien and monstrous appearances among all devils, few others are accorded greater respect.
 
@@ -5808,6 +5921,7 @@ Environment: Any (elemental plane of air)
 Organization: Solitary, pair, group (3-6) or swarm (7-12)
 
 **Treasure Category**: J
+
 **Description**
 Mephits are the servants of powerful elemental creatures. The key sites and locations of the elemental planes are filled with mephits bustling to perform an important duty or task.
 
@@ -5842,6 +5956,7 @@ Environment: Any
 Organization: Solitary
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, 2 Daggers, Sword, J)
+
 **Description**
 The Immortal Cursed is a person cursed often by a Patron or by a powerful spellcaster with the curse of insane immortal life. The curse breaks the person's balance and they find themselves wandering without purpose or goal. Occasionally they remember who they were and then continue searching for whoever cursed them.
 With the purpose of getting finally killed, they throw themselves into every battle hoping that the opponent will be able to kill them once and for all.
@@ -5879,6 +5994,7 @@ Environment: Any (Hell)
 Organization: Solitary, pair, or flight (3-10)
 
 **Treasure Category**: K
+
 **Description**
 Born directly from the pits of Hell, imps are the least powerful devils, though these cruel and invasive creatures play an important role in corrupting mortal souls. Free from the hierarchies and duties of the infernal armies, imps delight in every opportunity to travel to the Material Plane and cleverly tempt mortals, pushing them to commit increasingly depraved acts.
 
@@ -5925,6 +6041,7 @@ Environment: Any
 Organization: Solitary
 
 **Treasure Category**: None
+
 **Description**
 Native to the Plane of Air, these creatures move through the world following assignments for those who summon them. Invisible stalkers usually act as guardians and assassins. Their natural invisibility and stealth allow them to follow prey without being seen and give them an advantage when they decide to eliminate a target.
 
@@ -5979,6 +6096,7 @@ Environment: Any
 Organization: Solitary or group (2-4)
 
 **Treasure Category**: None
+
 **Description**
 An iron golem has a humanoid body made of iron. The creator can give it any shape desired, but it almost always features some kind of armor, whether ceremonial and precious or plain and utilitarian. Compared to a stone golem, it has much more defined features. Iron golems sometimes carry a weapon, although most often they tend to prefer their slam attacks.
 
@@ -6018,6 +6136,7 @@ Environment: Temperate forests or underground
 Organization: solitary, group (2-4), nest (5-30 plus an equal number of non-combatants, 1 sergeant of 3rd level per 20 adults and 1 leader of 4th-6th level) or tribe (31-300 plus 35\% non-combatants, 1 sergeant of 3rd level per 20 adults, 2 lieutenants of 4th level, 1 leader of 6th-8th level and 5-16 Dire Rats)
 
 **Treasure Category**: NPC equipment (Leather Armor, Spear, Sling, other treasure), 2d6 silver coins
+
 **Description**
 Kobolds are creatures of darkness, most commonly encountered in enormous underground labyrinths or in the dark corners of forests where the sun never shines. Because of their physical resemblance, kobolds loudly proclaim themselves descendants of the draconic lineage and destined to rule the earth under the wing of their great divine cousins, but most dragons consider them little more than annoying insects. Cowards and schemers, they never fight openly if they can avoid it, preferring instead to set ambushes and traps, hiding in their labyrinthine constructions behind a curtain of crude but ingenious pitfalls, or pouring onto the enemy in vast howling hordes.
 
@@ -6074,6 +6193,7 @@ Environment: Any Ocean
 Organization: Solitary
 
 **Treasure Category**: 2 H
+
 **Description**
 The legendary kraken is one of the sailors' greatest fears, because it is a whale-sized creature, can strike from the depths without being seen, can command the winds and weather conditions necessary for the ship to move, and possesses the cruel intellect of most of the most ruthless and creative criminals in the world. Some believe that krakens are divine punishment, while others consider them the true lords of the depths, who consider air-breathing races nothing but cattle.
 
@@ -6121,6 +6241,7 @@ Environment: Temperate Deserts
 Organization: Solitary, pair, or cult (3-12)
 
 **Treasure Category**: Dagger+1, D
+
 **Description**
 Lamias, heirs to an ancient curse, appear as slender and attractive women from the waist up, while the lower part of the body is similar to that of a mighty lion. Their humanoid features present feline traits: narrow, feral eyes and fang-like teeth. A typical lamia is 1.8 meters tall, 2.3 meters long, and weighs over 325 kg.
 
@@ -6157,6 +6278,7 @@ Environment: Any (Hell)
 Organization: Solitary, pair, group (3-5), swarm (6-17) or horde (10-40 or more)
 
 **Treasure Category**: None
+
 **Description**
 Lemures are the lowest devils, born from souls damned to hell. They are shapeless masses of trembling flesh, with grotesque features that mimic their torturers. Standing over 1.2 meters tall and weighing over 100 kg, they are revolting creatures that destroy any non-infernal life form.
 
@@ -6236,6 +6358,7 @@ Environment: Any
 Organization: Solitary
 
 **Treasure Category**: NPC Equipment (Ring of Protection +2, Headband of Wisdom +2 (Awareness), Boots of Levitation, scroll of Dominate Person, scroll of Teleport, potion of Invisibility)
+
 **Description**
 Few creatures are more feared than liches. Apex of Necromantic arts, the lich is a spellcaster who has chosen to give up life and cheat death by becoming undead. Although many of those who reach such heights of power would do anything to achieve immortality, the idea of becoming a lich is abhorred by many creatures. The process involves extracting the spellcaster's life force and imprisoning it in a specially prepared phylactery; the spellcaster gives up his life, but remains trapped between life and death, and as long as his phylactery remains intact he can continue his research and work without fearing the passage of time.
 
@@ -6278,6 +6401,7 @@ Environment: temperate swamps
 Organization: solitary, pair, gang (3-12) or tribe (13-60)
 
 **Treasure Category**: NPC Equipment (Wooden Heavy Shield, Spiked Mace, 3 Javelins)
+
 **Description**
 Lizardfolk are proud, powerful predatory reptiles that make their communal homes in scattered villages deep within swamps and marshes. Having no interest in colonizing drier lands and content with their simple weapons and rituals that have served them well for millennia, lizardfolk are viewed by many of the other races as backward savages, but within their isolated communities they are actually a vibrant people with a rich tradition and oral history stretching back to before humanity walked upright.
 
@@ -6328,6 +6452,7 @@ Environment: Any, caverns
 Organization: 1-2 Lootdeads, 1d4+1 guardians
 
 **Treasure Category**: Whatever collected (C + R)
+
 **Description**
 Lootdeads are special undead constructed from various cadaver pieces and iron parts to resemble a kind of large armored crab.
 The back, completely metallic, serves as a container for treasures that the Lootdead finds. The claws, varying in number between 6 and 8, are just over three feet long and have the characteristic of each leaving a different imprint, being assembled from different metal pieces and bodies.
@@ -6363,6 +6488,7 @@ Environment: Any terrain (Plane of Fire)
 Organization: Solitary or band (2-8)
 
 **Treasure Category**: L
+
 **Description**
 Lava men, known as Ignim, inhabit the Plane of Fire but sometimes slip into the Material Plane through elemental cracks. These cracks form in places of strong heat, such as volcanoes or underground magma rivers, or in areas of intense magic. Often, they unintentionally set fire to nearby flammable objects.
 
@@ -6407,6 +6533,7 @@ Environment: Any (elemental plane of fire)
 Organization: Solitary, pair, group (3-6) or swarm (7-12)
 
 **Treasure Category**: J
+
 **Description**
 Mephits are the servants of powerful elemental creatures. The key sites and locations of the elemental planes are filled with mephits bustling to perform an important duty or task.
 
@@ -6445,6 +6572,7 @@ Environment: Warm Hills and Swamps
 Organization: Solitary, pair, or pack (3-6)
 
 **Treasure Category**: C
+
 **Description**
 Manticores are fierce predators that patrol large territories in search of fresh meat. A typical manticore is about 3 meters long and weighs about 500 kg. Some have a head resembling that of a human, usually bearded. Males and females are very similar.
 
@@ -6498,6 +6626,7 @@ Environment: Any (Abyss)
 Organization: Solitary, pair or platoon (1 marilith, 1-3 Glabrezu and 3-14 Babau)
 
 **Treasure Category**: C
+
 **Description**
 Sovereigns of demonic hordes and queens of abyssal nations, the fearsome mariliths serve the demon lords as rulers, advisors, and even lovers, yet their supremacy as strategists makes them particularly in demand as generals and commanders of armies. The most powerful mariliths serve no one and instead command famished demonic legions.
 
@@ -6543,6 +6672,7 @@ Environment: Temperate swamps and underground
 Organization: Solitary
 
 **Treasure Category**: Dagger, Perfect Longbow with 20 Arrows, F
+
 **Description**
 Medusas are creatures resembling humans with snakes for hair. From a distance of 9 meters or more, a medusa can easily pass for a beautiful woman if she wears something that covers her serpentine hair; when wearing clothing that conceals her head and face, she can be mistaken for a human even at close range. Medusas use lies and disguises to conceal their faces until opponents are close enough to use their petrifying gaze, though they enjoy playing with their prey and may use flaming arrows to trap enemies at a distance. Some enjoy creating intricate decorations with their victims, using petrification to add a certain touch to their swampy hideouts, but many medusas take care to hide evidence of their previous encounters so that their new enemies don't realize their dangerous presence.
 
@@ -6588,6 +6718,7 @@ Environment: Anywhere, Markets
 Organization: Solitary
 
 **Treasure Category**: Special
+
 **Description**
 She might be mistaken for a small white mouse, but La Topi is much more. Clever, intelligent, beautiful, she loves going to the market and buying handbags.
 
@@ -6626,6 +6757,7 @@ Environment: Any
 Organization: Solitary
 
 **Treasure Category**: Incidental (A)
+
 **Description**
 Mimics are believed to be the result of an alchemist's attempt to bring an inanimate object to life through the application of a mystical reagent, the formula for which has been lost. Over the years, these strange but intelligent creatures have learned the ability to transform into simulacra of manufactured objects, particularly in places frequented by a small number of creatures, where their chances of success with an attack on their victims increase.
 
@@ -6665,6 +6797,7 @@ Environment: Temperate Ruins and Dungeons
 Organization: Solitary, pair, or group (3-4)
 
 **Treasure Category**: Greataxe, O +1 potion
+
 **Description**
 Despised by civilized races and created centuries ago by a divine curse, minotaurs hunt, kill, and devour humanoids to punish real or perceived offenses, from time immemorial. Most cultures have legends about how they were created by vengeful deities who punished humans by deforming their appearance, taking away their beauty and intelligence, and endowing them with bull heads. However, modern minotaurs despise these legends, considering themselves models of divine perfection created by the demon lord Baphomet.
 
@@ -6769,6 +6902,7 @@ Environment: Any
 Organization: Solitary, Group (3-6) or Mausoleum (7-12)
 
 **Treasure Category**: T + U
+
 **Description**
 Many cultures practice the sacred art of mummification, though the sinister magical techniques used to imbue corpses with undead vitality are far less common. In some ancient lands, such blasphemous techniques have been refined through centuries of ceremony and countless deaths, resulting in mummies of terrible power. On rare occasions, if the deceased was of high rank and excessive wickedness, they might undergo such elaborate rituals, rising from the tomb as a fearsome mummy lord. Similarly, a ruler known for malice or who died in a moment of great anger might present themselves spontaneously as a vengeful despot. Regardless of the exact circumstances of its resurrection, a mummy lord retains the abilities it had in life, becoming a creature consumed by the desire to restore its dominion and rule over both the living and the dead.
 
@@ -6818,6 +6952,7 @@ Environment: Any (Abyss)
 Organization: Solitary or war band (1 nalfeshnee, 1 Hezrou, and 2-5 Vrock)
 
 **Treasure Category**: G
+
 **Description**
 Few demons understand the internal mechanics that govern the Abyss as well as nalfeshnees, and it is not uncommon for these demons to serve the Abyss itself rather than a demon lord. Some oversee the organic realms that generate new demons, while others guard places of particular importance in the hidden recesses of the plane. Often, a nalfeshnee's realm in the Abyss is superior in forces and dimensions to the largest of mortal kingdoms, as these demons have a natural predisposition to govern and impose a sort of order on the chaos of the Abyss. Mortal summoners often call upon them for their insane but unparalleled intellect, carefully examining agreements made with these demons to avoid any hidden consequences and unintended outcomes, as a nalfeshnee rarely accepts anything that, in some twisted way, does not allow it to satisfy the needs and desires of the Abyss.
 
@@ -6883,6 +7018,7 @@ Environment: Any
 Organization: Solitary
 
 **Treasure Category**: None
+
 **Description**
 Nightmares are flaming messengers of death. They allow only the most evil creatures to ride them, and they are never merely mounts, but collaborate in the destruction caused by their riders.
 
@@ -6919,6 +7055,7 @@ Environment: Temperate Dungeons or Swamps
 Organization: Solitary
 
 **Treasure Category**: None
+
 **Description**
 Ochre Jellies are animated masses of protoplasm colored like a repulsive amalgam of yellow, orange, and brown. When at rest, their flat, pulsating body is about 6 inches high and extends all around; in motion, they gather into a roughly spherical shape and almost seem to move by rolling. Their malleable bodies allow them to squeeze through cracks and holes much smaller than the space they occupy. Creatures that live underground often seal all openings to defend against Ochre Jellies.
 
@@ -6955,6 +7092,7 @@ Environment: Cold or temperate hills
 Organization: Solitary, pair, group (3-4) or family (5-16)
 
 **Treasure Category**: Leather Armor, Greatclub, 4 Javelins, J
+
 **Description**
 Stories about ogres contain horrific elements: brutality and ferocity, cannibalism and torture. Then rape, dismemberment, necrophilia, incest, mutilation, and other examples of cruelty. Those who have never encountered ogres consider these stories a warning. Those who have survived such an encounter know that the stories are nothing compared to reality.
 
@@ -7060,6 +7198,7 @@ Environment: Temperate hills and mountains or underground
 Organization: solitary, group (2-4), squad (11-20 plus 2 sergeants of 3rd level and 1 leader of 3rd-6th level) or band
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, Sword, 4 Javelins, M)
+
 **Description**
 Orcs are a race created by Cattalm as an experiment to verify whether a more intelligent but equally ferocious creature than ogres could be dominant.
 The experiment was a moderate success with orcs founding kingdoms and conquering several regions. The chaotic drive over time, acculturation, becoming sedentary, and the evolution of society has led orcs increasingly away from Cattalm's coils, although it doesn't remove the fact that many barbaric aspects have remained in the traditional culture.
@@ -7095,6 +7234,7 @@ Environment: Temperate hills and mountains or underground
 Organization: solitary, group (2-4), squad (11-20 plus 2 sergeants of 3rd level and 1 leader of 3rd-6th level) or band
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, Glaive, 4 Javelins, K)
+
 **Description**
 The main difference between orcs and civilized humanoids, in addition to their brute strength and lower intelligence, is their character. As a culture, orcs are violent and aggressive, and the strong dominate the weak through fear and brutality. They take what they want by force and have no qualms about taking entire villages as slaves if they have the opportunity. They don't care about comforts, and their villages and camps tend to be dirty and precarious places, full of drunken brawls, fighting arenas, and other sadistic entertainments. Lacking the patience necessary to cultivate and capable of breeding only the most robust and self-sufficient animals, orcs find it simpler to take from others the fruit of their labor. They are arrogant and quick to rage when challenged, but they care about honor only as long as doing so benefits them.
 
@@ -7158,6 +7298,7 @@ Environment: Abyss
 Organization: Unique
 
 **Treasure Category**: Z
+
 **Description**
 Orcus is the Demon Prince of the undead. He prefers the company and service of the undead. He wishes to see all life disappear and transform into a gigantic necropolis of undead under his command. Orcus has the head and legs of a goat, horns similar to a ram's, a bloated body, bat wings, and a long tail.
 
@@ -7198,6 +7339,7 @@ Environment: Any Underground
 Organization: Solitary, pair, or group (3-4)
 
 **Treasure Category**: I
+
 **Description**
 Otyughs are particularly dirty and horrid creatures that live in places that sane people tend to avoid. Their lairs are found in sewers, cesspools, garbage dumps, and the most fetid swamps: the dirtier a place is, the more it attracts otyughs. They love the role of scavenger and wander through underground caves in search of new morsels amid the waste. Once found, they gorge themselves and bring back to their lair what they can't consume in one sitting. Otyughs spend a lot of time in their filthy lairs, which they fill with carrion and manure, releasing foul effluvia.
 
@@ -7234,6 +7376,7 @@ An otyugh, by eating the excrement or part of a creature, can understand what di
 | --- |
 
 **Treasure Category**: Incidental
+
 **Description**
 The origins of the Owlbear are a subject of debate among scholars of monstrous creatures. Most of them agree that it was a Wizard, in the past, who created the first specimen by combining a bear with a giant owl; perhaps as an experiment on some crazy concept of the nature of life, but more likely because of his complete madness. Whatever the original purpose of such a crazy creation as the Owlbear, the creature began to reproduce, and has become one of the best-known predators of wooded areas.
 
@@ -7295,6 +7438,7 @@ Environment: Any Underground
 Organization: Solitary, pair
 
 **Treasure Category**: H
+
 **Description**
 Panoptikhans are xenophobic aberrations, balls of hard flying flesh equipped with a large central eye, a large mouth, and 7 tentacles about 1 meter long, each with an eye (about 10 cm in diameter) of different color.
 
@@ -7325,6 +7469,7 @@ Environment: Temperate and Warm Plains
 Organization: Solitary, pair, or herd (6-10)
 
 **Treasure Category**: None
+
 **Description**
 The pegasus is a magnificent winged horse that sometimes serves the cause of good. Although highly prized as flying mounts, pegasi are shy creatures that rarely form friendships. A typical pegasus is 1.8 meters tall at the withers, weighs 750 kg, and has a wingspan of 6 meters. Most pegasi are white, but sometimes some specimens have different colors.
 
@@ -7392,6 +7537,7 @@ Environment: Deserts and warm hills
 Organization: Solitary
 
 **Treasure Category**: None
+
 **Description**
 Legend has it that Phoenixes are the companion birds of Ljust; they are certainly majestic and beautiful creatures that emanate a Light similar to that of the Patron of Genesis. The movement of their wings produces no sound while their voice is song. The phoenix is a legendary bird of fire and light that usually lives in deserts. They are very intelligent and wise creatures, and sometimes using their metamorphosis ability, they visit cities where they help those who fight against darkness.
 
@@ -7449,6 +7595,7 @@ Environment: Any (Hell)
 Organization: Solitary, pair, or council (3-9)
 
 **Treasure Category**: G
+
 **Description**
 Pit fiends are powerful infernal rulers, generals of Hell's armies, and advisors to archdevils. With massive bodies and malevolent intellects, they dominate infernal stretches and subjugate mortal worlds. Standing over 4 meters tall and weighing more than 500 kg, they are armored and equipped with imposing wings.
 
@@ -7502,6 +7649,7 @@ Environment: Any plane with good Traits
 Organization: Solitary or pair
 
 **Treasure Category**: Holy Greatsword +3
+
 **Description**
 Planetars are the generals of celestial armies dedicated to destroying evil. A planetar is typically 2.7 meters tall and weighs about 250 kg. They are excellent diplomats, but against fiends they prefer war rather than negotiating peace.
 
@@ -7527,6 +7675,7 @@ Environment: Warm Aquatic
 Organization: Solitary, pair or pack (3-6)
 
 **Treasure Category**: None
+
 **Description**
 The plesiosaur is a long-necked aquatic reptile. Although technically not a dinosaur, this creature and its kind are often found hunting in lakes and oceans where dinosaurs are commonly found.
 
@@ -7562,6 +7711,7 @@ Environment: Temperate forests
 Organization: Solitary, pair, or nest (3-5)
 
 **Treasure Category**: R
+
 **Description**
 Pseudodragons are small relatives of true dragons, playful and shy. They communicate by chirping, hissing, growling, and purring, but can communicate telepathically with any intelligent creature. If approached peacefully with offerings of food, they are willing to share information about what is in their territory, but threats and violence make them flee.
 
@@ -7603,6 +7753,7 @@ Environment: Any underground
 Organization: Solitary
 
 **Treasure Category**: Incidental
+
 **Description**
 Purple worms are gigantic scavengers that inhabit the deepest regions of the world, eating any organic material they encounter. They are known for swallowing their prey whole. It's not unusual to hear of a group of adventurers disappearing inside the voracious jaws of a purple worm, screaming in terror as its members vanished one by one.
 
@@ -7643,6 +7794,7 @@ Environment: Any (Abyss)
 Organization: Solitary or swarm (2-12)
 
 **Treasure Category**: None
+
 **Description**
 The quasit is perhaps the least powerful demon, but it is not among the least respected: even quasits consider themselves superior to the hordes of Dretch and, true to their nature, the Dretch lack the courage or incentive to prove them wrong. The primary role in life of a quasit is that of a familiar in service to a spellcaster, but those quasits that escape this humiliating servitude acquire a will of their own and are much more dangerous. A typical quasit is 45 centimeters tall and weighs only 4 kg.
 
@@ -7685,6 +7837,7 @@ Environment: Any
 Organization: Solitary, pair, or cult (3-12)
 
 **Treasure Category**: +1 Dagger, I
+
 **Description**
 The rakshasa is an evil spirit that disguises itself as a humanoid creature so it can pursue its prey incognito. Personification of the taboos of most societies and capable of assuming the appearance of those it seeks to corrupt, a rakshasa performs many horrible actions. If they were human, their blasphemy, cannibalism, and even worse acts would mark them as criminals worthy of the cruelest of hells.
 
@@ -7751,6 +7904,7 @@ Environment: Cold Deserts and Glaciers
 Organization: Solitary
 
 **Treasure Category**: None
+
 **Description**
 In a world of ice and snow, remohrazes are particularly feared for the terrible fire that burns within their bodies. This inner fire causes plates along their back to become red-hot when the creature is particularly angry, excited, or panicked. Creatures that have adapted to arctic regions are often particularly vulnerable to fire, which makes the remorhaz's primary defense incredibly powerful and ensures its role as a dangerous predator of icy regions. Remohrazes live in extensive labyrinths dug into the heart of glaciers. These beasts use their heat to dig tunnels in the ice, tunnels whose smooth glassy walls quickly refreeze along their trail, creating numerous incredibly stable mazes.
 
@@ -7805,6 +7959,7 @@ Environment: Any Underground
 Organization: Solitary, pair, or nest (3-10)
 
 **Treasure Category**: Incidental (no metal treasure)
+
 **Description**
 Of all the terrifying beasts an explorer might encounter underground, the rust monster is the one that aims for the adventurer's treasure. About three feet long and weighing at least 220 pounds, the rust monster resembles a crustacean, and its alien nutritional process makes it even more frightening.
 
@@ -7852,6 +8007,7 @@ Environment: Temperate or Warm Oceans
 
 Organization: Solitary, pair, team (5-8), patrol (11-20 plus 1 lieutenant of 3rd level and 1-2 Sharks), band (20-80 plus 100\% non-combatants, 1 lieutenant of 3rd level and 1 captain of 4th level per 20 adults, and 1-2 Sharks) or tribe (70-160 plus 100\% non-combatants, 1 lieutenant of 3rd level per 20 adults, 1 captain of 4th level per 40 adults, 9 guards of 4th level, 1-4 novices of 3rd-6th level, 1 priestess of 7th level, 1 baron of 6th-8th level, and 5-8 Sharks)
 **Treasure Category**: NPC Equipment (Trident, Heavy Crossbow with 10 Bolts, L)
+
 **Description**
 Ravenous and cruel, sahuagin are, unfortunately, among the most prosperous oceanic races. Great cities have been built by this race in the dark depths of ocean trenches, and some fortresses rise near the shores from where they launch continuous assaults against the air-breathing enemies that live near the shore. Proud and warlike, sahuagin rarely ally with others, and see other aquatic races, such as aboleth, merfolk and the like as competitors. The only creatures they seem to respect beyond their own kind are sharks; in these relentless predators, the sahuagin see much of themselves. A sahuagin is 7 feet tall and weighs about 275 pounds.
 
@@ -7893,6 +8049,7 @@ Environment: Any (Plane of Fire)
 Organization: Solitary, pair or group (3-5)
 
 **Treasure Category**: Standard (Spear, P)
+
 **Description**
 Salamanders are native to the Plane of Fire, where their legions of fierce fighters are much feared by other inhabitants of the Plane. Because many of the strongest Fire Elemental Races Enslave Salamanders for their Skill in metallurgy and combat ability, Salamanders hate Efreet and others with fervor.
 
@@ -7933,6 +8090,7 @@ Environment: Temperate Forests
 Organization: Solitary, pair, band (3-6) or revel (7-11)
 
 **Treasure Category**: Dagger, Short Bow plus 20 Arrows, perfect pan flute, S
+
 **Description**
 Satyrs, known in many regions as fauns, are debauched and hedonistic creatures from the deeper and more primordial parts of the forests. They worship wine, music, and the pleasures of the flesh, and are renowned as libertines and dandies who court unsuspecting maidens and shepherds and leave behind a trail of embarrassing explanations and unwanted pregnancies.
 
@@ -7984,6 +8142,7 @@ Environment: Any Underground
 Organization: Solitary, pair, or group (3-6)
 
 **Treasure Category**: D
+
 **Description**
 The scourger is an ambush hunter. Capable of modifying the coloration and shape of its body, a hidden scourger looks like a stalagmite of stone or ice (or in places with low ceilings, a column of stone or ice). In areas without these features to hide in, a scourger can compress its body to look like a boulder. The whips it can extrude are not flesh but a thick, semi-liquid material similar to partially melted wax but with the strength of an iron chain and the ability to numb flesh and weaken strength. The scourger can use these whips with great skill and make them fly up to 15 meters to steal objects that attract its attention.
 
@@ -8023,6 +8182,7 @@ Environment: any aquatic
 Organization: solitary or coven (3 hags of any kind)
 
 **Treasure Category**: R (C)
+
 **Description**
 These wicked, monstrous hags possess terrifying traits that few dare to gaze upon, they take pleasure in the discord and death of sailors, and torment seafarers with inescapable calamities. Sea hags always have a terrible appearance and, despite their voracious nature, they are generally emaciated creatures that seem about to starve to death. They are 1.8 meters tall and weigh 75 kg.
 
@@ -8068,6 +8228,7 @@ Environment: Any
 Organization: Solitary, pair, group (3-6) or swarm (7-12)
 
 **Treasure Category**: None
+
 **Description**
 The evil shadow moves along the border between the darkness of the shadows and the harsh truth of light. The shadow prefers to haunt the ruins that civilization leaves behind, where it hunts living creatures foolish enough to stumble into its territory. The shadow is a horrible undead, and as such has no apparent purposes or motivations beyond sucking life force and vitality from living beings.
 
@@ -8103,6 +8264,7 @@ Environment: Temperate Forests or Swamps
 Organization: Solitary
 
 **Treasure Category**: A
+
 **Description**
 Shambling mounds, also called simply shamblers, look like masses of rotting vegetation. They are intelligent carnivorous plants, with a weakness for elven flesh. The brain and sensory organs are located in the upper part of the body. Shambling mounds usually have a circumference of 2.3 meters and are 1.8 to 2.7 meters tall. They weigh about 1,900 kg.
 
@@ -8161,6 +8323,7 @@ Environment: Any underground
 Organization: Solitary, pair, or patch (3-12)
 
 **Treasure Category**: Incidental
+
 **Description**
 A shrieking fungus is about 50 cm tall, with a broad brown cap. Once it has emitted a shriek, the cap reinflates in 1d3 minutes.
 
@@ -8197,6 +8360,7 @@ Environment: Any (Abyss)
 Organization: Small groups (3-6)
 
 **Treasure Category**: P
+
 **Description**
 "...Their faces had something strange about them, they were like... blurred, it was the only part of their body that I couldn't bring into focus. Surprised by the strangeness, I blinked several times and concentrated my gaze on the faces of both. I felt a strange tingling on my face and then my vision cleared.
 I widened my eyes and stepped back, as terror took hold of me. Their faces weren't human. They both had grayish, wrinkled skin, a flattened nose and long canines protruding from their mouths, large ears and small, black eyes. It looked like the muzzle of a bat."
@@ -8232,6 +8396,7 @@ Environment: Temperate Mountains
 Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 Among all dragons, silver dragons are the most courageous, and adhere to a chivalric code that requires them to help the weak, defeat evil, and behave honorably.
 
@@ -8263,6 +8428,7 @@ Environment: Any
 Organization: Any
 
 **Treasure Category**: None (Broken Chain Mail, Broken Scimitar)
+
 **Description**
 Skeletons are animated bones of the dead, brought to unlife by sacrilegious magic. For the most part, skeletons are mindless automatons.
 
@@ -8322,6 +8488,7 @@ Environment: Any plane with good Traits
 Organization: Solitary or pair
 
 **Treasure Category**: Full Plate +5, Dancing Greatsword +5, Composite Longbow +5
+
 **Description**
 Solars are the most powerful among angels, usually the right hand of deities or champions of important causes. They have an almost human appearance and are about 2.7 meters tall, with silver or golden skin. They are blessed with powerful magical abilities and are capable of killing the strongest evil creatures.
 
@@ -8361,6 +8528,7 @@ Environment: Any
 Organization: Solitary
 
 **Treasure Category**: none
+
 **Description**
 Specters are evil undead that hate sunlight and living beings. Their genesis is often due to the violent death of murderers and evil beings. Like ghosts, specters haunt the places where they died and try to bring others with them.
 
@@ -8408,6 +8576,7 @@ Environment: Any (Hell)
 Organization: Solitary, pair, group (3-5) or platoon (6-11)
 
 **Treasure Category**: J
+
 **Description**
 Sentinels of the vaults of Hell, jailers of the blackest souls, and living weapons of the infernal forges. A Spined Devil loves to feel warm blood on its spines and prefers to throw itself into the fray when given the opportunity to fight.
 Spined Devils are collectors and organizers. If left to act freely, these devils' hideouts often display the impaled trophies of old victims.
@@ -8509,6 +8678,7 @@ Environment: Any (elemental plane of fire)
 Organization: Solitary, pair, group (3-6) or swarm (7-12)
 
 **Treasure Category**: J
+
 **Description**
 Mephits are the servants of powerful elemental creatures. The key sites and locations of the elemental planes are filled with mephits bustling to perform an important duty or task.
 
@@ -8536,6 +8706,7 @@ Environment: Warm and temperate swamps
 Organization: Solitary, colony (2-4), flock (5-8), swarm (9-14) or plague (15-40)
 
 **Treasure Category**: None
+
 **Description**
 Stirges are dangerous bloodsuckers that infest swamps and prey on wildlife, livestock, and unwary travelers. Although individually weak, swarms of these creatures are capable of draining a man in minutes, leaving behind only a desiccated corpse.
 
@@ -8581,6 +8752,7 @@ Environment: Temperate mountains
 Organization: Solitary, group (2-5), band (4-8), hunting party (9-12 plus 1 Elder) or tribe (13-30 plus 35\% noncombatants, 1-3 Elders and 4-6 Dire Bears)
 
 **Treasure Category**: Giant Greatclub, P
+
 **Description**
 Stone giants prefer thick leather garments, dyed in shades of brown and gray to blend in with the stone that surrounds them. Adults are about 3.6 meters tall, weigh around 750 kg, and can live up to 800 years.
 
@@ -8629,6 +8801,7 @@ Environment: Any
 Organization: Solitary or group (2-4)
 
 **Treasure Category**: None
+
 **Description**
 A stone golem has a humanoid body made of stone, often stylized to suit its creator. For example, it can be sculpted to appear wearing armor, with special symbols carved on the breastplate, or have designs inlaid in the stone of its limbs. The head is often carved to look like a helmet or the head of some beast. Although it may be sculpted with a shield or a stone weapon such as a sword, these aesthetic choices do not affect its combat abilities.
 
@@ -8684,6 +8857,7 @@ Environment: Any warm
 Organization: Solitary or family (2-5 plus 1 wizard or Devotee of 7th-10th level, 1-2 Rocs, 2-6 Griffons and 2-8 Sharks)
 
 **Treasure Category**: Perfect Plate Armor, Perfect Composite Longbow [Strength +9] with 20 Arrows, Perfect Greatsword, H
+
 **Description**
 Storm giants tend to have tanned complexions, though rare specimens have purple skin, purple or dark blue hair, and silver-gray or purple eyes. The color purple is considered auspicious among storm giants, and those who possess it tend to become leaders among their people. Adults are normally 6.3 meters tall and weigh 6000 kg. Storm giants can live up to 600 years.
 
@@ -8729,6 +8903,7 @@ Environment: Any (Abyss)
 Organization: Solitary, pair, or harem (3-12)
 
 **Treasure Category**: I
+
 **Description**
 Among the demonic hordes, a succubus can often reach very high levels of power, using her manipulations and sensual charm, and many demonic wars rage because of the subtle machinations of these creatures. A succubus originates from the souls of particularly libidinous and greedy evil mortals.
 
@@ -8794,6 +8969,7 @@ Environment: Any
 Organization: Solitary
 
 **Treasure Category**: None
+
 **Description**
 The legendary Tarrasque is among the most destructive monsters in the world. Fortunately, it spends most of its time in a kind of deep slumber in an unknown cavern in some remote corner of the world. When it awakens, however, entire kingdoms die.
 
@@ -8829,6 +9005,7 @@ Environment: Any underground
 Organization: Solitary, pair, tribe (8-12 +3d6 young)
 
 **Treasure Category**: Incidental
+
 **Description**
 A typical Tentacled Crawler Worm is an annelid almost 3 meters long and weighs about 400 kilograms. Dark in color (various shades from blue to green to brown), it is a wide worm equipped with a powerful mouth and long, light tentacles all along its head.
 
@@ -8873,6 +9050,7 @@ Environment: Any forest
 Organization: Solitary or grove (2-7)
 
 **Treasure Category**: J
+
 **Description**
 Arboroms are forest guardians and ambassadors of trees. As ancient as the forests themselves, they see themselves as parents and shepherds rather than gardeners: they are slow and methodical, but terrifying when forced to fight to defend their flock. Although they rarely seek the company of short-lived races and have an innate distrust of changes, they show tolerance towards those who wish to learn from their long, slow monologues, especially those in whose eyes they read the desire to protect the wilderness. Against those who threaten their forests, especially woodcutters who gather wood or those who would deforest an area to build a road or fort, the Arboroms' anger unleashes quickly and devastatingly. They are able to demolish what others build: a trait that helps them during their fits of fury.
 
@@ -8911,6 +9089,7 @@ Environment: Warm Plains
 Organization: Solitary, pair or herd (5-8)
 
 **Treasure Category**: None
+
 **Description**
 The triceratops is an irascible and stubborn herbivore. A typical triceratops is 9 meters long and weighs 10000 kg.
 
@@ -8945,6 +9124,7 @@ Environment: Cold Mountains
 Organization: Solitary or band (2-4)
 
 **Treasure Category**: B
+
 **Description**
 Trolls possess sharp claws and incredible regenerative abilities that allow them to heal almost all wounds. They are hunchbacked, ugly but very strong: combined with their claws, their strength allows them to tear flesh with their bare hands. Trolls are about 3 meters tall, but their posture makes them appear shorter. An adult troll weighs about 500 kg.
 
@@ -8987,6 +9167,7 @@ Environment: Warm Forests and Plains
 Organization: Solitary, pair or pack (3-6)
 
 **Treasure Category**: None
+
 **Description**
 The tyrannosaurus is a primary predator that measures 12 meters in length and weighs 7000 kg.
 
@@ -9058,6 +9239,7 @@ Environment: Unknown
 Organization: Unique
 
 **Treasure Category**: 6 H
+
 **Description**
 Tàhil is the embodied Patron of Dragons. Nothing can withstand his fury, madness, rage, and destruction. Tàhil is a gargantuan creature with 7 dragon heads, each colored differently, each representing a color of a Dragon. See the Cosmology chapter for details of his history.
 
@@ -9116,6 +9298,7 @@ Environment: Temperate Forests
 Organization: Solitary, pair or blessing (3-6)
 
 **Treasure Category**: None
+
 **Description**
 Unicorns are intelligent and solitary creatures that inhabit forests, appearing only to defend their homes from evil. They avoid all creatures except good pixies, good humanoid women, and native animals. Pairs of unicorns stay together for life and protect their forests, allowing only good and neutral creatures to pass through.
 
@@ -9197,6 +9380,7 @@ Environment: Any
 Organization: Solitary or family (vampire plus 2-8 Spawn)
 
 **Treasure Category**: NPC Equipment (Ring of Protection +2, Headband of Seduction +4, Cloak of Resistance +3)
+
 **Description**
 Vampires are undead humanoid creatures that feed on the blood of the living. They look very similar to when they were alive, often becoming more attractive, although some appear harsh and feral instead.
 
@@ -9247,6 +9431,7 @@ Environment: Any
 Organization: Solitary, pair, group (3-6) or mob (7-12)
 
 **Treasure Category**: M
+
 **Description**
 A Vampire can decide to create a vampire spawn from a victim rather than a full vampire only when using its ability to create spawn on a humanoid creature. This decision must be made as soon as a vampire kills an appropriate creature using its bite.
 
@@ -9275,6 +9460,7 @@ Environment: Any underground
 Organization: Solitary, pair, or patch (3-12)
 
 **Treasure Category**: Incidental
+
 **Description**
 Violet fungi are one of the most well-known and feared dangers of caves. A traveler can often notice the marks left by the violet fungus on those who live or hunt in the places where these carnivorous fungi lurk. These deep and horrible scars look like grooves carved into the flesh: the signs of a close encounter with a violet fungus.
 
@@ -9326,6 +9512,7 @@ Environment: Any (Abyss)
 Organization: Solitary, pair, or band (3-10)
 
 **Treasure Category**: B
+
 **Description**
 
 | Profane champions of the Abyss, vrocks embody all the rage, hatred, and violence of this realm. As voracious and grotesquely opportunistic as the scavenger they resemble, vrocks delight in bloodshed, enjoying the sound and sensations derived from tearing still-pulsing intestines from a living creature. |
@@ -9357,6 +9544,7 @@ A typical vrock is 2.3 meters tall and weighs 200 kg. These creatures usually or
 | --- |
 
 **Treasure Category**: Incidental
+
 **Description**
 The Wall Crawler Horror is a fierce underground predator that aggressively defends its hunting territories. The underground caverns where these creatures reside echo with the thumps and rustles of their hooks as these creatures climb rocky crags or cavern walls.
 
@@ -9422,6 +9610,7 @@ Environment: Any Forest
 Organization: Solitary, pair, family (3-6) or troop (3-6 plus 1-4 Black or Grizzly bears)
 
 **Treasure Category**: NPC Equipment (Scale Mail, Perfect Battle Axe, 2 Perfect Throwing Axes, K)
+
 **Description**
 In their humanoid forms, werebears tend to be muscular and broad-shouldered, with rough features and dark eyes. They have red, brown, or black hair and appear accustomed to a life of hard work. Though the most benign of the lycanthropes, they are avoided by most normal people, who fear their animal transformation. For the most part they live in isolated woodland areas or in small family units of their own kind. They avoid confronting strangers, but they don't hesitate if they must drive evil humanoids from their territories.
 
@@ -9458,6 +9647,7 @@ Environment: Any Forest or Plain
 Organization: Solitary, pair, family (3-8) or troop (3-8 plus 1-4 Boars)
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, 2 Daggers, K)
+
 **Description**
 In their humanoid forms, wereboars tend to be stocky, with upturned noses, bristly hair, and prominent tusks. They have red, brown, or black hair, but some are also blond, gray-haired, or bald. Males usually can't grow beards. Because they are stubborn and aggressive, they have small communities of their own kind and don't mix with non-lycanthropes: they usually live in small farms that look absolutely normal. They tend to have large families and many children.
 
@@ -9498,6 +9688,7 @@ Environment: Any Urban
 Organization: Solitary, pair, pack (5-10) or guild (11-30 plus 5-12 Cruel Rats)
 
 **Treasure Category**: NPC Equipment (Perfect Studded Leather Armor, Shortsword, Light Crossbow with 20 Bolts, K)
+
 **Description**
 Natural wererats are short, wiry, and muscular, with quick, sharp eyes and twitchy movements. Males often have thin, scraggly mustaches.
 
@@ -9546,6 +9737,7 @@ Environment: Any Plain or Swamp
 Organization: Solitary or pair
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, Shortsword, 2 Daggers, K)
+
 **Description**
 Weretigers in humanoid form have large eyes, elongated noses, prominent cheekbones, and brown or red hair, or white, black, or blue-gray. Their movements are careful and graceful, and those who observe them might mistake them for an excellent pickpocket, a graceful dancer, or a skilled courtesan.
 
@@ -9585,6 +9777,7 @@ Environment: Any Terrain
 Organization: Solitary, pair or pack (3-6)
 
 **Treasure Category**: NPC Equipment (Chain Shirt, Longsword, Light Crossbow with 20 Bolts, K)
+
 **Description**
 In human form, werewolves look like normal people, though some tend to have feral features and wild hair. Eyebrows that grow together, an index finger longer than the middle finger, and strange birthmarks on the palm of the hand are all commonly accepted signs that a person is in fact a werewolf. Of course, these telltale signs aren't always accurate, as these physical traits exist in normal people as well, but in areas where werewolves are a common problem, such traits may be considered damning regardless.
 
@@ -9613,6 +9806,7 @@ Environment: Cold Mountains
 Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 See Ancient White Dragon description.
 
@@ -9657,6 +9851,7 @@ Environment: any
 Organization: Solitary, pair, group (3-6), or pack (7-12)
 
 **Treasure Category**: Q
+
 **Description**
 Wights are humanoids raised as undead due to necromancy, a violent death, or an extremely malevolent personality. In some cases, a wight arises when an undead spirit permanently binds itself to a corpse, often that of a warrior. They are barely recognizable by those who knew them in life: their flesh is corrupted by evil and undeath, their eyes burn with hatred, and their teeth become those of a beast. In a sense, a wight is the link between ghouls and spectres: a deformed corpse that drains life energy with its touch.
 
@@ -9697,6 +9892,7 @@ Environment: Any Swamp
 Organization: Solitary, pair, or sequence (3-4)
 
 **Treasure Category**: Incidental
+
 **Description**
 Evil creatures that feed on the strong psychic emanations of terrified creatures, will-o'-wisps take pleasure in putting gullible travelers in dangerous situations. In the wilderness, where they are very common, will-o'-wisps prefer simple tactics like positioning themselves on rocks or quicksand where they can be easily mistaken for lanterns (especially if they can arrange the trap near real signal lanterns), thus luring travelers toward danger.
 
@@ -9741,6 +9937,7 @@ At will: *Mage Hand, Comprehend Writings*
 | --- |
 
 **Treasure Category**: E + T
+
 **Description**
 The origins of the Wise Owlbear are as mysterious as those of its unwise relative, but enthusiasts of these creatures trace them directly back to Nethergal as a variant of the original Owlbear.
 Usually, the Wise Owlbear loves to surround itself with books and adores the company of other sages, but doesn't disdain the tales of adventurers and the captivating ballads of storytellers. The Wise Owlbear has a real talent for languages and, while not being able to speak in a way understandable to a human, can understand many spoken and written languages. The Wise Owlbear is able to read any language or code if it has a chance to study it for 3 days.
@@ -9787,6 +9984,7 @@ Environment: Any
 Organization: Solitary, pair, group (3-6), or pack (7-12)
 
 **Treasure Category**: None
+
 **Description**
 Wraiths are creatures born of evil and darkness. They detest light and living creatures, having lost most of their connection to their previous life.
 
@@ -9824,6 +10022,7 @@ Environment: Temperate or warm hills
 Organization: Solitary, pair, or flight (3-6)
 
 **Treasure Category**: D
+
 **Description**
 Wyverns are brutal, violent reptiles related to dragons. They are always aggressive and impatient, preferring to achieve their goals using force. For this reason, dragons look upon wyverns with superiority, considering these distant relatives as primitive savages lacking style and intelligence.
 
@@ -9872,6 +10071,7 @@ Environment: Any (Plane of Earth)
 Organization: Solitary, pair, or group (3-6)
 
 **Treasure Category**: only precious metals, gems, and jewelry and magical gems
+
 **Description**
 Strange creatures as wide as they are tall, xorns have little interest in natives of the Material Plane, except for the gems and precious metals they might carry. Hidden beneath the surface of the ground for a time that might seem very long to a human, a xorn can wait months, even years, for the ideal prey, then assault those who carry its favorite food, such as a particular gem or a certain type of silver. Adventurers who venture into regions inhabited by xorns often carry small nuggets of minerals or low-value gems and crystals to use as tribute. Although its value is usually directly proportional to its flavor and its appeal, most xorns are rather greedy, and prefer quantity to quality.
 
@@ -9914,6 +10114,7 @@ Environment: Warm Swamps
 Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 
 | See Ancient Black Dragon Description. |
@@ -9961,6 +10162,7 @@ Environment: Mountain peaks
 Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | See Ancient Blue Dragon Description. |
@@ -10010,6 +10212,7 @@ Environment: Hot Deserts
 Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | Excellent conversationalists, brass dragons prefer to talk rather than fight. Brass dragons make their lairs near humanoid settlements, where they can hear the latest news and gossip. |
@@ -10063,6 +10266,7 @@ Environment: Temperate Coastal Areas
 Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | Bronze dragons are known to ally with travelers and adventurers if the cause and reward are just and adequate |
@@ -10113,6 +10317,7 @@ Environment: Warm Hills
 Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | This capricious dragon tries to hamper and frustrate its enemies during combat. |
@@ -10166,6 +10371,7 @@ Environment: Warm Plains
 Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | Gold dragons are the epitome of virtue. Other dragons of Ljust revere them as agents of divine powers and exemplary members of the draconic race, and often seek them for advice or aid. |
@@ -10215,6 +10421,7 @@ Environment: Temperate Forests
 Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | See Ancient Green Dragon Description. |
@@ -10314,6 +10521,7 @@ Environment: Temperate Mountains
 Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | Among all dragons, silver dragons are the most courageous, and adhere to a chivalric code that requires them to help the weak, defeat evil, and behave honorably. |
@@ -10361,6 +10569,7 @@ Environment: Cold Mountains
 Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | See Ancient White Dragon description. |
@@ -10404,6 +10613,7 @@ Environment: Any
 Organization: Any
 
 **Treasure Category**: None
+
 **Description**
 Zombies are the animated corpses of dead creatures, forced to move by necromantic magic such as Animate Dead. Although zombies encountered normally are slow and sturdy, others possess different traits, allowing them to spread disease or move faster.
 
