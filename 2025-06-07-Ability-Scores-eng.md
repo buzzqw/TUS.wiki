@@ -142,6 +142,7 @@ Each player distributes 4 points among the 6 Ability Scores, each Ability Score 
 The sum of the dice rolled for the Ability Scores is compared with this table to determine the actual values of the Ability Scores.
 
 | **Roll value** | **Ability** | **Roll value** | **Ability** |
+|---|---|---|---|
 | 3 (or less) | -3 | 12-13-14 | +1 |
 | 4-5 | -2 | 15-16-17 | +2 |
 | 6-7-8 | -1 | 18 (or more) | +3 |
