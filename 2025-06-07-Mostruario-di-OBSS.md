@@ -182,7 +182,6 @@ Se non indicata, ma necessaria per le prove (non al Tiro per Colpire, dove si us
 
 **Tabella: Equivalenza Armi Magiche**
 
-{lp{0.055\textwidth}p{0.06\textwidth}p{0.07\textwidth
 	
 
 | **Immunità** | **Magia Arma** | **Attacco Nat. (CA)** | **Pugno Vuoto** |

@@ -202,11 +202,13 @@ Whenever the Attack Roll is a critical failure, there has been a problem with th
 **Roll and add 2d10, consult the table**
 
 | **\#** | **Effect** |
+|---|---|
 | 2 | The bullet is defective, fortunately there are no other problems. It takes an Action to remove the jammed bullet. |
 | 3 | The bullet got stuck. It takes two Actions to remove the jammed bullet. |
 | 4 | Having missed leaves you hesitant, lose 1 Action. |
 
 | **\#** | **Effect** |
+|---|---|
 | 5 | The sight is inaccurate. The next shot has -2 to the Attack Roll. |
 | 6 | You inadvertently fire two shots/bursts. The second doesn't hit anyone and just consumes bullets. |
 | 7 | The weapon is not adequately lubricated. Inserting the next magazine costs 1 full round. |

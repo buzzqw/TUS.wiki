@@ -297,7 +297,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 92-96 | Anello dei Tre Desideri esaurito |
 | 97-100 | Anello della Vista ai Raggi X |
 
-### Cappelli, Mantelli, Occhiali, Tuniche\hypertarget{Occhiali}{Occhiali}\hypertarget{Cappelli}{Cappelli}
+### Cappelli, Mantelli, Occhiali, Tuniche
 
 | **1d100** | **Cappelli, Mantelli, Occhiali, Tuniche** |
 |---|---|

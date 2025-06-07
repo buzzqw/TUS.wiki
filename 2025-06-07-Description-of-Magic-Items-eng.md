@@ -1914,7 +1914,6 @@ Before drawing a card, you must declare how many cards you intend to draw and th
 
 You must draw each card within 1 hour of the previous draw. If you don't draw the chosen number of cards, the remaining cards will fly out of the deck by themselves and take effect simultaneously. Once drawn, a card disappears from existence. Unless the card is the Fool or the Jester, the card reappears in the deck, making it possible to draw the same card twice.
 
-\begin{adjustbox}{max width=0.5\textwidth}
 
 | {>{\raggedright}p{0.15\textwidth}|>{\raggedright}p{0.1\textwidth}>{\raggedright}p{0.15\textwidth}|>{\raggedright}p{0.1\textwidth |
 | --- | --- | --- |

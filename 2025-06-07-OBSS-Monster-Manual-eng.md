@@ -183,7 +183,6 @@ If not indicated, but necessary for checks (not for the Attack Roll, where the v
 
 **Table: Magic Weapons Equivalence**
 
-{lp{0.055\textwidth}p{0.06\textwidth}p{0.07\textwidth
 	
 
 | **Immunity** | **Magic Weapon** | **Natural Attack (WP)** | **Empty Fist** |

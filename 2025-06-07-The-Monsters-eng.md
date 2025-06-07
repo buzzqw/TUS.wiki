@@ -64,9 +64,9 @@ The aboleth can take 3 bonus actions, chosen from the options below. It can use 
 
 **Ecology**
 
-| Environment: Any Aquatic |
-| --- |
-| Organization: Solitary, pair, brood (3-6), or shoal (7-19) |
+Environment: Any Aquatic
+
+Organization: Solitary, pair, brood (3-6), or shoal (7-19)
 
 **Treasure Category**: F
 **Description**
@@ -126,9 +126,9 @@ The dragon can take 3 Additional actions, chosen from the options below. It can 
 
 **Ecology**
 
-| Environment: Warm Swamps |
-| --- |
-| Organization: Solitary |
+Environment: Warm Swamps
+
+Organization: Solitary
 
 **Treasure Category**: D
 **Description**
@@ -197,9 +197,9 @@ The dragon can take 3 Legendary Actions, choosing from the options below. Only o
 
 **Ecology**
 
-| Environment: Mountain peaks |
-| --- |
-| Organization: Solitary |
+Environment: Mountain peaks
+
+Organization: Solitary
 
 **Treasure Category**: E
 **Description**
@@ -270,9 +270,9 @@ The dragon can take 3 Additional Actions, choosing from the options below. It ca
 
 **Ecology**
 
-| Environment: Hot Deserts |
-| --- |
-| Organization: Solitary |
+Environment: Hot Deserts
+
+Organization: Solitary
 
 **Treasure Category**: E
 **Description**
@@ -349,9 +349,9 @@ The dragon can use 3 Additional Actions, choosing from the options below. It can
 
 **Ecology**
 
-| Environment: Temperate Coastal Areas |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Coastal Areas
+
+Organization: Solitary
 
 **Treasure Category**: E
 **Description**
@@ -421,9 +421,9 @@ The dragon can take 3 Additional Actions, choosing from the options below. It ca
 
 **Ecology**
 
-| Environment: Warm Hills |
-| --- |
-| Organization: Solitary |
+Environment: Warm Hills
+
+Organization: Solitary
 
 **Treasure Category**: E
 **Description**
@@ -502,9 +502,9 @@ The dragon can use 3 Additional Actions, choosing from the options below. It can
 
 **Ecology**
 
-| Environment: Warm Plains |
-| --- |
-| Organization: Solitary |
+Environment: Warm Plains
+
+Organization: Solitary
 
 **Treasure Category**: E
 **Description**
@@ -575,9 +575,9 @@ The dragon can take 3 Additional actions, chosen from the options below. It can 
 
 **Ecology**
 
-| Environment: Temperate Forests |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Forests
+
+Organization: Solitary
 
 **Treasure Category**: E
 **Description**
@@ -648,9 +648,9 @@ The dragon can then fly up to half its flying movement.
 
 **Ecology**
 
-| Environment: Warm mountains |
-| --- |
-| Organization: Solitary |
+Environment: Warm mountains
+
+Organization: Solitary
 
 **Treasure Category**: C
 **Description**
@@ -725,9 +725,9 @@ The dragon can use 3 Additional Actions, choosing from the options below. It can
 
 **Ecology**
 
-| Environment: Temperate Mountains |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Mountains
+
+Organization: Solitary
 
 **Treasure Category**: E
 **Description**
@@ -796,9 +796,9 @@ The dragon can take 3 Legendary Actions, choosing from the options below. Only o
 
 **Ecology**
 
-| Environment: Cold Mountains |
-| --- |
-| Organization: Solitary |
+Environment: Cold Mountains
+
+Organization: Solitary
 
 **Treasure Category**: E
 **Description**
@@ -865,9 +865,9 @@ The dragon can take 3 Additional actions, chosen from the options below. It can 
 
 **Ecology**
 
-| Environment: Warm Swamps |
-| --- |
-| Organization: Solitary |
+Environment: Warm Swamps
+
+Organization: Solitary
 
 **Treasure Category**: D
 **Description**
@@ -953,9 +953,9 @@ The dragon can take 3 Legendary Actions, choosing from the options below. Only o
 **Detect.** The dragon makes a Perception check.
 **Ecology**
 
-| Environment: Mountain peaks |
-| --- |
-| Organization: Solitary |
+Environment: Mountain peaks
+
+Organization: Solitary
 
 **Treasure Category**: H
 **Description**
@@ -1045,9 +1045,9 @@ The dragon can use 3 Additional Actions, choosing from the options below. It can
 
 **Ecology**
 
-| Environment: Hot Deserts |
-| --- |
-| Organization: Solitary |
+Environment: Hot Deserts
+
+Organization: Solitary
 
 **Treasure Category**: H
 **Description**
@@ -1122,9 +1122,9 @@ The dragon can use 3 Additional Actions, choosing from the options below. It can
 
 **Ecology**
 
-| Environment: Temperate Coastal Areas |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Coastal Areas
+
+Organization: Solitary
 
 **Treasure Category**: H
 **Description**
@@ -1198,9 +1198,9 @@ The dragon can take 3 Additional Actions, choosing from the options below. It ca
 
 **Ecology**
 
-| Environment: Warm Hills |
-| --- |
-| Organization: Solitary |
+Environment: Warm Hills
+
+Organization: Solitary
 
 **Treasure Category**: H
 **Description**
@@ -1275,9 +1275,9 @@ The dragon can use 3 Additional Actions, choosing from the options below. It can
 
 **Ecology**
 
-| Environment: Warm Plains |
-| --- |
-| Organization: Solitary |
+Environment: Warm Plains
+
+Organization: Solitary
 
 **Treasure Category**: H
 **Description**
@@ -1344,9 +1344,9 @@ The dragon can take 3 Additional actions, chosen from the options below. It can 
 
 **Ecology**
 
-| Environment: Temperate Forests |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Forests
+
+Organization: Solitary
 
 **Treasure Category**: H
 **Description**
@@ -1426,9 +1426,9 @@ The dragon can take 3 Additional actions, chosen from the options below. It can 
 
 **Ecology**
 
-| Environment: Caverns |
-| --- |
-| Organization: Solitary, subterranean creatures |
+Environment: Caverns
+
+Organization: Solitary, subterranean creatures
 
 **Treasure Category**: E
 **Description**
@@ -1505,9 +1505,9 @@ The dragon can take 3 Additional actions, chosen from the options below. It can 
 
 **Ecology**
 
-| Environment: Warm mountains |
-| --- |
-| Organization: Solitary |
+Environment: Warm mountains
+
+Organization: Solitary
 
 **Treasure Category**: H
 **Description**
@@ -1590,9 +1590,9 @@ The dragon can use 3 Additional Actions, choosing from the options below. It can
 
 **Ecology**
 
-| Environment: Temperate Mountains |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Mountains
+
+Organization: Solitary
 
 **Treasure Category**: H
 **Description**
@@ -1659,9 +1659,9 @@ The dragon can take 3 Legendary Actions, choosing from the options below. Only o
 
 **Ecology**
 
-| Environment: Cold Mountains |
-| --- |
-| Organization: Solitary |
+Environment: Cold Mountains
+
+Organization: Solitary
 
 **Treasure Category**: H
 **Description**
@@ -1724,9 +1724,9 @@ Their lairs are icy caves in the mountains or dug into the most massive glaciers
 **Detect.** The dragon makes an Awareness check.
 **Ecology**
 
-| Environment: Hot Deserts |
-| --- |
-| Organization: Solitary |
+Environment: Hot Deserts
+
+Organization: Solitary
 
 **Treasure Category**: H
 **Description**
@@ -1816,9 +1816,9 @@ The sphinx can take 3 legendary actions, choosing from the options below. Only o
 
 **Ecology**
 
-| Environment: Hills or Hot Deserts |
-| --- |
-| Organization: Solitary |
+Environment: Hills or Hot Deserts
+
+Organization: Solitary
 
 **Treasure Category**: C
 **Description**
@@ -1866,9 +1866,9 @@ Androsphinxes are 12 feet tall and weigh 1,100 pounds.
 
 **Ecology**
 
-| Environment: Temperate or warm plains |
-| --- |
-| Organization: Solitary, pair, or nest (3-6) |
+Environment: Temperate or warm plains
+
+Organization: Solitary, pair, or nest (3-6)
 
 **Treasure Category**: C
 **Description**
@@ -1894,9 +1894,9 @@ Some ankhegs are trainable and can become beasts of burden, although their unpre
 
 **Ecology**
 
-| Environment: Temperate oceans |
-| --- |
-| Organization: Solitary, patrol (2-6), band (6-10 plus one 3rd-level lieutenant, company (11-60 plus 3 3rd-level lieutenants, 2 5th-level commanders, 1 7th-level commodore and 3-12 Squids |
+Environment: Temperate oceans
+
+Organization: Solitary, patrol (2-6), band (6-10 plus one 3rd-level lieutenant, company (11-60 plus 3 3rd-level lieutenants, 2 5th-level commanders, 1 7th-level commodore and 3-12 Squids
 
 **Treasure Category**: NPC Equipment (Trident, Light Crossbow with 10 Bolts, N)
 **Description**
@@ -1926,9 +1926,9 @@ Physically, the Fish Men resemble their ancestors, with expressive foreheads, pa
 
 **Ecology**
 
-| Environment: Any terrain (Plane of Fire) |
-| --- |
-| Organization: Solitary, pair, team (3-6), squad (11-20 plus 2 sergeants of 3rd level and 1 leader of 3rd-6th level), or clan (30-100 plus 50\% noncombatants plus 1 sergeant of 3rd level per 20 adults, 5 lieutenants of 5th level, and 3 captains of 7th level) |
+Environment: Any terrain (Plane of Fire)
+
+Organization: Solitary, pair, team (3-6), squad (11-20 plus 2 sergeants of 3rd level and 1 leader of 3rd-6th level), or clan (30-100 plus 50\% noncombatants plus 1 sergeant of 3rd level per 20 adults, 5 lieutenants of 5th level, and 3 captains of 7th level)
 
 **Treasure Category**: Perfect Scale Armor, Perfect Warhammer, Light Hammer, N
 **Description**
@@ -1973,9 +1973,9 @@ The B.O.C. constantly bends light around itself, appearing almost a meter displa
 
 **Ecology**
 
-| Environment: Hills and forests |
-| --- |
-| Organization: Solitary, pair, or pack (2d4) |
+Environment: Hills and forests
+
+Organization: Solitary, pair, or pack (2d4)
 
 **Treasure Category**: I
 **Description**
@@ -2018,9 +2018,9 @@ The Black Ops Cat, better known as B.O.C., is a large predatory feline, obviousl
 
 **Ecology**
 
-| Environment: Any (Abyss) |
-| --- |
-| Organization: Solitary or war band (1 Balor and 2-5 Glabrezu) |
+Environment: Any (Abyss)
+
+Organization: Solitary or war band (1 Balor and 2-5 Glabrezu)
 
 **Treasure Category**: Standard (Unholy Longsword+1, Flaming Whip+1, R)
 **Description**
@@ -2063,9 +2063,9 @@ A Balor is 4.2 meters tall and weighs 2,250 kg. Only the most cruel mortal souls
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary |
+Environment: Any
+
+Organization: Solitary
 
 **Treasure Category**: D
 **Description**
@@ -2094,9 +2094,9 @@ If the basilisk is within 9 meters of its reflection in bright light and sees it
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary, pair, or colony (3-6) |
+Environment: Any
+
+Organization: Solitary, pair, or colony (3-6)
 
 **Treasure Category**: F
 **Description**
@@ -2145,9 +2145,9 @@ For unknown reasons, weasels, ferrets, and small mice are immune to the basilisk
 
 **Ecology**
 
-| Environment: Any (Hell) |
-| --- |
-| Organization: Solitary, pair, squad (3-10) or troop (10-40) |
+Environment: Any (Hell)
+
+Organization: Solitary, pair, squad (3-10) or troop (10-40)
 
 **Treasure Category**: Glaive, L
 **Description**
@@ -2187,9 +2187,9 @@ If the behir takes 30 or more damage in a single turn from a creature it has swa
 
 **Ecology**
 
-| Environment: Hills and Hot Deserts |
-| --- |
-| Organization: Solitary or pair |
+Environment: Hills and Hot Deserts
+
+Organization: Solitary or pair
 
 **Treasure Category**: U
 **Description**
@@ -2219,9 +2219,9 @@ Despite its bestial fury, the behir is not necessarily evil and can be persuaded
 
 **Ecology**
 
-| Environment: Warm Swamps |
-| --- |
-| Organization: Solitary |
+Environment: Warm Swamps
+
+Organization: Solitary
 
 **Treasure Category**: H
 **Description**
@@ -2267,9 +2267,9 @@ level 4 (3 slots): *Banishment, Branding Smite (with 1 automatic magic critical,
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary |
+Environment: Any
+
+Organization: Solitary
 
 **Treasure Category**: longsword +3 or full plate armor +3, the rest of the equipment disappears with the death of the Black Knight.
 **Description**
@@ -2304,9 +2304,9 @@ The pudding can eat through 2-inch-thick, nonmagical wood or metal in 1 round.
 
 **Ecology**
 
-| Environment: Any underground |
-| --- |
-| Organization: Solitary |
+Environment: Any underground
+
+Organization: Solitary
 
 **Treasure Category**: None
 **Description**
@@ -2332,9 +2332,9 @@ Black puddings are the scavengers of the underground world, constantly searching
 
 **Ecology**
 
-| Environment: Mountain peaks |
-| --- |
-| Organization: Solitary |
+Environment: Mountain peaks
+
+Organization: Solitary
 
 **Treasure Category**: C
 **Description**
@@ -2373,9 +2373,9 @@ See Ancient Blue Dragon Description.
 
 **Ecology**
 
-| Environment: Any forest |
-| --- |
-| Organization: Solitary, groups (2d12) |
+Environment: Any forest
+
+Organization: Solitary, groups (2d12)
 
 **Treasure Category**: Incidental
 **Description**
@@ -2417,9 +2417,9 @@ Bone Blooms are creatures that died in the depths of the forest for various reas
 
 **Ecology**
 
-| Environment: Any (Hell) |
-| --- |
-| Organization: Solitary, squad (2-3), council (4-10) or contingent (1-3 ice devils, 2-6 horned devils and 1-4 bone devils |
+Environment: Any (Hell)
+
+Organization: Solitary, squad (2-3), council (4-10) or contingent (1-3 ice devils, 2-6 horned devils and 1-4 bone devils
 
 **Treasure Category**: I
 **Description**
@@ -2467,9 +2467,9 @@ Damage inflicted to the body, which has double the original Hit Points, does not
 
 **Ecology**
 
-| Environment: Any underground |
-| --- |
-| Organization: Solitary, clutch (2-6) or tribe (7-16) |
+Environment: Any underground
+
+Organization: Solitary, clutch (2-6) or tribe (7-16)
 
 **Treasure Category**: G
 **Description**
@@ -2505,9 +2505,9 @@ It is said that Shayalia's garden is full of Brain Eaters. A Brain Eater is 90 c
 
 **Ecology**
 
-| Environment: Hot Deserts |
-| --- |
-| Organization: Solitary |
+Environment: Hot Deserts
+
+Organization: Solitary
 
 **Treasure Category**: C
 **Description**
@@ -2540,9 +2540,9 @@ reach 1 m, one target.
 
 **Ecology**
 
-| Environment: Temperate Coastal Areas |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Coastal Areas
+
+Organization: Solitary
 
 **Treasure Category**: C
 **Description**
@@ -2573,9 +2573,9 @@ Bronze dragons are known to ally with travelers and adventurers if the cause and
 
 **Ecology**
 
-| Environment: Temperate mountains |
-| --- |
-| Organization: Solitary, pair, group (3-6), or war band (7-12 plus 2 Warriors of 1st level and 1 captain of 3rd-5th level) |
+Environment: Temperate mountains
+
+Organization: Solitary, pair, group (3-6), or war band (7-12 plus 2 Warriors of 1st level and 1 captain of 3rd-5th level)
 
 **Treasure Category**: NPC Equipment (Leather Armor, Light Wooden Shield, Morningstar, 3 Javelins, O)
 **Description**
@@ -2609,9 +2609,9 @@ Bugbears, when they turn to religion, prefer deities of murder and violence, wit
 
 **Ecology**
 
-| Environment: Temperate Hills |
-| --- |
-| Organization: Solitary or pair |
+Environment: Temperate Hills
+
+Organization: Solitary or pair
 
 **Treasure Category**: None
 **Description**
@@ -2651,9 +2651,9 @@ The bulette is a cunning fighter, and surprises enemies with impressive agility.
 
 **Ecology**
 
-| Environment: Temperate plains and forests |
-| --- |
-| Organization: Solitary, pair, band (3-10), tribe (11-30 plus 3 hunters of 3rd level and 1 leader of 6th level) |
+Environment: Temperate plains and forests
+
+Organization: Solitary, pair, band (3-10), tribe (11-30 plus 3 hunters of 3rd level and 1 leader of 6th level)
 
 **Treasure Category**: B
 **Description**
@@ -2698,9 +2698,9 @@ Each animated chain is an object with Defense 20, 20 Hit Points, resistance to p
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary, pair, gang (3-6) or chain (7-20) |
+Environment: Any
+
+Organization: Solitary, pair, gang (3-6) or chain (7-20)
 
 **Treasure Category**: R
 **Description**
@@ -2758,9 +2758,9 @@ Often classified by the uninitiated among the ranks of infernal devils, Chain De
 
 **Ecology**
 
-| Environment: Temperate Hills |
-| --- |
-| Organization: Solitary, pair, pack (3-6) or flight (7-12) |
+Environment: Temperate Hills
+
+Organization: Solitary, pair, pack (3-6) or flight (7-12)
 
 **Treasure Category**: F
 **Description**
@@ -2798,9 +2798,9 @@ Chimeras prefer meat, but they can survive on vegetation if necessary (although 
 
 **Ecology**
 
-| Environment: Temperate Marshes |
-| --- |
-| Organization: Solitary, pair or pack (3-6) |
+Environment: Temperate Marshes
+
+Organization: Solitary, pair or pack (3-6)
 
 **Treasure Category**: U (B)
 **Description**
@@ -2850,9 +2850,9 @@ Chuuls are surprisingly intelligent, and many engage in useless speculation abou
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary or group (2-4) |
+Environment: Any
+
+Organization: Solitary or group (2-4)
 
 **Treasure Category**: None
 **Description**
@@ -2901,9 +2901,9 @@ A duplicate has the cloaker's Defense and uses its Saving Throws. If an attack h
 
 **Ecology**
 
-| Environment: Underground |
-| --- |
-| Organization: Solitary, pair, squad (3-6) or flock (7-12) |
+Environment: Underground
+
+Organization: Solitary, pair, squad (3-6) or flock (7-12)
 
 **Treasure Category**: R
 **Description**
@@ -2949,9 +2949,9 @@ At will: *Detect Magic, Light, Fog Cloud*
 
 **Ecology**
 
-| Environment: Temperate Mountains |
-| --- |
-| Organization: Solitary, group (2-5), family (2-5 plus 35\% noncombatants plus 1 wizard or Devotee of 4th-7th level and 2-5 Griffons) or tribe (6-20 plus 1 oracle wizard or Devotee of 7th-12th level and 2-5 Griffons) |
+Environment: Temperate Mountains
+
+Organization: Solitary, group (2-5), family (2-5 plus 35\% noncombatants plus 1 wizard or Devotee of 4th-7th level and 2-5 Griffons) or tribe (6-20 plus 1 oracle wizard or Devotee of 7th-12th level and 2-5 Griffons)
 
 **Treasure Category**: Chain Mail, Morningstar, U
 **Description**
@@ -2975,9 +2975,9 @@ There are many legends that speak of magical cloud giant cities located among th
 
 **Ecology**
 
-| Environment: Temperate plains |
-| --- |
-| Organization: Solitary, pair, flight (3-5) or flock (6-12) |
+Environment: Temperate plains
+
+Organization: Solitary, pair, flight (3-5) or flock (6-12)
 
 **Treasure Category**: D
 **Description**
@@ -3011,9 +3011,9 @@ The cockatrice's strange ability to turn other creatures to stone is its best de
 
 **Ecology**
 
-| Environment: Warm Hills |
-| --- |
-| Organization: Solitary |
+Environment: Warm Hills
+
+Organization: Solitary
 
 **Treasure Category**: C
 **Description**
@@ -3057,9 +3057,9 @@ In the new form, the couatl retains its game statistics and ability to speak, bu
 
 **Ecology**
 
-| Environment: warm forests |
-| --- |
-| Organization: Solitary, pair or flight (3-6) |
+Environment: warm forests
+
+Organization: Solitary, pair or flight (3-6)
 
 **Treasure Category**: I
 **Description**
@@ -3089,9 +3089,9 @@ They prefer the same foods as true snakes, such as mammals and birds, though the
 ***Cry of Sadness*** 6 meter cone. Affected creatures must make a DC 16 Will Saving Throw or fall into a sad despair that gives -2 to Attack Rolls, -2 to melee damage.
 **Ecology**
 
-| Environment: Dungeons |
-| --- |
-| Organization: Solitary, group 2d4 |
+Environment: Dungeons
+
+Organization: Solitary, group 2d4
 
 **Treasure Category**: Special
 **Description**
@@ -3127,9 +3127,9 @@ A creature can detach the darkmantle with an Action and succeeding on a Fortitud
 
 **Ecology**
 
-| Environment: Any (underground) |
-| --- |
-| Organization: Solitary, pair or clutch (3-12) |
+Environment: Any (underground)
+
+Organization: Solitary, pair or clutch (3-12)
 
 **Treasure Category**: O
 **Description**
@@ -3172,9 +3172,9 @@ At will: *Nondetection* (self only)
 
 **Ecology**
 
-| Environment: Any underground |
-| --- |
-| Organization: Solitary, company (2-4), squad (5-20 plus 1 leader 3rd-6th and two sergeants of 3rd level), or band (30-50 plus 1 sergeant of 3rd level per 20 adults, 5 lieutenants of 5th level, 3 captains of 7th level, and 2-5 Medium Earth Elementals) |
+Environment: Any underground
+
+Organization: Solitary, company (2-4), squad (5-20 plus 1 leader 3rd-6th and two sergeants of 3rd level), or band (30-50 plus 1 sergeant of 3rd level per 20 adults, 5 lieutenants of 5th level, 3 captains of 7th level, and 2-5 Medium Earth Elementals)
 
 **Treasure Category**: NPC Equipment (Heavy Pick, Light Crossbow with 10 Bolts, M)
 **Description**
@@ -3237,9 +3237,9 @@ Demogorgon can take 3 additional actions, chosen from those below, one per round
 
 **Ecology**
 
-| Environment: Abyss |
-| --- |
-| Organization: Unique |
+Environment: Abyss
+
+Organization: Unique
 
 **Treasure**: R, S, T, V
 **Description**
@@ -3282,9 +3282,9 @@ In the new form, the deva retains its game statistics and ability to speak, but 
 
 **Ecology**
 
-| Environment: Any plane with good Traits |
-| --- |
-| Organization: Solitary, pair, or squad (3-6) |
+Environment: Any plane with good Traits
+
+Organization: Solitary, pair, or squad (3-6)
 
 **Treasure Category**: (Flaming Greatsword +1, other treasure)
 **Description**
@@ -3325,9 +3325,9 @@ A creature can use an Action to free a creature restrained by the whirlwind, inc
 
 **Ecology**
 
-| Environment: Any (Plane of Air) |
-| --- |
-| Organization: Solitary, pair, company (3-6), or band (7-10) |
+Environment: Any (Plane of Air)
+
+Organization: Solitary, pair, company (3-6), or band (7-10)
 
 **Treasure Category**: Perfect Scimitar, U
 **Description**
@@ -3353,9 +3353,9 @@ Towards other Genies, Djinn get along with Janni and Marid. They are frequently 
 **Actions*Dobi Dobi*** the Dobi projects an aura of Calm Emotions like the spell of the same name but no Saving Throw is allowed. The Dobi can influence only one creature at a time with its power.
 **Ecology**
 
-| Environment: Swamps |
-| --- |
-| Organization: group |
+Environment: Swamps
+
+Organization: group
 
 **Treasure Category**: Incidental
 **Description**
@@ -3390,9 +3390,9 @@ From *Journey to the First World.* Novel by Federica Angeli
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary, pair or band (3-6) |
+Environment: Any
+
+Organization: Solitary, pair or band (3-6)
 
 **Treasure Category**: NPC Equipment
 **Description**
@@ -3500,9 +3500,9 @@ If it's a Wyrmling Dragon, it has 1 random power, 2 if it's Young or Adult, and 
 
 **Ecology**
 
-| Environment: Temperate aquatic |
-| --- |
-| Organization: Solitary |
+Environment: Temperate aquatic
+
+Organization: Solitary
 
 **Treasure Category**: A
 **Description**
@@ -3541,9 +3541,9 @@ They feed on large fish and seaweed, and don't disdain passengers from sunken sh
 
 **Ecology**
 
-| Environment: Any (Abyss) |
-| --- |
-| Organization: Solitary, pair, gang (3-5), group (6-12) or mob (13+) |
+Environment: Any (Abyss)
+
+Organization: Solitary, pair, gang (3-5), group (6-12) or mob (13+)
 
 **Treasure Category**: None
 **Description**
@@ -3598,9 +3598,9 @@ At will: *dancing lights*
 
 **Ecology**
 
-| Environment: Any underground |
-| --- |
-| Organization: Solitary, pair, or group (3-8) |
+Environment: Any underground
+
+Organization: Solitary, pair, or group (3-8)
 
 **Treasure Category**: Perfect Flange Mace, Perfect Composite Longbow [Strength +2] with 20 Arrows, Y
 **Description**
@@ -3651,9 +3651,9 @@ The dryad can't have more than one humanoid and up to three beasts charmed at a 
 
 **Ecology**
 
-| Environment: Temperate Forests |
-| --- |
-| Organization: Solitary, pair, or grove (3-8) |
+Environment: Temperate Forests
+
+Organization: Solitary, pair, or grove (3-8)
 
 **Treasure Category**: Perfect Longbow with 20 Arrows, Dagger, D
 **Description**
@@ -3689,9 +3689,9 @@ Dryads are benevolent guardians of trees, and although they aren't violent by na
 
 **Ecology**
 
-| Environment: Any underground |
-| --- |
-| Organization: solitary, group (2-5), squad (6-12 plus 3 sergeants of 3rd level and 1 leader of 3rd-8th level), or clan (13-80 plus 25\% non-combatant children plus 1 sergeant of 3rd level per 5 adults, 3-6 lieutenants of 3rd-6th level, and 1-4 captains of 9th level) |
+Environment: Any underground
+
+Organization: solitary, group (2-5), squad (6-12 plus 3 sergeants of 3rd level and 1 leader of 3rd-8th level), or clan (13-80 plus 25\% non-combatant children plus 1 sergeant of 3rd level per 5 adults, 3-6 lieutenants of 3rd-6th level, and 1-4 captains of 9th level)
 
 **Treasure Category**: NPC equipment (Chain Mail, Heavy Metal Shield, War Hammer, Light Crossbow with 20 Bolts, 3d6 gp)
 **Description**
@@ -3723,9 +3723,9 @@ Distant relatives of Dwarves, darker and more misshapen, Duergar are creatures w
 
 **Ecology**
 
-| Environment: Any (elemental plane of air) |
-| --- |
-| Organization: Solitary, pair, group (3-6) or swarm (7-12) |
+Environment: Any (elemental plane of air)
+
+Organization: Solitary, pair, group (3-6) or swarm (7-12)
 
 **Treasure Category**: J
 **Description**
@@ -3768,9 +3768,9 @@ At will: *Detect Magic*
 
 **Ecology**
 
-| Environment: Any (Plane of Fire) |
-| --- |
-| Organization: Solitary, pair, company (3-6), or band (7-12) |
+Environment: Any (Plane of Fire)
+
+Organization: Solitary, pair, company (3-6), or band (7-12)
 
 **Treasure Category**: Perfect Glaive, U
 **Description**
@@ -3813,9 +3813,9 @@ Efreet have few allies among other Genies: they hate Djinn and attack them on si
 
 **Ecology**
 
-| Environment: Any (Hell) |
-| --- |
-| Organization: Solitary or trio |
+Environment: Any (Hell)
+
+Organization: Solitary or trio
 
 **Treasure Category**: Composite Flaming Longbow +1 [Strength +5], rope, Longsword +1
 **Description**
@@ -3857,9 +3857,9 @@ The erinyes are about 1.8 meters tall, weigh 70 kg, and have black wings with a 
 
 **Ecology**
 
-| Environment: Temperate Forests |
-| --- |
-| Organization: solitary, pair, or nest (3-6 plus 2-8 giant spiders) |
+Environment: Temperate Forests
+
+Organization: solitary, pair, or nest (3-6 plus 2-8 giant spiders)
 
 **Treasure Category**: C
 **Description**
@@ -3897,9 +3897,9 @@ Ettercaps are not brave, but their traps often prevent enemies from drawing weap
 
 **Ecology**
 
-| Environment: Cold hills |
-| --- |
-| Organization: Solitary, pair, group (3-6), troop (1-2 plus 1-2 Brown Bears, band (3-6 plus 1-2 Brown Bears) or colony (3-6 plus 1-2 Brown Bears and 7-12 Orcs, or 9-16 Goblins) |
+Environment: Cold hills
+
+Organization: Solitary, pair, group (3-6), troop (1-2 plus 1-2 Brown Bears, band (3-6 plus 1-2 Brown Bears) or colony (3-6 plus 1-2 Brown Bears and 7-12 Orcs, or 9-16 Goblins)
 
 **Treasure Category**: Leather Armor, 2 Light Flails, 4 Javelins, P
 **Description**
@@ -3945,9 +3945,9 @@ They generally form reproductive pairs to raise offspring only for brief periods
 
 **Ecology**
 
-| Environment: warm caves |
-| --- |
-| Organization: Solitary, nest (8-64) |
+Environment: warm caves
+
+Organization: Solitary, nest (8-64)
 
 **Treasure Category**: Diamond 1d4x1d50gp
 **Description**
@@ -3985,9 +3985,9 @@ In the nest where they dwell, there is at least one queen who commands the roach
 
 **Ecology**
 
-| Environment: Hot Mountains |
-| --- |
-| Organization: Solitary, group (2-5), band (6-12 plus 35\% noncombatants and 1 adept or Devotee of 1st-2nd level), raiding party (6-12 plus 1 adept or wizard of 3rd-5th level, 2-5 Hell Hounds and 2-3 Trolls or Ettins) or tribe (20-30 plus 1 adept, wizard or Devotee of 6th-7th level; 1 Warrior or ranger king of 8th-9th level; and 17-38 Hell Hounds, 12-22 Trolls, 7-12 Ettins and 1-2 Young Red Dragons) |
+Environment: Hot Mountains
+
+Organization: Solitary, group (2-5), band (6-12 plus 35\% noncombatants and 1 adept or Devotee of 1st-2nd level), raiding party (6-12 plus 1 adept or wizard of 3rd-5th level, 2-5 Hell Hounds and 2-3 Trolls or Ettins) or tribe (20-30 plus 1 adept, wizard or Devotee of 6th-7th level; 1 Warrior or ranger king of 8th-9th level; and 17-38 Hell Hounds, 12-22 Trolls, 7-12 Ettins and 1-2 Young Red Dragons)
 
 **Treasure Category**: Half Plate, Greatsword, P
 **Description**
@@ -4023,9 +4023,9 @@ At Will: *Produce Flame*
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary, pair, patrol (2d4) |
+Environment: Any
+
+Organization: Solitary, pair, patrol (2d4)
 
 **Treasure Category**: none
 **Description**:
@@ -4071,9 +4071,9 @@ Used as guardians and torches, they often represent a first line of defense in d
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary or group (2-4) |
+Environment: Any
+
+Organization: Solitary or group (2-4)
 
 **Treasure Category**: None
 **Description**
@@ -4100,9 +4100,9 @@ Although many flesh golems are mindless, tales are told of exceptional golems th
 
 **Ecology**
 
-| Environment: rotting trees, putrid flesh |
-| --- |
-| Organization: groups 3d6 |
+Environment: rotting trees, putrid flesh
+
+Organization: groups 3d6
 
 **Treasure Category**: None
 **Description**
@@ -4155,9 +4155,9 @@ Flesh worms are among the most feared parasites by adventurers. They are found i
 
 **Ecology**
 
-| Environment: Cold Mountains |
-| --- |
-| Organization: Solitary, band (3-5), group (6-12 plus 35\% noncombatants and 1 wizard or Devotee of 1st-2nd level), raiding party (6-12 plus 35\% noncombatants, 1 Devotee or wizard of 3rd-5th level, 1-4 Winter Wolves and 2-3 Ogres) or tribe (21-30 plus 1 adept, wizard or Devotee of 6th-7th level; 1 Barbarian or ranger jarl 7th-9th level; and 15-36 Winter Wolves, 13-22 Ogres and 1-2 Young White Dragons) |
+Environment: Cold Mountains
+
+Organization: Solitary, band (3-5), group (6-12 plus 35\% noncombatants and 1 wizard or Devotee of 1st-2nd level), raiding party (6-12 plus 35\% noncombatants, 1 Devotee or wizard of 3rd-5th level, 1-4 Winter Wolves and 2-3 Ogres) or tribe (21-30 plus 1 adept, wizard or Devotee of 6th-7th level; 1 Barbarian or ranger jarl 7th-9th level; and 15-36 Winter Wolves, 13-22 Ogres and 1-2 Young White Dragons)
 
 **Treasure Category**: Chain Mail, Greataxe, R
 **Description**
@@ -4199,9 +4199,9 @@ Fighting without looking at the G.C.B. imposes -1d6 to Attack Roll.
 
 **Ecology**
 
-| Environment: Underground |
-| --- |
-| Organization: solitary, group (2-4) |
+Environment: Underground
+
+Organization: solitary, group (2-4)
 
 **Treasure Category**: Incidental
 **Description**
@@ -4231,9 +4231,9 @@ Probably the result of some transformation spell gone wrong, G.C.B.s are masters
 
 **Ecology**
 
-| Environment: Anywhere |
-| --- |
-| Organization: Group (8-12), war band (10-24) or tribe (50+, 1 sergeant of 3rd level per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 chief of 6th-8th level, 6-12 wild wolves and 1-4 Ogres or 1-2 Gablin Champions) |
+Environment: Anywhere
+
+Organization: Group (8-12), war band (10-24) or tribe (50+, 1 sergeant of 3rd level per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 chief of 6th-8th level, 6-12 wild wolves and 1-4 Ogres or 1-2 Gablin Champions)
 
 **Treasure Category**: Incidental
 **Description**
@@ -4263,9 +4263,9 @@ Although individually not particularly formidable, Gablins always move in groups
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: leading a group of Gablins |
+Environment: Any
+
+Organization: leading a group of Gablins
 
 **Treasure Category**: Leather Armor, Heavy Club, B
 **Description**
@@ -4296,9 +4296,9 @@ They have no qualms about sending Gablins to slaughter or killing anything that 
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: leading an army of Gablins |
+Environment: Any
+
+Organization: leading an army of Gablins
 
 **Treasure Category**: Field Plate, Bastard Sword +1, S
 **Description**
@@ -4334,9 +4334,9 @@ Gablin Paladins are among the most powerful gablins known, the true elect of Cat
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary, pair, or wing (3-12) |
+Environment: Any
+
+Organization: Solitary, pair, or wing (3-12)
 
 **Treasure Category**: Q
 **Description**
@@ -4387,9 +4387,9 @@ An engulfed creature can try to escape by taking an Action to make a Fortitude S
 
 **Ecology**
 
-| Environment: Any underground |
-| --- |
-| Organization: Solitary |
+Environment: Any underground
+
+Organization: Solitary
 
 **Treasure Category**: Incidental
 **Description**
@@ -4514,9 +4514,9 @@ The elemental can grapple one creature of CR/3 size or 2 of CR/2 size or. At the
 
 **Ecology**
 
-| Environment: Any terrain |
-| --- |
-| Organization: Solitary, group (2-4) or pack (7-12) |
+Environment: Any terrain
+
+Organization: Solitary, group (2-4) or pack (7-12)
 
 **Treasure Category**: B
 **Description**
@@ -4554,9 +4554,9 @@ The possession lasts until the body drops to 0 Hit Points, the ghost ends it as 
 
 **Ecology**
 
-| Environment: any |
-| --- |
-| Organization: solitary |
+Environment: any
+
+Organization: solitary
 
 **Treasure Category**: None
 **Description**
@@ -4590,9 +4590,9 @@ The original objects are left behind, just like the ghost's physical remains. If
 
 **Ecology**
 
-| Environment: Any terrain |
-| --- |
-| Organization: Solitary, group (2-4) or pack (7-12) |
+Environment: Any terrain
+
+Organization: Solitary, group (2-4) or pack (7-12)
 
 **Treasure Category**: K
 **Description**
@@ -4631,9 +4631,9 @@ Although many surface ghouls live primitively, rumors speak of ghoul cities deep
 
 **Ecology**
 
-| Environment: Any terrain |
-| --- |
-| Organization: Group (4-8) or pack (14-24) |
+Environment: Any terrain
+
+Organization: Group (4-8) or pack (14-24)
 
 **Treasure Category**: B
 **Description**
@@ -4662,9 +4662,9 @@ The Black Ghoul represents one of the elite evolutionary forms of Ghouls. Typica
 
 **Ecology**
 
-| Environment: Any terrain |
-| --- |
-| Organization: Clan (7-12+) |
+Environment: Any terrain
+
+Organization: Clan (7-12+)
 
 **Treasure Category**: I
 **Description**
@@ -4699,9 +4699,9 @@ The Mother Ghoul is usually the head of a clan of ghouls that can reach even sev
 
 **Ecology**
 
-| Environment: Any terrain |
-| --- |
-| Organization: Group (4-8) or pack (10-18) |
+Environment: Any terrain
+
+Organization: Group (4-8) or pack (10-18)
 
 **Treasure Category**: None
 **Description**
@@ -4733,9 +4733,9 @@ Putrid Ghouls are one of the many evolutions of Ghouls. Continuous contact with 
 
 **Ecology**
 
-| Environment: Any Underground |
-| --- |
-| Organization: Solitary |
+Environment: Any Underground
+
+Organization: Solitary
 
 **Treasure Category**: incidental (O)
 **Description**
@@ -4778,8 +4778,8 @@ At will: *Dispel Magic, Detect Magic, Darkness*
 
 **Ecology**
 
-| Environment: Any (Abyss) |
-| --- |
+Environment: Any (Abyss)
+
 
 Organization: Solitary or troop (1 glabrezu, 1 Succubus and 2-5 Vrock)
 **Treasure Category**: U
@@ -4814,9 +4814,9 @@ A glabrezu is 5.3 meters tall and weighs just over 3000 kg. These wicked demons 
 
 **Ecology**
 
-| Environment: Any, desert, nocturnal |
-| --- |
-| Organization: Solitary, groups 2d4 |
+Environment: Any, desert, nocturnal
+
+Organization: Solitary, groups 2d4
 
 **Treasure Category**: None
 **Description**
@@ -4853,9 +4853,9 @@ Intelligent and clever, they prefer to attack while staying airborne and wearing
 
 **Ecology**
 
-| Environment: Warm plains, deserts |
-| --- |
-| Organization: Solitary, pair, hunting party (2-5 and 1-2 Hyenas), band (10-100 adults plus 50\% noncombatant young, 1 sergeant of 3rd level per 20 adults, 1 leader of 4th-6th level and 5-8 Hyenas) or tribe (20-200 plus 1 sergeant of 3rd level per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 leader of 6th-8th level, 7-12 Hyenas and 4-7 hyaenodons) |
+Environment: Warm plains, deserts
+
+Organization: Solitary, pair, hunting party (2-5 and 1-2 Hyenas), band (10-100 adults plus 50\% noncombatant young, 1 sergeant of 3rd level per 20 adults, 1 leader of 4th-6th level and 5-8 Hyenas) or tribe (20-200 plus 1 sergeant of 3rd level per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 leader of 6th-8th level, 7-12 Hyenas and 4-7 hyaenodons)
 
 **Treasure Category**: NPC equipment (Leather Armor, Heavy Wooden Shield, Spear, K)
 **Description**
@@ -4889,9 +4889,9 @@ Gnoll leaders have ranger skills, and some are devoted to voracious Patrons. The
 
 **Ecology**
 
-| Environment: Any Temperate |
-| --- |
-| Organization: Group (4-9), war band (10-24) or tribe (50+ plus 50\% noncombatants |
+Environment: Any Temperate
+
+Organization: Group (4-9), war band (10-24) or tribe (50+ plus 50\% noncombatants
 
 **Treasure Category**: K
 **Description**
@@ -4928,9 +4928,9 @@ Goblins are voracious and can eat enormous amounts of food. A goblin won't refus
 
 **Ecology**
 
-| Environment: Warm Plains |
-| --- |
-| Organization: Solitary |
+Environment: Warm Plains
+
+Organization: Solitary
 
 **Treasure Category**: C
 **Description**
@@ -4963,9 +4963,9 @@ Gold dragons are the epitome of virtue. Other dragons of Ljust revere them as ag
 
 **Ecology**
 
-| Environment: Temperate Plains, Rocky Hills, and Underground |
-| --- |
-| Organization: Solitary, pair, pack (3-4) or herd (5-12) |
+Environment: Temperate Plains, Rocky Hills, and Underground
+
+Organization: Solitary, pair, pack (3-4) or herd (5-12)
 
 **Treasure Category**: None
 **Description**
@@ -5002,9 +5002,9 @@ The ooze can eat through 2-inch-thick, nonmagical metal in 1 round.
 
 **Ecology**
 
-| Environment: Cold swamps and underground |
-| --- |
-| Organization: Solitary |
+Environment: Cold swamps and underground
+
+Organization: Solitary
 
 **Treasure Category**: None
 **Description**
@@ -5034,9 +5034,9 @@ Some sages believe that gray oozes are the result of a failed alchemical experim
 
 **Ecology**
 
-| Environment: Temperate Forests |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Forests
+
+Organization: Solitary
 
 **Treasure Category**: C
 **Description**
@@ -5073,9 +5073,9 @@ The changes created by this effect fail to hold up to physical inspection. For e
 
 **Ecology**
 
-| Environment: Temperate swamps |
-| --- |
-| Organization: Solitary or coven (3 hags of any type) |
+Environment: Temperate swamps
+
+Organization: Solitary or coven (3 hags of any type)
 
 **Treasure Category**: R (C)
 **Description**
@@ -5104,9 +5104,9 @@ Terrifying wrinkled crones who haunt repugnant swamps and tangled forests, green
 
 **Ecology**:
 
-| Environment: Any Underground |
-| --- |
-| Organization: Solitary or cluster (2-5) |
+Environment: Any Underground
+
+Organization: Solitary or cluster (2-5)
 
 **Treasure Category**: Incidental
 **Description**
@@ -5144,9 +5144,9 @@ Gricks camouflage themselves thanks to their dark color and their ability to cli
 
 **Ecology**
 
-| Environment: Temperate Hills |
-| --- |
-| Organization: Solitary, pair, or pack (6-10) |
+Environment: Temperate Hills
+
+Organization: Solitary, pair, or pack (6-10)
 
 **Treasure Category**: Incidental
 **Description**
@@ -5236,9 +5236,9 @@ Cantrips (at will): *Sacred Flame, Mending, Thaumaturgy*
 
 **Ecology**
 
-| Environment: Temperate Plains |
-| --- |
-| Organization: Solitary, pair, or nest (3-6) |
+Environment: Temperate Plains
+
+Organization: Solitary, pair, or nest (3-6)
 
 **Treasure Category**: R
 **Description**
@@ -5295,9 +5295,9 @@ The sphinx can take 3 legendary actions, chosen from the options below. Only one
 
 **Ecology**
 
-| Environment: Hot deserts and hills |
-| --- |
-| Organization: Solitary, pair, or cult (3-6) |
+Environment: Hot deserts and hills
+
+Organization: Solitary, pair, or cult (3-6)
 
 **Treasure Category**: C
 **Description**
@@ -5340,9 +5340,9 @@ A target that successfully saves is immune to this harpy's song for the next 24 
 
 **Ecology**
 
-| Environment: Temperate Swamps |
-| --- |
-| Organization: Solitary, pair, or flight (3-12) |
+Environment: Temperate Swamps
+
+Organization: Solitary, pair, or flight (3-12)
 
 **Treasure Category**: R (C)
 **Description**
@@ -5411,9 +5411,9 @@ Harpies are markedly different depending on the region where they live. Some res
 
 **Ecology**
 
-| Environment: Any (Abyss) |
-| --- |
-| Organization: Solitary or gang (2-4) |
+Environment: Any (Abyss)
+
+Organization: Solitary or gang (2-4)
 
 **Treasure Category**: W
 **Description**
@@ -5444,9 +5444,9 @@ These monstrous and bestial creatures are born from the souls of evil mortals wh
 
 **Ecology**
 
-| Environment: Temperate Hills |
-| --- |
-| Organization: Solitary, group (2-5), band (6-8), raiding party (9-12 plus 1d4 Dire Wolves) or tribe (13-30 plus 35\% noncombatant plus 1 fighter chief of 4th-6th level, 11-16 Dire Wolves, 1-4 Ogres and 13-20 orc slaves) |
+Environment: Temperate Hills
+
+Organization: Solitary, group (2-5), band (6-8), raiding party (9-12 plus 1d4 Dire Wolves) or tribe (13-30 plus 35\% noncombatant plus 1 fighter chief of 4th-6th level, 11-16 Dire Wolves, 1-4 Ogres and 13-20 orc slaves)
 
 **Treasure Category**: Hide Armor, Greatclub, B
 **Description**
@@ -5483,9 +5483,9 @@ Solitary and non-evil hill giants are quite rare, but they can sometimes be foun
 
 **Ecology**
 
-| Environment: Temperate Hills or Plains |
-| --- |
-| Organization: Solitary, pair, or flock (7-12) |
+Environment: Temperate Hills or Plains
+
+Organization: Solitary, pair, or flock (7-12)
 
 **Treasure Category**: None
 **Description**
@@ -5523,9 +5523,9 @@ Hippogriffs are oviparous and their nest usually contains only one egg, which is
 
 **Ecology**
 
-| Environment: Caverns |
-| --- |
-| Organization: Solitary, pair, or nest (2-4) |
+Environment: Caverns
+
+Organization: Solitary, pair, or nest (2-4)
 
 **Treasure Category**: Incidental
 **Description**
@@ -5555,9 +5555,9 @@ Dark gray or brown in color, they prefer to hide in darkness and attack when hun
 
 **Ecology**
 
-| Environment: Temperate Hills |
-| --- |
-| Organization: Gang (4-9), war band (10-24) or tribe (25+ plus 50\% non-combatants, 1 sergeant of 3rd level per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 leader of 6th-8th level, 6-12 Leopards and 1-4 Ogres or 1-2 Trolls) |
+Environment: Temperate Hills
+
+Organization: Gang (4-9), war band (10-24) or tribe (25+ plus 50\% non-combatants, 1 sergeant of 3rd level per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 leader of 6th-8th level, 6-12 Leopards and 1-4 Ogres or 1-2 Trolls)
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, Light Metal Shield, Longsword, Longbow with 20 Arrows, O)
 **Description**
@@ -5632,9 +5632,9 @@ Hobgoblins despise magic and distrust wizards. Their shamans, feared and respect
 
 **Ecology**
 
-| Environment: Any (Hell) |
-| --- |
-| Organization: Solitary, pair, or flock (3-10) |
+Environment: Any (Hell)
+
+Organization: Solitary, pair, or flock (3-10)
 
 **Treasure Category**: Unholy Spiked Chain +1, P
 **Description**
@@ -5669,14 +5669,14 @@ Hungry Coins always attack in groups of at least 8 coins, those held in hand for
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Groups (3d12) |
+Environment: Any
+
+Organization: Groups (3d12)
 
 **Treasure Category**: M, N, O
 **Description**
 The Hungry Coin is indistinguishable from a normal coin until observed very carefully.
-Voracious and hungry, they like to hide in piles of coins they feed on to absorb the metals that give them the \emph and appearance of ordinary coins. They always attack in groups, usually waiting for someone to hold them for counting. For every 10 Hungry Coins, if *emptied and melted down*, it's possible to obtain enough metal for a real coin.
+Voracious and hungry, they like to hide in piles of coins they feed on to absorb the metals that give them the and appearance of ordinary coins. They always attack in groups, usually waiting for someone to hold them for counting. For every 10 Hungry Coins, if *emptied and melted down*, it's possible to obtain enough metal for a real coin.
 Hungry Coins made of Gold or Platinum are usually sturdier and even hungrier. Legend has it that a Hungry Coin will not attack a Devotee of Rezh.
 
 ## Hydra
@@ -5711,9 +5711,9 @@ At the end of its turn, the hydra regrows two heads for each of its heads killed
 
 **Ecology**
 
-| Environment: Temperate Marshes |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Marshes
+
+Organization: Solitary
 
 **Treasure Category**: E
 **Description**
@@ -5763,9 +5763,9 @@ The wall lasts for 1 minute or until the devil is incapacitated or dies. The wal
 
 **Ecology**
 
-| Environment: Any (Hell) |
-| --- |
-| Organization: Solitary, squad (2-3), council (4-10) or contingent (1-3 ice devils, 2-6 horned devils and 1-4 bone devils |
+Environment: Any (Hell)
+
+Organization: Solitary, squad (2-3), council (4-10) or contingent (1-3 ice devils, 2-6 horned devils and 1-4 bone devils
 
 **Treasure Category**: Icy Spear +1, R
 **Description**
@@ -5803,9 +5803,9 @@ Ice Devils are 3.6 meters tall and weigh approximately 350 kg.
 
 **Ecology**
 
-| Environment: Any (elemental plane of air) |
-| --- |
-| Organization: Solitary, pair, group (3-6) or swarm (7-12) |
+Environment: Any (elemental plane of air)
+
+Organization: Solitary, pair, group (3-6) or swarm (7-12)
 
 **Treasure Category**: J
 **Description**
@@ -5837,9 +5837,9 @@ Ice mephits are commonly found on the Plane of Air. These mephits are aloof and 
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary |
+Environment: Any
+
+Organization: Solitary
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, 2 Daggers, Sword, J)
 **Description**
@@ -5874,9 +5874,9 @@ With the purpose of getting finally killed, they throw themselves into every bat
 
 **Ecology**
 
-| Environment: Any (Hell) |
-| --- |
-| Organization: Solitary, pair, or flight (3-10) |
+Environment: Any (Hell)
+
+Organization: Solitary, pair, or flight (3-10)
 
 **Treasure Category**: K
 **Description**
@@ -5920,9 +5920,9 @@ Unlike other devils, imps are often found free and alone on the Material Plane, 
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary |
+Environment: Any
+
+Organization: Solitary
 
 **Treasure Category**: None
 **Description**
@@ -5974,9 +5974,9 @@ Due to continuous summonings, many invisible stalkers are adverse to the inhabit
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary or group (2-4) |
+Environment: Any
+
+Organization: Solitary or group (2-4)
 
 **Treasure Category**: None
 **Description**
@@ -6013,9 +6013,9 @@ To build an iron golem requires 2,500 kg of iron, fused with rare dyes worth at 
 
 **Ecology**
 
-| Environment: Temperate forests or underground |
-| --- |
-| Organization: solitary, group (2-4), nest (5-30 plus an equal number of non-combatants, 1 sergeant of 3rd level per 20 adults and 1 leader of 4th-6th level) or tribe (31-300 plus 35\% non-combatants, 1 sergeant of 3rd level per 20 adults, 2 lieutenants of 4th level, 1 leader of 6th-8th level and 5-16 Dire Rats) |
+Environment: Temperate forests or underground
+
+Organization: solitary, group (2-4), nest (5-30 plus an equal number of non-combatants, 1 sergeant of 3rd level per 20 adults and 1 leader of 4th-6th level) or tribe (31-300 plus 35\% non-combatants, 1 sergeant of 3rd level per 20 adults, 2 lieutenants of 4th level, 1 leader of 6th-8th level and 5-16 Dire Rats)
 
 **Treasure Category**: NPC equipment (Leather Armor, Spear, Sling, other treasure), 2d6 silver coins
 **Description**
@@ -6069,9 +6069,9 @@ The kraken can take 3 Legendary Actions, choosing from the options below. It can
 
 **Ecology**
 
-| Environment: Any Ocean |
-| --- |
-| Organization: Solitary |
+Environment: Any Ocean
+
+Organization: Solitary
 
 **Treasure Category**: 2 H
 **Description**
@@ -6116,9 +6116,9 @@ At will: *Disguise Self* (any humanoid form), *Major Image*
 
 **Ecology**
 
-| Environment: Temperate Deserts |
-| --- |
-| Organization: Solitary, pair, or cult (3-12) |
+Environment: Temperate Deserts
+
+Organization: Solitary, pair, or cult (3-12)
 
 **Treasure Category**: Dagger+1, D
 **Description**
@@ -6152,9 +6152,9 @@ Lamias worship the elder females of their group, considering them leaders, mothe
 
 **Ecology**
 
-| Environment: Any (Hell) |
-| --- |
-| Organization: Solitary, pair, group (3-5), swarm (6-17) or horde (10-40 or more) |
+Environment: Any (Hell)
+
+Organization: Solitary, pair, group (3-5), swarm (6-17) or horde (10-40 or more)
 
 **Treasure Category**: None
 **Description**
@@ -6231,9 +6231,9 @@ The lich can take 3 Legendary Actions, choosing from the options below. It can u
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary |
+Environment: Any
+
+Organization: Solitary
 
 **Treasure Category**: NPC Equipment (Ring of Protection +2, Headband of Wisdom +2 (Awareness), Boots of Levitation, scroll of Dominate Person, scroll of Teleport, potion of Invisibility)
 **Description**
@@ -6273,9 +6273,9 @@ There are also extremely rare good Liches, but as the saying goes, they are rare
 
 **Ecology**
 
-| Environment: temperate swamps |
-| --- |
-| Organization: solitary, pair, gang (3-12) or tribe (13-60) |
+Environment: temperate swamps
+
+Organization: solitary, pair, gang (3-12) or tribe (13-60)
 
 **Treasure Category**: NPC Equipment (Wooden Heavy Shield, Spiked Mace, 3 Javelins)
 **Description**
@@ -6323,9 +6323,9 @@ The lizardfolk presented here live in swampy environments. Lizardfolk tribes can
 
 **Ecology**
 
-| Environment: Any, caverns |
-| --- |
-| Organization: 1-2 Lootdeads, 1d4+1 guardians |
+Environment: Any, caverns
+
+Organization: 1-2 Lootdeads, 1d4+1 guardians
 
 **Treasure Category**: Whatever collected (C + R)
 **Description**
@@ -6358,9 +6358,9 @@ Usually a Lootdead is always accompanied by several guardians (other creatures u
 
 **Ecology**
 
-| Environment: Any terrain (Plane of Fire) |
-| --- |
-| Organization: Solitary or band (2-8) |
+Environment: Any terrain (Plane of Fire)
+
+Organization: Solitary or band (2-8)
 
 **Treasure Category**: L
 **Description**
@@ -6402,9 +6402,9 @@ At maturity, the Ignim are 1.2 meters tall and weigh 150 kg due to their dense c
 
 **Ecology**
 
-| Environment: Any (elemental plane of fire) |
-| --- |
-| Organization: Solitary, pair, group (3-6) or swarm (7-12) |
+Environment: Any (elemental plane of fire)
+
+Organization: Solitary, pair, group (3-6) or swarm (7-12)
 
 **Treasure Category**: J
 **Description**
@@ -6440,9 +6440,9 @@ Magma mephits are commonly found on the Plane of Fire. These mephits are stupid 
 
 **Ecology**
 
-| Environment: Warm Hills and Swamps |
-| --- |
-| Organization: Solitary, pair, or pack (3-6) |
+Environment: Warm Hills and Swamps
+
+Organization: Solitary, pair, or pack (3-6)
 
 **Treasure Category**: C
 **Description**
@@ -6493,9 +6493,9 @@ Although manticores are similar to magical creations, they have long been counte
 
 **Ecology**
 
-| Environment: Any (Abyss) |
-| --- |
-| Organization: Solitary, pair or platoon (1 marilith, 1-3 Glabrezu and 3-14 Babau) |
+Environment: Any (Abyss)
+
+Organization: Solitary, pair or platoon (1 marilith, 1-3 Glabrezu and 3-14 Babau)
 
 **Treasure Category**: C
 **Description**
@@ -6538,9 +6538,9 @@ If the medusa sees its reflection on a reflective surface within 9 meters of it 
 
 **Ecology**
 
-| Environment: Temperate swamps and underground |
-| --- |
-| Organization: Solitary |
+Environment: Temperate swamps and underground
+
+Organization: Solitary
 
 **Treasure Category**: Dagger, Perfect Longbow with 20 Arrows, F
 **Description**
@@ -6583,9 +6583,9 @@ All medusas are female. Rarely, a medusa decides to take a male humanoid as a co
 
 **Ecology**
 
-| Environment: Anywhere, Markets |
-| --- |
-| Organization: Solitary |
+Environment: Anywhere, Markets
+
+Organization: Solitary
 
 **Treasure Category**: Special
 **Description**
@@ -6621,9 +6621,9 @@ She might be mistaken for a small white mouse, but La Topi is much more. Clever,
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary |
+Environment: Any
+
+Organization: Solitary
 
 **Treasure Category**: Incidental (A)
 **Description**
@@ -6660,9 +6660,9 @@ A typical mimic has a volume of 7 cubic feet (3 ft by 3 ft by 7 ft) and weighs a
 
 **Ecology**
 
-| Environment: Temperate Ruins and Dungeons |
-| --- |
-| Organization: Solitary, pair, or group (3-4) |
+Environment: Temperate Ruins and Dungeons
+
+Organization: Solitary, pair, or group (3-4)
 
 **Treasure Category**: Greataxe, O +1 potion
 **Description**
@@ -6764,9 +6764,9 @@ The mummy lord can take 3 Legendary Actions, choosing from the options below. It
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary, Group (3-6) or Mausoleum (7-12) |
+Environment: Any
+
+Organization: Solitary, Group (3-6) or Mausoleum (7-12)
 
 **Treasure Category**: T + U
 **Description**
@@ -6813,9 +6813,9 @@ If a creature's Saving Throw is successful or the effect ends for it, the creatu
 
 **Ecology**
 
-| Environment: Any (Abyss) |
-| --- |
-| Organization: Solitary or war band (1 nalfeshnee, 1 Hezrou, and 2-5 Vrock) |
+Environment: Any (Abyss)
+
+Organization: Solitary or war band (1 nalfeshnee, 1 Hezrou, and 2-5 Vrock)
 
 **Treasure Category**: G
 **Description**
@@ -6878,9 +6878,9 @@ At will: *Arcane dart, Detect Magic* 2/day each: *Ray of Enfeeblement, Sleep*
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary |
+Environment: Any
+
+Organization: Solitary
 
 **Treasure Category**: None
 **Description**
@@ -6914,9 +6914,9 @@ Nightmares are flaming messengers of death. They allow only the most evil creatu
 
 **Ecology**
 
-| Environment: Temperate Dungeons or Swamps |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Dungeons or Swamps
+
+Organization: Solitary
 
 **Treasure Category**: None
 **Description**
@@ -6950,9 +6950,9 @@ Although the typical Ochre Jelly has the statistics presented here, in the depth
 
 **Ecology**
 
-| Environment: Cold or temperate hills |
-| --- |
-| Organization: Solitary, pair, group (3-4) or family (5-16) |
+Environment: Cold or temperate hills
+
+Organization: Solitary, pair, group (3-4) or family (5-16)
 
 **Treasure Category**: Leather Armor, Greatclub, 4 Javelins, J
 **Description**
@@ -7055,9 +7055,9 @@ At will: *Invisibility, Darkness*
 
 **Ecology**
 
-| Environment: Temperate hills and mountains or underground |
-| --- |
-| Organization: solitary, group (2-4), squad (11-20 plus 2 sergeants of 3rd level and 1 leader of 3rd-6th level) or band |
+Environment: Temperate hills and mountains or underground
+
+Organization: solitary, group (2-4), squad (11-20 plus 2 sergeants of 3rd level and 1 leader of 3rd-6th level) or band
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, Sword, 4 Javelins, M)
 **Description**
@@ -7090,9 +7090,9 @@ An adult male orc is 1.6 meters tall and weighs about 60 kg. A peculiar characte
 
 **Ecology**
 
-| Environment: Temperate hills and mountains or underground |
-| --- |
-| Organization: solitary, group (2-4), squad (11-20 plus 2 sergeants of 3rd level and 1 leader of 3rd-6th level) or band |
+Environment: Temperate hills and mountains or underground
+
+Organization: solitary, group (2-4), squad (11-20 plus 2 sergeants of 3rd level and 1 leader of 3rd-6th level) or band
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, Glaive, 4 Javelins, K)
 **Description**
@@ -7153,9 +7153,9 @@ Orcus can take 3 additional actions, chosen from those below, and only one per r
 
 **Ecology**
 
-| Environment: Abyss |
-| --- |
-| Organization: Unique |
+Environment: Abyss
+
+Organization: Unique
 
 **Treasure Category**: Z
 **Description**
@@ -7193,9 +7193,9 @@ This reduction in the character's maximum Hit Points persists until the disease 
 
 **Ecology**
 
-| Environment: Any Underground |
-| --- |
-| Organization: Solitary, pair, or group (3-4) |
+Environment: Any Underground
+
+Organization: Solitary, pair, or group (3-4)
 
 **Treasure Category**: I
 **Description**
@@ -7290,9 +7290,9 @@ This Owlbear is present in arctic regions or snowy mountains. Unlike the normal 
 
 **Ecology**
 
-| Environment: Any Underground |
-| --- |
-| Organization: Solitary, pair |
+Environment: Any Underground
+
+Organization: Solitary, pair
 
 **Treasure Category**: H
 **Description**
@@ -7320,9 +7320,9 @@ Panoptikhans have a very long life, on the order of a thousand years, but there 
 
 **Ecology**
 
-| Environment: Temperate and Warm Plains |
-| --- |
-| Organization: Solitary, pair, or herd (6-10) |
+Environment: Temperate and Warm Plains
+
+Organization: Solitary, pair, or herd (6-10)
 
 **Treasure Category**: None
 **Description**
@@ -7387,9 +7387,9 @@ The Phoenix can transform its feathers into flame without using Actions. These f
 
 **Ecology**
 
-| Environment: Deserts and warm hills |
-| --- |
-| Organization: Solitary |
+Environment: Deserts and warm hills
+
+Organization: Solitary
 
 **Treasure Category**: None
 **Description**
@@ -7444,9 +7444,9 @@ At will: *Detect Magic, Fireball*
 
 **Ecology**
 
-| Environment: Any (Hell) |
-| --- |
-| Organization: Solitary, pair, or council (3-9) |
+Environment: Any (Hell)
+
+Organization: Solitary, pair, or council (3-9)
 
 **Treasure Category**: G
 **Description**
@@ -7497,9 +7497,9 @@ At will: *Know Traits*, *Invisibility* (self only)
 
 **Ecology**
 
-| Environment: Any plane with good Traits |
-| --- |
-| Organization: Solitary or pair |
+Environment: Any plane with good Traits
+
+Organization: Solitary or pair
 
 **Treasure Category**: Holy Greatsword +3
 **Description**
@@ -7522,9 +7522,9 @@ Planetars are the generals of celestial armies dedicated to destroying evil. A p
 
 **Ecology**
 
-| Environment: Warm Aquatic |
-| --- |
-| Organization: Solitary, pair or pack (3-6) |
+Environment: Warm Aquatic
+
+Organization: Solitary, pair or pack (3-6)
 
 **Treasure Category**: None
 **Description**
@@ -7557,9 +7557,9 @@ The plesiosaur is a long-necked aquatic reptile. Although technically not a dino
 
 **Ecology**
 
-| Environment: Temperate forests |
-| --- |
-| Organization: Solitary, pair, or nest (3-5) |
+Environment: Temperate forests
+
+Organization: Solitary, pair, or nest (3-5)
 
 **Treasure Category**: R
 **Description**
@@ -7598,9 +7598,9 @@ If the worm takes 30 or more damage in a single round from a creature inside it,
 
 **Ecology**
 
-| Environment: Any underground |
-| --- |
-| Organization: Solitary |
+Environment: Any underground
+
+Organization: Solitary
 
 **Treasure Category**: Incidental
 **Description**
@@ -7638,9 +7638,9 @@ A purple worm generally claims a large underground cavern as its lair, and altho
 
 **Ecology**
 
-| Environment: Any (Abyss) |
-| --- |
-| Organization: Solitary or swarm (2-12) |
+Environment: Any (Abyss)
+
+Organization: Solitary or swarm (2-12)
 
 **Treasure Category**: None
 **Description**
@@ -7680,9 +7680,9 @@ At will: *Disguise Self, Minor Illusion, Detect Thoughts, Mage Hand*
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary, pair, or cult (3-12) |
+Environment: Any
+
+Organization: Solitary, pair, or cult (3-12)
 
 **Treasure Category**: +1 Dagger, I
 **Description**
@@ -7714,9 +7714,9 @@ A rakshasa is 5.9 feet tall and weighs 198 pounds.
 
 **Ecology**
 
-| Environment: Warm mountains |
-| --- |
-| Organization: Solitary |
+Environment: Warm mountains
+
+Organization: Solitary
 
 **Treasure Category**: C
 See Ancient Red Dragon Description.
@@ -7746,9 +7746,9 @@ If the remorhaz takes 30 or more damage in a single round from a creature inside
 
 **Ecology**
 
-| Environment: Cold Deserts and Glaciers |
-| --- |
-| Organization: Solitary |
+Environment: Cold Deserts and Glaciers
+
+Organization: Solitary
 
 **Treasure Category**: None
 **Description**
@@ -7800,9 +7800,9 @@ If the object touched is metal armor or a metal shield being worn or carried, it
 
 **Ecology**
 
-| Environment: Any Underground |
-| --- |
-| Organization: Solitary, pair, or nest (3-10) |
+Environment: Any Underground
+
+Organization: Solitary, pair, or nest (3-10)
 
 **Treasure Category**: Incidental (no metal treasure)
 **Description**
@@ -7847,8 +7847,8 @@ Fortunately, it's often possible to escape the attention of a rust monster by th
 
 **Ecology**
 
-| Environment: Temperate or Warm Oceans |
-| --- |
+Environment: Temperate or Warm Oceans
+
 
 Organization: Solitary, pair, team (5-8), patrol (11-20 plus 1 lieutenant of 3rd level and 1-2 Sharks), band (20-80 plus 100\% non-combatants, 1 lieutenant of 3rd level and 1 captain of 4th level per 20 adults, and 1-2 Sharks) or tribe (70-160 plus 100\% non-combatants, 1 lieutenant of 3rd level per 20 adults, 1 captain of 4th level per 40 adults, 9 guards of 4th level, 1-4 novices of 3rd-6th level, 1 priestess of 7th level, 1 baron of 6th-8th level, and 5-8 Sharks)
 **Treasure Category**: NPC Equipment (Trident, Heavy Crossbow with 10 Bolts, L)
@@ -7888,9 +7888,9 @@ Sahuagin are subject to genetic mutations, and when a mutant is born, it almost 
 
 **Ecology**
 
-| Environment: Any (Plane of Fire) |
-| --- |
-| Organization: Solitary, pair or group (3-5) |
+Environment: Any (Plane of Fire)
+
+Organization: Solitary, pair or group (3-5)
 
 **Treasure Category**: Standard (Spear, P)
 **Description**
@@ -7928,9 +7928,9 @@ Living in such extreme areas, Salamanders possess only treasures that withstand 
 
 **Ecology**
 
-| Environment: Temperate Forests |
-| --- |
-| Organization: Solitary, pair, band (3-6) or revel (7-11) |
+Environment: Temperate Forests
+
+Organization: Solitary, pair, band (3-6) or revel (7-11)
 
 **Treasure Category**: Dagger, Short Bow plus 20 Arrows, perfect pan flute, S
 **Description**
@@ -7979,9 +7979,9 @@ Children born from these encounters are always full-blooded satyrs and are gener
 
 **Ecology**
 
-| Environment: Any Underground |
-| --- |
-| Organization: Solitary, pair, or group (3-6) |
+Environment: Any Underground
+
+Organization: Solitary, pair, or group (3-6)
 
 **Treasure Category**: D
 **Description**
@@ -8018,9 +8018,9 @@ The changes wrought by this effect fail to hold up to physical inspection. For e
 
 **Ecology**
 
-| Environment: any aquatic |
-| --- |
-| Organization: solitary or coven (3 hags of any kind) |
+Environment: any aquatic
+
+Organization: solitary or coven (3 hags of any kind)
 
 **Treasure Category**: R (C)
 **Description**
@@ -8063,9 +8063,9 @@ If a non-evil humanoid dies from this attack, a new shadow rises from its corpse
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary, pair, group (3-6) or swarm (7-12) |
+Environment: Any
+
+Organization: Solitary, pair, group (3-6) or swarm (7-12)
 
 **Treasure Category**: None
 **Description**
@@ -8098,9 +8098,9 @@ The evil shadow moves along the border between the darkness of the shadows and t
 
 **Ecology**
 
-| Environment: Temperate Forests or Swamps |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Forests or Swamps
+
+Organization: Solitary
 
 **Treasure Category**: A
 **Description**
@@ -8156,9 +8156,9 @@ Shambling mounds usually lead a nomadic and solitary existence in deep forests a
 
 **Ecology**
 
-| Environment: Any underground |
-| --- |
-| Organization: Solitary, pair, or patch (3-12) |
+Environment: Any underground
+
+Organization: Solitary, pair, or patch (3-12)
 
 **Treasure Category**: Incidental
 **Description**
@@ -8192,9 +8192,9 @@ It is said that cooks of the depths specialize in cooking these mushrooms into e
 
 **Ecology**
 
-| Environment: Any (Abyss) |
-| --- |
-| Organization: Small groups (3-6) |
+Environment: Any (Abyss)
+
+Organization: Small groups (3-6)
 
 **Treasure Category**: P
 **Description**
@@ -8227,9 +8227,9 @@ From *The Guardian of Falkonia*, novel by Federica Angeli
 
 **Ecology**
 
-| Environment: Temperate Mountains |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Mountains
+
+Organization: Solitary
 
 **Treasure Category**: C
 **Description**
@@ -8258,9 +8258,9 @@ Among all dragons, silver dragons are the most courageous, and adhere to a chiva
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Any |
+Environment: Any
+
+Organization: Any
 
 **Treasure Category**: None (Broken Chain Mail, Broken Scimitar)
 **Description**
@@ -8317,9 +8317,9 @@ The solar can take 3 bonus actions, chosen from the options below. It can use on
 
 **Ecology**
 
-| Environment: Any plane with good Traits |
-| --- |
-| Organization: Solitary or pair |
+Environment: Any plane with good Traits
+
+Organization: Solitary or pair
 
 **Treasure Category**: Full Plate +5, Dancing Greatsword +5, Composite Longbow +5
 **Description**
@@ -8356,9 +8356,9 @@ Respected by all angels, solars sometimes command armies against the legions of 
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary |
+Environment: Any
+
+Organization: Solitary
 
 **Treasure Category**: none
 **Description**
@@ -8403,9 +8403,9 @@ A specter closely resembles how it was in life and can be easily recognized by t
 
 **Ecology**
 
-| Environment: Any (Hell) |
-| --- |
-| Organization: Solitary, pair, group (3-5) or platoon (6-11) |
+Environment: Any (Hell)
+
+Organization: Solitary, pair, group (3-5) or platoon (6-11)
 
 **Treasure Category**: J
 **Description**
@@ -8504,9 +8504,9 @@ Although sprites themselves have an uncultivated and wild nature, they have a he
 
 **Ecology**
 
-| Environment: Any (elemental plane of fire) |
-| --- |
-| Organization: Solitary, pair, group (3-6) or swarm (7-12) |
+Environment: Any (elemental plane of fire)
+
+Organization: Solitary, pair, group (3-6) or swarm (7-12)
 
 **Treasure Category**: J
 **Description**
@@ -8531,9 +8531,9 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 **Ecology**
 
-| Environment: Warm and temperate swamps |
-| --- |
-| Organization: Solitary, colony (2-4), flock (5-8), swarm (9-14) or plague (15-40) |
+Environment: Warm and temperate swamps
+
+Organization: Solitary, colony (2-4), flock (5-8), swarm (9-14) or plague (15-40)
 
 **Treasure Category**: None
 **Description**
@@ -8576,9 +8576,9 @@ Stirges are usually about 12 inches long, with a wingspan of about twice that, a
 
 **Ecology**
 
-| Environment: Temperate mountains |
-| --- |
-| Organization: Solitary, group (2-5), band (4-8), hunting party (9-12 plus 1 Elder) or tribe (13-30 plus 35\% noncombatants, 1-3 Elders and 4-6 Dire Bears) |
+Environment: Temperate mountains
+
+Organization: Solitary, group (2-5), band (4-8), hunting party (9-12 plus 1 Elder) or tribe (13-30 plus 35\% noncombatants, 1-3 Elders and 4-6 Dire Bears)
 
 **Treasure Category**: Giant Greatclub, P
 **Description**
@@ -8624,9 +8624,9 @@ Older stone giants tend to move away from the tribe for long periods, to live in
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary or group (2-4) |
+Environment: Any
+
+Organization: Solitary or group (2-4)
 
 **Treasure Category**: None
 **Description**
@@ -8679,9 +8679,9 @@ At will: *Feather Fall, detect magic,* *levitation, Light*
 
 **Ecology**
 
-| Environment: Any warm |
-| --- |
-| Organization: Solitary or family (2-5 plus 1 wizard or Devotee of 7th-10th level, 1-2 Rocs, 2-6 Griffons and 2-8 Sharks) |
+Environment: Any warm
+
+Organization: Solitary or family (2-5 plus 1 wizard or Devotee of 7th-10th level, 1-2 Rocs, 2-6 Griffons and 2-8 Sharks)
 
 **Treasure Category**: Perfect Plate Armor, Perfect Composite Longbow [Strength +9] with 20 Arrows, Perfect Greatsword, H
 **Description**
@@ -8724,9 +8724,9 @@ The fiend can only have one target charmed at a time. If it charms another, the 
 
 **Ecology**
 
-| Environment: Any (Abyss) |
-| --- |
-| Organization: Solitary, pair, or harem (3-12) |
+Environment: Any (Abyss)
+
+Organization: Solitary, pair, or harem (3-12)
 
 **Treasure Category**: I
 **Description**
@@ -8789,9 +8789,9 @@ The Tarrasque can take 3 Legendary Actions, choosing from the options below. It 
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary |
+Environment: Any
+
+Organization: Solitary
 
 **Treasure Category**: None
 **Description**
@@ -8824,9 +8824,9 @@ Legend says that the Tarrasque is Cattalm's pet.
 
 **Ecology**
 
-| Environment: Any underground |
-| --- |
-| Organization: Solitary, pair, tribe (8-12 +3d6 young) |
+Environment: Any underground
+
+Organization: Solitary, pair, tribe (8-12 +3d6 young)
 
 **Treasure Category**: Incidental
 **Description**
@@ -8868,9 +8868,9 @@ The origins of the Tentacled Crawler Worms are rather speculative; some hypothes
 
 **Ecology**
 
-| Environment: Any forest |
-| --- |
-| Organization: Solitary or grove (2-7) |
+Environment: Any forest
+
+Organization: Solitary or grove (2-7)
 
 **Treasure Category**: J
 **Description**
@@ -8906,9 +8906,9 @@ Arboroms are said to be created by the will of Efrem.
 
 **Ecology**
 
-| Environment: Warm Plains |
-| --- |
-| Organization: Solitary, pair or herd (5-8) |
+Environment: Warm Plains
+
+Organization: Solitary, pair or herd (5-8)
 
 **Treasure Category**: None
 **Description**
@@ -8940,9 +8940,9 @@ The triceratops is an irascible and stubborn herbivore. A typical triceratops is
 
 **Ecology**
 
-| Environment: Cold Mountains |
-| --- |
-| Organization: Solitary or band (2-4) |
+Environment: Cold Mountains
+
+Organization: Solitary or band (2-4)
 
 **Treasure Category**: B
 **Description**
@@ -8982,9 +8982,9 @@ It is universally known that trolls can naturally mutate, temporarily acquiring 
 
 **Ecology**
 
-| Environment: Warm Forests and Plains |
-| --- |
-| Organization: Solitary, pair or pack (3-6) |
+Environment: Warm Forests and Plains
+
+Organization: Solitary, pair or pack (3-6)
 
 **Treasure Category**: None
 **Description**
@@ -9053,9 +9053,9 @@ Tàhil can take 3 additional actions, chosen from those below and one per round 
 
 **Ecology**
 
-| Environment: Unknown |
-| --- |
-| Organization: Unique |
+Environment: Unknown
+
+Organization: Unique
 
 **Treasure Category**: 6 H
 **Description**
@@ -9111,9 +9111,9 @@ The unicorn can take 3 Legendary Actions, choosing from the options below. It ca
 
 **Ecology**
 
-| Environment: Temperate Forests |
-| --- |
-| Organization: Solitary, pair or blessing (3-6) |
+Environment: Temperate Forests
+
+Organization: Solitary, pair or blessing (3-6)
 
 **Treasure Category**: None
 **Description**
@@ -9192,9 +9192,9 @@ The vampire can take 3 Legendary Actions, choosing from the options below. It ca
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary or family (vampire plus 2-8 Spawn) |
+Environment: Any
+
+Organization: Solitary or family (vampire plus 2-8 Spawn)
 
 **Treasure Category**: NPC Equipment (Ring of Protection +2, Headband of Seduction +4, Cloak of Resistance +3)
 **Description**
@@ -9242,9 +9242,9 @@ Vampires are undead humanoid creatures that feed on the blood of the living. The
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary, pair, group (3-6) or mob (7-12) |
+Environment: Any
+
+Organization: Solitary, pair, group (3-6) or mob (7-12)
 
 **Treasure Category**: M
 **Description**
@@ -9270,9 +9270,9 @@ A Vampire can decide to create a vampire spawn from a victim rather than a full 
 
 **Ecology**
 
-| Environment: Any underground |
-| --- |
-| Organization: Solitary, pair, or patch (3-12) |
+Environment: Any underground
+
+Organization: Solitary, pair, or patch (3-12)
 
 **Treasure Category**: Incidental
 **Description**
@@ -9321,9 +9321,9 @@ A violet fungus is 1.2 meters tall and weighs 25 kg.
 
 **Ecology**
 
-| Environment: Any (Abyss) |
-| --- |
-| Organization: Solitary, pair, or band (3-10) |
+Environment: Any (Abyss)
+
+Organization: Solitary, pair, or band (3-10)
 
 **Treasure Category**: B
 **Description**
@@ -9417,9 +9417,9 @@ Wall Crawler Horrors communicate by striking their exoskeleton or the surroundin
 
 **Ecology**
 
-| Environment: Any Forest |
-| --- |
-| Organization: Solitary, pair, family (3-6) or troop (3-6 plus 1-4 Black or Grizzly bears) |
+Environment: Any Forest
+
+Organization: Solitary, pair, family (3-6) or troop (3-6 plus 1-4 Black or Grizzly bears)
 
 **Treasure Category**: NPC Equipment (Scale Mail, Perfect Battle Axe, 2 Perfect Throwing Axes, K)
 **Description**
@@ -9453,9 +9453,9 @@ In their humanoid forms, werebears tend to be muscular and broad-shouldered, wit
 
 **Ecology**
 
-| Environment: Any Forest or Plain |
-| --- |
-| Organization: Solitary, pair, family (3-8) or troop (3-8 plus 1-4 Boars) |
+Environment: Any Forest or Plain
+
+Organization: Solitary, pair, family (3-8) or troop (3-8 plus 1-4 Boars)
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, 2 Daggers, K)
 **Description**
@@ -9493,9 +9493,9 @@ In their humanoid forms, wereboars tend to be stocky, with upturned noses, brist
 
 **Ecology**
 
-| Environment: Any Urban |
-| --- |
-| Organization: Solitary, pair, pack (5-10) or guild (11-30 plus 5-12 Cruel Rats) |
+Environment: Any Urban
+
+Organization: Solitary, pair, pack (5-10) or guild (11-30 plus 5-12 Cruel Rats)
 
 **Treasure Category**: NPC Equipment (Perfect Studded Leather Armor, Shortsword, Light Crossbow with 20 Bolts, K)
 **Description**
@@ -9541,9 +9541,9 @@ Natural wererats are short, wiry, and muscular, with quick, sharp eyes and twitc
 
 **Ecology**
 
-| Environment: Any Plain or Swamp |
-| --- |
-| Organization: Solitary or pair |
+Environment: Any Plain or Swamp
+
+Organization: Solitary or pair
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, Shortsword, 2 Daggers, K)
 **Description**
@@ -9580,9 +9580,9 @@ Weretigers in humanoid form have large eyes, elongated noses, prominent cheekbon
 
 **Ecology**
 
-| Environment: Any Terrain |
-| --- |
-| Organization: Solitary, pair or pack (3-6) |
+Environment: Any Terrain
+
+Organization: Solitary, pair or pack (3-6)
 
 **Treasure Category**: NPC Equipment (Chain Shirt, Longsword, Light Crossbow with 20 Bolts, K)
 **Description**
@@ -9608,9 +9608,9 @@ In human form, werewolves look like normal people, though some tend to have fera
 
 **Ecology**
 
-| Environment: Cold Mountains |
-| --- |
-| Organization: Solitary |
+Environment: Cold Mountains
+
+Organization: Solitary
 
 **Treasure Category**: C
 **Description**
@@ -9652,9 +9652,9 @@ A humanoid killed by this attack rises 24 hours later as a zombie under the wigh
 
 **Ecology**
 
-| Environment: any |
-| --- |
-| Organization: Solitary, pair, group (3-6), or pack (7-12) |
+Environment: any
+
+Organization: Solitary, pair, group (3-6), or pack (7-12)
 
 **Treasure Category**: Q
 **Description**
@@ -9692,9 +9692,9 @@ Being undead, wights have no need to breathe, so they can sometimes be found und
 
 **Ecology**
 
-| Environment: Any Swamp |
-| --- |
-| Organization: Solitary, pair, or sequence (3-4) |
+Environment: Any Swamp
+
+Organization: Solitary, pair, or sequence (3-4)
 
 **Treasure Category**: Incidental
 **Description**
@@ -9782,9 +9782,9 @@ The Mage Hand spell is usually used to flip through the most delicate tomes and 
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary, pair, group (3-6), or pack (7-12) |
+Environment: Any
+
+Organization: Solitary, pair, group (3-6), or pack (7-12)
 
 **Treasure Category**: None
 **Description**
@@ -9819,9 +9819,9 @@ Wraiths are creatures born of evil and darkness. They detest light and living cr
 
 **Ecology**
 
-| Environment: Temperate or warm hills |
-| --- |
-| Organization: Solitary, pair, or flight (3-6) |
+Environment: Temperate or warm hills
+
+Organization: Solitary, pair, or flight (3-6)
 
 **Treasure Category**: D
 **Description**
@@ -9867,9 +9867,9 @@ A wyvern is about 4.8 meters long, with the tail alone accounting for about half
 
 **Ecology**
 
-| Environment: Any (Plane of Earth) |
-| --- |
-| Organization: Solitary, pair, or group (3-6) |
+Environment: Any (Plane of Earth)
+
+Organization: Solitary, pair, or group (3-6)
 
 **Treasure Category**: only precious metals, gems, and jewelry and magical gems
 **Description**
@@ -9909,9 +9909,9 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Warm Swamps |
-| --- |
-| Organization: Solitary |
+Environment: Warm Swamps
+
+Organization: Solitary
 
 **Treasure Category**: C
 **Description**
@@ -9956,9 +9956,9 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Mountain peaks |
-| --- |
-| Organization: Solitary |
+Environment: Mountain peaks
+
+Organization: Solitary
 
 **Treasure Category**: D
 **Description**
@@ -10005,9 +10005,9 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Hot Deserts |
-| --- |
-| Organization: Solitary |
+Environment: Hot Deserts
+
+Organization: Solitary
 
 **Treasure Category**: D
 **Description**
@@ -10058,9 +10058,9 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Temperate Coastal Areas |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Coastal Areas
+
+Organization: Solitary
 
 **Treasure Category**: D
 **Description**
@@ -10108,9 +10108,9 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Warm Hills |
-| --- |
-| Organization: Solitary |
+Environment: Warm Hills
+
+Organization: Solitary
 
 **Treasure Category**: D
 **Description**
@@ -10161,9 +10161,9 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Warm Plains |
-| --- |
-| Organization: Solitary |
+Environment: Warm Plains
+
+Organization: Solitary
 
 **Treasure Category**: D
 **Description**
@@ -10210,9 +10210,9 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Temperate Forests |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Forests
+
+Organization: Solitary
 
 **Treasure Category**: D
 **Description**
@@ -10259,9 +10259,9 @@ Costs 1 Action.
 
 **Ecology**
 
-| Environment: Warm mountains |
-| --- |
-| Organization: Solitary |
+Environment: Warm mountains
+
+Organization: Solitary
 
 **Treasure Category**: D
 
@@ -10309,9 +10309,9 @@ Costs 1 Action.
 
 **Ecology**
 
-| Environment: Temperate Mountains |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Mountains
+
+Organization: Solitary
 
 **Treasure Category**: D
 **Description**
@@ -10356,9 +10356,9 @@ Costs 1 Action.
 
 **Ecology**
 
-| Environment: Cold Mountains |
-| --- |
-| Organization: Solitary |
+Environment: Cold Mountains
+
+Organization: Solitary
 
 **Treasure Category**: D
 **Description**
@@ -10399,9 +10399,9 @@ Costs 1 Action.
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Any |
+Environment: Any
+
+Organization: Any
 
 **Treasure Category**: None
 **Description**

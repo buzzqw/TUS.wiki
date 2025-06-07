@@ -50,6 +50,7 @@ To get an idea of commercial transactions, some trade goods are described in the
 **Table: Examples of other wealth**
 
 | **Cost** | **Item** |
+|---|---|
 | 1 cp | Wheat (0.5 kg) |
 | 2 cp | Flour (0.5 kg) or chicken (1) |
 | 1 sp | Iron (0.5 kg) |

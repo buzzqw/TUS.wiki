@@ -212,6 +212,6 @@ Then consult the Table Magic Item Type (p. ) to roll and discover what magic ite
 | Y | - | - | 1d6*100 | - | - | - | - |
 | Z | 1d3*100 | 1d4*100 | 1d6*100 | 1d4*100 | 1d6, 50\% | 2d6, 50\% | 3 any, 50\% |
 
-When the treasure is indicated by multiple letters, the creature possesses both indicated treasures. Some particularly \emph creatures might have the same treasure multiple times (2 H, i.e., 2 times treasure H).
+When the treasure is indicated by multiple letters, the creature possesses both indicated treasures. Some particularly creatures might have the same treasure multiple times (2 H, i.e., 2 times treasure H).
 
 ---
