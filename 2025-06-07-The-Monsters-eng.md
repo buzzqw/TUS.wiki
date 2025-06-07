@@ -25,7 +25,7 @@ Oskar Schindler: That's what the emperors had. A man steals something, he's brou
 - **Ability**: Str 5 Dex -1 Con 2 Int 4 Wis 2 Cha 4
 - **Hit Points**: 199,  **Defense:** 24,  **Initiative:** +4
 - **Movement**: 3 m, swim 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +12, Reflex +9, Will +12
+- **Saving Throws**: Fortitude +12, Reflex +9, Will +12
 - **Spells**: immune to Illusion spells below 2nd level
 - **Skills**: Awareness +10, History +12
 - **Senses**: Darkvision 36 m
@@ -78,7 +78,7 @@ As their primitive appearance suggests, aboleths are among the oldest life forms
 - **Ability**: Str 6 Dex 2 Con 5 Int 2 Wis 1 Cha 3
 - **Hit Points**: 338,  **Defense:** 36,  **Initiative:** +2
 - **Movement**: 12 m, climb 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +22, Reflex +19, Will +18
+- **Saving Throws**: Fortitude +22, Reflex +19, Will +18
 - **Skills**: Stealth +7, Awareness +11
 - **Damage Imm.**: Acid
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -152,7 +152,7 @@ Organization: Solitary
 - **Ability**: Str 7 Dex 0 Con 6 Int 3 Wis 2 Cha 4
 - **Hit Points**: 322,  **Defense:** 33,  **Initiative:** +3
 - **Movement**: 12 m, burrow 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +22, Reflex +16, Will +18
+- **Saving Throws**: Fortitude +22, Reflex +16, Will +18
 - **Skills**: Stealth +5, Perception +13
 - **Damage Imm.**: Lightning
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -224,7 +224,7 @@ Organization: Solitary
 - **Ability**: Str 6 Dex 0 Con 5 Int 2 Wis 1 Cha 3
 - **Hit Points**: 262,  **Defense:** 29,  **Initiative:** +2
 - **Movement**: 12 m, burrow 9 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +18, Reflex +13, Will +14
+- **Saving Throws**: Fortitude +18, Reflex +13, Will +14
 - **Dmg. Imm.**: Fire
 - **Skills**: Stealth +5, Awareness +11, Deception +8, History +7
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -298,7 +298,7 @@ Organization: Solitary
 - **Ability**: Str 7 Dex 0 Con 6 Int 3 Wis 2 Cha 4
 - **Hit Points**: 303,  **Defense:** 32,  **Initiative:** +3
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +21, Reflex +15, Will +17
+- **Saving Throws**: Fortitude +21, Reflex +15, Will +17
 - **Skills**: Stealth +5, Sense Motive +7, Awareness +12
 - **Dmg. Imm.**: Lightning
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -377,7 +377,7 @@ Organization: Solitary
 - **Ability**: Str 6 Dex 1 Con 5 Int 4 Wis 2 Cha 3
 - **Hit Points**: 281,  **Defense:** 31,  **Initiative:** +4
 - **Movement**: 40 ft, climb 40 ft, fly 80 ft
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +19, Reflex +15, Will +16
+- **Saving Throws**: Fortitude +19, Reflex +15, Will +16
 - **Skills**: Stealth +6, Deception +8, Perception +12
 - **Damage Imm.**: Acid
 - **Senses**: Darkvision 120 ft, Blindsight 60 ft
@@ -451,7 +451,7 @@ Organization: Solitary
 - **Ability**: Str 8 Dex 2 Con 7 Int 3 Wis 2 Cha 7
 - **Hit Points**: 344,  **Defense:** 36,  **Initiative:** +3
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +24, Reflex +19, Will +19
+- **Saving Throws**: Fortitude +24, Reflex +19, Will +19
 - **Skills**: Stealth +8, Sense Motive +8, Awareness +14, Deception +13
 - **Dmg. Imm.**: Fire
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -533,7 +533,7 @@ Organization: Solitary
 - **Ability**: Str 6 Dex 1 Con 5 Int 4 Wis 2 Cha 3
 - **Hit Points**: 300,  **Defense:** 33,  **Initiative:** +4
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +20, Reflex +16, Will +17
+- **Saving Throws**: Fortitude +20, Reflex +16, Will +17
 - **Skills**: Stealth +6, Deception +8, Sense Motive +7, Awareness +12
 - **Damage Imm.**: Poison
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -607,7 +607,7 @@ Organization: Solitary
 - **Ability**: Str 8 Dex 0 Con 7 Int 3 Wis 1 Cha 5
 - **Hit Points**: 344,  **Defense:** 34,  **Initiative:** +3
 - **Movement**: 12 m, climb 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +24, Reflex +17, Will +18
+- **Saving Throws**: Fortitude +24, Reflex +17, Will +18
 - **Skills**: Stealth +6, Awareness +13
 - **Damage Imm.**: Fire
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -681,7 +681,7 @@ Organization: Solitary
 - **Ability**: Str 8 Dex 0 Con 7 Int 3 Wis 1 Cha 5
 - **Hit Points**: 325,  **Defense:** 33,  **Initiative:** +3
 - **Movement**: 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +23, Reflex +16, Will +17
+- **Saving Throws**: Fortitude +23, Reflex +16, Will +17
 - **Skills**: Arcana +8, Stealth +5, Awareness +11, History +8
 - **Dmg. Imm.**: Cold
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -759,7 +759,7 @@ Organization: Solitary
 - **Ability**: Str 6 Dex 0 Con 6 Int 2 Wis 1 Cha 1
 - **Hit Points**: 264,  **Defense:** 29,  **Initiative:** +2
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +19, Reflex +13, Will +14
+- **Saving Throws**: Fortitude +19, Reflex +13, Will +14
 - **Skills**: Stealth +5, Perception +8
 - **Damage Imm.**: Cold
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -831,7 +831,7 @@ Organization: Solitary
 - **Ability**: Str 8 Dex 2 Con 7 Int 3 Wis 2 Cha 4
 - **Hit Points**: 422,  **Defense:** 42,  **Initiative:** +3
 - **Movement**: 12 m, climb 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +28, Reflex +23, Will +23
+- **Saving Throws**: Fortitude +28, Reflex +23, Will +23
 - **Skills**: Stealth +9, Awareness +16
 - **Damage Imm.**: Acid, weapons +1
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -922,7 +922,7 @@ Yes indeed, the Black Dragon is the only creature on Earth that can bring a dead
 - **Ability**: Str 9 Dex 0 Con 8 Int 4 Wis 3 Cha 5
 - **Hit Points**: 465,  **Defense:** 42,  **Initiative:** +4
 - **Movement**: 12 m, burrow 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +31, Reflex +23, Will +26
+- **Saving Throws**: Fortitude +31, Reflex +23, Will +26
 - **Skills**: Stealth +7, Perception +17
 - **Damage Imm.**: Lightning, +1 weapons
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -1007,7 +1007,7 @@ They don't get along with purple dragons, which they despise for having chosen t
 - **Ability**: Str 8 Dex 0 Con 7 Int 3 Wis 2 Cha 4
 - **Hit Points**: 403,  **Defense:** 38,  **Initiative:** +3
 - **Movement**: 12 m, burrow 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +27, Reflex +20, Will +22
+- **Saving Throws**: Fortitude +27, Reflex +20, Will +22
 - **Dmg. Imm.**: Fire, +1 weapons
 - **Skills**: Awareness +14
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -1083,7 +1083,7 @@ Organization: Solitary
 - **Ability**: Str 9 Dex 0 Con 8 Int 4 Wis 3 Cha 5
 - **Hit Points**: 446,  **Defense:** 41,  **Initiative:** +4
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +30, Reflex +22, Will +25
+- **Saving Throws**: Fortitude +30, Reflex +22, Will +25
 - **Skills**: Stealth +7, Sense Motive +10, Awareness +17
 - **Dmg. Imm.**: Lightning, +1 weapons
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -1160,7 +1160,7 @@ Organization: Solitary
 - **Ability**: Str 8 Dex 1 Con 7 Int 5 Wis 3 Cha 4
 - **Hit Points**: 422,  **Defense:** 41,  **Initiative:** +5
 - **Movement**: 40 ft, climb 40 ft, fly 80 ft
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +28, Reflex +22, Will +24
+- **Saving Throws**: Fortitude +28, Reflex +22, Will +24
 - **Skills**: Stealth +8, Deception +11, Perception +17
 - **Damage Imm.**: Acid, +1 weapons
 - **Senses**: Darkvision 120 ft, Blindsight 60 ft
@@ -1238,7 +1238,7 @@ Organization: Solitary
 - **Ability**: Str 10 Dex 2 Con 9 Int 4 Wis 3 Cha 9
 - **Hit Points**: 490,  **Defense:** 46,  **Initiative:** +4
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +33, Reflex +26, Will +27
+- **Saving Throws**: Fortitude +33, Reflex +26, Will +27
 - **Skills**: Stealth +9, Sense Motive +10, Awareness +17, Deception +16
 - **Dmg. Imm.**: Fire, +1 weapons
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -1316,7 +1316,7 @@ Organization: Solitary
 - **Ability**: Str 8 Dex 1 Con 7 Int 5 Wis 3 Cha 4
 - **Hit Points**: 441,  **Defense:** 42,  **Initiative:** +5
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +29, Reflex +23, Will +25
+- **Saving Throws**: Fortitude +29, Reflex +23, Will +25
 - **Skills**: Stealth +8, Deception +11, Sense Motive +10, Awareness + 15
 - **Damage Imm.**: Poison, weapons +1
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -1399,7 +1399,7 @@ Among the many dragons, the green one is perhaps the one that will talk to adven
 - **Ability**: Str 8 Dex 3 Con 4 Int 4 Wis 4 Cha 4
 - **Hit Points**: 428,  **Defense:** 44,  **Initiative:** +4
 - **Movement**: 12 m, burrow 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +26, Reflex +25, Will +26
+- **Saving Throws**: Fortitude +26, Reflex +25, Will +26
 - **Skills**: Dungeon Knowledge +8, Intimidation +11, Sense Motive +10, Awareness + 15
 - **Damage Imm.**: Sound, weapons +1
 - **Senses**: Darkvision 36 m, Tremorsense 72 m
@@ -1479,7 +1479,7 @@ It is strong and courageous, arrogant but not brazen. It is not afraid to fight 
 - **Ability**: Str 10 Dex 0 Con 9 Int 4 Wis 2 Cha 6
 - **Hit Points**: 490,  **Defense:** 44,  **Initiative:** +4
 - **Movement**: 12 m, climb 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +33, Reflex +24, Will +26
+- **Saving Throws**: Fortitude +33, Reflex +24, Will +26
 - **Skills**: Stealth +7, Awareness +16
 - **Damage Imm.**: Fire, weapons +1
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -1557,7 +1557,7 @@ They fight using their bulk, wings, bite, claws... basically everything they are
 - **Ability**: Str 10 Dex 0 Con 9 Int 4 Wis 2 Cha 6
 - **Hit Points**: 470,  **Defense:** 42,  **Initiative:** +4
 - **Movement**: 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +32, Reflex +23, Will +25
+- **Saving Throws**: Fortitude +32, Reflex +23, Will +25
 - **Skills**: Arcana +11, Stealth +7, Awareness +16, History +11
 - **Damage Imm.**: Cold, weapons +1
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -1635,7 +1635,7 @@ Organization: Solitary
 - **Ability**: Str 8 Dex 0 Con 8 Int 3 Wis 1 Cha 2
 - **Hit Points**: 407,  **Defense:** 38,  **Initiative:** +3
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +28, Reflex +20, Will +21
+- **Saving Throws**: Fortitude +28, Reflex +20, Will +21
 - **Skills**: Stealth +6, Perception +13
 - **Damage Imm.**: Cold, +1 weapons
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -1716,7 +1716,7 @@ Their lairs are icy caves in the mountains or dug into the most massive glaciers
 - **Ability**: Str 10 Dex 1 Con 8 Int 3 Wis 2 Cha 4
 - **Hit Points**: 465,  **Defense:** 43,  **Initiative:** +3
 - **Movement**: 12 m, burrow 24 m, climb 24, fly 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +31, Reflex +24, Will +25
+- **Saving Throws**: Fortitude +31, Reflex +24, Will +25
 - **Skills**: Stealth +7, Awareness +17
 - **Damage Imm.**: Fire, weapons +1
 - **Senses**: Darkvision 36 m, Blindsight 18 m
@@ -1780,7 +1780,7 @@ The Yellow Dragon, although intelligent, is a killing machine and rarely negotia
 - **Ability**: Str 6 Dex 0 Con 5 Int 3 Wis 4 Cha 6
 - **Hit Points**: 338,  **Defense:** 34,  **Initiative:** +3
 - **Movement**: 40 ft, fly 60 ft
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +22, Reflex +17, Will +21
+- **Saving Throws**: Fortitude +22, Reflex +17, Will +21
 - **Skills**: Arcana +9, Religion +15
 - **Dmg. Imm.**: from non-magical weapons
 - **Immunities**: charmed, frightened
@@ -2014,7 +2014,7 @@ The Black Ops Cat, better known as B.O.C., is a large predatory feline, obviousl
 - **Ability**: Str 8 Dex 2 Con 6 Int 5 Wis 3 Cha 6
 - **Hit Points**: 379,  **Defense:** 39,  **Initiative:** +5
 - **Movement**: 12 m, flight 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +25, Reflex +21, Will +22
+- **Saving Throws**: Fortitude +25, Reflex +21, Will +22
 - **Damage Resistance**: Cold, Lightning;
 - **Damage Immunity**: Fire, Poison, +1 weapons
 - **Vulnerability**: cold iron, Light
@@ -2192,7 +2192,7 @@ Barbazus love to make charging attacks with their glaives and try to maintain a 
 - **Ability**: Str 6 Dex 3 Con 4 Int -2 Wis 2 Cha 1
 - **Hit Points**: 221,  **Defense:** 29,  **Initiative:** +3
 - **Movement**: 15 m, climb 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +15, Reflex +14, Will +13
+- **Saving Throws**: Fortitude +15, Reflex +14, Will +13
 - **Skills**: Stealth +7
 - **Damage Imm.**: Electricity
 - **Senses**: Darkvision 27 m
@@ -2266,7 +2266,7 @@ See Ancient Black Dragon Description.
 - **Ability**: Str 5 Dex 1 Con 5 Int 1 Wis 2 Cha 3
 - **Hit Points**: 357,  **Defense:** 37,  **Initiative:** +1
 - **Movement**: 9 meters
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +23, Reflex +19, Will +20
+- **Saving Throws**: Fortitude +23, Reflex +19, Will +20
 - **Skills**: Intimidate +12, Religion +8, Planes Knowledge +8, Arcana Knowledge +5
 - **Damage Res.**: Cold, Electricity
 - **Damage Imm.**: Void, Poison; +1 weapons
@@ -2424,7 +2424,7 @@ Bone Blooms are creatures that died in the depths of the forest for various reas
 - **Ability**: Str 4 Dex 3 Con 4 Int 1 Wis 2 Cha 3
 - **Hit Points**: 184,  **Defense:** 27,  **Initiative:** +3
 - **Movement**: 12 m, flight 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +13, Reflex +12, Will +11
+- **Saving Throws**: Fortitude +13, Reflex +12, Will +11
 - **Skills**: Deception +7, Detect Emotions +6
 - **Damage Res.**: Cold; from non-magical or non-silvered weapons
 - **Damage Imm.**: Fire, Poison
@@ -2471,7 +2471,7 @@ Bone devils often travel to the mortal plane to serve evil spellcasters, gatheri
 - **Ability**: Str 1 Dex 6 Con 5 Int 3 Wis 0 Cha 3
 - **Hit Points**: 186,  **Defense:** 30,  **Initiative:** +6
 - **Movement**: 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +14, Reflex +15, Will +9
+- **Saving Throws**: Fortitude +14, Reflex +15, Will +9
 - **Damage Imm.**: Fire
 - **Immunities**: spells from Illusion and Charm magic lists
 - **Senses**: Blindsight 18 m
@@ -2713,7 +2713,7 @@ Legend has it that the Centaurs were supposed to explode like all equines, by th
 - **Ability**: Str 4 Dex 2 Con 4 Int 0 Wis 1 Cha 2
 - **Hit Points**: 165,  **Defense:** 24,  **Initiative:** +2
 - **Movement**: 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +12, Reflex +10, Will +9
+- **Saving Throws**: Fortitude +12, Reflex +10, Will +9
 - **Damage Res.**: Cold; from non-magical or non-silvered weapons
 - **Damage Imm.**: Fire, Poison
 - **Vulnerabilities**: silver, Light
@@ -2863,7 +2863,7 @@ Chuuls are surprisingly intelligent, and many engage in useless speculation abou
 - **Ability**: Str 5 Dex -1 Con 4 Int -4 Wis -1 Cha -5
 - **Hit Points**: 184,  **Defense:** 23,  **Initiative:** -1
 - **Movement**: 6 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +13, Reflex +8, Will +8
+- **Saving Throws**: Fortitude +13, Reflex +8, Will +8
 - **Damage Imm.**: Acid, Poison
 - **Immunities**: charmed, paralyzed, petrified, fatigued, frightened
 - **Senses**: Darkvision 18 m
@@ -2966,7 +2966,7 @@ Their motivations are mysterious and confused, and they distrust even their own 
 - **Ability**: Str 8 Dex 0 Con 6 Int 1 Wis 3 Cha 3
 - **Hit Points**: 187,  **Defense:** 24,  **Initiative:** +1
 - **Movement**: 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +15, Reflex +9, Will +12
+- **Saving Throws**: Fortitude +15, Reflex +9, Will +12
 - **Skills**: Sense Motive +7
 - **Languages**: Common, Giant
 - **Challenge**: 9 (5000 XP)
@@ -3242,7 +3242,7 @@ Deep gnomes are a branch of the gnome race. They dwell underground in hidden cit
 - **Ability**: Str 9 Dex 2 Con 8 Int 5 Wis 3 Cha 7
 - **Hit Points**: 524,  **Defense:** 48,  **Initiative:** +5
 - **Movement**: 15 meters, swim 9m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +34, Reflex +28, Will +29
+- **Saving Throws**: Fortitude +34, Reflex +28, Will +29
 - **Skills**: all +15
 - **Damage Resistance**: Cold, Lightning, Fire
 - **Damage Immunity**: from Void, Poison; +2 weapons
@@ -3307,7 +3307,7 @@ Demogorgon is a huge demon, prince of the abyss and madness about 5 meters tall.
 - **Ability**: Str 4 Dex 4 Con 4 Int 3 Wis 5 Cha 5
 - **Hit Points**: 203,  **Defense:** 29,  **Initiative:** +4
 - **Movement**: 9 m, fly 27 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +14, Reflex +14, Will +15
+- **Saving Throws**: Fortitude +14, Reflex +14, Will +15
 - **Skills**: Sense Emotion +9
 - **Damage Res.**: Light; nonmagical weapons
 - **Immunities**: charmed, exhausted, frightened
@@ -3353,7 +3353,7 @@ Deva movanics make up the ranks of the celestial armies' infantry, though they s
 - **Ability**: Str 5 Dex 2 Con 6 Int 2 Wis 3 Cha 5
 - **Hit Points**: 226,  **Defense:** 28,  **Initiative:** +2
 - **Movement**: 9 m, fly 27 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +17, Reflex +13, Will +14
+- **Saving Throws**: Fortitude +17, Reflex +13, Will +14
 - **Damage Imm.**: Electricity, Sound
 - **Senses**: Darkvision 36 m
 - **Languages**: Ictun
@@ -3533,7 +3533,7 @@ If it's a Wyrmling Dragon, it has 1 random power, 2 if it's Young or Adult, and 
 - **Ability**: Str 7 Dex 0 Con 5 Int 0 Wis 1 Cha 1
 - **Hit Points**: 338,  **Defense:** 34,  **Initiative:** +0
 - **Movement**: 6 m, swim 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +22, Reflex +17, Will +18
+- **Saving Throws**: Fortitude +22, Reflex +17, Will +18
 - **Senses**: Darkvision 18 m
 - **Languages**: Aquan, Draconic
 - **Challenge**: 17 (18000 XP)
@@ -3623,7 +3623,7 @@ A dretch is 1.2 meters tall and weighs 90 kg. Dretches usually form from the sou
 - **Ability**: Str 3 Dex 3 Con 4 Int 1 Wis 2 Cha 1
 - **Hit Points**: 127,  **Defense:** 23,  **Initiative:** +3
 - **Movement**: 30 ft, climb 30 ft
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +10, Reflex +9, Will +8
+- **Saving Throws**: Fortitude +10, Reflex +9, Will +8
 - **Skills**: Stealth +9, Perception +5
 - **Senses**: Darkvision 120 ft
 - **Languages**: Elvish, Undercommon
@@ -3805,7 +3805,7 @@ Dust mephits are commonly found on the Plane of Air. These mephits are irritatin
 - **Ability**: Str 6 Dex 1 Con 7 Int 3 Wis 2 Cha 3
 - **Hit Points**: 228,  **Defense:** 27,  **Initiative:** +3
 - **Movement**: 12 m, fly 18 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +18, Reflex +12, Will +13
+- **Saving Throws**: Fortitude +18, Reflex +12, Will +13
 - **Damage Imm.**: Fire
 - **Senses**: Darkvision 36 m
 - **Languages**: Ignan
@@ -3851,7 +3851,7 @@ Efreet have few allies among other Genies: they hate Djinn and attack them on si
 - **Ability**: Str 4 Dex 3 Con 4 Int 2 Wis 2 Cha 4
 - **Hit Points**: 240,  **Defense:** 31,  **Initiative:** +3
 - **Movement**: 9 m, flight 18 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +16, Reflex +15, Will +14
+- **Saving Throws**: Fortitude +16, Reflex +15, Will +14
 - **Damage Res.**: Cold; from non-magical or non-silvered weapons
 - **Damage Imm.**: Fire, Poison
 - **Vulnerabilities**: silver, Light
@@ -4034,7 +4034,7 @@ In the nest where they dwell, there is at least one queen who commands the roach
 - **Ability**: Str 7 Dex -1 Con 6 Int 0 Wis 2 Cha 1
 - **Hit Points**: 187,  **Defense:** 23,  **Initiative:** +0
 - **Movement**: 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +15, Reflex +8, Will +11
+- **Saving Throws**: Fortitude +15, Reflex +8, Will +11
 - **Skills**: Athletics +11, Awareness +6
 - **Languages**: Giant
 - **Challenge**: 9 (5000 XP)
@@ -4208,7 +4208,7 @@ Flesh worms are among the most feared parasites by adventurers. They are found i
 - **Ability**: Str 6 Dex -1 Con 5 Int -1 Wis 0 Cha 1
 - **Hit Points**: 167,  **Defense:** 21,  **Initiative:** -1
 - **Movement**: 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +13, Reflex +7, Will +8
+- **Saving Throws**: Fortitude +13, Reflex +7, Will +8
 - **Skills**: Athletics +9
 - **Languages**: Giant
 - **Challenge**: 8 (3900 XP)
@@ -4251,7 +4251,7 @@ Frost giants love taking prisoners and use them both as slaves and as raw materi
 - **Ability**: Str 6 Dex 1 Con 5 Int 3 Wis 1 Cha -1
 - **Hit Points**: 205,  **Defense:** 26,  **Initiative:** +3
 - **Movement**: 9 m, burrow 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +15, Reflex +11, Will +11
+- **Saving Throws**: Fortitude +15, Reflex +11, Will +11
 - **Proficiencies**: Perception +10
 - **Senses**: Darkvision 18 m, tremorsense 18 m
 - **Challenge**: 10 (5900 XP)
@@ -4357,7 +4357,7 @@ They have no qualms about sending Gablins to slaughter or killing anything that 
 - **Ability**: Str 5 Dex 2 Con 3 Int 2 Wis 3 Cha 3
 - **Hit Points**: 126,  **Defense:** 22,  **Initiative:** +2
 - **Movement**: 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +9, Reflex +8, Will +9
+- **Saving Throws**: Fortitude +9, Reflex +8, Will +9
 - **Senses**: Darkvision 18 m
 - **Languages**: Common, Abyssal
 - **Challenge**: 6 (2300 XP)
@@ -4658,7 +4658,7 @@ The original objects are left behind, just like the ghost's physical remains. If
 - **Ability**: Str 1 Dex 2 Con 0 Int -2 Wis 0 Cha -2
 - **Hit Points**: 33,  **Defense:** 15,  **Initiative:** +2
 - **Movement**: 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +3, Reflex +3, Will +3
+- **Saving Throws**: Fortitude +3, Reflex +3, Will +3
 - **Damage Imm.**: Poison
 - **Immunities**: charmed, fatigued
 - **Senses**: Darkvision 18 m
@@ -4836,7 +4836,7 @@ Disgusting, nauseating, and hungry: these are the only words that appropriately 
 - **Ability**: Str 5 Dex 2 Con 5 Int 4 Wis 3 Cha 3
 - **Hit Points**: 186,  **Defense:** 26,  **Initiative:** +4
 - **Movement**: 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +14, Reflex +11, Will +12
+- **Saving Throws**: Fortitude +14, Reflex +11, Will +12
 - **Damage Resistance**: Cold, Lightning, Fire; from non-magical weapons
 - **Damage Immunity**: Poison
 - **Vulnerability**: cold iron, Light
@@ -5300,7 +5300,7 @@ Grimlocks are blind and savage human-like creatures that inhabit the realm of th
 - **Ability**: Str 4 Dex 4 Con 3 Int 3 Wis 4 Cha 4
 - **Hit Points**: 201,  **Defense:** 29,  **Initiative:** +4
 - **Movement**: 40 ft
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +13, Reflex +14, Will +14
+- **Saving Throws**: Fortitude +13, Reflex +14, Will +14
 - **Damage Imm.**: Poison
 - **Condition Imm.**: charmed
 - **Senses**: Darkvision 60 ft
@@ -5353,7 +5353,7 @@ While some guardian nagas adhere to exotic practices of ancient or forgotten dei
 - **Ability**: Str 4 Dex 2 Con 3 Int 4 Wis 4 Cha 4
 - **Hit Points**: 219,  **Defense:** 28,  **Initiative:** +4
 - **Movement**: 40 ft, fly 60 ft
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +14, Reflex +13, Will +15
+- **Saving Throws**: Fortitude +14, Reflex +13, Will +15
 - **Skills**: Arcana +14, Religion +9, History +14
 - **Dmg. Res.**: from non-magical weapons
 - **Immunities**: charmed, frightened
@@ -5703,7 +5703,7 @@ Hobgoblins despise magic and distrust wizards. Their shamans, feared and respect
 - **Ability**: Str 6 Dex 3 Con 5 Int 1 Wis 3 Cha 3
 - **Hit Points**: 224,  **Defense:** 29,  **Initiative:** +3
 - **Movement**: 6 m, flight 18 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +16, Reflex +14, Will +14
+- **Saving Throws**: Fortitude +16, Reflex +14, Will +14
 - **Damage Res.**: Cold;
 - **Damage Imm.**: Fire, Poison, weapons +1
 - **Vulnerabilities**: silver, Light
@@ -5795,7 +5795,7 @@ Hungry Coins made of Gold or Platinum are usually sturdier and even hungrier. Le
 - **Ability**: Str 5 Dex 1 Con 5 Int -4 Wis 0 Cha -2
 - **Hit Points**: 167,  **Defense:** 23,  **Initiative:** +1
 - **Movement**: 9 m, swim 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +13, Reflex +9, Will +8
+- **Saving Throws**: Fortitude +13, Reflex +9, Will +8
 - **Skills**: Awareness +6
 - **Senses**: Darkvision 18 m
 - **Challenge**: 8 (3900 XP)
@@ -5836,7 +5836,7 @@ The hydra is a multi-headed dragon, but stupid and with major digestive problems
 - **Ability**: Str 5 Dex 2 Con 4 Int 4 Wis 2 Cha 4
 - **Hit Points**: 278,  **Defense:** 32,  **Initiative:** +4
 - **Movement**: 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +18, Reflex +16, Will +16
+- **Saving Throws**: Fortitude +18, Reflex +16, Will +16
 - **Damage Imm.**: Cold, Fire, Poison, weapons +1
 - **Vulnerabilities**: silver, Light
 - **Senses**: Blindsight 18 m, Darkvision 36 m
@@ -6009,7 +6009,7 @@ Unlike other devils, imps are often found free and alone on the Material Plane, 
 - **Ability**: Str 3 Dex 4 Con 2 Int 0 Wis 2 Cha 0
 - **Hit Points**: 125,  **Defense:** 24,  **Initiative:** +4
 - **Movement**: 15 m, flight 15 m, Hover
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +8, Reflex +10, Will +8
+- **Saving Throws**: Fortitude +8, Reflex +10, Will +8
 - **Skills**: Stealth +10, Awareness +8
 - **Damage Res.**: non-magical weapons
 - **Damage Imm.**: Poison
@@ -6054,7 +6054,7 @@ Due to continuous summonings, many invisible stalkers are adverse to the inhabit
 - **Ability**: Str 7 Dex -1 Con 5 Int -4 Wis 0 Cha -5
 - **Hit Points**: 319,  **Defense:** 32,  **Initiative:** -1
 - **Movement**: 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +21, Reflex +15, Will +16
+- **Saving Throws**: Fortitude +21, Reflex +15, Will +16
 - **Damage Imm.**: Fire, Poison
 - **Immunities**: charmed, paralyzed, petrified, fatigued, frightened
 - **Senses**: Darkvision 36 m
@@ -6149,7 +6149,7 @@ Kobolds have a weakness for silver but, being terrible miners, they prefer to pr
 - **Ability**: Str 10 Dex 0 Con 7 Int 6 Wis 4 Cha 5
 - **Hit Points**: 461,  **Defense:** 42,  **Initiative:** +6
 - **Movement**: 6 m, swim 18 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +30, Reflex +23, Will +27
+- **Saving Throws**: Fortitude +30, Reflex +23, Will +27
 - **Damage Imm.**: Electricity, +1 weapons
 - **Immunities**: paralyzed, frightened
 - **Senses**: truesight 36 m
@@ -6291,7 +6291,7 @@ Greater devils can recognize the most corrupted lemures and transform them into 
 - **Ability**: Str 0 Dex 3 Con 3 Int 5 Wis 2 Cha 3
 - **Hit Points**: 405,  **Defense:** 43,  **Initiative:** +5
 - **Movement**: 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +24, Reflex +24, Will +23
+- **Saving Throws**: Fortitude +24, Reflex +24, Will +23
 - **Damage Res.**: Cold, Lightning, Necrotic
 - **Damage Imm.**: Poison; non-magical weapons
 - **Immunities**: charmed, paralyzed, fatigued, frightened, bleeding
@@ -6585,7 +6585,7 @@ Although manticores are similar to magical creations, they have long been counte
 - **Ability**: Str 4 Dex 5 Con 5 Int 4 Wis 3 Cha 5
 - **Hit Points**: 319,  **Defense:** 38,  **Initiative:** +5
 - **Movement**: 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +21, Reflex +21, Will +19
+- **Saving Throws**: Fortitude +21, Reflex +21, Will +19
 - **Damage Resistance**: Cold, Lightning, Fire
 - **Damage Immunity**: Poison, +1 weapons
 - **Vulnerability**: cold iron, Light
@@ -6685,7 +6685,7 @@ All medusas are female. Rarely, a medusa decides to take a male humanoid as a co
 - **Ability**: Str -1 Dex 4 Con 0 Int 6 Wis 1 Cha 10
 - **Hit Points**: 15,  **Defense:** 16,  **Initiative:** +6
 - **Movement**: 6 m, fly 18 m, hover
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +30, Reflex +34, Will +30
+- **Saving Throws**: Fortitude +30, Reflex +34, Will +30
 - **Skills**: all +20
 - **Immunities**: to damage from weapons with magical bonus less than +6
 - **Immunities**: to any effect, damage, condition La Topi doesn't like
@@ -6835,7 +6835,7 @@ Minotaurs are straightforward fighters, using their horns to horribly gore nearb
 - **Ability**: Str 4 Dex 0 Con 3 Int 0 Wis 4 Cha 3
 - **Hit Points**: 294,  **Defense:** 32,  **Initiative:** +0
 - **Movement**: 20 ft
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +18, Reflex +15, Will +19
+- **Saving Throws**: Fortitude +18, Reflex +15, Will +19
 - **Skills**: Religion +5, History +5
 - **Damage Imm.**: from Void, Poison; +1 weapons
 - **Condition Imm.**: charmed, paralyzed, exhausted, frightened
@@ -6911,7 +6911,7 @@ Many cultures practice the sacred art of mummification, though the sinister magi
 - **Ability**: Str 5 Dex 0 Con 6 Int 4 Wis 1 Cha 2
 - **Hit Points**: 264,  **Defense:** 29,  **Initiative:** +4
 - **Movement**: 6 m, flight 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +19, Reflex +13, Will +14
+- **Saving Throws**: Fortitude +19, Reflex +13, Will +14
 - **Damage Resistance**: Cold, Lightning, Fire; from non-magical weapons
 - **Damage Immunity**: Poison
 - **Vulnerability**: cold iron, Light
@@ -7247,7 +7247,7 @@ While the common saying is that orcs were created by Cattalm to destroy and brin
 - **Ability**: Str 8 Dex 2 Con 7 Int 5 Wis 5 Cha 7
 - **Hit Points**: 519,  **Defense:** 48,  **Initiative:** +5
 - **Movement**: 15 meters, fly 15 meters
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +33, Reflex +28, Will +31
+- **Saving Throws**: Fortitude +33, Reflex +28, Will +31
 - **Skills**: all +13
 - **Damage Res.**: Cold, Electricity, Fire
 - **Damage Imm.**: Void, Poison; weapons +2
@@ -7396,7 +7396,7 @@ This Owlbear is present in arctic regions or snowy mountains. Unlike the normal 
 - **Ability**: Str 0 Dex 1 Con 2 Int 3 Wis 2 Cha 2
 - **Hit Points**: 235,  **Defense:** 29,  **Initiative:** +3
 - **Movement**: 1 m, flight 10 meters, hover
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +14, Reflex +13, Will +14
+- **Saving Throws**: Fortitude +14, Reflex +13, Will +14
 - **Senses**: Darkvision 36 m, truesight 18m
 - **Languages**: telepathy 50 m
 - **Challenge**: 12 (8400 XP)
@@ -7490,7 +7490,7 @@ Pegasi and Unicorns were saved from Calicante's fury towards *horses* only by Lj
 - **Ability**: Str 8 Dex 6 Con 5 Int 5 Wis 6 Cha 6
 - **Hit Points**: 300,  **Defense:** 38,  **Initiative:** +6
 - **Movement**: 9 m, fly 27 m (good)
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +20, Reflex +21, Will +21
+- **Saving Throws**: Fortitude +20, Reflex +21, Will +21
 - **Damage Imm.**: Fire, Light, Poison, +1 weapons
 - **Immunities**: grappled, restrained, paralyzed, petrified, prone, unconscious, fatigued, bleeding
 - **Senses**: Darkvision 18 m, Twilight Vision 18 m
@@ -7548,7 +7548,7 @@ Legend says that phoenixes are generated when a Knight of Sumkjir or a Disciple 
 - **Ability**: Str 8 Dex 2 Con 7 Int 6 Wis 4 Cha 7
 - **Hit Points**: 403,  **Defense:** 40,  **Initiative:** +6
 - **Movement**: 9 m, flight 18 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +27, Reflex +22, Will +24
+- **Saving Throws**: Fortitude +27, Reflex +22, Will +24
 - **Damage Res.**: Cold;
 - **Damage Imm.**: Fire, Poison, weapons +2
 - **Vulnerabilities**: Light
@@ -7606,7 +7606,7 @@ Pit fiends gather armies, transforming lemures into true devils and aim to conqu
 - **Ability**: Str 7 Dex 5 Con 7 Int 4 Wis 6 Cha 7
 - **Hit Points**: 325,  **Defense:** 38,  **Initiative:** +5
 - **Movement**: 12 m, fly 36 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +23, Reflex +21, Will +22
+- **Saving Throws**: Fortitude +23, Reflex +21, Will +22
 - **Skills**: Awareness +13
 - **Damage Res.**: Light;
 - **Immunities**: charmed, exhausted, frightened, +1 weapons
@@ -7724,7 +7724,7 @@ Upon reaching adulthood, a pseudodragon's body is 30 centimeters long with a 60-
 - **Ability**: Str 9 Dex -2 Con 6 Int -5 Wis -1 Cha -3
 - **Hit Points**: 303,  **Defense:** 30,  **Initiative:** -2
 - **Movement**: 15 m, burrow 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +21, Reflex +13, Will +14
+- **Saving Throws**: Fortitude +21, Reflex +13, Will +14
 - **Senses**: Blindsight 9 m, tremorsense 18 m
 - **Challenge**: 15 (13000 XP)
 
@@ -7807,7 +7807,7 @@ Newly created quasits come to life directly in the Material Plane, where they be
 - **Ability**: Str 2 Dex 3 Con 4 Int 1 Wis 3 Cha 5
 - **Hit Points**: 259,  **Defense:** 32,  **Initiative:** +3
 - **Movement**: 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +17, Reflex +16, Will +16
+- **Saving Throws**: Fortitude +17, Reflex +16, Will +16
 - **Skills**: Deception +10, Sense Emotions +8
 - **Damage Imm.**: bludgeoning, +1 weapons
 - **Senses**: Darkvision 18 m
@@ -7879,7 +7879,7 @@ See Ancient Red Dragon Description.
 - **Ability**: Str 7 Dex 1 Con 5 Int -3 Wis 0 Cha -3
 - **Hit Points**: 224,  **Defense:** 27,  **Initiative:** +1
 - **Movement**: 30 ft, burrow 20 ft
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +16, Reflex +12, Will +11
+- **Saving Throws**: Fortitude +16, Reflex +12, Will +11
 - **Senses**: Darkvision 60 ft, tremorsense 60 ft
 - **Challenge**: 11 (7200 XP)
 
@@ -8437,7 +8437,7 @@ Skeletons are animated bones of the dead, brought to unlife by sacrilegious magi
 - **Ability**: Str 8 Dex 6 Con 8 Int 7 Wis 7 Cha 10
 - **Hit Points**: 426,  **Defense:** 46,  **Initiative:** +7
 - **Movement**: 15 m, fly 45 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +29, Reflex +27, Will +28
+- **Saving Throws**: Fortitude +29, Reflex +27, Will +28
 - **Skills**: Awareness +16
 - **Damage Res.**: Light; Fire, Cold, Electricity
 - **Immunities**: charmed, poisoned, exhausted, frightened, +2 weapons
@@ -8587,7 +8587,7 @@ Most spined devils are over 2.1 meters tall and weigh 150 kg, although their lea
 - **Ability**: Str 4 Dex 3 Con 2 Int 3 Wis 2 Cha 3
 - **Hit Points**: 162,  **Defense:** 25,  **Initiative:** +3
 - **Movement**: 40 ft
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +10, Reflex +11, Will +10
+- **Saving Throws**: Fortitude +10, Reflex +11, Will +10
 - **Damage Imm.**: Poison
 - **Condition Imm.**: charmed
 - **Senses**: Darkvision 60 ft
@@ -8719,7 +8719,7 @@ Stirges are usually about 12 inches long, with a wingspan of about twice that, a
 - **Ability**: Str 6 Dex 2 Con 5 Int 0 Wis 1 Cha -1
 - **Hit Points**: 148,  **Defense:** 23,  **Initiative:** +2
 - **Movement**: 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +12, Reflex +9, Will +8
+- **Saving Throws**: Fortitude +12, Reflex +9, Will +8
 - **Skills**: Athletics +12
 - **Senses**: Darkvision 18 m
 - **Languages**: Giant
@@ -8767,7 +8767,7 @@ Older stone giants tend to move away from the tribe for long periods, to live in
 - **Ability**: Str 6 Dex -1 Con 5 Int -4 Wis 0 Cha -5
 - **Hit Points**: 205,  **Defense:** 24,  **Initiative:** -1
 - **Movement**: 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +15, Reflex +9, Will +10
+- **Saving Throws**: Fortitude +15, Reflex +9, Will +10
 - **Damage Imm.**: Poison
 - **Immunities**: charmed, paralyzed, petrified, fatigued, frightened
 - **Senses**: Darkvision 36 m
@@ -8817,7 +8817,7 @@ The body of a stone golem is carved from a single block of hard stone, such as g
 - **Ability**: Str 9 Dex 2 Con 5 Int 3 Wis 4 Cha 4
 - **Hit Points**: 262,  **Defense:** 31,  **Initiative:** +3
 - **Movement**: 15 m, swim 15 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +18, Reflex +15, Will +17
+- **Saving Throws**: Fortitude +18, Reflex +15, Will +17
 - **Skills**: Arcana +8, Athletics +14, History +8
 - **Damage Res.**: Cold
 - **Damage Imm.**: Lightning, Thunder
@@ -8912,7 +8912,7 @@ Among the demonic hordes, a succubus can often reach very high levels of power, 
 - **Ability**: Str 10 Dex 0 Con 10 Int -2 Wis 0 Cha 0
 - **Hit Points**: 615,  **Defense:** 52,  **Initiative:** +0
 - **Movement**: 80 ft
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +40, Reflex +30, Will +30
+- **Saving Throws**: Fortitude +40, Reflex +30, Will +30
 - **Dmg. Imm.**: Fire, Poison, Electricity; +2 weapons
 - **Immunities**: charmed, paralyzed, frightened, fatigued
 - **Senses**: Blindsight 120 ft
@@ -9020,7 +9020,7 @@ The origins of the Tentacled Crawler Worms are rather speculative; some hypothes
 - **Ability**: Str 6 Dex -1 Con 5 Int 1 Wis 3 Cha 1
 - **Hit Points**: 186,  **Defense:** 23,  **Initiative:** +1
 - **Movement**: 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +14, Reflex +8, Will +12
+- **Saving Throws**: Fortitude +14, Reflex +8, Will +12
 - **Damage Res.**: bludgeoning, piercing
 - **Languages**: Common, Druidic, Elvish, Sylvan
 - **Challenge**: 9 (5000 XP)
@@ -9139,7 +9139,7 @@ It is universally known that trolls can naturally mutate, temporarily acquiring 
 - **Ability**: Str 7 Dex 0 Con 4 Int -4 Wis 1 Cha -1
 - **Hit Points**: 165,  **Defense:** 22,  **Initiative:** +0
 - **Movement**: 15 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +12, Reflex +8, Will +9
+- **Saving Throws**: Fortitude +12, Reflex +8, Will +9
 - **Challenge**: 8 (3900 XP)
 
 **Actions*Multiattack.*** The tyrannosaurus makes two attacks: one with its bite and one with its tail. It cannot make both attacks against the same target.
@@ -9176,7 +9176,7 @@ The tyrannosaurus is a primary predator that measures 12 meters in length and we
 - **Ability**: Str 10 Dex 0 Con 10 Int 8 Wis 8 Cha 9
 - **Hit Points**: 615,  **Defense:** 52,  **Initiative:** +8
 - **Movement**: 65 feet, fly 65 feet
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +40, Reflex +30, Will +38
+- **Saving Throws**: Fortitude +40, Reflex +30, Will +38
 - **Skills**: all +18
 - **Damage Imm.**: Cold, Electricity, Fire, Acid, Poison, Sound, +3 weapons
 - **Immune**: charmed, paralyzed, fatigued, frightened
@@ -9309,7 +9309,7 @@ The unicorn's horn is the source of its magical powers, and evil creatures place
 - **Ability**: Str 4 Dex 4 Con 4 Int 3 Wis 2 Cha 4
 - **Hit Points**: 259,  **Defense:** 33,  **Initiative:** +4
 - **Movement**: 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +17, Reflex +17, Will +15
+- **Saving Throws**: Fortitude +17, Reflex +17, Will +15
 - **Skills**: Stealth +9, Awareness +17
 - **Damage Imm.**: from Void; Poison, from non-magical weapons
 - **Condition Imm.**: charmed, deafened, bleeding
@@ -10232,7 +10232,7 @@ Organization: Solitary
 - **Ability**: Str 5 Dex 0 Con 4 Int 2 Wis 1 Cha 3
 - **Hit Points**: 165,  **Defense:** 22,  **Initiative:** +2
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +12, Reflex +8, Will +9
+- **Saving Throws**: Fortitude +12, Reflex +8, Will +9
 - **Skills**: Stealth +3, Sense Motive +4, Awareness +7
 - **Dmg. Imm.**: Lightning
 - **Senses**: Darkvision 36 m, Blindsight 9 m
@@ -10337,7 +10337,7 @@ Organization: Solitary
 - **Ability**: Str 6 Dex 2 Con 5 Int 3 Wis 1 Cha 5
 - **Hit Points**: 205,  **Defense:** 27,  **Initiative:** +3
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +15, Reflex +12, Will +11
+- **Saving Throws**: Fortitude +15, Reflex +12, Will +11
 - **Skills**: Stealth +6, Sense Motive +5, Awareness +9, Deception +9
 - **Dmg. Imm.**: Fire
 - **Senses**: Darkvision 36 m, Blindsight 9 m
@@ -10391,7 +10391,7 @@ Organization: Solitary
 - **Ability**: Str 4 Dex 1 Con 3 Int 3 Wis 1 Cha 2
 - **Hit Points**: 163,  **Defense:** 23,  **Initiative:** +3
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +11, Reflex +9, Will +9
+- **Saving Throws**: Fortitude +11, Reflex +9, Will +9
 - **Skills**: Stealth +4, Deception +5, Awareness +7
 - **Damage Imm.**: Poison
 - **Senses**: Darkvision 36 m, Blindsight 9 m
@@ -10441,7 +10441,7 @@ Organization: Solitary
 - **Ability**: Str 6 Dex 0 Con 5 Int 2 Wis 0 Cha 4
 - **Hit Points**: 205,  **Defense:** 25,  **Initiative:** +2
 - **Movement**: 12 m, climb 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +15, Reflex +10, Will +10
+- **Saving Throws**: Fortitude +15, Reflex +10, Will +10
 - **Skills**: Stealth +4, Awareness +8
 - **Damage Imm.**: Fire
 - **Senses**: Darkvision 36 m, Blindsight 9 m
@@ -10489,7 +10489,7 @@ Organization: Solitary
 - **Ability**: Str 6 Dex 0 Con 5 Int 2 Wis 0 Cha 4
 - **Hit Points**: 186,  **Defense:** 24,  **Initiative:** +2
 - **Movement**: 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +14, Reflex +9, Will +9
+- **Saving Throws**: Fortitude +14, Reflex +9, Will +9
 - **Skills**: Arcana +6, Stealth +4, Awareness +8, History +6
 - **Dmg. Imm.**: Cold
 - **Senses**: Darkvision 36 m, Blindsight 9 m
@@ -12411,7 +12411,7 @@ level 5 (1 slot): *Cone of Cold*
 - **Ability**: Str 0 Dex 2 Con 1 Int 5 Wis 2 Cha 3
 - **Hit Points**: 233,  **Defense:** 30,  **Initiative:** +5
 - **Skills**: Arcana +13, History +13
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +13, Reflex +14, Will +14
+- **Saving Throws**: Fortitude +13, Reflex +14, Will +14
 - **Movement**: 9 m
 - **Languages**: six languages of your choice
 - **Challenge**: 12 (8400 XP)
