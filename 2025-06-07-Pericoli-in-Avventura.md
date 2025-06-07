@@ -209,6 +209,7 @@ Usare la tabella DC dei Tiri Salvezza e Bonus di Attacco delle Trappole e la tab
 **Tabella: Gravità del Danno per Livello**
 
 | Livello PG | Minima | Pericolosa | Mortale |
+|---|---|---|---|
 | 1°-4° | 1d10 | 2d10 | 4d10 |
 | 5°-10° | 2d10 | 4d10 | 10d10 |
 | 11°-16° | 4d10 | 10d10 | 18d10 |

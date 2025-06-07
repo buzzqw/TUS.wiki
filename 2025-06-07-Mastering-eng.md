@@ -57,6 +57,7 @@ Whenever the character or the group:
 **Table: Experience Points per Level**
 
 | **Level** | **XP** | **Level** | **XP** |
+|---|---|---|---|
 | 1 | 0 | 11 | 300000 |
 | 2 | 2000 | 12 | 390000 |
 | 3 | 8000 | 13 | 490000 |
@@ -122,7 +123,6 @@ Note that this reference guide to creating an encounter assumes a group of four 
 
 **Table: Determining Encounters**
 
-{@{}ll@ % @{} removes extra padding
 
 | **difficulty** | **Challenge Rating** |
 | --- | --- |
@@ -251,7 +251,8 @@ Characters advance in level by defeating monsters, overcoming challenges, having
 
 **Table: Character Wealth by Level**
 
-| **Level** | **Wealth (gp)** | **Level** | **Wealth (gp)** |
+| Level | Wealth (gp) | Level | Wealth (gp) |
+|---|---|---|---|
 | 1 | 100 | 11 | 13900 |
 | 2 | 160 | 12 | 19900 |
 | 3 | 220 | 13 | 25900 |

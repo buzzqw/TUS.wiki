@@ -27,7 +27,7 @@ Only in non-combat situations does running triple movement, i.e., when using Loc
 This table shows the base values of land movement in non-combat situations.
 
 | **Movement type** | **Movement** |  | |
-| --- | --- | --- |
+| --- | --- | --- |---|
 |  | **6m** | **9m** | **12m** |
 | **Movement (Tactical)** |  |  | |
 | Walking | 6m | 9m | 12m |
@@ -246,6 +246,7 @@ The **Table: CdC transported based on size** shows the Load Capacity based on si
 **Table: transport modifiers for creatures with multiple legs**
 
 | **Creature Legs** | **CdC** |
+|---|---|
 | 4 legs | x2 |
 | 6 legs | x2.5 |
 | 8 legs | x3 |

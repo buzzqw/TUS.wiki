@@ -103,7 +103,7 @@ Per *trovare* gli ingredienti per preparare le **pozioni naturali** è necessari
 
 **Tabella: Veleni. (costo in Monete d'Oro)**
 
-{1\textwidth}{mlllmc}
+
 	
 
 | **Nome Veleno** | **Uso** | **Ins.** | **TS** | **Effetto (danno)** | **Costo** |
@@ -143,9 +143,6 @@ I punti caratteristica persi si recuperano al ritmo di 1 al giorno se non perman
 
 **Tabella: Pozioni Naturali (costo in monete d'oro)**
 
-{1\textwidth}{
-		>{\raggedright}p
-		>{}p
 		>{}p
 		>{}p
 		>{\raggedright}X
@@ -275,8 +272,7 @@ I punti caratteristica persi si recuperano al ritmo di 1 al giorno se non perman
 
 **Miscela 31**: un insieme studiato di droghe per i saurovalli. Terminato l'effetto la creatura deve fare un Tiro Salvezza su Tempra DC 23 o cadere svenuto per 12 ore.
 
-**Muschio Argentato**: molto simile, per un non esperto, al Muschio Bianco. Si
- raccolgono le bacche.
+**Muschio Argentato**: molto simile, per un non esperto, al Muschio Bianco. Si raccolgono le bacche.
 
 **Nazamuse**: Creato con tecniche avanzate dai Devoti di Atherim.
 

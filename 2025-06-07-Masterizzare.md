@@ -57,6 +57,7 @@ Ogni qual volta il personaggio od il gruppo:
 **Tabella: Punti Esperienza per Livello**
 
 | **Livello** | **PX** | **Livello** | **PX** |
+|---|---|---|---|
 | 1 | 0 | 11 | 300000 |
 | 2 | 2000 | 12 | 390000 |
 | 3 | 8000 | 13 | 490000 |
@@ -122,7 +123,6 @@ Si noti che questa guida di riferimento alla creazione di un incontro presuppone
 
 **Tabella: Determinare gli Incontri**
 
-{@{}ll@ % @{} removes extra padding
 
 | **difficoltà** | **Grado di Sfida** |
 | --- | --- |
@@ -252,6 +252,7 @@ I personaggi avanzano di livello sconfiggendo mostri, superando sfide, divertend
 **Tabella: Ricchezza dei Personaggi per Livello**
 
 | **Livello** | **Ricchezza (mo)** | **Livello** | **Ricchezza (mo)** |
+|---|---|---|---|
 | 1 | 100 | 11 | 13900 |
 | 2 | 160 | 12 | 19900 |
 | 3 | 220 | 13 | 25900 |

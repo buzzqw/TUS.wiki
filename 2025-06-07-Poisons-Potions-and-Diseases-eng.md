@@ -142,14 +142,7 @@ Lost ability score points are recovered at a rate of 1 per day if not permanent 
 
 **Table: Natural Potions (cost in gold coins)**
 
-{1\textwidth}{
-		>{\raggedright}p
-		>{}p
-		>{}p
-		>{}p
 		>{\raggedright}X
-		>{}p
-		>{}p
 
 | **Name** | **Use** | **Ons.** | **DC** | **Effect** | **Rar.** | **Cost** |
 | --- | --- | --- | --- | --- | --- | --- |

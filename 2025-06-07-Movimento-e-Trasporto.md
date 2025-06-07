@@ -27,7 +27,7 @@ Solo in situazioni di non combattimento la corsa triplica il movimento, ovvero q
 Questa tabella mostra i valori base di movimento a terra in situazioni di non combattimento.
 
 | **Tipo di movimento** | **Movimento** |  | |
-| --- | --- | --- |
+| --- | --- | --- |---|
 |  | **6m** | **9m** | **12m** |
 | **Movimento (Tattico)** |  |  | |
 | Camminare | 6m | 9m | 12m |
@@ -244,6 +244,7 @@ Nella **Tabella: CdC trasportato in base alla taglia** viene riportata la Capaci
 **Tabella: modificatori trasporto per creature con più zampe**
 
 | **Zampe Creatura** | **CdC** |
+|---|---|
 | 4 zampe | x2 |
 | 6 zampe | x2.5 |
 | 8 zampe | x3 |

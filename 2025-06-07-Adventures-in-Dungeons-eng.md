@@ -115,7 +115,7 @@ Sometimes brick walls (stones stacked one on top of another and held together wi
 
 **Table: Digging a tunnel**
 
-| **Miner** | **Material to Dig (1 minute)** |  | |
+| **Miner** | **Material to Dig (1 minute)** |  |
 | --- | --- | --- |
 | **Earth** | **SoftStone** | **Hard Stone** |
 | Human | 50 cm | 15 cm | 7 cm |

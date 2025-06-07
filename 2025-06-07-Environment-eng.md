@@ -232,6 +232,7 @@ Sometimes weather can play an important role during an adventure. The Table: Ran
 **Table: Random Weather**
 
 | **d\%** | **Weather** | **Cold Climate** | **Temperate Climate {***} | **Desert** |
+|---|---|---|---|---|
 | 01-70 | Normal | Cold, calm | Normal for the season {*}{*} | Hot, calm |
 | 71-80 | Abnormal | Heat Wave (01-30) / Cold Snap (31-100) | Heat Wave (01-50) - Cold Snap (51-100) | Hot, windy |
 | 81-90 | Inclement | Precipitation (snow) | Precipitation normal for the season | Hot, windy |
