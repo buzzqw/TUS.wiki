@@ -230,6 +230,6 @@ Whenever the Attack Roll is a critical failure, there has been a problem with th
 
 ---
 
-**[➡️ Next section](2025-06-10-Equipment-Armor-and-Shields-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Equipment-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Equipment-Armor-and-Shields-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 24 of 50*

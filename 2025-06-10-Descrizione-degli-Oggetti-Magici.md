@@ -3203,6 +3203,6 @@ questi **zoccoli** di ferro si trovano in set da quattro. Quando tutti e quattro
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Regole-su-Oggetti-Magici)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Generazione-casuale-dei-Tesori) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Regole-su-Oggetti-Magici)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 37 di 50*

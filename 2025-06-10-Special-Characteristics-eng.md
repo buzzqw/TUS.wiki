@@ -68,6 +68,6 @@ The range of the ability is specified in the descriptive text of the creature.
 
 ---
 
-**[➡️ Next section](2025-06-10-Ability-Scores-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Races-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Ability-Scores-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 3 of 50*

@@ -102,6 +102,6 @@ Creature di Taglia superiore o inferiore a quella Media hanno bonus o penalità 
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Ambiente)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Merci-e-Servizi) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Ambiente)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 27 di 50*

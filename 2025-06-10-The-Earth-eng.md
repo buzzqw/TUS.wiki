@@ -291,6 +291,6 @@ Traces of these past cycles can be found in the countless and otherwise unjustif
 
 ---
 
-**[➡️ Next section](2025-06-10-OBSS-Monster-Manual-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Lycanthropy-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-OBSS-Monster-Manual-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 42 of 50*

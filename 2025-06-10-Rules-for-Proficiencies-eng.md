@@ -380,6 +380,6 @@ You need to be smarter and wiser. Checks can often be avoided or approached with
 
 ---
 
-**[➡️ Next section](2025-06-10-Social-Combat-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Building-the-Character-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Social-Combat-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 11 of 50*

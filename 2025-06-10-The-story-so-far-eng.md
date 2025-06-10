@@ -193,6 +193,6 @@ In the Manual, you will find different types of boxes, each has a precise meanin
 
 ---
 
-**[➡️ Next section](2025-06-10-Races-eng)**
+**Navigazione: [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Races-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 1 of 50*

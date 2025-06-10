@@ -191,6 +191,6 @@ When determining the price of an invented magic item, many factors must be consi
 
 ---
 
-**[➡️ Next section](2025-06-10-Cursed-Items-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Rules-on-Magic-Items-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Cursed-Items-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 39 of 50*

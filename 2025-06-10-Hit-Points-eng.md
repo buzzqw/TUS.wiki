@@ -28,6 +28,6 @@ A weapon or effect that causes non-lethal damage means it causes temporary wound
 
 ---
 
-**[➡️ Next section](2025-06-10-Fate-Points-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Ability-Scores-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Fate-Points-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 5 of 50*

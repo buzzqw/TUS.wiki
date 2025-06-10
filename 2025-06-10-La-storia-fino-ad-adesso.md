@@ -209,6 +209,6 @@ Nel Manuale troverete diverse tipologie di box, ognuno ha un significato preciso
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Razze)**
+**Navigazione: [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Razze)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 1 di 50*

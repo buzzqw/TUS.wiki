@@ -297,6 +297,6 @@ Hovering (**Hover**) is the ability that allows one to remain floating in the ai
 
 ---
 
-**[➡️ Next section](2025-06-10-Mastering-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Poisons-Potions-and-Diseases-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Mastering-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 33 of 50*

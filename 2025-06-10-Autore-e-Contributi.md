@@ -6,6 +6,6 @@
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Materiale-per-giocare)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-I-Mostri-Parte-2) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Materiale-per-giocare)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 46 di 50*

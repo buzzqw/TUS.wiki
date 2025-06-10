@@ -438,6 +438,6 @@ Even in the best already well-established group, it's always good to remember an
 
 ---
 
-**[➡️ Next section](2025-06-10-Treasures-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Movement-and-Transport-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Treasures-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 34 of 50*

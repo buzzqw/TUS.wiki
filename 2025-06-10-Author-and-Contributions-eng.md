@@ -6,6 +6,6 @@
 
 ---
 
-**[➡️ Next section](2025-06-10-Material-for-playing-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-The-Monsters-Parte-2-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Material-for-playing-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 46 of 50*

@@ -379,6 +379,6 @@ Ascoltate sempre le proposte dei giocatori, anche quelle che sembrano poco sagge
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Combattimento-Sociale)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Costruiamo-il-Personaggio) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Combattimento-Sociale)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 11 di 50*

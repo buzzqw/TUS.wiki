@@ -666,6 +666,6 @@ La pelle di drago ha 10 Punti Ferita per 2,5 cm di spessore e Durezza 10. Solita
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Sfondare-ed-Entrare)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Equipaggiamento-Armature-e-Scudi) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Sfondare-ed-Entrare)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 26 di 50*

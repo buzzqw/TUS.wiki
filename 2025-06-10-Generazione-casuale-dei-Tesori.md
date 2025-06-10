@@ -491,6 +491,6 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Descrizione-degli-Oggetti-Magici)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-I-Tesori) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Descrizione-degli-Oggetti-Magici)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 36 di 50*

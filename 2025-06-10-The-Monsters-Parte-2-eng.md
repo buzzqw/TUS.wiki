@@ -4329,6 +4329,6 @@ The blue point determines the origin of the spell
 
 ---
 
-**[➡️ Next section](2025-06-10-Author-and-Contributions-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-The-Monsters-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Author-and-Contributions-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 45 of 50*

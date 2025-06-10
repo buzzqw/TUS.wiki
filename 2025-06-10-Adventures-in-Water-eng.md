@@ -54,6 +54,6 @@ See Environment Chapter for the rules on holding breath (p. ).
 
 ---
 
-**[➡️ Next section](2025-06-10-Adventures-in-Dungeons-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Environment-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Adventures-in-Dungeons-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 29 of 50*

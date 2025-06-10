@@ -389,6 +389,6 @@ Esempi di Malattie:
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Movimento-e-Trasporto)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Pericoli-in-Avventura) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Movimento-e-Trasporto)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 32 di 50*

@@ -83,6 +83,6 @@ A paralyzed character cannot take Actions or Reactions, nor speak. Melee attacks
 
 ---
 
-**[➡️ Next section](2025-06-10-Magic-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Familiar-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Magic-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 18 of 50*

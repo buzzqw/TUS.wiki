@@ -102,6 +102,6 @@ Creatures of Size larger or smaller than Medium have bonuses or penalties given 
 
 ---
 
-**[➡️ Next section](2025-06-10-Environment-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Goods-and-Services-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Environment-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 27 of 50*

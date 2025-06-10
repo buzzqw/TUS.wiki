@@ -239,6 +239,6 @@ Utilizzando 2 Azioni può concentrarsi e passare ad utilizzare i bonus derivanti
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Abilit)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Nascondigli-e-coperture) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Abilit)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 15 di 50*

@@ -83,6 +83,6 @@ Un personaggio paralizzato non può compiere Azioni o Reazioni ne parlare, gli a
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-La-Magia)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Famiglio) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-La-Magia)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 18 di 50*

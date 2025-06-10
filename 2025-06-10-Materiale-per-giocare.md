@@ -38,6 +38,6 @@ Per qualsiasi segnalazione o consiglio aprite una issue su GitHub, oppure mandat
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Ringraziamenti)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Autore-e-Contributi) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Ringraziamenti)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 47 di 50*

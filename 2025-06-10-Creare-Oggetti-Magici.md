@@ -193,6 +193,6 @@ Quando si determina il prezzo di un oggetto magico inventato bisogna considerare
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Oggetti-Maledetti)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Regole-su-Oggetti-Magici) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Oggetti-Maledetti)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 39 di 50*

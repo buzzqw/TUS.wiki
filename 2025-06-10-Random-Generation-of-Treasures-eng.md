@@ -490,6 +490,6 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 
 ---
 
-**[➡️ Next section](2025-06-10-Description-of-Magic-Items-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Treasures-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Description-of-Magic-Items-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 36 of 50*

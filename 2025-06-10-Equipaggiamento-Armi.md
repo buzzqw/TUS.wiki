@@ -230,6 +230,6 @@ Ogni qual volta il Tiro per Colpire sia un fallimento critico c'è stato un prob
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Equipaggiamento-Armature-e-Scudi)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Equipaggiamento) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Equipaggiamento-Armature-e-Scudi)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 24 di 50*

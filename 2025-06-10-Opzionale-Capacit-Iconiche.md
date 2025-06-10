@@ -78,6 +78,6 @@ Le tue prove di Sopravvivenza hanno un +2d6 di bonus. Il primo colpo che va a se
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Cosmologia)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Gli-Incantesimi) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Cosmologia)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 21 di 50*

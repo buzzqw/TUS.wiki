@@ -10,6 +10,6 @@ Before any use of OBSS or parts of it, please contact me.
 
 ---
 
-**[➡️ Next section](2025-06-10-My-Options-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Acknowledgments-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-My-Options-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 49 of 50*

@@ -380,6 +380,6 @@ Although the rotational speed of a tornado can reach 450 km/h, the cone itself m
 
 ---
 
-**[➡️ Next section](2025-06-10-Adventures-in-Water-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Breaking-In-and-Entering-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Adventures-in-Water-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 28 of 50*

@@ -96,6 +96,6 @@ Le creature invisibili non possono utilizzare gli attacchi con lo sguardo. L'inv
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Lista-Armi-per-Tipologia-Omogenea)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Combattimento-Armato) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Lista-Armi-per-Tipologia-Omogenea)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 14 di 50*

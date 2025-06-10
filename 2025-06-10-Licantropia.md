@@ -48,6 +48,6 @@ Se ferito da un mannaro deve effettuare un Tiro Salvezza come descritto dalla de
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-La-Terra)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Oggetti-Maledetti) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-La-Terra)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 41 di 50*

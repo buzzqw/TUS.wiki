@@ -50,6 +50,6 @@ Vedi Capitolo Ambiente per le regole sul trattenere il respiro .
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Avventure-nei-Dungeon)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Ambiente) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Avventure-nei-Dungeon)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 29 di 50*

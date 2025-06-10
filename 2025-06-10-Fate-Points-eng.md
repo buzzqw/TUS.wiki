@@ -28,6 +28,6 @@ The dice used by the players are then moved to another container that the Narrat
 
 ---
 
-**[➡️ Next section](2025-06-10-Traits-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Hit-Points-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Traits-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 6 of 50*

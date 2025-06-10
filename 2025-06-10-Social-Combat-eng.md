@@ -41,6 +41,6 @@ You shouldn't think that giving information is a problem; in the end, the player
 
 ---
 
-**[➡️ Next section](2025-06-10-Armed-Combat-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Rules-for-Proficiencies-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Armed-Combat-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 12 of 50*

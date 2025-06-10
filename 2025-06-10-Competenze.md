@@ -316,6 +316,6 @@ Ogni punto attribuito nella Competenze di Base o Competenza Armi o Magica permet
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Costruiamo-il-Personaggio)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Opzionale-Archetipi-del-Carattere) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Costruiamo-il-Personaggio)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 9 di 50*

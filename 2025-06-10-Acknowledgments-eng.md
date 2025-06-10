@@ -8,6 +8,6 @@ I thank the https://www.brailleinstitute.org/freefont/ for the font used. Atkins
 
 ---
 
-**[➡️ Next section](2025-06-10-License-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Material-for-playing-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-License-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 48 of 50*

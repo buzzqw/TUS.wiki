@@ -315,6 +315,6 @@ Each point attributed to Base Proficiencies or Weapon or Magic Proficiency allow
 
 ---
 
-**[➡️ Next section](2025-06-10-Building-the-Character-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Optional-Character-Archetype-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Building-the-Character-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 9 of 50*

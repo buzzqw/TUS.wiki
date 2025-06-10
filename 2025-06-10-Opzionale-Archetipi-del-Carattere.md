@@ -260,6 +260,6 @@ Questo sistema archetipico fornisce un altro livello di profondità alla creazio
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Competenze)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-I-Tratti) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Competenze)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 8 di 50*

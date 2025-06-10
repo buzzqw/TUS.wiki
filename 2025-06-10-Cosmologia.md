@@ -973,6 +973,6 @@ I Patroni sono indicati in ordine alfabetico per Tratto maggiormente caratterizz
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Equipaggiamento)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Opzionale-Capacit-Iconiche) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Equipaggiamento)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 22 di 50*

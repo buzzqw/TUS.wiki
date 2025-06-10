@@ -16,4 +16,6 @@ Al mio tavolo da gioco solitamente propongo queste Opzioni, da decidere in Sessi
 
 ---
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Licenza) | [📋 Indice](2025-06-10-OBSSv2)**
+
+*Sezione 50 di 50*

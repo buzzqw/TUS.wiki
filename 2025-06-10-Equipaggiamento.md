@@ -68,6 +68,6 @@ Consultate anche il capitolo sull'Ingombro (pag.  in Movimento e Trasporto.
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Equipaggiamento-Armi)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Cosmologia) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Equipaggiamento-Armi)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 23 di 50*

@@ -78,6 +78,6 @@ Your Survival checks have a +2d6 bonus. The first hit against an opponent automa
 
 ---
 
-**[➡️ Next section](2025-06-10-Cosmology-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-The-Spells-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Cosmology-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 21 of 50*

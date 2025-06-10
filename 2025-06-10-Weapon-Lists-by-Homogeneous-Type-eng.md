@@ -279,6 +279,6 @@ Using 2 Actions, they can concentrate and switch to using the bonuses derived fr
 
 ---
 
-**[➡️ Next section](2025-06-10-Feats-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Hiding-places-and-cover-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Feats-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 15 of 50*

@@ -388,6 +388,6 @@ Examples of Diseases:
 
 ---
 
-**[➡️ Next section](2025-06-10-Movement-and-Transport-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Adventure-Hazards-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Movement-and-Transport-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 32 of 50*

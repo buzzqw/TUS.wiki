@@ -4780,6 +4780,6 @@ Il punto blu determina l'origine dell'incantesimo
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Autore-e-Contributi)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-I-Mostri) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Autore-e-Contributi)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 45 di 50*

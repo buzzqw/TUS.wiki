@@ -48,6 +48,6 @@ If wounded by a were-creature, they must make a Saving Throw as described by the
 
 ---
 
-**[➡️ Next section](2025-06-10-The-Earth-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Cursed-Items-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-The-Earth-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 41 of 50*

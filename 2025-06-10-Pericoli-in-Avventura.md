@@ -704,6 +704,6 @@ Liberamente ispirato da \href{https://friendorfoe.com/d/Old
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Veleni-Pozioni-e-Malattie)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Avventure-nei-Dungeon) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Veleni-Pozioni-e-Malattie)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 31 di 50*

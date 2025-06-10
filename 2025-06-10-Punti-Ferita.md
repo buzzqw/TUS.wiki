@@ -28,6 +28,6 @@ Un'arma o effetto che causa danni non letali vuole dire che causa ferite tempora
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Punti-Fato)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Le-Caratteristiche) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Punti-Fato)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 5 di 50*

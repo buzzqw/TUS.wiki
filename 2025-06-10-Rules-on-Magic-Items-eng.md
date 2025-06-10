@@ -145,6 +145,6 @@ These objects will be rare and precious, almost like a dose of still-active anti
 
 ---
 
-**[➡️ Next section](2025-06-10-Creating-Magic-Items-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Description-of-Magic-Items-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Creating-Magic-Items-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 38 of 50*

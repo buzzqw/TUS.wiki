@@ -8711,6 +8711,6 @@ Organization: Solitary, colony (2-4), flock (5-8), swarm (9-14) or plague (15-40
 
 ---
 
-**[➡️ Next section](2025-06-10-The-Monsters-Parte-2-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-OBSS-Monster-Manual-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-The-Monsters-Parte-2-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 44 of 50*

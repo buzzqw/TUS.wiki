@@ -436,6 +436,6 @@ Anche nel miglior gruppo già affiatato è sempre bene ricordare e condividere q
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-I-Tesori)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Movimento-e-Trasporto) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-I-Tesori)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 34 di 50*

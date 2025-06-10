@@ -33,6 +33,6 @@ For any feedback or suggestions, please open an issue on GitHub, or send me an e
 
 ---
 
-**[➡️ Next section](2025-06-10-Acknowledgments-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Author-and-Contributions-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Acknowledgments-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 47 of 50*

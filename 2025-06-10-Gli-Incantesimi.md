@@ -6169,6 +6169,6 @@ Totale incantesimi: \theinclvnove
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Opzionale-Capacit-Iconiche)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-La-Magia) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Opzionale-Capacit-Iconiche)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 20 di 50*

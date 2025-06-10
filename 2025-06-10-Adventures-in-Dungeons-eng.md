@@ -355,6 +355,6 @@ A Reflex Saving Throw DC 14 is required or suffer 2d6 slashing damage.
 
 ---
 
-**[➡️ Next section](2025-06-10-Adventure-Hazards-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Adventures-in-Water-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Adventure-Hazards-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 30 of 50*

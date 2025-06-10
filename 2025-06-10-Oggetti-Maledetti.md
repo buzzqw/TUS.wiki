@@ -195,6 +195,6 @@ A meno che non sia indicato diversamente, gli inconvenienti rimangono attivi per
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Licantropia)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Creare-Oggetti-Magici) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Licantropia)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 40 di 50*

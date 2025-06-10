@@ -41,6 +41,6 @@ Non dovete pensare che dare l'informazione sia un problema, alla fine i giocator
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Combattimento-Armato)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Regole-per-le-Competenze) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Combattimento-Armato)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 12 di 50*

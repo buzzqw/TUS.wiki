@@ -16,4 +16,6 @@ At my gaming table, I usually propose these Options, to be decided in Session Ze
 
 ---
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+**Navigazione: [⬅️ Previous section](2025-06-10-License-eng) | [📋 Index](2025-06-10-OBSSv2-eng)**
+
+*Section 50 of 50*

@@ -5818,6 +5818,6 @@ Listed are spells in order by level and alphabetically. See Chapter Magic Item G
 
 ---
 
-**[➡️ Next section](2025-06-10-Optional-Iconic-Abilities-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Magic-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Optional-Iconic-Abilities-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 20 of 50*

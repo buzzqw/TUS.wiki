@@ -92,6 +92,6 @@ If the character is completely different from their Traits, they will not gain e
 
 ---
 
-**[➡️ Next section](2025-06-10-Optional-Character-Archetype-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Fate-Points-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Optional-Character-Archetype-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 7 of 50*

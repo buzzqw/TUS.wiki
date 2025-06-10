@@ -195,6 +195,6 @@ Unless otherwise indicated, drawbacks remain active for as long as the item rema
 
 ---
 
-**[➡️ Next section](2025-06-10-Lycanthropy-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Creating-Magic-Items-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Lycanthropy-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 40 of 50*

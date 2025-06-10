@@ -295,6 +295,6 @@ Fluttuare è la capacità che consente di rimanere fluttuante nell'aria, all'alt
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Masterizzare)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Veleni-Pozioni-e-Malattie) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Masterizzare)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 33 di 50*

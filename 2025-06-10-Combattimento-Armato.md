@@ -1004,6 +1004,6 @@ Se la cavalcatura è intelligente questa potrebbe agire e muoversi come preferis
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Nascondigli-e-coperture)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Combattimento-Sociale) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Nascondigli-e-coperture)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 13 di 50*

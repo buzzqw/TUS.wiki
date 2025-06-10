@@ -175,6 +175,6 @@ Wearing and removing armor is an operation that requires time and attention; doi
 
 ---
 
-**[➡️ Next section](2025-06-10-Goods-and-Services-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Equipment-Weapons-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Goods-and-Services-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 25 of 50*

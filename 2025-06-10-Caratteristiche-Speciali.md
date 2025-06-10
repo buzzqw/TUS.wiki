@@ -67,6 +67,6 @@ Il raggio della capacità è specificato nel testo descrittivo della creatura.
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Le-Caratteristiche)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Razze) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Le-Caratteristiche)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 3 di 50*

@@ -218,6 +218,6 @@ When the treasure is indicated by multiple letters, the creature possesses both 
 
 ---
 
-**[➡️ Next section](2025-06-10-Random-Generation-of-Treasures-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Mastering-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Random-Generation-of-Treasures-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 35 of 50*

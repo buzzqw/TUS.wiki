@@ -100,6 +100,6 @@ Invisible creatures cannot use gaze attacks. Invisibility does not affect being 
 
 ---
 
-**[➡️ Next section](2025-06-10-Weapon-Lists-by-Homogeneous-Type-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Armed-Combat-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Weapon-Lists-by-Homogeneous-Type-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 14 of 50*

@@ -138,6 +138,6 @@ I love it when a plan comes together! (Colonel John *Hannibal* Smith, A-Team)}
 
 ---
 
-**[➡️ Next section](2025-06-10-Rules-for-Proficiencies-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Skills-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Rules-for-Proficiencies-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 10 of 50*

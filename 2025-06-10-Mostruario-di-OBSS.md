@@ -462,6 +462,6 @@ Partite dai mostri con Grado di Sfida più alto e poi aggiungere mostri con GS p
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-I-Mostri)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-La-Terra) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-I-Mostri)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 43 di 50*

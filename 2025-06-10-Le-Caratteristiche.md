@@ -180,6 +180,6 @@ L'aumento di Caratteristica applica immediatamente il modificatore ai Tiri Salve
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Punti-Ferita)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Caratteristiche-Speciali) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Punti-Ferita)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 4 di 50*

@@ -262,6 +262,6 @@ This archetypal system provides another layer of depth to character creation and
 
 ---
 
-**[➡️ Next section](2025-06-10-Skills-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Traits-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Skills-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 8 of 50*

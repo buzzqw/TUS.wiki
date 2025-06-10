@@ -176,6 +176,6 @@ Indossare e togliere armature è una operazione che richiede tempo ed attenzione
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Merci-e-Servizi)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Equipaggiamento-Armi) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Merci-e-Servizi)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 25 di 50*

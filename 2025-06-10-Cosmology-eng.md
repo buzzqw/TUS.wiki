@@ -977,6 +977,6 @@ The Patrons are listed in alphabetical order by their most characteristic Trait.
 
 ---
 
-**[➡️ Next section](2025-06-10-Equipment-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Optional-Iconic-Abilities-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Equipment-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 22 of 50*

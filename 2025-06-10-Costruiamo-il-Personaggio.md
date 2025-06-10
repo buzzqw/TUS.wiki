@@ -136,6 +136,6 @@ Vado matto per i piani ben riusciti! (Colonnello John *Hannibal* Smith, A-Team)}
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Regole-per-le-Competenze)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Competenze) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Regole-per-le-Competenze)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 10 di 50*

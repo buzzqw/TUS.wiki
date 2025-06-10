@@ -8,6 +8,6 @@ Ringrazio https://www.brailleinstitute.org/freefont/ per il font usato. Atkinson
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Licenza)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Materiale-per-giocare) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Licenza)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 48 di 50*

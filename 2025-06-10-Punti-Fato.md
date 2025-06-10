@@ -28,6 +28,6 @@ I dadi usati dai giocatori vengono poi spostati in un altro contenitore che il N
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-I-Tratti)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Punti-Ferita) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-I-Tratti)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 6 di 50*

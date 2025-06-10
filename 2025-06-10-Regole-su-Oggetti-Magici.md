@@ -143,6 +143,6 @@ Questi oggetti saranno rari e preziosi, quasi come una dose di antibiotico ancor
 
 ---
 
-**[➡️ Prossima sezione](2025-06-10-Creare-Oggetti-Magici)**
+**Navigazione: [⬅️ Sezione precedente](2025-06-10-Descrizione-degli-Oggetti-Magici) | [📋 Indice](2025-06-10-OBSSv2) | [Prossima sezione ➡️](2025-06-10-Creare-Oggetti-Magici)**
 
-📋 [Torna all'indice](2025-06-10-OBSSv2)
+*Sezione 38 di 50*

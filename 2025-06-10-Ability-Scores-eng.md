@@ -184,6 +184,6 @@ The increase in Ability Score immediately applies the modifier to Saving Throws 
 
 ---
 
-**[➡️ Next section](2025-06-10-Hit-Points-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Special-Characteristics-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Hit-Points-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 4 of 50*

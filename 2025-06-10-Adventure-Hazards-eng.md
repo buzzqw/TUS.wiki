@@ -707,6 +707,6 @@ Freely inspired by \href{https://friendorfoe.com/d/Old
 
 ---
 
-**[➡️ Next section](2025-06-10-Poisons-Potions-and-Diseases-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Adventures-in-Dungeons-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Poisons-Potions-and-Diseases-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 31 of 50*

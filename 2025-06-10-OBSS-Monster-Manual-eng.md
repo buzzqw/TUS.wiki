@@ -466,6 +466,6 @@ Start with the monsters with the highest Challenge Rating and then add monsters 
 
 ---
 
-**[➡️ Next section](2025-06-10-The-Monsters-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-The-Earth-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-The-Monsters-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 43 of 50*

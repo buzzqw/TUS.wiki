@@ -68,6 +68,6 @@ Also consult the chapter on Encumbrance (pg.  in Movement and Transport.
 
 ---
 
-**[➡️ Next section](2025-06-10-Equipment-Weapons-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Cosmology-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Equipment-Weapons-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 23 of 50*

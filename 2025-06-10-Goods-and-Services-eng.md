@@ -665,6 +665,6 @@ Dragonhide has 10 Hit Points per 2.5 cm of thickness and Hardness 10. Usually dr
 
 ---
 
-**[➡️ Next section](2025-06-10-Breaking-In-and-Entering-eng)**
+**Navigazione: [⬅️ Previous section](2025-06-10-Equipment-Armor-and-Shields-eng) | [📋 Index](2025-06-10-OBSSv2-eng) | [Next section ➡️](2025-06-10-Breaking-In-and-Entering-eng)**
 
-📋 [Back to index](2025-06-10-OBSSv2-eng)
+*Section 26 of 50*
