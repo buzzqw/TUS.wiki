@@ -116,7 +116,7 @@ Le Azioni necessarie alla prova possono variare a seconda della capacità del pe
 
 In ogni caso ricordate sempre di valutare con attenzione come il giocatore dichiara di svolgere le azioni per capirne la durata ed effetti.
 
-La Competenze con un * subiscono le penalità dovute all'armatura indossata (pag. ).
+La Competenze con un * subiscono le penalità dovute all'armatura indossata .
 
 **Acrobatica* (DES)**: Questa competenza serve per mantenere l'equilibrio su superfici strette o precarie, per tuffarsi, rotolare, fare capriole, salti mortali, superare degli ostacoli nonché cadere e non farsi male. 1 Azione.
 
@@ -130,7 +130,7 @@ La Competenze con un * subiscono le penalità dovute all'armatura indossata (pag
 
 **Atletica* (FOR)**: Con questa competenza si è esperti atleti, capaci di prodigiosi salti ed eccezionali prove di Forza. 1 Azione.
 
-**Cavalcare (SAG)**: Con questa competenza è possibile cavalcare in maniera professionale e dare comandi alla propria cavalcatura. Vedi Capitolo Cavalcare (pag. ) 1 Azione.
+**Cavalcare (SAG)**: Con questa competenza è possibile cavalcare in maniera professionale e dare comandi alla propria cavalcatura. Vedi Capitolo Cavalcare  1 Azione.
 
 **Consapevolezza (SAG)**: per cercare, accorgersi, notare. E' un qualcosa di attivo. 2 Azioni. **Usare 1 Azione impone una penalità -1d6 alla prova**.
 
@@ -244,7 +244,7 @@ Il **Tiro per Colpire per le armi da mischia** si risolve con una prova di Compe
 Il **Tiro per Colpire con armi da distanza** (archi, balestre, pugnali da lancio, giavellotti, sassi..) si risolve con una prova di Competenza Armi (**CA**) + **Destrezza** + bonus da Lista d'Armi + eventuali capacità, bonus magici e modificatori contro la Difesa dell'avversario (Destrezza + armatura + scudo + modificatori).
 
 Quando si assegna un punto ad **CA** è necessario precisare su quale gruppo di arma si prende, se non si dichiara allora è come averlo preso nel gruppo Armi Semplici.
-Controllare l'elenco Armi per Tipologia Omogenea (pag. ).
+Controllare l'elenco Armi per Tipologia Omogenea .
 
 Il personaggio può decidere di assegnare il suo punto ad una tipologia di armi che già conosce, migliorando così la sua capacità ed talento nell'uso od apprendere un altra tipologia di armi.
 
@@ -254,7 +254,7 @@ Se il giocatore non ha assegnato alcun punto nella **CA** può utilizzare senza 
 
 Le **Armi Semplici** sono: Pugnale, Mazza Leggera, Mazza chiodata, Bastone, Balestra (Leggera), Giavellotto
 
-Usare un'**Arma senza conoscere la Lista d'Armi di appartenenza**, o che non sia un **Arma Semplice**, impone un -1d6 al Tiro per Colpire.
+Usare un' **Arma senza conoscere la Lista d'Armi di appartenenza**, o che non sia un **Arma Semplice**, impone un -1d6 al Tiro per Colpire.
 
 >> Specializzarsi o meno in un arma
 >>
@@ -270,7 +270,7 @@ Per poter utilizzare **Armature Medie** e **Scudi Medi** è necessario avere alm
 
 Con almeno 3 punti in Competenza Armi ed 1 in Forza si possono usare senza penalità **Armature Pesanti** e **Scudi Pesanti**.
 
-Usare un'**Armatura senza l'adeguata competenza** impedisce di usare il valore di Destrezza in Difesa ed il bonus conferito dall'armatura alla Difesa si riduce di 1.
+Usare un' **Armatura senza l'adeguata competenza** impedisce di usare il valore di Destrezza in Difesa ed il bonus conferito dall'armatura alla Difesa si riduce di 1.
 
 Usare uno **Scudo senza l'adeguata competenza** peggiora il Tiro per Colpire di 1 e lo scudo conferisce un bonus massimo a Difesa di 1.
 
@@ -311,6 +311,7 @@ Ogni punto attribuito nella Competenze di Base o Competenza Armi o Magica permet
 **4 livello**: +1 Competenza Armi, Abilità: Incantatore Prudente (+2 Riflessi, +1 Tempra, **Intelligenza**)
 
 ***Totale***: +2 CA, +2 CM, +4 Tiro Salvezza Riflessi, +6 Tiro Salvezza Tempra, +6 Tiro Salvezza Volontà
+
 ---
 
 ---

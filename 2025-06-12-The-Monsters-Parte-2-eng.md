@@ -1,73 +1,5 @@
 # The Monsters (Parte 2)
 
-***Heart Sight.*** The sprite touches a creature and magically knows the creature's current emotional state. If the target fails a Fortitude Saving Throw DC 10, the sprite also knows the creature's Traits. Celestials, fiends, and undead automatically fail this Saving Throw.
-**Description**
-Sprites gather in groups in the depths of woodland regions, united in the cause to protect nature. Entire tribes of sprites have declared themselves the protectors of a specific person, place, or creature of particular significance in their lands, even if the being does not desire or need any protection.
-
-A sprite's body is naturally luminous, although the creature can vary the color and intensity of the light emitted from its body as it wishes. Immediately after its death, a sprite's body dissolves into a shimmering mist. Sprites are the smallest of the fey, standing just over 9 inches tall and rarely weighing more than 2 pounds.
-
-In many ways, sprites are more primitive than most fey. They appreciate the company of their own kind, but tend to distrust other fey and assume that any humanoid or creature they haven't expressly chosen to protect wants to harm them. Even animals are usually considered dangerous by them. The reason for this mistrust is largely due to the tiny size of these creatures, which makes them easy prey for predators. Therefore, a sprite's initial reaction to danger is to flee: it typically uses its magical abilities to slow down or distract pursuers, and then relies on its flying speed and size to escape.
-
-Although sprites themselves have an uncultivated and wild nature, they have a healthy curiosity for all things with innate magic. They are particularly attracted to places of great latent magical power, such as the ruins of ancient temples. This curiosity also makes them unusually suited to the role of familiars. A chaotic 5th-level spellcaster can obtain a sprite as a familiar if they have the Familiar Feat.
-
-## Steam Mephit
-- **Size/Type**: Small elemental, evil
-- **Ability**: Str -3 Dex 0 Con 0 Int 0 Wis 0 Cha 1
-- **Hit Points**: 19,  **Defense:** 12,  **Initiative:** +0
-- **Movement**: 9 m, fly 9 m
-- **Saving Throws**: Fortitude +3, Reflex +3, Will +3
-- **Damage Imm.**: Poison
-- **Senses**: Darkvision 18 m
-- **Languages**: Aquan, Ignan
-- **Challenge**: 1/4 (50 XP)
-
-***Innate Spellcasting (1/Day).*** The mephit can innately cast *Blur*, requiring no material components. Its innate spellcasting ability is Charisma.
-
-***Elemental Nature.*** A mephit doesn't need food, drink, or sleep.
-
-***Death Burst.*** When the mephit dies, it explodes in a cloud of steam. Each creature within 1 meter of it must succeed on a Reflex Saving Throw DC 10 or take 4 (1d8) fire damage.
-
-**Actions*Claws.** Melee Weapon Attack*: +4 to hit, reach 1 m, one creature.
-
-*Hit:* 2 (1d4) slashing damage plus 2 (1d4) fire damage.
-
-***Steam Breath (Recharge 6).*** The mephit exhales a 5-meter cone of scalding steam. Each creature in that area must make a Reflex Saving Throw DC 10, taking 4 (1d8) fire damage on a failed save, or half as much damage on a successful one.
-
-**Ecology**
-
-| Environment: Any (elemental plane of fire) |
-| --- |
-| Organization: Solitary, pair, group (3-6) or swarm (7-12) |
-
-**Treasure Category**: J
-**Description**
-Mephits are the servants of powerful elemental creatures. The key sites and locations of the elemental planes are filled with mephits bustling to perform an important duty or task.
-
-Steam mephits are commonly found on the Plane of Fire. These mephits are insolent and contemptuous.
-
-## Stirge
-- **Size/Type**: Tiny beast, unaligned
-- **Ability**: Str -3 Dex 3 Con 0 Int -4 Wis -1 Cha -2
-- **Hit Points**: 17,  **Defense:** 15,  **Initiative:** +3
-- **Movement**: 10 ft, fly 40 ft
-- **Saving Throws**: Fortitude +3, Reflex +3, Will +3
-- **Senses**: Darkvision 60 ft
-- **Challenge**: 1/8 (25 XP)
-
-**Actions*Blood Drain.** Melee Weapon Attack*: +3 to hit, reach 3 ft, one creature.
-
-*Hit:* 5 (1d4 + 3) piercing damage and the stirge attaches to the target. While attached, the stirge doesn't attack. Instead, at the start of each of the stirge's turns, the target loses 5 (1d4 + 3) Hit Points due to blood loss.
-
-The stirge can detach itself by spending 1 Action. It does so automatically after it has drained 10 Hit Points of blood from the target or the target dies. A creature, including the target, can use an Action to detach the stirge.
-
-**Ecology**
-
-| Environment: Warm and temperate swamps |
-| --- |
-| Organization: Solitary, colony (2-4), flock (5-8), swarm (9-14) or plague (15-40) |
-
-**Treasure Category**: None
-**Description**
 Stirges are dangerous bloodsuckers that infest swamps and prey on wildlife, livestock, and unwary travelers. Although individually weak, swarms of these creatures are capable of draining a man in minutes, leaving behind only a desiccated corpse.
 
 More similar to mammals than insects, stirges take flight with their four fleshy wings, seeking warm-blooded prey. They often hide near drinking water holes waiting for travelers to lower their guard before attacking and drinking their fill, driving their proboscises into exposed veins. After feeding, they fly away to hide in the mud and among the reeds to lay their eggs and rest until hunger drives them to hunt again.
@@ -79,7 +11,7 @@ Stirges are usually about 12 inches long, with a wingspan of about twice that, a
 - **Ability**: Str 6 Dex 2 Con 5 Int 0 Wis 1 Cha -1
 - **Hit Points**: 148,  **Defense:** 23,  **Initiative:** +2
 - **Movement**: 12 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +12, Reflex +9, Will +8
+- **Saving Throws**: Fortitude +12, Reflex +9, Will +8
 - **Skills**: Athletics +12
 - **Senses**: Darkvision 18 m
 - **Languages**: Giant
@@ -107,11 +39,12 @@ Stirges are usually about 12 inches long, with a wingspan of about twice that, a
 
 **Ecology**
 
-| Environment: Temperate mountains |
-| --- |
-| Organization: Solitary, group (2-5), band (4-8), hunting party (9-12 plus 1 Elder) or tribe (13-30 plus 35\% noncombatants, 1-3 Elders and 4-6 Dire Bears) |
+Environment: Temperate mountains
+
+Organization: Solitary, group (2-5), band (4-8), hunting party (9-12 plus 1 Elder) or tribe (13-30 plus 35\% noncombatants, 1-3 Elders and 4-6 Dire Bears)
 
 **Treasure Category**: Giant Greatclub, P
+
 **Description**
 Stone giants prefer thick leather garments, dyed in shades of brown and gray to blend in with the stone that surrounds them. Adults are about 3.6 meters tall, weigh around 750 kg, and can live up to 800 years.
 
@@ -126,7 +59,7 @@ Older stone giants tend to move away from the tribe for long periods, to live in
 - **Ability**: Str 6 Dex -1 Con 5 Int -4 Wis 0 Cha -5
 - **Hit Points**: 205,  **Defense:** 24,  **Initiative:** -1
 - **Movement**: 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +15, Reflex +9, Will +10
+- **Saving Throws**: Fortitude +15, Reflex +9, Will +10
 - **Damage Imm.**: Poison
 - **Immunities**: charmed, paralyzed, petrified, fatigued, frightened
 - **Senses**: Darkvision 36 m
@@ -155,11 +88,12 @@ Older stone giants tend to move away from the tribe for long periods, to live in
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary or group (2-4) |
+Environment: Any
+
+Organization: Solitary or group (2-4)
 
 **Treasure Category**: None
+
 **Description**
 A stone golem has a humanoid body made of stone, often stylized to suit its creator. For example, it can be sculpted to appear wearing armor, with special symbols carved on the breastplate, or have designs inlaid in the stone of its limbs. The head is often carved to look like a helmet or the head of some beast. Although it may be sculpted with a shield or a stone weapon such as a sword, these aesthetic choices do not affect its combat abilities.
 
@@ -175,7 +109,7 @@ The body of a stone golem is carved from a single block of hard stone, such as g
 - **Ability**: Str 9 Dex 2 Con 5 Int 3 Wis 4 Cha 4
 - **Hit Points**: 262,  **Defense:** 31,  **Initiative:** +3
 - **Movement**: 15 m, swim 15 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +18, Reflex +15, Will +17
+- **Saving Throws**: Fortitude +18, Reflex +15, Will +17
 - **Skills**: Arcana +8, Athletics +14, History +8
 - **Damage Res.**: Cold
 - **Damage Imm.**: Lightning, Thunder
@@ -210,11 +144,12 @@ At will: *Feather Fall, detect magic,* *levitation, Light*
 
 **Ecology**
 
-| Environment: Any warm |
-| --- |
-| Organization: Solitary or family (2-5 plus 1 wizard or Devotee of 7th-10th level, 1-2 Rocs, 2-6 Griffons and 2-8 Sharks) |
+Environment: Any warm
+
+Organization: Solitary or family (2-5 plus 1 wizard or Devotee of 7th-10th level, 1-2 Rocs, 2-6 Griffons and 2-8 Sharks)
 
 **Treasure Category**: Perfect Plate Armor, Perfect Composite Longbow [Strength +9] with 20 Arrows, Perfect Greatsword, H
+
 **Description**
 Storm giants tend to have tanned complexions, though rare specimens have purple skin, purple or dark blue hair, and silver-gray or purple eyes. The color purple is considered auspicious among storm giants, and those who possess it tend to become leaders among their people. Adults are normally 6.3 meters tall and weigh 6000 kg. Storm giants can live up to 600 years.
 
@@ -255,11 +190,12 @@ The fiend can only have one target charmed at a time. If it charms another, the 
 
 **Ecology**
 
-| Environment: Any (Abyss) |
-| --- |
-| Organization: Solitary, pair, or harem (3-12) |
+Environment: Any (Abyss)
+
+Organization: Solitary, pair, or harem (3-12)
 
 **Treasure Category**: I
+
 **Description**
 Among the demonic hordes, a succubus can often reach very high levels of power, using her manipulations and sensual charm, and many demonic wars rage because of the subtle machinations of these creatures. A succubus originates from the souls of particularly libidinous and greedy evil mortals.
 
@@ -268,7 +204,7 @@ Among the demonic hordes, a succubus can often reach very high levels of power, 
 - **Ability**: Str 10 Dex 0 Con 10 Int -2 Wis 0 Cha 0
 - **Hit Points**: 615,  **Defense:** 52,  **Initiative:** +0
 - **Movement**: 80 ft
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +40, Reflex +30, Will +30
+- **Saving Throws**: Fortitude +40, Reflex +30, Will +30
 - **Dmg. Imm.**: Fire, Poison, Electricity; +2 weapons
 - **Immunities**: charmed, paralyzed, frightened, fatigued
 - **Senses**: Blindsight 120 ft
@@ -320,11 +256,12 @@ The Tarrasque can take 3 Legendary Actions, choosing from the options below. It 
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary |
+Environment: Any
+
+Organization: Solitary
 
 **Treasure Category**: None
+
 **Description**
 The legendary Tarrasque is among the most destructive monsters in the world. Fortunately, it spends most of its time in a kind of deep slumber in an unknown cavern in some remote corner of the world. When it awakens, however, entire kingdoms die.
 
@@ -355,11 +292,12 @@ Legend says that the Tarrasque is Cattalm's pet.
 
 **Ecology**
 
-| Environment: Any underground |
-| --- |
-| Organization: Solitary, pair, tribe (8-12 +3d6 young) |
+Environment: Any underground
+
+Organization: Solitary, pair, tribe (8-12 +3d6 young)
 
 **Treasure Category**: Incidental
+
 **Description**
 A typical Tentacled Crawler Worm is an annelid almost 3 meters long and weighs about 400 kilograms. Dark in color (various shades from blue to green to brown), it is a wide worm equipped with a powerful mouth and long, light tentacles all along its head.
 
@@ -374,7 +312,7 @@ The origins of the Tentacled Crawler Worms are rather speculative; some hypothes
 - **Ability**: Str 6 Dex -1 Con 5 Int 1 Wis 3 Cha 1
 - **Hit Points**: 186,  **Defense:** 23,  **Initiative:** +1
 - **Movement**: 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +14, Reflex +8, Will +12
+- **Saving Throws**: Fortitude +14, Reflex +8, Will +12
 - **Damage Res.**: bludgeoning, piercing
 - **Languages**: Common, Druidic, Elvish, Sylvan
 - **Challenge**: 9 (5000 XP)
@@ -399,11 +337,12 @@ The origins of the Tentacled Crawler Worms are rather speculative; some hypothes
 
 **Ecology**
 
-| Environment: Any forest |
-| --- |
-| Organization: Solitary or grove (2-7) |
+Environment: Any forest
+
+Organization: Solitary or grove (2-7)
 
 **Treasure Category**: J
+
 **Description**
 Arboroms are forest guardians and ambassadors of trees. As ancient as the forests themselves, they see themselves as parents and shepherds rather than gardeners: they are slow and methodical, but terrifying when forced to fight to defend their flock. Although they rarely seek the company of short-lived races and have an innate distrust of changes, they show tolerance towards those who wish to learn from their long, slow monologues, especially those in whose eyes they read the desire to protect the wilderness. Against those who threaten their forests, especially woodcutters who gather wood or those who would deforest an area to build a road or fort, the Arboroms' anger unleashes quickly and devastatingly. They are able to demolish what others build: a trait that helps them during their fits of fury.
 
@@ -437,11 +376,12 @@ Arboroms are said to be created by the will of Efrem.
 
 **Ecology**
 
-| Environment: Warm Plains |
-| --- |
-| Organization: Solitary, pair or herd (5-8) |
+Environment: Warm Plains
+
+Organization: Solitary, pair or herd (5-8)
 
 **Treasure Category**: None
+
 **Description**
 The triceratops is an irascible and stubborn herbivore. A typical triceratops is 9 meters long and weighs 10000 kg.
 
@@ -471,11 +411,12 @@ The triceratops is an irascible and stubborn herbivore. A typical triceratops is
 
 **Ecology**
 
-| Environment: Cold Mountains |
-| --- |
-| Organization: Solitary or band (2-4) |
+Environment: Cold Mountains
+
+Organization: Solitary or band (2-4)
 
 **Treasure Category**: B
+
 **Description**
 Trolls possess sharp claws and incredible regenerative abilities that allow them to heal almost all wounds. They are hunchbacked, ugly but very strong: combined with their claws, their strength allows them to tear flesh with their bare hands. Trolls are about 3 meters tall, but their posture makes them appear shorter. An adult troll weighs about 500 kg.
 
@@ -490,7 +431,7 @@ It is universally known that trolls can naturally mutate, temporarily acquiring 
 - **Ability**: Str 7 Dex 0 Con 4 Int -4 Wis 1 Cha -1
 - **Hit Points**: 165,  **Defense:** 22,  **Initiative:** +0
 - **Movement**: 15 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +12, Reflex +8, Will +9
+- **Saving Throws**: Fortitude +12, Reflex +8, Will +9
 - **Challenge**: 8 (3900 XP)
 
 **Actions*Multiattack.*** The tyrannosaurus makes two attacks: one with its bite and one with its tail. It cannot make both attacks against the same target.
@@ -513,11 +454,12 @@ It is universally known that trolls can naturally mutate, temporarily acquiring 
 
 **Ecology**
 
-| Environment: Warm Forests and Plains |
-| --- |
-| Organization: Solitary, pair or pack (3-6) |
+Environment: Warm Forests and Plains
+
+Organization: Solitary, pair or pack (3-6)
 
 **Treasure Category**: None
+
 **Description**
 The tyrannosaurus is a primary predator that measures 12 meters in length and weighs 7000 kg.
 
@@ -526,7 +468,7 @@ The tyrannosaurus is a primary predator that measures 12 meters in length and we
 - **Ability**: Str 10 Dex 0 Con 10 Int 8 Wis 8 Cha 9
 - **Hit Points**: 615,  **Defense:** 52,  **Initiative:** +8
 - **Movement**: 65 feet, fly 65 feet
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +40, Reflex +30, Will +38
+- **Saving Throws**: Fortitude +40, Reflex +30, Will +38
 - **Skills**: all +18
 - **Damage Imm.**: Cold, Electricity, Fire, Acid, Poison, Sound, +3 weapons
 - **Immune**: charmed, paralyzed, fatigued, frightened
@@ -584,11 +526,12 @@ Tàhil can take 3 additional actions, chosen from those below and one per round 
 
 **Ecology**
 
-| Environment: Unknown |
-| --- |
-| Organization: Unique |
+Environment: Unknown
+
+Organization: Unique
 
 **Treasure Category**: 6 H
+
 **Description**
 Tàhil is the embodied Patron of Dragons. Nothing can withstand his fury, madness, rage, and destruction. Tàhil is a gargantuan creature with 7 dragon heads, each colored differently, each representing a color of a Dragon. See the Cosmology chapter for details of his history.
 
@@ -642,11 +585,12 @@ The unicorn can take 3 Legendary Actions, choosing from the options below. It ca
 
 **Ecology**
 
-| Environment: Temperate Forests |
-| --- |
-| Organization: Solitary, pair or blessing (3-6) |
+Environment: Temperate Forests
+
+Organization: Solitary, pair or blessing (3-6)
 
 **Treasure Category**: None
+
 **Description**
 Unicorns are intelligent and solitary creatures that inhabit forests, appearing only to defend their homes from evil. They avoid all creatures except good pixies, good humanoid women, and native animals. Pairs of unicorns stay together for life and protect their forests, allowing only good and neutral creatures to pass through.
 
@@ -657,7 +601,7 @@ The unicorn's horn is the source of its magical powers, and evil creatures place
 - **Ability**: Str 4 Dex 4 Con 4 Int 3 Wis 2 Cha 4
 - **Hit Points**: 259,  **Defense:** 33,  **Initiative:** +4
 - **Movement**: 9 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +17, Reflex +17, Will +15
+- **Saving Throws**: Fortitude +17, Reflex +17, Will +15
 - **Skills**: Stealth +9, Awareness +17
 - **Damage Imm.**: from Void; Poison, from non-magical weapons
 - **Condition Imm.**: charmed, deafened, bleeding
@@ -723,11 +667,12 @@ The vampire can take 3 Legendary Actions, choosing from the options below. It ca
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary or family (vampire plus 2-8 Spawn) |
+Environment: Any
+
+Organization: Solitary or family (vampire plus 2-8 Spawn)
 
 **Treasure Category**: NPC Equipment (Ring of Protection +2, Headband of Seduction +4, Cloak of Resistance +3)
+
 **Description**
 Vampires are undead humanoid creatures that feed on the blood of the living. They look very similar to when they were alive, often becoming more attractive, although some appear harsh and feral instead.
 
@@ -773,11 +718,12 @@ Vampires are undead humanoid creatures that feed on the blood of the living. The
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary, pair, group (3-6) or mob (7-12) |
+Environment: Any
+
+Organization: Solitary, pair, group (3-6) or mob (7-12)
 
 **Treasure Category**: M
+
 **Description**
 A Vampire can decide to create a vampire spawn from a victim rather than a full vampire only when using its ability to create spawn on a humanoid creature. This decision must be made as soon as a vampire kills an appropriate creature using its bite.
 
@@ -801,11 +747,12 @@ A Vampire can decide to create a vampire spawn from a victim rather than a full 
 
 **Ecology**
 
-| Environment: Any underground |
-| --- |
-| Organization: Solitary, pair, or patch (3-12) |
+Environment: Any underground
+
+Organization: Solitary, pair, or patch (3-12)
 
 **Treasure Category**: Incidental
+
 **Description**
 Violet fungi are one of the most well-known and feared dangers of caves. A traveler can often notice the marks left by the violet fungus on those who live or hunt in the places where these carnivorous fungi lurk. These deep and horrible scars look like grooves carved into the flesh: the signs of a close encounter with a violet fungus.
 
@@ -852,11 +799,12 @@ A violet fungus is 1.2 meters tall and weighs 25 kg.
 
 **Ecology**
 
-| Environment: Any (Abyss) |
-| --- |
-| Organization: Solitary, pair, or band (3-10) |
+Environment: Any (Abyss)
+
+Organization: Solitary, pair, or band (3-10)
 
 **Treasure Category**: B
+
 **Description**
 
 | Profane champions of the Abyss, vrocks embody all the rage, hatred, and violence of this realm. As voracious and grotesquely opportunistic as the scavenger they resemble, vrocks delight in bloodshed, enjoying the sound and sensations derived from tearing still-pulsing intestines from a living creature. |
@@ -888,6 +836,7 @@ A typical vrock is 2.3 meters tall and weighs 200 kg. These creatures usually or
 | --- |
 
 **Treasure Category**: Incidental
+
 **Description**
 The Wall Crawler Horror is a fierce underground predator that aggressively defends its hunting territories. The underground caverns where these creatures reside echo with the thumps and rustles of their hooks as these creatures climb rocky crags or cavern walls.
 
@@ -948,11 +897,12 @@ Wall Crawler Horrors communicate by striking their exoskeleton or the surroundin
 
 **Ecology**
 
-| Environment: Any Forest |
-| --- |
-| Organization: Solitary, pair, family (3-6) or troop (3-6 plus 1-4 Black or Grizzly bears) |
+Environment: Any Forest
+
+Organization: Solitary, pair, family (3-6) or troop (3-6 plus 1-4 Black or Grizzly bears)
 
 **Treasure Category**: NPC Equipment (Scale Mail, Perfect Battle Axe, 2 Perfect Throwing Axes, K)
+
 **Description**
 In their humanoid forms, werebears tend to be muscular and broad-shouldered, with rough features and dark eyes. They have red, brown, or black hair and appear accustomed to a life of hard work. Though the most benign of the lycanthropes, they are avoided by most normal people, who fear their animal transformation. For the most part they live in isolated woodland areas or in small family units of their own kind. They avoid confronting strangers, but they don't hesitate if they must drive evil humanoids from their territories.
 
@@ -984,11 +934,12 @@ In their humanoid forms, werebears tend to be muscular and broad-shouldered, wit
 
 **Ecology**
 
-| Environment: Any Forest or Plain |
-| --- |
-| Organization: Solitary, pair, family (3-8) or troop (3-8 plus 1-4 Boars) |
+Environment: Any Forest or Plain
+
+Organization: Solitary, pair, family (3-8) or troop (3-8 plus 1-4 Boars)
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, 2 Daggers, K)
+
 **Description**
 In their humanoid forms, wereboars tend to be stocky, with upturned noses, bristly hair, and prominent tusks. They have red, brown, or black hair, but some are also blond, gray-haired, or bald. Males usually can't grow beards. Because they are stubborn and aggressive, they have small communities of their own kind and don't mix with non-lycanthropes: they usually live in small farms that look absolutely normal. They tend to have large families and many children.
 
@@ -1024,11 +975,12 @@ In their humanoid forms, wereboars tend to be stocky, with upturned noses, brist
 
 **Ecology**
 
-| Environment: Any Urban |
-| --- |
-| Organization: Solitary, pair, pack (5-10) or guild (11-30 plus 5-12 Cruel Rats) |
+Environment: Any Urban
+
+Organization: Solitary, pair, pack (5-10) or guild (11-30 plus 5-12 Cruel Rats)
 
 **Treasure Category**: NPC Equipment (Perfect Studded Leather Armor, Shortsword, Light Crossbow with 20 Bolts, K)
+
 **Description**
 Natural wererats are short, wiry, and muscular, with quick, sharp eyes and twitchy movements. Males often have thin, scraggly mustaches.
 
@@ -1072,11 +1024,12 @@ Natural wererats are short, wiry, and muscular, with quick, sharp eyes and twitc
 
 **Ecology**
 
-| Environment: Any Plain or Swamp |
-| --- |
-| Organization: Solitary or pair |
+Environment: Any Plain or Swamp
+
+Organization: Solitary or pair
 
 **Treasure Category**: NPC Equipment (Studded Leather Armor, Shortsword, 2 Daggers, K)
+
 **Description**
 Weretigers in humanoid form have large eyes, elongated noses, prominent cheekbones, and brown or red hair, or white, black, or blue-gray. Their movements are careful and graceful, and those who observe them might mistake them for an excellent pickpocket, a graceful dancer, or a skilled courtesan.
 
@@ -1111,11 +1064,12 @@ Weretigers in humanoid form have large eyes, elongated noses, prominent cheekbon
 
 **Ecology**
 
-| Environment: Any Terrain |
-| --- |
-| Organization: Solitary, pair or pack (3-6) |
+Environment: Any Terrain
+
+Organization: Solitary, pair or pack (3-6)
 
 **Treasure Category**: NPC Equipment (Chain Shirt, Longsword, Light Crossbow with 20 Bolts, K)
+
 **Description**
 In human form, werewolves look like normal people, though some tend to have feral features and wild hair. Eyebrows that grow together, an index finger longer than the middle finger, and strange birthmarks on the palm of the hand are all commonly accepted signs that a person is in fact a werewolf. Of course, these telltale signs aren't always accurate, as these physical traits exist in normal people as well, but in areas where werewolves are a common problem, such traits may be considered damning regardless.
 
@@ -1139,11 +1093,12 @@ In human form, werewolves look like normal people, though some tend to have fera
 
 **Ecology**
 
-| Environment: Cold Mountains |
-| --- |
-| Organization: Solitary |
+Environment: Cold Mountains
+
+Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 See Ancient White Dragon description.
 
@@ -1183,11 +1138,12 @@ A humanoid killed by this attack rises 24 hours later as a zombie under the wigh
 
 **Ecology**
 
-| Environment: any |
-| --- |
-| Organization: Solitary, pair, group (3-6), or pack (7-12) |
+Environment: any
+
+Organization: Solitary, pair, group (3-6), or pack (7-12)
 
 **Treasure Category**: Q
+
 **Description**
 Wights are humanoids raised as undead due to necromancy, a violent death, or an extremely malevolent personality. In some cases, a wight arises when an undead spirit permanently binds itself to a corpse, often that of a warrior. They are barely recognizable by those who knew them in life: their flesh is corrupted by evil and undeath, their eyes burn with hatred, and their teeth become those of a beast. In a sense, a wight is the link between ghouls and spectres: a deformed corpse that drains life energy with its touch.
 
@@ -1223,11 +1179,12 @@ Being undead, wights have no need to breathe, so they can sometimes be found und
 
 **Ecology**
 
-| Environment: Any Swamp |
-| --- |
-| Organization: Solitary, pair, or sequence (3-4) |
+Environment: Any Swamp
+
+Organization: Solitary, pair, or sequence (3-4)
 
 **Treasure Category**: Incidental
+
 **Description**
 Evil creatures that feed on the strong psychic emanations of terrified creatures, will-o'-wisps take pleasure in putting gullible travelers in dangerous situations. In the wilderness, where they are very common, will-o'-wisps prefer simple tactics like positioning themselves on rocks or quicksand where they can be easily mistaken for lanterns (especially if they can arrange the trap near real signal lanterns), thus luring travelers toward danger.
 
@@ -1272,6 +1229,7 @@ At will: *Mage Hand, Comprehend Writings*
 | --- |
 
 **Treasure Category**: E + T
+
 **Description**
 The origins of the Wise Owlbear are as mysterious as those of its unwise relative, but enthusiasts of these creatures trace them directly back to Nethergal as a variant of the original Owlbear.
 Usually, the Wise Owlbear loves to surround itself with books and adores the company of other sages, but doesn't disdain the tales of adventurers and the captivating ballads of storytellers. The Wise Owlbear has a real talent for languages and, while not being able to speak in a way understandable to a human, can understand many spoken and written languages. The Wise Owlbear is able to read any language or code if it has a chance to study it for 3 days.
@@ -1313,11 +1271,12 @@ The Mage Hand spell is usually used to flip through the most delicate tomes and 
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Solitary, pair, group (3-6), or pack (7-12) |
+Environment: Any
+
+Organization: Solitary, pair, group (3-6), or pack (7-12)
 
 **Treasure Category**: None
+
 **Description**
 Wraiths are creatures born of evil and darkness. They detest light and living creatures, having lost most of their connection to their previous life.
 
@@ -1350,11 +1309,12 @@ Wraiths are creatures born of evil and darkness. They detest light and living cr
 
 **Ecology**
 
-| Environment: Temperate or warm hills |
-| --- |
-| Organization: Solitary, pair, or flight (3-6) |
+Environment: Temperate or warm hills
+
+Organization: Solitary, pair, or flight (3-6)
 
 **Treasure Category**: D
+
 **Description**
 Wyverns are brutal, violent reptiles related to dragons. They are always aggressive and impatient, preferring to achieve their goals using force. For this reason, dragons look upon wyverns with superiority, considering these distant relatives as primitive savages lacking style and intelligence.
 
@@ -1398,11 +1358,12 @@ A wyvern is about 4.8 meters long, with the tail alone accounting for about half
 
 **Ecology**
 
-| Environment: Any (Plane of Earth) |
-| --- |
-| Organization: Solitary, pair, or group (3-6) |
+Environment: Any (Plane of Earth)
+
+Organization: Solitary, pair, or group (3-6)
 
 **Treasure Category**: only precious metals, gems, and jewelry and magical gems
+
 **Description**
 Strange creatures as wide as they are tall, xorns have little interest in natives of the Material Plane, except for the gems and precious metals they might carry. Hidden beneath the surface of the ground for a time that might seem very long to a human, a xorn can wait months, even years, for the ideal prey, then assault those who carry its favorite food, such as a particular gem or a certain type of silver. Adventurers who venture into regions inhabited by xorns often carry small nuggets of minerals or low-value gems and crystals to use as tribute. Although its value is usually directly proportional to its flavor and its appeal, most xorns are rather greedy, and prefer quantity to quality.
 
@@ -1440,11 +1401,12 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Warm Swamps |
-| --- |
-| Organization: Solitary |
+Environment: Warm Swamps
+
+Organization: Solitary
 
 **Treasure Category**: C
+
 **Description**
 
 | See Ancient Black Dragon Description. |
@@ -1487,11 +1449,12 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Mountain peaks |
-| --- |
-| Organization: Solitary |
+Environment: Mountain peaks
+
+Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | See Ancient Blue Dragon Description. |
@@ -1536,11 +1499,12 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Hot Deserts |
-| --- |
-| Organization: Solitary |
+Environment: Hot Deserts
+
+Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | Excellent conversationalists, brass dragons prefer to talk rather than fight. Brass dragons make their lairs near humanoid settlements, where they can hear the latest news and gossip. |
@@ -1560,7 +1524,7 @@ Xorns are not very religious, but those among them who find faith are usually de
 - **Ability**: Str 5 Dex 0 Con 4 Int 2 Wis 1 Cha 3
 - **Hit Points**: 165,  **Defense:** 22,  **Initiative:** +2
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +12, Reflex +8, Will +9
+- **Saving Throws**: Fortitude +12, Reflex +8, Will +9
 - **Skills**: Stealth +3, Sense Motive +4, Awareness +7
 - **Dmg. Imm.**: Lightning
 - **Senses**: Darkvision 36 m, Blindsight 9 m
@@ -1589,11 +1553,12 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Temperate Coastal Areas |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Coastal Areas
+
+Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | Bronze dragons are known to ally with travelers and adventurers if the cause and reward are just and adequate |
@@ -1639,11 +1604,12 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Warm Hills |
-| --- |
-| Organization: Solitary |
+Environment: Warm Hills
+
+Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | This capricious dragon tries to hamper and frustrate its enemies during combat. |
@@ -1663,7 +1629,7 @@ Xorns are not very religious, but those among them who find faith are usually de
 - **Ability**: Str 6 Dex 2 Con 5 Int 3 Wis 1 Cha 5
 - **Hit Points**: 205,  **Defense:** 27,  **Initiative:** +3
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +15, Reflex +12, Will +11
+- **Saving Throws**: Fortitude +15, Reflex +12, Will +11
 - **Skills**: Stealth +6, Sense Motive +5, Awareness +9, Deception +9
 - **Dmg. Imm.**: Fire
 - **Senses**: Darkvision 36 m, Blindsight 9 m
@@ -1692,11 +1658,12 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Warm Plains |
-| --- |
-| Organization: Solitary |
+Environment: Warm Plains
+
+Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | Gold dragons are the epitome of virtue. Other dragons of Ljust revere them as agents of divine powers and exemplary members of the draconic race, and often seek them for advice or aid. |
@@ -1716,7 +1683,7 @@ Xorns are not very religious, but those among them who find faith are usually de
 - **Ability**: Str 4 Dex 1 Con 3 Int 3 Wis 1 Cha 2
 - **Hit Points**: 163,  **Defense:** 23,  **Initiative:** +3
 - **Movement**: 12 m, swim 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +11, Reflex +9, Will +9
+- **Saving Throws**: Fortitude +11, Reflex +9, Will +9
 - **Skills**: Stealth +4, Deception +5, Awareness +7
 - **Damage Imm.**: Poison
 - **Senses**: Darkvision 36 m, Blindsight 9 m
@@ -1741,11 +1708,12 @@ Xorns are not very religious, but those among them who find faith are usually de
 
 **Ecology**
 
-| Environment: Temperate Forests |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Forests
+
+Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | See Ancient Green Dragon Description. |
@@ -1765,7 +1733,7 @@ Xorns are not very religious, but those among them who find faith are usually de
 - **Ability**: Str 6 Dex 0 Con 5 Int 2 Wis 0 Cha 4
 - **Hit Points**: 205,  **Defense:** 25,  **Initiative:** +2
 - **Movement**: 12 m, climb 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +15, Reflex +10, Will +10
+- **Saving Throws**: Fortitude +15, Reflex +10, Will +10
 - **Skills**: Stealth +4, Awareness +8
 - **Damage Imm.**: Fire
 - **Senses**: Darkvision 36 m, Blindsight 9 m
@@ -1790,9 +1758,9 @@ Costs 1 Action.
 
 **Ecology**
 
-| Environment: Warm mountains |
-| --- |
-| Organization: Solitary |
+Environment: Warm mountains
+
+Organization: Solitary
 
 **Treasure Category**: D
 
@@ -1813,7 +1781,7 @@ Costs 1 Action.
 - **Ability**: Str 6 Dex 0 Con 5 Int 2 Wis 0 Cha 4
 - **Hit Points**: 186,  **Defense:** 24,  **Initiative:** +2
 - **Movement**: 12 m, fly 24 m
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +14, Reflex +9, Will +9
+- **Saving Throws**: Fortitude +14, Reflex +9, Will +9
 - **Skills**: Arcana +6, Stealth +4, Awareness +8, History +6
 - **Dmg. Imm.**: Cold
 - **Senses**: Darkvision 36 m, Blindsight 9 m
@@ -1840,11 +1808,12 @@ Costs 1 Action.
 
 **Ecology**
 
-| Environment: Temperate Mountains |
-| --- |
-| Organization: Solitary |
+Environment: Temperate Mountains
+
+Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | Among all dragons, silver dragons are the most courageous, and adhere to a chivalric code that requires them to help the weak, defeat evil, and behave honorably. |
@@ -1887,11 +1856,12 @@ Costs 1 Action.
 
 **Ecology**
 
-| Environment: Cold Mountains |
-| --- |
-| Organization: Solitary |
+Environment: Cold Mountains
+
+Organization: Solitary
 
 **Treasure Category**: D
+
 **Description**
 
 | See Ancient White Dragon description. |
@@ -1930,11 +1900,12 @@ Costs 1 Action.
 
 **Ecology**
 
-| Environment: Any |
-| --- |
-| Organization: Any |
+Environment: Any
+
+Organization: Any
 
 **Treasure Category**: None
+
 **Description**
 Zombies are the animated corpses of dead creatures, forced to move by necromantic magic such as Animate Dead. Although zombies encountered normally are slow and sturdy, others possess different traits, allowing them to spread disease or move faster.
 
@@ -3732,7 +3703,7 @@ level 5 (1 slot): *Cone of Cold*
 - **Ability**: Str 0 Dex 2 Con 1 Int 5 Wis 2 Cha 3
 - **Hit Points**: 233,  **Defense:** 30,  **Initiative:** +5
 - **Skills**: Arcana +13, History +13
-- **Saving Throws**: \resizebox{0.5\linewidth+1.4cm{!}{Fortitude +13, Reflex +14, Will +14
+- **Saving Throws**: Fortitude +13, Reflex +14, Will +14
 - **Movement**: 9 m
 - **Languages**: six languages of your choice
 - **Challenge**: 12 (8400 XP)
@@ -4113,6 +4084,7 @@ The Oozekin template gives the creature a *gelatinous* and fluid appearance
 **Attack**: +3
 
 **Damage**: +1d8 Acid damage
+
 ---
 
 ## Monster List by Challenge Rating
@@ -4193,6 +4165,7 @@ If a confused creature is attacked, it always attacks the last creature that att
 Roll a die on the following table at the start of each round of the confused creature to see what it does that round.
 
 | **d10** | **Behavior** |
+|---|---|
 | 1 | The creature uses all its Actions to move in a random direction. To determine the direction, roll a d8 |
 | 2-5 | The creature does nothing for the entire round |
 | 6 | The creature attacks itself and ends the round |

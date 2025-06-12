@@ -6,7 +6,7 @@ To do what one wants, one must be born a king or a fool. (*or Narrator*, NdA) (L
 
 "It is not the job of the DM (*Narrator*) alone to entertain the players and make sure they have fun. Each person playing is responsible for the fun of the game for everyone. Everyone speeds up the game, increases the drama, helps establish how comfortable the group feels with role-playing, and brings the game world to life with their imagination. Everyone should also treat each other with respect and consideration: personal squabbles and character rivalries interfere with fun.
 
-| Different people have different ideas about what's fun in D | D. Remember that the *right way* to play D | D is the way you and your players agree on and have fun with. If everyone comes to the table ready to contribute to the game, everyone has fun". (Dungeon Master Guide, 4ed) |
+| Different people have different ideas about what's fun in D&D. Remember that the *right way* to play D&D is the way you and your players agree on and have fun with. If everyone comes to the table ready to contribute to the game, everyone has fun". (Dungeon Master Guide, 4ed) |
 | --- | --- | --- |
 
 ## The Narrator
@@ -57,6 +57,7 @@ Whenever the character or the group:
 **Table: Experience Points per Level**
 
 | **Level** | **XP** | **Level** | **XP** |
+|---|---|---|---|
 | 1 | 0 | 11 | 300000 |
 | 2 | 2000 | 12 | 390000 |
 | 3 | 8000 | 13 | 490000 |
@@ -124,7 +125,6 @@ Note that this reference guide to creating an encounter assumes a group of four 
 
 **Table: Determining Encounters**
 
-{@{}ll@ % @{} removes extra padding
 
 | **difficulty** | **Challenge Rating** |
 | --- | --- |
@@ -252,7 +252,8 @@ Characters advance in level by defeating monsters, overcoming challenges, having
 
 **Table: Character Wealth by Level**
 
-| **Level** | **Wealth (gp)** | **Level** | **Wealth (gp)** |
+| Level | Wealth (gp) | Level | Wealth (gp) |
+|---|---|---|---|
 | 1 | 100 | 11 | 13900 |
 | 2 | 160 | 12 | 19900 |
 | 3 | 220 | 13 | 25900 |
@@ -288,7 +289,7 @@ The player must always personify the character, identify with them and actively 
 
 There may be background situations, handled quickly, that are done in the third person, yet every time it becomes necessary to play, it must be true, done by the player fully immersing themselves in the character.
 
-**When a player roleplays well and describes the action they are performing in a \textbf{participatory**, **engaging**, **inspired** manner, give them a reward, grant a +1 bonus to the action they are performing}
+**When a player roleplays well and describes the action they are performing in a {participatory**, **engaging**, **inspired** manner, give them a reward, grant a +1 bonus to the action they are performing}
 
 Make it clear to the player that thanks to their interpretation they have that bonus.
 

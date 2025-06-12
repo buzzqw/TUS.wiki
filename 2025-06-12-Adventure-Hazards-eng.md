@@ -148,6 +148,7 @@ This table indicates the duration of guard shifts and the total rest time of the
 | 6 | 1 h and 30 min. | 9 h and 30 min. |
 
 A **sudden noise** grants an Awareness check at DC 15, or equal to the opponent's Stealth check +8, to wake up.
+
 ---
 
 ## Adventures and Traps
@@ -212,6 +213,7 @@ Use the Trap Saving Throw DCs and Attack Bonus table and the Damage Severity by 
 **Table: Damage Severity by Level**
 
 | Character Level | Minimal | Dangerous | Deadly |
+|---|---|---|---|
 | 1st-4th | 1d10 | 2d10 | 4d10 |
 | 5th-10th | 2d10 | 4d10 | 10d10 |
 | 11th-16th | 4d10 | 10d10 | 18d10 |
@@ -700,6 +702,7 @@ Do you proceed down the corridor?
 Freely inspired by \href{https://friendorfoe.com/d/Old
 
 >>> A visible/obvious trap forces players to interact with it, to work hard to understand how it works and be ingenious to avoid or disable it. Whenever possible, avoid resolutions based solely on die rolls (Search for traps/Disable traps), rather reward the player's ingenuity, even if simple but creative, to avoid danger... and maybe sooner or later they'll remember to retrieve that crowbar...!
+
 ---
 
 ---

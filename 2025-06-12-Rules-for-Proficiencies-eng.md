@@ -151,7 +151,7 @@ The player may request to make the check even if the result is certain.
 
 | **Advantage / Disadvantage** | **Checks** | |
 | --- | --- |
-| \cmidrule(lr) | **Dynamic** | **Fixed** |
+|  | **Dynamic** | **Fixed** |
 | Light bonus | +1 | +1 |
 | Normal bonus | +2 | +2 |
 | Strong bonus | +1d6 | +4 |
@@ -375,6 +375,7 @@ To the **Base Difficulty of 15**, the following modifiers apply:
 >>
 >> To be cynical, a role-playing game is all about checks, whether you're trying to make a jump, hit someone, avoid a trap or a spell...!
 You need to be smarter and wiser. Checks can often be avoided or approached with advantage. Play with wit, use your imagination, be creative!
+
 ---
 
 ---

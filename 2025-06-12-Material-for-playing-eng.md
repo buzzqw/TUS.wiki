@@ -1,6 +1,6 @@
 # Material for playing
 
-You are invited to download **Old Bell School System** from GitHub freely and without constraints except for those expressed in the license.
+**Old Bell School System - OBSS - Fantasy Adventure Game**
 The main site is https://github.com/buzzqw/TUS
 
 * **OBSS Manual**:

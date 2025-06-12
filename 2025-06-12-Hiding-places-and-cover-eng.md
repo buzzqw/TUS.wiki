@@ -95,6 +95,7 @@ An invisible creature in water moves the liquid, revealing its position. The inv
 An invisible lit torch still emits light (as does an invisible object subject to a light spell).
 
 Invisible creatures cannot use gaze attacks. Invisibility does not affect being the target of a Divination spell.
+
 ---
 
 ---

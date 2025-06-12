@@ -166,7 +166,6 @@ Ljust can only be chosen by a character with 4 Traits in common with her, fundam
 
 The Disciples of Light are a secret group of Devotees who, through total affinity with Ljust, have undertaken the difficult path of good and love. It is among the oldest groups founded on Earth. The Disciples, 99 as maximum number, but unfortunately often less numerous, are Devotees of Ljust and must follow the 8 Steps of Light.
 
-\begin{enumerate}[leftmargin=*] 
 - Love and protect with all of yourself, with total and sincere dedication those around you.
 - Do not let your inaction generate suffering.
 - Be a point of comparison. Make your Light elevate the people around you so they can see in you hope, serenity, calm, protection, and security.
@@ -175,7 +174,6 @@ The Disciples of Light are a secret group of Devotees who, through total affinit
 - Do not seek other Light if not your own and that of your sisters.
 - Be luminous but do not blind those around you.
 - Be the difference between despair and hope.
-\end{enumerate}
 
 The Disciples have built a harmonious dance transforming the steps of their Rule into dance.
 
@@ -797,7 +795,6 @@ The Seven Luminous Rules are a set of norms and behaviors followed, in various c
 
 The Devotees of Sumkjr must follow all 7, other Devotees of other Patrons, always positive or at least neutral, follow only some of these dictates, as a rule to avoid falling into the arms of Calicante.
 
-\begin{enumerate}[leftmargin=*] 
 - Protect the weak and those who cannot defend themselves from abuse
 - Love life and protect it
 - Fight against injustice and those who bring suffering and pain
@@ -805,7 +802,6 @@ The Devotees of Sumkjr must follow all 7, other Devotees of other Patrons, alway
 - Honesty and Loyalty are your foundations
 - You are a master of virtue. Let others take inspiration from your deeds
 - Do not let your inaction generate suffering
-\end{enumerate}
 
 ### Tàhil
 

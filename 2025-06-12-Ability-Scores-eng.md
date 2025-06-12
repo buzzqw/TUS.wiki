@@ -142,6 +142,7 @@ Each player distributes 4 points among the 6 Ability Scores, each Ability Score 
 The sum of the dice rolled for the Ability Scores is compared with this table to determine the actual values of the Ability Scores.
 
 | **Roll value** | **Ability** | **Roll value** | **Ability** |
+|---|---|---|---|
 | 3 (or less) | -3 | 12-13-14 | +1 |
 | 4-5 | -2 | 15-16-17 | +2 |
 | 6-7-8 | -1 | 18 (or more) | +3 |
@@ -178,6 +179,7 @@ The increase in Characteristics immediately applies the modifier to Skill Checks
 >> The Character Sucks! - Low Ability Scores
 >>
 >> Having low Ability Scores is not the death of the character! Rather, try to play so that it's not necessary to roll dice or make checks! Strive to be witty, intuitive, proactive, clever... in short, everything that can help you solve the situation without necessarily having to roll dice. In OBSS, the Narrator rewards players who describe and excel in what the character does!
+
 ---
 
 ---

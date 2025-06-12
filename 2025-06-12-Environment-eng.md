@@ -231,6 +231,7 @@ Sometimes weather can play an important role during an adventure. The Table: Ran
 **Table: Random Weather**
 
 | **d\%** | **Weather** | **Cold Climate** | **Temperate Climate {***} | **Desert** |
+|---|---|---|---|---|
 | 01-70 | Normal | Cold, calm | Normal for the season {*}{*} | Hot, calm |
 | 71-80 | Abnormal | Heat Wave (01-30) / Cold Snap (31-100) | Heat Wave (01-50) - Cold Snap (51-100) | Hot, windy |
 | 81-90 | Inclement | Precipitation (snow) | Precipitation normal for the season | Hot, windy |
@@ -373,6 +374,7 @@ Extinguishes all flames. All ranged attacks are impossible (including those with
 Those who come into contact with the tornado are lifted from the ground and buffeted for 1d10 rounds, suffering 6d6 damage per round, before being violently expelled. The creature is expelled from a height of 1d6 meters per round of stay in the tornado.
 
 Although the rotational speed of a tornado can reach 450 km/h, the cone itself moves forward at an average of 45 km/h (about 75 meters per round). A tornado is capable of uprooting trees, destroying buildings, and causing other forms of similar devastation.
+
 ---
 
 ---

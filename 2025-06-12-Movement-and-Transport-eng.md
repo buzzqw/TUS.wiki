@@ -27,8 +27,8 @@ Only in non-combat situations does running triple movement, i.e., when using Loc
 This table shows the base values of land movement in non-combat situations.
 
 | **Movement type** | **Movement** |  | |
-| --- | --- | --- |
-| \cmidrule(lr) | **6m** | **9m** | **12m** |
+| --- | --- | --- |---|
+|  | **6m** | **9m** | **12m** |
 | **Movement (Tactical)** |  |  | |
 | Walking | 6m | 9m | 12m |
 | Running (x2) | 12m | 18m | 24m |
@@ -97,7 +97,7 @@ He could decide to (among various possibilities):
 
 A character in contact with another creature can use **one Action** to **exchange places** with it. If the creature is hostile, an Athletic Check opposed to a Fortitude Saving Throw is required to succeed in exchanging places. For each size difference, whoever has the larger one takes a +1d6 bonus to the check. It costs a Reaction to the friendly creature.
 
->>> %box narratore
+>>> 
 If you want a crude realism then it is also difficult terrain to pass through areas where there are friendly creatures.
 
 ### Being confined with someone
@@ -246,6 +246,7 @@ The **Table: CdC transported based on size** shows the Load Capacity based on si
 **Table: transport modifiers for creatures with multiple legs**
 
 | **Creature Legs** | **CdC** |
+|---|---|
 | 4 legs | x2 |
 | 6 legs | x2.5 |
 | 8 legs | x3 |
@@ -291,6 +292,7 @@ A flying creature that is damaged in a single blow by half of its maximum Hit Po
 ### Hovering
 
 Hovering (**Hover**) is the ability that allows one to remain floating in the air, at the desired height, even if one does not move or is unconscious.
+
 ---
 
 ---

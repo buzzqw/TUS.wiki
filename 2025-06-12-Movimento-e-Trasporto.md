@@ -27,8 +27,8 @@ Solo in situazioni di non combattimento la corsa triplica il movimento, ovvero q
 Questa tabella mostra i valori base di movimento a terra in situazioni di non combattimento.
 
 | **Tipo di movimento** | **Movimento** |  | |
-| --- | --- | --- |
-| \cmidrule(lr) | **6m** | **9m** | **12m** |
+| --- | --- | --- |---|
+|  | **6m** | **9m** | **12m** |
 | **Movimento (Tattico)** |  |  | |
 | Camminare | 6m | 9m | 12m |
 | Correre (x2) | 12m | 18m | 24m |
@@ -64,7 +64,7 @@ Non applicate questa regola per attraversare terreni impraticabili o per muovers
 
 Non si può **Scattare** (Correre) su un terreno difficile, il giocatore può tentare una prova di Acrobatica a DC 20 per riuscire a correre ma non a caricare, se fallisce tratta il terreno come Difficile, se Fallisce Criticamente cade prono sul posto. 
 
-Non si può **Caricare** attraverso un terreno difficile a meno di avere l'Abilità Rinoceronte (pag. ).
+Non si può **Caricare** attraverso un terreno difficile a meno di avere l'Abilità Rinoceronte .
 
 Muoversi da prono, Nuotare o Strisciare è considerato terreno difficile, Arrampicarsi è doppiamente difficile.
 
@@ -96,7 +96,7 @@ Es. un mostro di taglia Grande può condividere il suo spazio solo con una creat
 ### Scambiarsi di posto
 Un personaggio a contatto con un altra creatura può usare **una Azione** per **scambiarsi di posto** con questa. Se la creatura è ostile è necessaria una Prova Atletica contrapposta ad un Tiro Salvezza su Tempra per riuscire a scambiarsi. Per ogni taglia di differenza chi ha quella maggiore prende +1d6 di bonus alla prova. Costa una Reazione alla creatura amichevole.
 
->>> %box narratore
+>>> 
 Se volete un crudo realismo allora è terreno difficile attraversare anche zone dove ci sono creature amichevoli.
 
 ### Essere ristretti con qualcuno
@@ -244,6 +244,7 @@ Nella **Tabella: CdC trasportato in base alla taglia** viene riportata la Capaci
 **Tabella: modificatori trasporto per creature con più zampe**
 
 | **Zampe Creatura** | **CdC** |
+|---|---|
 | 4 zampe | x2 |
 | 6 zampe | x2.5 |
 | 8 zampe | x3 |
@@ -258,7 +259,7 @@ Uno dei problemi riguarda la velocità della luce e le difficoltà che comporta 
 
 ### Nuotare
 
-Vedi Capito Ambiente per prove nuotare (pag. ) e combattimento sott'acqua (pag. ).
+Vedi Capito Ambiente per prove nuotare  e combattimento sott'acqua .
 
 ### Scalare
 
@@ -289,6 +290,7 @@ Una creatura volante che viene danneggiata in un singolo colpo della metà dei s
 ### Fluttuare
 
 Fluttuare è la capacità che consente di rimanere fluttuante nell'aria, all'altezza voluta, anche se non ci si muove o si è privi di sensi.
+
 ---
 
 ---

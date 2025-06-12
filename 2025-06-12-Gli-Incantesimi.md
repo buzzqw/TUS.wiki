@@ -1503,7 +1503,7 @@ Un'energia luminosa ti circonda e ti protegge da fatati, non morti e creature or
 
 Scegli una creatura, oggetto o effetto magico a gittata. Qualsiasi incantesimo di livello 2 o più basso sul bersaglio ha fine.
 
-Se l'incantesimo è tra il 3 ed il 5 livello è necessaria una prova di contrastare incantesimi (pag. ).
+Se l'incantesimo è tra il 3 ed il 5 livello è necessaria una prova di contrastare incantesimi .
 
 Un effetto magico permanente viene soppresso temporaneamente per 10 minuti.
 
@@ -1517,7 +1517,7 @@ Un effetto magico permanente viene soppresso temporaneamente per 10 minuti.
 
 Scegli una creatura, oggetto o effetto magico a gittata. Qualsiasi incantesimo di livello 4 o più basso sul bersaglio ha fine.
 
-Se l'incantesimo è di livello maggiore al quarto è necessaria una prova di contrastare incantesimi (pag. ).
+Se l'incantesimo è di livello maggiore al quarto è necessaria una prova di contrastare incantesimi .
 
 Un effetto magico permanente viene soppresso temporaneamente per 10 minuti.
 
@@ -3913,7 +3913,7 @@ Puoi porre fine a una condizione che affligge una creatura con cui sei a contatt
 
 Non è possibile usufruire di più di un Ristorare Inferiore al giorno.
 
-In caso di condizioni magiche esegui una prova di contrastare (pag. ) con la DC della condizione.
+In caso di condizioni magiche esegui una prova di contrastare  con la DC della condizione.
 
 ## Ristorare Superiore
 - **Lista di Magia**:: Cura
@@ -3932,7 +3932,7 @@ Imbevi una creatura a contatto di energia positiva curativa per annullare un eff
 
 Non è possibile usufruire di più di un Ristorare Superiore al giorno.
 
-In caso di condizioni magiche esegui una prova di contrastare (pag. ) con la DC della condizione.
+In caso di condizioni magiche esegui una prova di contrastare  con la DC della condizione.
 
 ## Risveglio
 - **Lista di Magia**:: Animali e Piante
@@ -5022,6 +5022,7 @@ influenzare la mente del bersaglio o per ottenere informazioni su di esso.
 - **Durata**:: 10 minuti
 
 Crei una zona magica che protegge contro i raggiri in una sfera di 3 metri di raggio centrata su di un punto a gittata di tua scelta. Fino al termine dell'incantesimo, una creatura che entra nell'area dell'incantesimo per la prima volta durante un round, o inizia il suo round al suo interno, deve effettuare un Tiro Salvezza su Volontà. Se fallisce il Tiro Salvezza, la creatura non può pronunciare bugie deliberatamente mentre è nel raggio dell'incantesimo. Sei a conoscenza se una creatura ha superato o fallito il Tiro Salvezza. Una creatura soggetta all'incantesimo ne è consapevole e può quindi evitare di rispondere a domande a cui risponderebbe normalmente con una bugia. Questa creatura può dare risposte elusive purché rimanga entro i confini della verità.
+
 ---
 
 ## Incantesimi per Lista con Livello e Rarita'
@@ -5794,7 +5795,7 @@ Fiamma Perenne, Leggendario, 2
 
 ## Incantesimi per Livello
 
-Sono elencati gli incantesimi in ordine per livello e alfabetico. Vedi Capitolo Generazione Oggetti Magici (pag. ) per generare Tomi casuali.
+Sono elencati gli incantesimi in ordine per livello e alfabetico. Vedi Capitolo Generazione Oggetti Magici  per generare Tomi casuali.
 
 **Livello 0 - Trucchetti** 
 

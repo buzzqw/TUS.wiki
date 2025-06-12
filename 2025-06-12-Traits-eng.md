@@ -38,10 +38,10 @@ Every particularly important action where the character has followed a Trait bri
 
 As the value of the sum of common Traits with the Patron increases, the character may acquire powers, regardless of whether they are a believer (Follower or Devotee) or not of that Patron.
 
-- At **'5'** points, one can begin to feel the presence of a Patron
-- At **'10'** points, one feels the closeness of a Patron
-- At **'15'** points, one is bound to a Patron
-- At **'20'** points, one is a champion of the Patron
+- At **'5' ** points, one can begin to feel the presence of a Patron
+- At **'10' ** points, one feels the closeness of a Patron
+- At **'15' ** points, one is bound to a Patron
+- At **'20' ** points, one is a champion of the Patron
 
 It is not necessary to believe in a Patron to feel their closeness, be bound to them or be their champion; simply, it is one's nature (one's Traits) that is akin to the Patron, whether one wants it or not. Powers are only taken from the Patron who has the highest trait sum compared to others.
 

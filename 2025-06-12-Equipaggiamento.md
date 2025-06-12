@@ -50,6 +50,7 @@ Per farsi un'idea delle transazioni commerciali, alcune merci di scambio sono de
 **Tabella: Esempi altre ricchezze**
 
 | **Costo** | **Oggetto** |
+|---|---|
 | 1 mr | Frumento (0.5 kg) |
 | 2 mr | Farina (0.5 kg) o pollo (1) |
 | 1 ma | Ferro (0.5 kg) |

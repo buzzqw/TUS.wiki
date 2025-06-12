@@ -7,7 +7,7 @@ Al mio tavolo da gioco solitamente propongo queste Opzioni, da decidere in Sessi
 - Successo Parziale pag. 
 - Variante Iniziativa, solo se ho giocatori esperti. Pag. 
 - Partendo con Variante Tiro Critico, Tiro Critico Variante, Azioni Tiro Critico, Variante Attacchi multipli sono a scelta del giocatore se usarli o meno. Pag. , pag. , pag.  e pag. . Sono Opzioni suggerite per giocatori già con esperienza e consapevoli del proprio personaggio.
-- Opzionale - Elenco Manovre d'Arme (pag. ) per rendere meno *noiso* il fumbolare...
+- Opzionale - Elenco Manovre d'Arme  per rendere meno *noiso* il fumbolare...
 - Un solo credo o Abilità di Lista, a scelta del giocatore.
 - Componenti come offerta per una magia personale, diversa e unica, sempre legata al personaggio. Pag. 
 - Abilità Iconiche in caso di lunghe campagne. Pag. 

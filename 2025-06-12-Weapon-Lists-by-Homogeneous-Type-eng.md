@@ -274,6 +274,7 @@ This subdivision is also selectable by those who have not assigned points to Wea
 When a character uses a weapon present in multiple known Weapon Lists, they can apply only one combat technique (one Weapon List) per opponent, and do not stack the advantages of any other lists.
 
 Using 2 Actions, they can concentrate and switch to using the bonuses derived from the application of a different Weapon List.
+
 ---
 
 ---

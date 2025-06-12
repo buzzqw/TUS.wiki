@@ -1,6 +1,7 @@
 # Tables for Random Rolls
 
 | **3d6** | **Effect** |
+|---|---|
 | 3 | You're embarrassed by your strike, but nothing particular happens |
 | 4 | You lose balance. Until the start of the next round you have -2 to Defense |
 | 5 | You misplace your foot. Until the end of the next round you treat terrain as difficult |

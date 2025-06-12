@@ -15,6 +15,7 @@ A curse can also manifest as a result of negative or extreme emotional influence
 **Common Item Curses**
 
 | **\%** | **Curse** |
+|---|---|
 | 01-15 | Deception |
 | 16-40 | Opposite Effect or Target |
 | 41-50 | Intermittent Functioning |
@@ -22,7 +23,7 @@ A curse can also manifest as a result of negative or extreme emotional influence
 | 66-90 | Drawback |
 | 91-100 | Completely different effect |
 
-Cursed items are \hypertarget{curseditemsid}{**identified**} like any other magic item with only one exception: unless the Arcana check to identify the item exceeds 35 or the spell Identify is cast with a Magic Check and obtains a magic critical, the curse is not detected. If the check is below 35 or without a magic critical, all that is revealed is the original purpose of the magic item.
+Cursed items are **identified** like any other magic item with only one exception: unless the Arcana check to identify the item exceeds 35 or the spell Identify is cast with a Magic Check and obtains a magic critical, the curse is not detected. If the check is below 35 or without a magic critical, all that is revealed is the original purpose of the magic item.
 
 If it is known that the item is cursed, the nature of the curse can be determined using the standard DC for identifying the item.
 
@@ -81,6 +82,7 @@ This item works only in certain situations. To determine which ones, choose an a
 An uncontrollable item tends to activate randomly. Roll a d\% each day. With a result of 01--05, the item spontaneously activates at some point during the day.
 
 | **\%** | **Situation** |
+|---|---|
 | 01-03 | Temperature below freezing |
 | 04-05 | Temperature above freezing |
 | 06-10 | During the day |
@@ -132,11 +134,13 @@ Items that have drawbacks usually have positive effects on those who use them, b
 Unless otherwise indicated, drawbacks remain active for as long as the item remains in the character's possession. The DC of the Saving Throw to avoid these effects is equal to 10 + DC of the curse (if you have not established the difficulty, set the Saving Throw, usually on Will, at DC 25)
 
 >>> The list is an example to randomly generate effects on the item's owner. Take inspiration and be creative! However, don't make a curse render it impossible to play the character; rather, it should be experienced as an opportunity to try something different. Never throw a cursed item randomly into the treasure pile; always think about what might happen and what consequences will be generated. A cursed item always requires a high level of attention and planning from the Narrator
+
 ---
 
 **Table: Effects of cursed magic items**
 
 | **\%** | **Drawback** |
+|---|---|
 | 01-02 | The character's hair grows 2.5 cm per hour. |
 | 02-04 | The character's nails grow 1 cm every 8 hours |
 | 05-06 | The character's height decreases by 5d10 cm |

@@ -1,58 +1,5 @@
 # I Mostri (Parte 2)
 
-***Occhiata Temibile.*** La mummia prende a bersaglio una creatura che possa vedere e si trovi entro 18 metri da lei. Se il bersaglio può vedere la mummia deve riuscire un Tiro Salvezza su Volontà DC 15 contro questa magia o restare spaventato fino al termine del prossimo round della mummia. Se il bersaglio fallisce il Tiro Salvezza in maniera critica è anche paralizzato per la stessa durata. Un bersaglio che riesca il Tiro Salvezza è immune all'Occhiata Terribile di tutte le mummie (ma non delle mummie sovrane) per le successive 24 ore.
-
-## Mummia Sovrana
-- **Taglia/Tipo**: Media non morto, malvagio
-- **Caratt.**: For 4 Des 0 Cos 3 Int 0 Sag 4 Car 3
-- **Punti Ferita**: 294,  **Difesa:** 32,  **Iniziativa:** +0
-- **Movimento**: 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +18, Riflessi +15, Volontà +19
-- **Comp.**: Religione +5, Storia +5
-- **Imm. Danni**: da Vuoto, Veleno; armi +1
-- **Immunità**: affascinato, paralizzato, affaticato, spaventato
-- **Sensi**: Scurovisione 18 m
-- **Linguaggi**: le lingue che conosceva in vita
-- **Sfida**: 15 (13000 PX)
-
-***Cuore della Mummia Sovrana.*** Come parte del rituale che crea una mummia sovrana, il cuore e le viscere della creatura vengono rimossi dal cadavere e piazzati all'interno di contenitori sigillati. Questi contenitori sono di solito fatti in pietra o ceramica, incisi o dipinti con geroglifici religiosi.
-
-Finché il suo cuore avvizzito rimane intatto, la mummia sovrana non può essere permanentemente distrutta. Quando scende a 0 Punti Ferita, la mummia sovrana si riduce in polvere e si riforma a piena forza 24 ore più tardi riemergendo dalla polvere in prossimità della giara sigillata che contiene il suo cuore. Per impedire che una mummia sovrana si riformi e distruggerla una volta per tutte bisogna ridurne il cuore in cenere. Per questo motivo, la mummia sovrana di solito tiene il cuore e le viscere nascoste all'interno di una tomba nascosta.
-
-Il cuore della mummia sovrana ha Difesa 5, 25 Punti Ferita e immunità a tutti i danni eccetto Luce.
-
-***Incantesimi.*** La mummia ha CM 10. La sua caratteristica da incantatore è la Saggezza. La mummia ha preparati i seguenti incantesimi: Trucchetti (a volontà): *Fiamma Sacra, Taumaturgia*
-
-livello 1 (4 slot): *Comando, Dardo Tracciante*
-
-livello 2 (3 slot): *Arma Spirituale, Blocca Persona, Silenzio*
-
-livello 3 (3 slot): *Animare Morti, Dissolvi Magie*
-
-livello 4 (3 slot): *Divinazione*
-
-livello 5 (2 slot): *Contagio, Piaga degli Insetti*
-
-livello 6 (1 slot): *Ferire*
-
-***Natura Non Morta.*** Un mummia non ha bisogno di aria, cibo, bevande o sonno.
-
-***Resistenza alla Magia.*** La mummia sovrana ha +1d6 ai Tiri Salvezza contro incantesimi o altri effetti magici.
-
-***Rinvigorimento.*** Una mummia sovrana forma un nuovo corpo entro 24 ore se il suo cuore resta intatto, recuperando tutti i Punti Ferita e potendo agire nuovamente. Il nuovo corpo compare entro 1 metro dal cuore della mummia sovrana.
-
-**Azioni*Multiattacco.*** La mummia può usare la sua Occhiata Temibile ed effettuare un attacco con il pugno putrefacente, oppure 2 Pugni Putrefacente.
-
-***Pugno Putrefacente.** Attacco con arma da mischia*: +13 a colpire, portata 1 m, un bersaglio.
-
-*Colpisce:* 14 (3d6 + 4) danni contundenti più 21 (6d6) danni da Vuoto. Se il bersaglio è una creatura deve riuscire un Tiro Salvezza su Tempra 28 o venire maledetto dalla putrefazione della mummia. Il bersaglio maledetto non può recuperare Punti Ferita, e i suoi Punti Ferita massimi diminuiscono di 10 (3d6) ogni 24 ore di durata della maledizione. Se la maledizione riduce i Punti Ferita massimi del bersaglio a 0, il bersaglio muore, e il suo corpo si tramuta in polvere. La maledizione dura finché non viene rimossa dall'incantesimo *Rimuovi Maledizione* o altra magia.
-
-***Occhiata Temibile.*** La mummia prende a bersaglio una creatura che possa vedere e si trovi entro 18 metri da lei. Se il bersaglio può vedere la mummia, deve riuscire un Tiro Salvezza su Volontà DC 28 contro questa magia o restare spaventato fino al termine del prossimo round della mummia. Se il bersaglio fallisce il Tiro Salvezza in maniera critica è anche paralizzato per la stessa durata. Un bersaglio che riesca il Tiro Salvezza è immune all'Occhiata Terribile di tutte le mummie (ma non delle mummie sovrane) per le successive 24 ore.
-
-**Reazione: *Attacco d'opportunità***: la mummia sovrana effettua un pugno putrefacente ad una creatura che attraversi o esca dalla sua portata di 1 metro.
-
-**Azioni Aggiuntive**
-
 La mummia sovrana può effettuare 3 Azioni aggiuntive, scelte tra le opzioni seguenti. Può usare solo un'opzione Aggiuntiva alla volta e solo al termine del round di un'altra creatura. La mummia sovrana recupera le Azioni aggiuntive spese all'inizio del proprio round.
 
 ***Attaccare.*** La mummia sovrana effettua un attacco con il pugno putrefacente o usa la sua Occhiata Temibile.
@@ -69,11 +16,12 @@ La mummia sovrana può effettuare 3 Azioni aggiuntive, scelte tra le opzioni seg
 
 **Ecologia**
 
-| Ambiente: Qualsiasi |
-| --- |
-| Organizzazione: Solitario, Gruppo (3-6) o Mausoleo (7-12) |
+Ambiente: Qualsiasi
+
+Organizzazione: Solitario, Gruppo (3-6) o Mausoleo (7-12)
 
 **Categoria Tesoro**: T + U
+
 **Descrizione**
 Molte culture praticano l'arte sacra della mummificazione, anche se le sinistre tecniche magiche utilizzate per infondere ai cadaveri la vitalità dei non morti sono molto meno comuni. In alcune terre antiche, tali tecniche blasfeme sono state affinate attraverso secoli di cerimonie e innumerevoli morti, risultando in mummie di terribile potere. In rare occasioni, se il defunto era di rango elevato ed eccessiva malvagità, poteva sottoporsi a rituali così elaborati, risorgendo dalla tomba come un temibile signore mummia. Allo stesso modo, un sovrano noto per la sua malizia o morto in un momento di grande rabbia potrebbe presentarsi spontaneamente come un despota vendicativo. Indipendentemente dalle circostanze esatte della sua risurrezione, una mummia sovrana conserva le capacità che aveva in vita, diventando una creatura consumata dal desiderio di ripristinare il suo dominio e governare sia i vivi che i morti.
 
@@ -82,7 +30,7 @@ Molte culture praticano l'arte sacra della mummificazione, anche se le sinistre 
 - **Caratt.**: For 4 Des 4 Cos 3 Int 3 Sag 4 Car 4
 - **Punti Ferita**: 201,  **Difesa:** 29,  **Iniziativa:** +4
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +13, Riflessi +14, Volontà +14
+- **Tiri Salvez.**: Tempra +13, Riflessi +14, Volontà +14
 - **Imm. Danni**: Veleno
 - **Immunità**: affascinato
 - **Sensi**: Scurovisione 18 m
@@ -119,11 +67,12 @@ livello 6 (1 slot): *Visione del Vero*
 
 **Ecologia**
 
-| Ambiente: Pianure Temperate |
-| --- |
-| Organizzazione: Solitario, coppia o nido (3-6) |
+Ambiente: Pianure Temperate
+
+Organizzazione: Solitario, coppia o nido (3-6)
 
 **Categoria Tesoro**: R
+
 **Descrizione**
 Sebbene abbiano un aspetto feroce, con scaglie brillanti, cappucci simili a quelli dei cobra e potenti corpi serpentini, i naga guardiani fungono da coscienziosi protettori di luoghi di eccezionale potere e sacralità. Spesso le loro scaglie sfoggiano disegni elaborati simili a quelli degli esotici serpenti della giungla. Un tipico naga guardiano raggiunge la lunghezza di 4,2 metri e un peso approssimativo di 175 kg.
 
@@ -134,7 +83,7 @@ Mentre alcuni naga guardiani aderiscono a pratiche esotiche di divinità antiche
 - **Caratt.**: For 4 Des 3 Cos 2 Int 3 Sag 2 Car 3
 - **Punti Ferita**: 162,  **Difesa:** 25,  **Iniziativa:** +3
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +10, Riflessi +11, Volontà +10
+- **Tiri Salvez.**: Tempra +10, Riflessi +11, Volontà +10
 - **Imm. Danni**: Veleno
 - **Immunità**: affascinato
 - **Sensi**: Scurovisione 18 m
@@ -192,11 +141,12 @@ perforanti quando ingrandito.
 
 **Ecologia**
 
-| Ambiente: Qualsiasi sotterraneo |
-| --- |
-| Organizzazione: solitario, gruppo (2-5), squadra (6-12 più 3 sergenti di 3° livello e 1 capo di 3°-8° livello), o clan (13-80 più 25\% di bambini non combattenti più 1 sergente di 3° livello ogni 5 adulti, 3-6 tenenti di 3°-6° livello, e 1-4 capitani di 9° livello) |
+Ambiente: Qualsiasi sotterraneo
+
+Organizzazione: solitario, gruppo (2-5), squadra (6-12 più 3 sergenti di 3° livello e 1 capo di 3°-8° livello), o clan (13-80 più 25\% di bambini non combattenti più 1 sergente di 3° livello ogni 5 adulti, 3-6 tenenti di 3°-6° livello, e 1-4 capitani di 9° livello)
 
 **Categoria Tesoro**: equipaggiamento da PNG (Cotta di Maglia, Scudo Pesante di Metallo, Martello da Guerra, Balestra Leggera con 20 Quadrelli, 3d6 mo)
+
 **Descrizione**
 Lontani parenti dei Nani, più cupi e deformi, i Nani Oscuro sono creature dal pessimo carattere che odiano gli intrusi nei loro reami sotterranei, ma mai più dei Nani. Vivono in comunità nelle profondità del sottosuolo. Hanno pelle grigio opaco, come fosse sporca di polvere o cenere, ma questa tonalità naturale permette di mimetizzarsi meglio nelle zone sotterranee. Sono una Razza di schiavisti, ma mentre costringono i prigionieri non Nani a lavori massacranti, uccidono senza remore i Nani catturati. In combattimento, i Nani Oscuro tirano di balestra, e poi passano al Martello da Guerra qualche round dopo. Se in inferiorità numerica, o se c'è un pericolo (e spazio) adeguato, un Nano Oscuro userà la sua capacità Ingrandire ed attaccherà.
 
@@ -281,11 +231,12 @@ Lontani parenti dei Nani, più cupi e deformi, i Nani Oscuro sono creature dal p
 
 **Ecologia**
 
-| Ambiente: Colline fredde o temperate |
-| --- |
-| Organizzazione: Solitario, coppia, gruppo (3-4) o famiglia (5-16) |
+Ambiente: Colline fredde o temperate
+
+Organizzazione: Solitario, coppia, gruppo (3-4) o famiglia (5-16)
 
 **Categoria Tesoro**: Armatura di Pelle, Randello Pesante, 4 Giavellotti, J
+
 **Descrizione**
 Nelle storie riguardanti gli ogre ci sono elementi orrendi: brutalità e ferocia, cannibalismo e tortura. Poi stupri, smembramenti, necrofilia, incesto, mutilazioni e altri esempi di crudeltà. Coloro che non hanno mai incontrato gli ogre ritengono queste storie un avvertimento. Chi è sopravvissuto ad un simile incontro sa che le storie sono niente in confronto alla realtà.
 
@@ -339,11 +290,12 @@ Se un umanoide non malvagio muore a causa di questo attacco, entro 1d4 ore dal s
 
 **Ecologia**
 
-| Ambiente: Qualsiasi |
-| --- |
-| Organizzazione: Solitario, coppia, gruppo (3-6) o sciame (7-12) |
+Ambiente: Qualsiasi
+
+Organizzazione: Solitario, coppia, gruppo (3-6) o sciame (7-12)
 
 **Categoria Tesoro**: Nessuno
+
 **Descrizione**
 La malvagia ombra si muove lungo il confine tra il buio delle tenebre e la dura verità della luce. L'ombra preferisce infestare le rovine che la civiltà si lascia alle spalle, dove dà la caccia alle creature viventi tanto sciocche da incappare nel suo territorio. L'ombra è un orribile non morto, e come tale non ha scopi o motivazioni apparenti oltre a risucchiare forza vitale e vitalità dagli esseri viventi.
 
@@ -425,11 +377,12 @@ A volontà: *Invisibilità, Oscurità*
 
 **Ecologia**
 
-| Ambiente: Colline e montagne temperate o sotterranei |
-| --- |
-| Organizzazione: solitario, gruppo (2-4), squadra (11-20 più 2 sergenti di 3° livello e 1 capo di 3°-6° livello) o banda |
+Ambiente: Colline e montagne temperate o sotterranei
+
+Organizzazione: solitario, gruppo (2-4), squadra (11-20 più 2 sergenti di 3° livello e 1 capo di 3°-6° livello) o banda
 
 **Categoria Tesoro**: Equipaggiamento da PNG (Armatura di Cuoio Borchiato, Spada, 4 Giavellotti, M)
+
 **Descrizione**
 Gli orchetti sono una razza creata da Cattalm come esperimento con lo scopo di verificare se una creatura più intelligente ma altrettanto feroce degli orchi avrebbe potuto essere dominante.
 L'esperimento è stato un discreto successo con gli orchetti che hanno fondato regni e conquistato diverse regioni. La spinta caotica con il passare del tempo, l'acculturamento, il diventare stanziali e l'evoluzione della società ha portato gli orchetti sempre più fuori dalle spire di Cattalm, anche se non toglie che molti aspetti barbari sono rimasti nella cultura tradizionale.
@@ -460,11 +413,12 @@ Un orchetti maschio adulto è alto 1,6 metri e pesa circa 60 kg. Caratteristica 
 
 **Ecologia**
 
-| Ambiente: Colline e montagne temperate o sotterranei |
-| --- |
-| Organizzazione: solitario, gruppo (2-4), squadra (11-20 più 2 sergenti di 3° livello e 1 capo di 3°-6° livello) o banda |
+Ambiente: Colline e montagne temperate o sotterranei
+
+Organizzazione: solitario, gruppo (2-4), squadra (11-20 più 2 sergenti di 3° livello e 1 capo di 3°-6° livello) o banda
 
 **Categoria Tesoro**: Equipaggiamento da PNG (Armatura di Cuoio Borchiato, Falcione, 4 Giavellotti, K)
+
 **Descrizione**
 La differenza principale fra gli orchi e gli umanoidi civilizzati, oltre alla loro forza bruta ed all'intelligenza inferiore, è il loro carattere. Come cultura, gli orchi sono violenti ed aggressivi, ed il forte domina il debole attraverso paura e brutalità. Prendono ciò che vogliono con la forza e non si fanno scrupoli a prendere interi villaggi come schiavi se ne hanno la possibilità. Non si curano delle comodità, ed i loro villaggi e campi tendono ad essere luoghi sporchi e precari, pieni di risse fra ubriachi, arene per i combattimenti ed altri divertimenti sadici. Privi della pazienza necessaria a coltivare e capaci di allevare solo gli animali più robusti ed autosufficienti, gli orchi ritengono più semplice prendere agli altri il frutto del loro lavoro. Sono arroganti e lesti ad infuriarsi quando sfidati, ma si preoccupano dell'onore solo finché farlo porta loro beneficio.
 
@@ -496,6 +450,7 @@ Per quanto la vulgata dica che gli orchi siano stati creati da Cattalm per distr
 | --- |
 
 **Categoria Tesoro**: Accidentale
+
 **Descrizione**
 L'Orrore Arrampicamuri è un feroce predatore del sottosuolo, difende aggressivamente i suoi territori di caccia. Le caverne sotterranee in cui queste creature risiedono rimbombano dei colpi e dei fruscii dei loro uncini quando queste creature si arrampicano sulle rupi rocciose o sulle pareti delle caverne.
 
@@ -534,6 +489,7 @@ Gli Orrore Arrampicamuri comunicano colpendo il loro esoscheletro o le superfici
 | --- |
 
 **Categoria Tesoro**: Accidentale
+
 **Descrizione**
 Le origini dell'Orsogufo sono oggetto di dibattito fra gli studiosi delle creature mostruose. La maggior parte di essi concorda che fu un Mago, in passato, a crearne il primo esemplare unendo un orso con un gufo gigante; forse come esperimento su qualche folle concetto della natura della vita, ma più probabilmente a causa della sua totale pazzia. Quale che fosse lo scopo originale di una creazione tanto folle come l'Orsogufo, la creatura ha iniziato a riprodursi, ed è divenuta uno dei predatori più conosciuto delle zone boschive.
 
@@ -581,6 +537,7 @@ A volontà: *Mano Magica, Comprensione degli Scritti*
 | --- |
 
 **Categoria Tesoro**: E + T
+
 **Descrizione**
 Le origini dell'Orsogufo saggio sono misteriose quanto quelli del suo parente non saggio ma gli appassionati di queste creature li fanno discendere direttamente da Nethergal come variante dell'Orsogufo originale.
 Solitamente l'Orsogufo saggio ama circondarsi di libri ed adora la compagnia di altri saggi ma non disdegna i racconti di avventurieri e le avvincenti ballate dei cantastorie. L'Orsogufo saggio ha un vero talento per le lingue e pur non potendo parlare in maniera comprensibile ad un uomo riesce a comprendere tantissime lingue parlate e scritte. L'Orsogufo saggio è in grado di leggere qualsiasi lingua o codice se ha modo di studiarlo per 3 giorni.
@@ -619,15 +576,16 @@ Questa riduzione dei Punti Ferita massimi del personaggio perdura finché la mal
 
 ***Schianto di Tentacolo.*** L'otyugh schianta le creature afferrate dai suoi tentacoli, l'una contro l'altra o sul pavimento. Ogni creatura deve riuscire un Tiro Salvezza di Tempra DC 17 o subire 10 (2d6 + 3) danni contundenti e restare stordita fino al termine del prossimo round dell'otyugh. Se il Tiro Salvezza riesce, il bersaglio subisce la metà dei danni contundenti e non è stordito.
 
-***Arrabbiato:*** l'otyugh emette un profumo che inebria i sensi. Tutte le creature nel raggio di 6 metri devono fare un Tiro Salvezza su Volontà DC 18 oppure agire in maniera casuale, come incantesimo Confusione (pag. ), fino alla fine del prossimo round. Costa 2 Azioni.
+***Arrabbiato:*** l'otyugh emette un profumo che inebria i sensi. Tutte le creature nel raggio di 6 metri devono fare un Tiro Salvezza su Volontà DC 18 oppure agire in maniera casuale, come incantesimo Confusione , fino alla fine del prossimo round. Costa 2 Azioni.
 
 **Ecologia**
 
-| Ambiente: Qualsiasi Sotterraneo |
-| --- |
-| Organizzazione: Solitario, coppia o gruppo (3-4) |
+Ambiente: Qualsiasi Sotterraneo
+
+Organizzazione: Solitario, coppia o gruppo (3-4)
 
 **Categoria Tesoro**: I
+
 **Descrizione**
 Gli otyugh sono creature particolarmente luride ed orride che vivono in luoghi che le persone sane di mente tendono ad evitare. Le loro tane si trovano nelle fogne, nei pozzi neri, nelle discariche e nelle paludi più mefitiche: più un luogo è sporco, più attira gli otyugh. Amano il ruolo dello spazzino e vagano per le caverne sotterranee in cerca di nuovi bocconcini in mezzo ai rifiuti. Una volta trovati si ingozzano e riportano alla loro tana quello che non riescono a consumare in una volta sola. Gli otyugh passano parecchio tempo nelle loro luride tane, che riempiono di carogne e letame, che rilasciano effluvi mefitici.
 
@@ -642,7 +600,7 @@ Un otyugh mangiando gli escrementi o parte di una creatura può capire quale mal
 - **Caratt.**: For 0 Des 1 Cos 2 Int 3 Sag 2 Car 2
 - **Punti Ferita**: 235,  **Difesa:** 29,  **Iniziativa:** +3
 - **Movimento**: 1 m, volo 10 metri, fluttuare
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +14, Riflessi +13, Volontà +14
+- **Tiri Salvez.**: Tempra +14, Riflessi +13, Volontà +14
 - **Sensi**: Scurovisione 36 m, visione del vero 18m
 - **Linguaggi**: telepatia 50 m
 - **Sfida**: 12 (8400 PX)
@@ -679,11 +637,12 @@ Un otyugh mangiando gli escrementi o parte di una creatura può capire quale mal
 
 **Ecologia**
 
-| Ambiente: Qualsiasi Sotterraneo |
-| --- |
-| Organizzazione: Solitario, coppia |
+Ambiente: Qualsiasi Sotterraneo
+
+Organizzazione: Solitario, coppia
 
 **Categoria Tesoro**: H
+
 **Descrizione**
 I Panoptikhan sono aberrazioni xenofobe, palle di dura carne volante dotate di un grosso occhio centrale, una grande bocca e 7 tentacoli lunghi circa 1 metro ognuno dotato di un occhio (di circa 10 cm di diametro) di colore diverso.
 
@@ -709,11 +668,12 @@ I Panoptikhan hanno una lunghissima vita, nell'ordine dei mille anni ma risultan
 
 **Ecologia**
 
-| Ambiente: Pianure Temperate e Calde |
-| --- |
-| Organizzazione: Solitario, coppia o branco (6-10) |
+Ambiente: Pianure Temperate e Calde
+
+Organizzazione: Solitario, coppia o branco (6-10)
 
 **Categoria Tesoro**: Nessuno
+
 **Descrizione**
 Il pegaso è un magnifico cavallo alato che a volte serve la causa del bene. Seppur molto apprezzati come cavalcature volanti, i pegasi sono creature timide che difficilmente stringono amicizie. Un tipico pegaso è alto 1,8 metri al garrese, pesa 750 kg ed ha un'apertura alare di 6 metri. La maggior parte dei pegasi è bianca, ma a volte alcuni esemplari hanno colori diversi.
 
@@ -734,7 +694,7 @@ Pegasi ed Unicorni sono stati salvati dalla furia di Calicante verso i *cavalli*
 - **Caratt.**: For 3 Des 4 Cos 2 Int 0 Sag 2 Car 0
 - **Punti Ferita**: 125,  **Difesa:** 24,  **Iniziativa:** +4
 - **Movimento**: 15 m, volo 15 m, Fluttuare
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +8, Riflessi +10, Volontà +8
+- **Tiri Salvez.**: Tempra +8, Riflessi +10, Volontà +8
 - **Comp.**: Furtività +10, Consapevolezza +8
 - **Res. Danni**: da arma non magica
 - **Imm. Danni**: Veleno
@@ -761,11 +721,12 @@ Pegasi ed Unicorni sono stati salvati dalla furia di Calicante verso i *cavalli*
 
 **Ecologia**
 
-| Ambiente: Qualsiasi |
-| --- |
-| Organizzazione: Solitario |
+Ambiente: Qualsiasi
+
+Organizzazione: Solitario
 
 **Categoria Tesoro**: Nessuno
+
 **Descrizione**
 Originarie del Piano dell'Aria, queste creature si muovono nel mondo seguendo gli incarichi per coloro che le evocano. I cacciatori invisibili agiscono solitamente come guardiani e assassini. L'invisibilità naturale e la furtività permettono loro di seguire la preda senza essere visti e li avvantaggiano quando decidono di eliminare un bersaglio.
 
@@ -800,11 +761,12 @@ A causa delle continue evocazioni, molti cacciatori invisibili avversano gli abi
 
 **Ecologia**
 
-| Ambiente: Foreste temperate |
-| --- |
-| Organizzazione: Solitario, coppia o nido (3-5) |
+Ambiente: Foreste temperate
+
+Organizzazione: Solitario, coppia o nido (3-5)
 
 **Categoria Tesoro**: R
+
 **Descrizione**
 Gli pseudodraghi sono piccoli parenti dei veri draghi, giocosi e timidi. Parlano cinguettando, sibilando, ringhiando e facendo le fusa, ma possono comunicare telepaticamente con qualsiasi creatura intelligente. Se avvicinati pacificamente con offerte di cibo, sono disposti a condividere informazioni su quanto si trova nel loro territorio, ma minacce e violenza li fanno fuggire.
 
@@ -817,7 +779,7 @@ Raggiunta l'età adulta, il corpo di uno pseudodrago è lungo 30 centimetri con 
 - **Caratt.**: For 2 Des 3 Cos 4 Int 1 Sag 3 Car 5
 - **Punti Ferita**: 259,  **Difesa:** 32,  **Iniziativa:** +3
 - **Movimento**: 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +17, Riflessi +16, Volontà +16
+- **Tiri Salvez.**: Tempra +17, Riflessi +16, Volontà +16
 - **Comp.**: Ingannare +10, Percepire Emozioni +8
 - **Imm. Danni**: contundenti, armi +1
 - **Sensi**: Scurovisione 18 m
@@ -842,11 +804,12 @@ A volontà: *Camuffare Sé Stesso, Illusione Minore, Individuazione dei Pensieri
 
 **Ecologia**
 
-| Ambiente: Qualsiasi |
-| --- |
-| Organizzazione: Solitario, coppia o culto (3-12) |
+Ambiente: Qualsiasi
+
+Organizzazione: Solitario, coppia o culto (3-12)
 
 **Categoria Tesoro**: Pugnale+1, I
+
 **Descrizione**
 Il rakshasa è uno spirito maligno che si traveste da creatura umanoide così da poter seguire la sua preda in incognito. Personificazione dei tabù della maggioranza delle società e capace di assumere l'aspetto di quelli che cerca di corrompere, un rakshasa compie moltissime azioni orribili. Se fossero umani, la loro blasfemia, il cannibalismo e gli atti ancora peggiori che compiono li marchierebbero come criminali meritevoli del più crudele degli inferni.
 
@@ -892,11 +855,12 @@ Un rakshasa è alto 1,8 metri e pesa 90 kg.
 
 **Ecologia**
 
-| Ambiente: Qualsiasi, caverne |
-| --- |
-| Organizzazione: 1-2 Razziamorti, 1d4+1 guardiani |
+Ambiente: Qualsiasi, caverne
+
+Organizzazione: 1-2 Razziamorti, 1d4+1 guardiani
 
 **Categoria Tesoro**: Quanto raccolto (C + R)
+
 **Descrizione**
 I Razziamorti sono dei particolari non morti costruiti da pezzi di vario cadavere e pezzi di ferro perché assomiglino a delle specie di grossi granchi corazzati.
 Il dorso, completamente metallico, funge da contenitore per i tesori che il Razziamorti trova, le chele, in numero variabile tra le 6 ed 8 sono lunghe poco più di un metro ed hanno la caratteristica di lasciare ognuna una impronta diversa essendo assemblate da pezzi di metallo e corpi diversi.
@@ -910,7 +874,7 @@ Solitamente un Razziamorto è sempre accompagnato da diversi guardiani (altre cr
 - **Caratt.**: For 7 Des 1 Cos 5 Int -3 Sag 0 Car -3
 - **Punti Ferita**: 224,  **Difesa:** 27,  **Iniziativa:** +1
 - **Movimento**: 9 m, scavo 6 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +16, Riflessi +12, Volontà +11
+- **Tiri Salvez.**: Tempra +16, Riflessi +12, Volontà +11
 - **Sensi**: Scurovisione 18 m, senso tellurico 18 m
 - **Sfida**: 11 (7200 PX)
 
@@ -930,11 +894,12 @@ Se il remorhaz subisce 30 o più danni in un singolo round da una creatura al su
 
 **Ecologia**
 
-| Ambiente: Deserti Freddi e Ghiacciai |
-| --- |
-| Organizzazione: Solitario |
+Ambiente: Deserti Freddi e Ghiacciai
+
+Organizzazione: Solitario
 
 **Categoria Tesoro**: Nessuno
+
 **Descrizione**
 In un mondo di ghiaccio e neve, i remorhaz sono particolarmente temuti per il terribile fuoco che brucia dentro i loro corpi. Questo fuoco interiore fa sì che le piastre lungo il suo dorso divengano roventi quando la creatura è particolarmente arrabbiata, eccitata o nel panico. Le creature che si sono adattate alle regioni artiche spesso sono particolarmente vulnerabili al fuoco, il che rende la principale difesa del remorhaz incredibilmente potente e gli assicura il ruolo di pericoloso predatore delle zone ghiacciate. I remorhaz vivono in estesi labirinti scavati nel cuore dei ghiacciai. Queste bestie usano il loro calore per scavare tunnel nel ghiaccio, tunnel le cui lisce pareti vitree si ricongelano rapidamente lungo la loro scia creando numerosi dedali incredibilmente stabili.
 
@@ -963,11 +928,12 @@ Se l'oggetto con cui entra in contatto è un'armatura o scudo di metallo indossa
 
 **Ecologia**
 
-| Ambiente: Qualsiasi Sotterraneo |
-| --- |
-| Organizzazione: Solitario, coppia o nido (3-10) |
+Ambiente: Qualsiasi Sotterraneo
+
+Organizzazione: Solitario, coppia o nido (3-10)
 
 **Categoria Tesoro**: Accidentale (nessun tesoro di metallo)
+
 **Descrizione**
 Di tutte le bestie terrificanti che un esploratore può incontrare nel sottosuolo, il rugginofago è l'unico a mirare al tesoro dell'avventuriero. Lungo circa un metro e pesante almeno 100 kg, il rugginofago somiglia a un crostaceo, e il suo processo nutritivo alieno lo rende ancora più spaventoso.
 
@@ -1010,11 +976,12 @@ Fortunatamente, è spesso possibile sfuggire alle attenzioni di un rugginofago l
 
 **Ecologia**
 
-| Ambiente: Oceani Temperati o Caldi |
-| --- |
+Ambiente: Oceani Temperati o Caldi
+
 
 Organizzazione: Solitario, coppia, squadra (5-8), pattuglia (11-20 più 1 tenente di 3° livello e 1-2 Squali), banda (20-80 più 100\% non combattenti, 1 tenente di 3° livello e 1 capitano di 4° livello ogni 20 adulti, e 1-2 Squali) o tribù (70-160 più 100\% non combattenti, 1 tenente di 3° livello ogni 20 adulti, 1 capitano di 4° livello ogni 40 adulti, 9 guardie di 4° livello, 1-4 novizie di 3°-6° livello, 1 sacerdotessa di 7° livello, 1 barone di 6°-8° livello, e 5-8 Squali)
 **Categoria Tesoro**: Equipaggiamento da PNG (Tridente, Balestra Pesante con 10 Quadrelli, L)
+
 **Descrizione**
 Famelici e crudeli, i sahuagin sono, sfortunatamente, tra le razze oceaniche più prosperose. Grandi città sono state costruite da questa razza nelle buie profondità delle fosse oceaniche, e alcune fortezze sorgono nei pressi delle coste da dove lanciano assalti continui contro i nemici che respirano aria che vivono vicino alla riva. Orgogliosi e bellicosi, i sahuagin si alleano raramente con altri, e vedono le altre razze acquatiche, come aboleth, marinidi e simili come concorrenti. Le sole creature che sembrano rispettare oltre ai loro simili sono gli squali; in questi implacabili predatori, infatti, i sahuagin rivedono molto di loro stessi. Un sahuagin è alto 2,1 metro e pesa circa 125 kg.
 
@@ -1051,11 +1018,12 @@ I sahuagin sono soggetti a mutazioni genetiche e quando nasce un mutante assurge
 
 **Ecologia**
 
-| Ambiente: Qualsiasi (Piano del Fuoco) |
-| --- |
-| Organizzazione: Solitario, coppia o gruppo (3-5) |
+Ambiente: Qualsiasi (Piano del Fuoco)
+
+Organizzazione: Solitario, coppia o gruppo (3-5)
 
 **Categoria Tesoro**: Standard (Lancia, P)
+
 **Descrizione**
 Le Salamandre sono native del Piano del Fuoco, dove le loro legioni di fieri combattenti sono molto temute dagli altri abitanti del Piano. Poiché molte delle più forti Razze Elementali del Fuoco Schiavizzano le Salamandre per la loro Abilità nella metallurgia e capacità combattiva, le Salamandre odiano gli Efreet e gli altri con fervore.
 
@@ -1091,11 +1059,12 @@ Abitando zone così estreme, le Salamandre posseggono solo tesori che resistono 
 
 **Ecologia**
 
-| Ambiente: Foreste Temperate |
-| --- |
-| Organizzazione: Solitario, coppia, banda (3-6) o festino (7-11) |
+Ambiente: Foreste Temperate
+
+Organizzazione: Solitario, coppia, banda (3-6) o festino (7-11)
 
 **Categoria Tesoro**: Pugnale, Arco Corto più 20 Frecce, flauto di pan perfetto, S
+
 **Descrizione**
 I satiri, conosciuti in molte regioni come fauni, sono creature debosciate ed edoniste delle parti più profonde e primordiali delle foreste. Adorano il vino, la musica e i piaceri della carne, sono rinomati come libertini e bellimbusti che corteggiano le fanciulle sprovvedute e i pastorelli e si lasciano dietro una scia di spiegazioni imbarazzanti e gravidanze indesiderate.
 
@@ -1128,11 +1097,12 @@ I bambini nati da questi incontri sono sempre satiri di sangue puro e vengono ge
 
 **Ecologia**
 
-| Ambiente: Qualsiasi |
-| --- |
-| Organizzazione: Qualsiasi |
+Ambiente: Qualsiasi
+
+Organizzazione: Qualsiasi
 
 **Categoria Tesoro**: Nessuno (Giaco di Maglia Rotto, Scimitarra Rotta)
+
 **Descrizione**
 Gli scheletri sono ossa di morti animate, portate alla non vita da magie sacrileghe. Per la maggior parte, gli scheletri sono automi privi di volontà.
 
@@ -1200,7 +1170,7 @@ Gli scheletri sono ossa di morti animate, portate alla non vita da magie sacrile
 - **Caratt.**: For 6 Des 0 Cos 5 Int 3 Sag 4 Car 6
 - **Punti Ferita**: 338,  **Difesa:** 34,  **Iniziativa:** +3
 - **Movimento**: 12 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +22, Riflessi +17, Volontà +21
+- **Tiri Salvez.**: Tempra +22, Riflessi +17, Volontà +21
 - **Comp.**: Arcana +9, Religione +15
 - **Imm. Danni**: da arma non magica
 - **Immunità**: affascinato, spaventato
@@ -1259,11 +1229,12 @@ La sfinge può effettuare 3 Azioni aggiuntive, scelte tra le opzioni seguenti. P
 
 **Ecologia**
 
-| Ambiente: Colline o Deserti Caldi |
-| --- |
-| Organizzazione: Solitario |
+Ambiente: Colline o Deserti Caldi
+
+Organizzazione: Solitario
 
 **Categoria Tesoro**: C
+
 **Descrizione**
 Le androsfingi, le più potenti tra le sfingi comuni, ritengono di rappresentare tutto ciò che c'è di degno e nobile nella loro specie e si atteggiano come se il peso del mondo intero poggiasse sul loro buon esempio. Guardano le Criosfingi con sufficienza paternalistica, le Ieracosfingi con malcelato disgusto e le Ginosfingi come le uniche altre sfingi degne del loro tempo.
 
@@ -1276,7 +1247,7 @@ Le androsfingi sono alte 3,6 metri e pesano 500 kg.
 - **Caratt.**: For 4 Des 2 Cos 3 Int 4 Sag 4 Car 4
 - **Punti Ferita**: 219,  **Difesa:** 28,  **Iniziativa:** +4
 - **Movimento**: 12 m, volo 18 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +14, Riflessi +13, Volontà +15
+- **Tiri Salvez.**: Tempra +14, Riflessi +13, Volontà +15
 - **Comp.**: Arcana +14, Religione +9, Storia +14
 - **Res. Danni**: da arma non magica
 - **Immunità**: affascinato, spaventato
@@ -1320,11 +1291,12 @@ La sfinge può effettuare 3 Azioni aggiuntive, scelte tra le opzioni seguenti. P
 
 **Ecologia**
 
-| Ambiente: Deserti e colline caldi |
-| --- |
-| Organizzazione: Solitario, coppia o culto (3-6) |
+Ambiente: Deserti e colline caldi
+
+Organizzazione: Solitario, coppia o culto (3-6)
 
 **Categoria Tesoro**: C
+
 **Descrizione**
 Anche se esistono diversi tipi di sfinge, quella alla quale gli studiosi si riferiscono come Ginosfinge (un nome che molte sfingi trovano offensivo) è una creatura saggia e maestosa ma al contempo terrificante se arrabbiata. Meno moraliste delle loro controparti maschili (le Androsfingi, creature totalmente differenti da quella presentata qui), le sfingi sono prudenti e metodiche quando prendono delle decisioni, e sono orgogliose della loro fredda logica e della loro imparzialità.
 
@@ -1360,11 +1332,12 @@ Una tipica sfinge è lunga 3 metri e pesa circa 400 kg. Anche se le loro ali pos
 
 **Ecologia**
 
-| Ambiente: Caverne |
-| --- |
-| Organizzazione: Solitario, coppia o nido (2-4) |
+Ambiente: Caverne
+
+Organizzazione: Solitario, coppia o nido (2-4)
 
 **Categoria Tesoro**: Accidentale
+
 **Descrizione**
 I Sibilanti, chiamati così per via del rumore che fa la loro coda agitandosi è una creatura molto particolare. Assomiglia a prima vista ad un coccodrillo, lungo circa 5 metri di cui 4 di coda ma ha 8 zampe ed il muso corto e appiattito. La coda estremamente robusta finisce con una specie di uncino che il Sibilante usa per colpire, uccidere ed afferrare i nemici quasi fosse una zampa aggiuntiva.
 
@@ -1393,11 +1366,12 @@ Di colore grigio scuro, marrone, preferiscono nascondersi nell'oscurità ed atta
 
 **Ecologia**
 
-| Ambiente: Qualsiasi |
-| --- |
-| Organizzazione: Solitario |
+Ambiente: Qualsiasi
+
+Organizzazione: Solitario
 
 **Categoria Tesoro**: nessuno
+
 **Descrizione**
 Gli spettri sono non morti malvagi che odiano la luce del sole e gli esseri viventi. La loro genesi è spesso dovuta alla morte violenta di assassini e malvagi. Come i fantasmi, gli spettri infestano i posti dove sono morti e cercano di portare altri con loro.
 
@@ -1452,11 +1426,12 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 **Ecologia**
 
-| Ambiente: Paludi temperate e calde |
-| --- |
-| Organizzazione: Solitario, colonia (2-4), stormo (5-8), nugolo (9-14) o sciame (15-40) |
+Ambiente: Paludi temperate e calde
+
+Organizzazione: Solitario, colonia (2-4), stormo (5-8), nugolo (9-14) o sciame (15-40)
 
 **Categoria Tesoro**: Nessuno
+
 **Descrizione**
 Gli strige sono pericolosi succhiasangue che infestano le paludi e predano animali selvatici, bestiame ed ignari viaggiatori. Pur essendo deboli individualmente, sciami di queste creature sono capaci di prosciugare un uomo in pochi minuti, lasciando dietro a loro solo un cadavere essiccato.
 
@@ -1469,7 +1444,7 @@ Di solito gli strige sono lunghi circa 30 centimetri, con un'apertura alare di c
 - **Caratt.**: For 10 Des 0 Cos 10 Int -2 Sag 0 Car 0
 - **Punti Ferita**: 615,  **Difesa:** 52,  **Iniziativa:** +0
 - **Movimento**: 24 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +40, Riflessi +30, Volontà +30
+- **Tiri Salvez.**: Tempra +40, Riflessi +30, Volontà +30
 - **Imm. Danni**: Fuoco, Veleno, Elettricità; armi +2
 - **Immunità**: affascinato, paralizzato, spaventato, affaticato
 - **Sensi**: Vista Cieca 36 m
@@ -1521,11 +1496,12 @@ Il Tarrasque può effettuare 3 Azioni aggiuntive, scelte tra le opzioni seguenti
 
 **Ecologia**
 
-| Ambiente: Qualsiasi |
-| --- |
-| Organizzazione: Solitario |
+Ambiente: Qualsiasi
+
+Organizzazione: Solitario
 
 **Categoria Tesoro**: Nessuno
+
 **Descrizione**
 Il leggendario Tarrasque è fra i mostri più distruttivi del mondo. Fortunatamente, passa la maggior parte del suo tempo in una specie di profondo letargo in una sconosciuta caverna in un remoto angolo del mondo. Quando si risveglia, però, muoiono interi regni.
 
@@ -1557,11 +1533,12 @@ a Volontà: *Produrre Fiamma*
 
 **Ecologia**
 
-| Ambiente: Qualsiasi |
-| --- |
-| Organizzazione: Solitario, paio, pattuglia (2d4) |
+Ambiente: Qualsiasi
+
+Organizzazione: Solitario, paio, pattuglia (2d4)
 
 **Categoria Tesoro**: nessuno
+
 **Descrizione**:
 I Teschi Fiammeggianti sono creati dai cadaveri degli incantatori specializzati nella Lista di magia del Fuoco e della necromanzia.
 
@@ -1572,7 +1549,7 @@ Usati come custodi e torce rappresentano spesso una prima linea di difesa nei du
 - **Caratt.**: For 7 Des 0 Cos 5 Int 0 Sag 1 Car 1
 - **Punti Ferita**: 338,  **Difesa:** 34,  **Iniziativa:** +0
 - **Movimento**: 6 m, nuoto 12 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +22, Riflessi +17, Volontà +18
+- **Tiri Salvez.**: Tempra +22, Riflessi +17, Volontà +18
 - **Sensi**: Scurovisione 18 m
 - **Linguaggi**: Aquan, Draconico
 - **Sfida**: 17 (18000 PX)
@@ -1600,11 +1577,12 @@ Usati come custodi e torce rappresentano spesso una prima linea di difesa nei du
 
 **Ecologia**
 
-| Ambiente: Acquatico temperato |
-| --- |
-| Organizzazione: Solitario |
+Ambiente: Acquatico temperato
+
+Organizzazione: Solitario
 
 **Categoria Tesoro**: A
+
 **Descrizione**
 Le testuggini dragone sono creature delle acque dolci e salate, molto temute dai marinai. Sono noti per aspettarsi offerte in oro e magia dai marinai per un passaggio sicuro. Ignorare una testuggine dragona può renderla molto pericolosa.
 
@@ -1617,7 +1595,7 @@ Si nutrono di grandi pesci e alghe marine, e non disdegnano i passeggeri delle n
 - **Caratt.**: For -1 Des 4 Cos 0 Int 6 Sag 1 Car 10
 - **Punti Ferita**: 15,  **Difesa:** 16,  **Iniziativa:** +6
 - **Movimento**: 6 m, volare 18 m, fluttuare
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +30, Riflessi +34, Volontà +30
+- **Tiri Salvez.**: Tempra +30, Riflessi +34, Volontà +30
 - **Comp.**: tutte +20
 - **Immunità**: al danno delle armi con bonus magico inferiore a +6
 - **Immunità**: a qualsiasi effetto, danno, condizione non faccia piacere alla Topi
@@ -1645,11 +1623,12 @@ Si nutrono di grandi pesci e alghe marine, e non disdegnano i passeggeri delle n
 
 **Ecologia**
 
-| Ambiente: Ovunque, Mercati |
-| --- |
-| Organizzazione: Solitario |
+Ambiente: Ovunque, Mercati
+
+Organizzazione: Solitario
 
 **Categoria Tesoro**: Speciale
+
 **Descrizione**
 Potrebbe essere scambiata per una piccola topina bianca, ma La Topi è molto di più. Furba, intelligente, bellissima adora andare al mercato e comprare borsette.
 
@@ -1675,11 +1654,12 @@ Potrebbe essere scambiata per una piccola topina bianca, ma La Topi è molto di 
 ***Urlo di Tristezza*** cono di 6 metri. Le creature colpite devono effettuare un Tiro Salvezza su Volontà DC 16 o cadere in una triste disperazione che conferisce -2 al Tiro per Colpire, -2 al danno in mischia.
 **Ecologia**
 
-| Ambiente: Dungeon |
-| --- |
-| Organizzazione: Solitario, gruppo 2d4 |
+Ambiente: Dungeon
+
+Organizzazione: Solitario, gruppo 2d4
 
 **Categoria Tesoro**: Speciale
+
 **Descrizione**
 Un Torciascura era un avventuriero, come voi, morto in preda al terrore dopo che l'ultima torcia si spense. Un Torciascura è un non morto, solitamente umanoide, dall'aspetto vagamente indefinito, che brandisce una torcia che emana pura oscurità. Il suo scopo è uccidere nuovi avventurieri avvolgendoli nell'oscurità eterna.
 
@@ -1713,11 +1693,12 @@ Un Torciascura quando viene distrutto lascia a terra la sua torcia. Questa torci
 
 **Ecologia**
 
-| Ambiente: Montagne Fredde |
-| --- |
-| Organizzazione: Solitario o banda (2-4) |
+Ambiente: Montagne Fredde
+
+Organizzazione: Solitario o banda (2-4)
 
 **Categoria Tesoro**: B
+
 **Descrizione**
 I troll possiedono artigli affilati ed incredibili capacità rigenerative che permettono loro di guarire quasi tutte le ferite. Sono gobbi, brutti ma fortissimi: combinata con i loro artigli, la loro forza gli permette di lacerare la carne a mani nude. I troll sono alti circa 3 metri, ma la loro postura li fa apparire più bassi. Un troll adulto pesa circa 500 kg.
 
@@ -1745,11 +1726,12 @@ E' universalmente conosciuto che i troll possono naturalmente mutare acquisendo 
 
 **Ecologia**
 
-| Ambiente: Oceani temperati |
-| --- |
-| Organizzazione: Solitario, pattuglia (2-6), banda (6-10 più un tenete di 3° livello, compagnia (11-60 più 3 tenenti di 3° livello, 2 comandanti di 5° livello, 1 commodoro di 7° livello e 3-12 Calamari |
+Ambiente: Oceani temperati
+
+Organizzazione: Solitario, pattuglia (2-6), banda (6-10 più un tenete di 3° livello, compagnia (11-60 più 3 tenenti di 3° livello, 2 comandanti di 5° livello, 1 commodoro di 7° livello e 3-12 Calamari
 
 **Categoria Tesoro**: Equipaggiamento da PNG (Tridente, Balestra Leggera con 10 Quadrelli, N)
+
 **Descrizione**
 Fisicamente, gli Uomini Pesce somigliano ai loro antenati, con fronti espressive, pelle pallida, capelli scuri e occhi porpora. Hanno tre sottili branchie sul collo, ma possono passare per Umani per brevi periodi, se lo desiderano.
 
@@ -1758,7 +1740,7 @@ Fisicamente, gli Uomini Pesce somigliano ai loro antenati, con fronti espressive
 - **Caratt.**: For 6 Des -1 Cos 5 Int 1 Sag 3 Car 1
 - **Punti Ferita**: 186,  **Difesa:** 23,  **Iniziativa:** +1
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +14, Riflessi +8, Volontà +12
+- **Tiri Salvez.**: Tempra +14, Riflessi +8, Volontà +12
 - **Res. Danni**: contundente, perforante
 - **Linguaggi**: Comune, Druidico, Elfico, Silvano
 - **Sfida**: 9 (5000 PX)
@@ -1783,11 +1765,12 @@ Fisicamente, gli Uomini Pesce somigliano ai loro antenati, con fronti espressive
 
 **Ecologia**
 
-| Ambiente: Qualsiasi foresta |
-| --- |
-| Organizzazione: Solitario o macchia (2-7) |
+Ambiente: Qualsiasi foresta
+
+Organizzazione: Solitario o macchia (2-7)
 
 **Categoria Tesoro**: J
+
 **Descrizione**
 I Arborom sono guardiani delle foreste ed ambasciatori degli alberi. Antichi quanto le foreste stesse, si vedono come genitori e pastori piuttosto che giardinieri: sono lenti e metodici, ma terrificanti quando costretti a combattere per difendere il loro gregge. Anche se raramente cercano la compagnia delle razze dalla vita breve ed hanno un'innata sfiducia verso i cambiamenti, mostrano tolleranza verso chi desidera imparare dai loro lunghi, lenti monologhi, specialmente coloro nei cui occhi leggono il desiderio di proteggere le regioni selvagge. Contro coloro che minacciano le loro foreste, specialmente i boscaioli che raccolgono legna o coloro che vorrebbero disboscare una foresta per costruire una strada o un forte, la rabbia dei Arborom si scatena rapida e devastante. Sono in grado di demolire ciò che gli altri costruiscono: un tratto che li aiuta durante i loro eccessi di furia.
 
@@ -1821,11 +1804,12 @@ Gli Arborom si dice che siano creati per volere di Efrem.
 
 **Ecologia**
 
-| Ambiente: Qualsiasi terreno (Piano del Fuoco) |
-| --- |
-| Organizzazione: Solitario o banda (2-8) |
+Ambiente: Qualsiasi terreno (Piano del Fuoco)
+
+Organizzazione: Solitario o banda (2-8)
 
 **Categoria Tesoro**: L
+
 **Descrizione**
 Gli uomini di lava, noti come Ignim, abitano il Piano del Fuoco ma a volte scivolano nel Piano Materiale attraverso crepe elementali. Queste crepe si formano in luoghi di forte calore, come vulcani o fiumi sotterranei di magma, o in aree di intensa magia. Spesso, appiccano involontariamente fuoco agli oggetti infiammabili vicini.
 
@@ -1887,11 +1871,12 @@ L'unicorno può effettuare 3 Azioni aggiuntive, scelte tra le opzioni seguenti. 
 
 **Ecologia**
 
-| Ambiente: Foreste Temperate |
-| --- |
-| Organizzazione: Solitario, coppia o benedizione (3-6) |
+Ambiente: Foreste Temperate
+
+Organizzazione: Solitario, coppia o benedizione (3-6)
 
 **Categoria Tesoro**: Nessuno
+
 **Descrizione**
 Certo! Ecco un breve riassunto del testo sugli unicorni:
 
@@ -1904,7 +1889,7 @@ Il corno dell'unicorno è la fonte dei suoi poteri magici, e le creature malvagi
 - **Caratt.**: For 4 Des 4 Cos 4 Int 3 Sag 2 Car 4
 - **Punti Ferita**: 259,  **Difesa:** 33,  **Iniziativa:** +4
 - **Movimento**: 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +17, Riflessi +17, Volontà +15
+- **Tiri Salvez.**: Tempra +17, Riflessi +17, Volontà +15
 - **Comp.**: Furtività +9, Consapevolezza +17
 - **Imm. Danni**: da Vuoto; Veleno, da arma non magica
 - **Immunità**: affascinato, assordato, sanguinamento
@@ -1971,11 +1956,12 @@ Il vampiro può effettuare 3 Azioni aggiuntive, scelte tra le opzioni seguenti. 
 
 **Ecologia**
 
-| Ambiente: Qualsiasi |
-| --- |
-| Organizzazione: Solitario o famiglia (vampiro più 2-8 Progenie) |
+Ambiente: Qualsiasi
+
+Organizzazione: Solitario o famiglia (vampiro più 2-8 Progenie)
 
 **Categoria Tesoro**: Equipaggiamento da PNG (Anello della Protezione +2, Fascia della Seduzione +4, Mantello della Resistenza +3)
+
 **Descrizione**
 I vampiri sono creature umanoidi non morte che si nutrono del sangue dei viventi. Hanno un aspetto molto simile a quando erano in vita, diventando spesso più attraenti, sebbene alcuni appaiano invece duri e ferini.
 
@@ -2021,11 +2007,12 @@ I vampiri sono creature umanoidi non morte che si nutrono del sangue dei viventi
 
 **Ecologia**
 
-| Ambiente: Qualsiasi |
-| --- |
-| Organizzazione: Solitario, coppia, gruppo (3-6) o turba (7-12) |
+Ambiente: Qualsiasi
+
+Organizzazione: Solitario, coppia, gruppo (3-6) o turba (7-12)
 
 **Categoria Tesoro**: M
+
 **Descrizione**
 Un Vampiro può decidere di creare da una vittima una progenie vampirica anziché farne un vampiro completo solo quando usa la sua capacità creare progenie su una creatura umanoide. Questa decisione deve essere presa appena un vampiro uccide una creatura appropriata usando il morso.
 
@@ -2046,11 +2033,12 @@ Un Vampiro può decidere di creare da una vittima una progenie vampirica anzich�
 
 **Ecologia**
 
-| Ambiente: alberi marci, carne putrefatta |
-| --- |
-| Organizzazione: gruppi 3d6 |
+Ambiente: alberi marci, carne putrefatta
+
+Organizzazione: gruppi 3d6
 
 **Categoria Tesoro**: Nessuno
+
 **Descrizione**
 I vermi della carne sono tra i più temuti parassiti dagli avventurieri. Si trovano nei cumuli umidi di foglie o tronchi marci, nei cadaveri in putrefazione, nell acque torbide. Pallidi, viscidi, dotati di affilatissimi denti, lunghi poco più di 4 millimetri penetrano nella carne esposta in maniera facilissima e percepiscono il battito del cuore dove si dirigono. Mentre scavano nelle carni si possono percepire ed anche vedere strisciare sottopelle.
 
@@ -2059,7 +2047,7 @@ I vermi della carne sono tra i più temuti parassiti dagli avventurieri. Si trov
 - **Caratt.**: For 9 Des -2 Cos 6 Int -5 Sag -1 Car -3
 - **Punti Ferita**: 303,  **Difesa:** 30,  **Iniziativa:** -2
 - **Movimento**: 15 m, scavo 9 m
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +21, Riflessi +13, Volontà +14
+- **Tiri Salvez.**: Tempra +21, Riflessi +13, Volontà +14
 - **Sensi**: Vista Cieca 9 m, senso tellurico 18 m
 - **Sfida**: 15 (13000 PX)
 
@@ -2083,11 +2071,12 @@ Se il verme subisce 30 o più danni in un singolo round da una creatura al suo i
 
 **Ecologia**
 
-| Ambiente: Qualsiasi sotterraneo |
-| --- |
-| Organizzazione: Solitario |
+Ambiente: Qualsiasi sotterraneo
+
+Organizzazione: Solitario
 
 **Categoria Tesoro**: Accidentale
+
 **Descrizione**
 I vermi purpurei sono giganteschi necrofagi che abitano nelle regioni più profonde del mondo, mangiando qualsiasi materiale organico incontrino. Sono noti per inghiottire le loro prede intere. Non è insolito sentire di un gruppo di avventurieri scomparso all'interno delle fameliche fauci di un verme purpureo, gridando di terrore mentre i suoi membri sparivano uno alla volta.
 
@@ -2118,11 +2107,12 @@ Un verme purpureo generalmente reclama una grande caverna sotterranea come sua t
 
 **Ecologia**
 
-| Ambiente: Qualsiasi sotterraneo |
-| --- |
-| Organizzazione: Solitario, paio, tribù (8-12 +3d6 piccoli) |
+Ambiente: Qualsiasi sotterraneo
+
+Organizzazione: Solitario, paio, tribù (8-12 +3d6 piccoli)
 
 **Categoria Tesoro**: Accidentale
+
 **Descrizione**
 Un tipico Verme Strisciante Tentacolato è un anellide lungo quasi 3 metri e pesa sui 400 kilogrammi. Di colore scuro (di varie gradazioni dal blu al verde al marrone) è un largo verme dotato di una possente bocca e lunghi e leggeri tentacoli lungo tutta la testa.
 
@@ -2161,11 +2151,12 @@ Le origini dei Vermi Striscianti Tentacolato sono piuttosto speculative, alcuni 
 
 **Ecologia**
 
-| Ambiente: Colline temperate o calde |
-| --- |
-| Organizzazione: Solitario, coppia o stormo (3-6) |
+Ambiente: Colline temperate o calde
+
+Organizzazione: Solitario, coppia o stormo (3-6)
 
 **Categoria Tesoro**: D
+
 **Descrizione**
 Le viverne sono rettili brutali e violenti imparentati con i draghi. Sono sempre aggressive ed impazienti e preferiscono raggiungere i loro scopi utilizzando la forza. Per questa ragione, i draghi guardano alle viverne con superiorità, considerando questi loro lontani parenti come selvaggi primitivi privi di stile ed intelligenza.
 
@@ -2213,11 +2204,12 @@ Un umanoide ucciso da questo attacco si rianima 24 ore più tardi come zombi sot
 
 **Ecologia**
 
-| Ambiente: qualsiasi |
-| --- |
-| Organizzazione: Solitario, coppia, gruppo (3-6) o branco (7-12) |
+Ambiente: qualsiasi
+
+Organizzazione: Solitario, coppia, gruppo (3-6) o branco (7-12)
 
 **Categoria Tesoro**: Q
+
 **Descrizione**
 I wight sono umanoidi risorti come non morti a causa della necromanzia, di una morte violenta o di una personalità estremamente malevola. In alcuni casi, un wight sorge quando uno spirito non morto si lega permanentemente ad un cadavere, spesso quello di un guerriero. Sono appena riconoscibili da chi li conosceva in vita: le loro carni sono corrotte dalla malvagità e dalla non morte, gli occhi ardono d'odio ed i denti divengono quelli di una bestia. In un certo senso, un wight è l'anello di congiunzione tra ghoul e spettri: un cadavere deforme che risucchia energia vitale col tocco.
 
@@ -2254,11 +2246,12 @@ Essendo non morti, i wight non hanno bisogno di respirare, così a volte si poss
 
 **Ecologia**
 
-| Ambiente: Qualsiasi |
-| --- |
-| Organizzazione: Solitario, coppia, gruppo (3-6) o branco (7-12) |
+Ambiente: Qualsiasi
+
+Organizzazione: Solitario, coppia, gruppo (3-6) o branco (7-12)
 
 **Categoria Tesoro**: Nessuno
+
 **Descrizione**
 I wraith sono creature nate dal male e dall'oscurità. Detestano la luce e le creature viventi, avendo perduto la maggior parte del legame con la loro vita precedente.
 
@@ -2294,11 +2287,12 @@ I wraith sono creature nate dal male e dall'oscurità. Detestano la luce e le cr
 
 **Ecologia**
 
-| Ambiente: Qualsiasi (Piano della Terra) |
-| --- |
-| Organizzazione: Solitario, coppia o gruppo (3-6) |
+Ambiente: Qualsiasi (Piano della Terra)
+
+Organizzazione: Solitario, coppia o gruppo (3-6)
 
 **Categoria Tesoro**: solo metalli preziosi, gemme e gioielli e gemme magiche
+
 **Descrizione**
 Strane creature larghe quanto alte, gli xorn hanno poco interesse verso i nativi del Piano Materiale, non fosse per le gemme ed i metalli preziosi che potrebbero avere con sé. Nascosti sotto la superficie del terreno per un tempo che ad un umano potrebbe sembrare lunghissimo, uno xorn può attendere mesi, perfino anni, per la preda ideale, per poi assalire chi porta con sé il suo cibo preferito, come una gemma particolare o un determinato tipo di argento. Gli avventurieri che si addentrano nelle regioni abitate dagli xorn portano spesso con sé piccole pepite di minerali o gemme e cristalli di scarso valore da utilizzare come tributo. Anche se il suo valore è solitamente direttamente proporzionale al suo sapore e all'appetibilità che esso può avere, la maggior parte degli xorn è piuttosto ingorda, e preferisce la quantità alla qualità.
 
@@ -2330,11 +2324,12 @@ Gli xorn non sono molto religiosi, ma quelli fra loro che trovano la fede sono s
 
 **Ecologia**
 
-| Ambiente: Qualsiasi |
-| --- |
-| Organizzazione: Qualsiasi |
+Ambiente: Qualsiasi
+
+Organizzazione: Qualsiasi
 
 **Categoria Tesoro**: Nessuno
+
 **Descrizione**
 Gli zombi sono i cadaveri animati di creature morte, costretti a muoversi da magie necromantiche come Animare Morti. Anche se gli zombi incontrati di norma sono lenti e robusti, altri possiedono tratti differenti, che permettono loro di diffondere una malattia o di muoversi più rapidi.
 
@@ -4156,7 +4151,7 @@ livello 5 (1 slot): *Cono di Freddo*
 - **Caratt.**: For 0 Des 2 Cos 1 Int 5 Sag 2 Car 3
 - **Punti Ferita**: 233,  **Difesa:** 30,  **Iniziativa:** +5
 - **Comp.**: Arcana +13, Storia +13
-- **Tiri Salvez.**: \resizebox{0.5\linewidth+1.8cm{!}{Tempra +13, Riflessi +14, Volontà +14
+- **Tiri Salvez.**: Tempra +13, Riflessi +14, Volontà +14
 - **Movimento**: 9 m
 - **Linguaggi**: sei lingue qualsiasi
 - **Sfida**: 12 (8400 PX)
@@ -4537,6 +4532,7 @@ Il template Oozekin conferisce alla creatura un aspetto *gelatinoso* e fluido
 **Attacco**: +3
 
 **Danno**: +1d8 da Acido
+
 ---
 
 ## Lista Mostri per Grado di Sfida
@@ -4617,6 +4613,7 @@ Se una creatura confusa è attaccata, attacca sempre l'ultima creatura che la ha
 Tirate un dado sulla tabella seguente all'inizio di ogni round della creatura confusa per vedere quello fa in quel round.
 
 | **d10** | **Comportamento** |
+|---|---|
 | 1 | La creatura usa tutte le sue Azioni per per muoversi in una direzione casuale. Per determinare la direzione tira un d8 |
 | 2-5 | La creatura non fa nulla per tutto il round |
 | 6 | La creatura effettua un attacco contro se stessa e finisce il round |
@@ -4733,6 +4730,7 @@ Se la creatura diventa morente, va a Punti Feriti negativi, e poi viene riportat
 ## Tabelle per tiri casuali
 
 | **3d6** | **Effetto** |
+|---|---|
 | 3 | Sei imbarazzato del tuo colpo, ma non succede nulla di particolare |
 | 4 | Ti sbilanci. Fino a all'inizio del prossimo round hai -2 alla Difesa |
 | 5 | Metti male il piede. Fino alla fine del prossimo round tratti il terreno come difficile |

@@ -166,7 +166,7 @@ Un mostro che possieda una velocità di scavo può usare la sua velocità per at
 
 **Volo**
 
-Un mostro che possieda una velocità di volo può usare tutto o solo parte del suo movimento per volare. Alcuni mostri hanno l'abilità di **Fluttuare** (pag. ), che li rende difficili da abbattere. Il mostro smette di fluttuare quando muore.
+Un mostro che possieda una velocità di volo può usare tutto o solo parte del suo movimento per volare. Alcuni mostri hanno l'abilità di **Fluttuare** , che li rende difficili da abbattere. Il mostro smette di fluttuare quando muore.
 
 ## Punteggi di Caratteristica
 
@@ -182,7 +182,6 @@ Se non indicata, ma necessaria per le prove (non al Tiro per Colpire, dove si us
 
 **Tabella: Equivalenza Armi Magiche**
 
-{lp{0.055\textwidth}p{0.06\textwidth}p{0.07\textwidth
 	
 
 | **Immunità** | **Magia Arma** | **Attacco Nat. (CA)** | **Pugno Vuoto** |
@@ -320,7 +319,7 @@ Il Tiro per Colpire del mostro **non ha applica danno critico ne esplosione del 
 
 ### Multiattacco e Attacco
 
-L'**Azione Multiattacco consuma 2 Azioni** anche se porta più di 2 attacchi.
+L' **Azione Multiattacco consuma 2 Azioni** anche se porta più di 2 attacchi.
 
 Come per l'Attacco normale i mostri non cumulano le penalità del Multiattacco e non hanno il Tiro Critico o l'Esplosione del Danno. Ogni attacco è portato con il bonus al Tiro per Colpire segnato.
 
@@ -336,7 +335,7 @@ Usare **1 solo Attacco** della catena del Multiattacco **costa 1 Azione**.
 
 Molti mostri possiedono un attacco speciale che gli permette di afferrare rapidamente la preda. Quando un mostro colpisce con un simile attacco, non deve effettuare un'ulteriore prova per determinare se l'afferrare riesce a meno che l'attacco non dica altrimenti.
 
-Una creatura afferrata dal mostro segue le indicazioni di Afferrare un avversario (pag. ).
+Una creatura afferrata dal mostro segue le indicazioni di Afferrare un avversario .
 
 Se non viene fornita una **DC di fuga** assumere che sia ia uguale a 10 + (Tiro Salvezza su Tempra  + Forza) del mostro +1d6 per Taglia di differenza.
 
@@ -387,6 +386,7 @@ Questa tabella indica per GS i Punti Esperienza relativi.
 **Tabella: Grado di Sfida e Punti Esperienza**
 
 | **GS** | **PX** | **GS** | **PX** | **GS** | **PX** |
+|---|---|---|---|---|---|
 | 0 | 10 | 9 | 5000 | 21 | 33000 |
 | 1/8 | 25 | 10 | 5900 | 22 | 41000 |
 | 1/4 | 50 | 11 | 7200 | 23 | 50000 |
@@ -402,7 +402,7 @@ Questa tabella indica per GS i Punti Esperienza relativi.
 
 Ogni tipologia di creatura può preferire un tipo di tesoro (inteso come oggetti, monete, gemme...) diverso. Questi sono solo suggerimenti su come costruire il tesoro del mostro.
 
-Vedi anche Tabella: Valori del Tesoro per Incontro (pag. ).
+Vedi anche Tabella: Valori del Tesoro per Incontro .
 
 - **Aberrazione**
 	Molte aberrazioni hanno scarsa considerazione per i tesori, possedendo solo quel che prendono dai resti delle loro vittime. Alcune sono nemici intelligenti che usano vari oggetti magici e tesori per potenziare le loro capacità.
@@ -442,17 +442,9 @@ Anche per trappole o sfide superate si usa questo sistema per calcolare i PX gua
 
 ### Opzionale - Metodo alternativo per costruire gli Incontri
 
-\begin{enumerate}[leftmargin=*] 
 - **Definire l'APL (Average Party Level):** Calcolare il livello medio del gruppo. Sommare i livelli di tutti i personaggi e dividere per il numero di personaggi, come già spiegato.
 - **Stabilire la Difficoltà Desiderata:** Decidere quale livello di sfida si vuole presentare al gruppo.
 
-- \makebox[2.5cm][l]{Facile:} 75\% - 105\%
-- \makebox[2.5cm][l]{Media:} 106\% - 145\%
-- \makebox[2.5cm][l]{Impegnativa:} 146\% - 195\%
-- \makebox[2.5cm][l]{Alta:} 196\% - 255\%
-- \makebox[2.5cm][l]{Straordinaria:} 256\% - 325\%
-- \makebox[2.5cm][l]{Mortale:} 326\% - 405\%
-- \makebox[2.5cm][l]{Epica:} 406\% e oltre
 - **Assegnare un valore Percentuale ai Mostri:** Utilizzare la tabella seguente per determinare il *peso* (percentuale) di ciascun Avversario (*Avv.*) in base alla differenza tra il suo Grado di Sfida (GS) e all'APL del gruppo (*Rapp.*)
 
 | **Rapp.** | **\% per Avv.** | **Rapp.** | **\% per Avv.** |
@@ -466,7 +458,6 @@ Anche per trappole o sfide superate si usa questo sistema per calcolare i PX gua
 
 Partite dai mostri con Grado di Sfida più alto e poi aggiungere mostri con GS più basso per raggiungere la percentuale desiderata.
 
-\end{enumerate}
 ---
 
 ## Opzionale - Cosa farci con i mostri

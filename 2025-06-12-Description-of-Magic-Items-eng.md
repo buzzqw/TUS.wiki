@@ -107,6 +107,7 @@ this **bottle** of iron has a brass stopper. You can use two actions to speak th
 The *identify* spell reveals that a creature is inside the flask, but the only way to determine what type of creature it is is to open the flask. A newly discovered iron flask might already contain a creature chosen by the Narrator or determined randomly.
 
 | **d100** | **Contains** |
+|---|---|
 | 1-50 | Empty |
 | 51-66 | Demon |
 | 67 | Angel Deva |
@@ -184,6 +185,7 @@ while wearing this **amulet** you are hidden from divination magic. You cannot b
 A Bane **weapon** excels at attacking certain creatures. Against the chosen enemy, its effective bonus becomes +2. The weapon also automatically inflicts critical damage against such enemy. To randomly determine the weapon's chosen enemy, use the following table:
 
 | d\% | Chosen enemy |
+|---|---|
 | 01-05 | Aberrations |
 | 06-09 | Beasts |
 | 10-16 | Constructs |
@@ -225,6 +227,7 @@ The Weapon Ring's ability recharges at dawn. The weapon ring does not count agai
 A Greater Weapon **ring** can only be applied to melee weapons and has only one power. When found, it is necessary to roll on the table below to determine the type of feat that the ring confers. The weapon ring does not count against the limits for wearing rings. A weapon can't hold more Weapon Ring then its magical bonus.
 
 | **1d100** | **Feat** | **1d100** | **Feat** |
+|---|---|---|---|
 | 1-6 | Cursed -2 | 55-60 | Shocking |
 | 7-12 | Courageous | 61-66 | Frost |
 | 13-18 | Of Pain | 67-72 | Flaming |
@@ -463,6 +466,7 @@ various cost, various rarity, while wearing this **ring**, you have a bonus of +
 while wearing this **ring**, you have resistance to one type of damage. The gem set in the ring indicates the type of damage, which is chosen or randomly determined by the Narrator.
 
 | **d10** | **Damage Type** | **Gem** |
+|---|---|---|
 | 1 | Acid | Pearl |
 | 2 | Force | Sapphire |
 | 3 | Cold | Tourmaline |
@@ -702,6 +706,7 @@ This wand has 7 charges. The wand recovers 1 charge every day at dawn.
 Each time you use the wand of wonder, roll a d100 and consult this table.
 
 | **d100** | **Contents** |
+|---|---|
 | 01-05 | You cast the Slow spell. |
 | 06-10 | You cast the Light spell. |
 | 11-15 | You are stunned until the beginning of your next round, and believe that something amazing has happened. |
@@ -860,6 +865,7 @@ You have a 50\% chance of instantly traveling to a random plane of existence, av
 If the Saving Throw succeeds, the creature takes half this damage.
 
 | **Distance from origin** | **Damage** |
+|---|---|
 | 3 meters or less | 8 × charges in staff |
 | Up to 6 meters | 6 × charges in staff |
 | Up to 9 meters | 4 × charges in staff |
@@ -985,6 +991,7 @@ If you dump the bag's contents on the ground, the beans explode in a 3-meter rad
 The fire ignites flammable objects in the area that aren't being worn or carried. If you remove a bean from the bag, plant it in soil or sand, and then water it, the bean produces an effect 1 minute later from the ground where it was planted. The Narrator chooses the effect or determines it randomly.
 
 | **d100** | **Effect** |
+|---|---|
 | 01 | 5d4 mushrooms sprout. If a creature eats a mushroom, roll any die. On an odd result, make a Fortitude Saving Throw with DC 18 or take 5d6 poison damage and be poisoned for 1 hour. On an even result, the creature gains 5d6 temporary Hit Points for 1 hour. |
 | 02-10 | A geyser erupts and spouts water, beer, fruit juice, tea, vinegar, wine, or oil (Narrator's choice) 9 meters into the air for 1d12 rounds. |
 | 11-20 | A treant sprouts. There's a 50\% chance that the treant is evil and attacks you. |
@@ -1023,10 +1030,12 @@ Another creature can use two actions to reach into the bag and pull out the crea
 this painted brass **bottle** weighs 500 grams. When you use two actions to remove the stopper, a cloud of thick smoke flows out of the bottle. At the end of your round, the smoke dissipates in a flash of harmless fire, and an efreeti appears in an unoccupied space within 9 meters of you. The first time the bottle is opened, the Narrator randomly determines what happens.
 
 | **3d6** | **Effect** |
+|---|---|
 | 3-5 | The efreeti attacks you. After fighting for 5 rounds, the efreeti disappears and the bottle loses its magic. |
 | 6-16 | The efreeti serves you for 1 hour, doing as you command. Then it returns to the bottle and a new stopper appears and seals it. The stopper cannot be removed for 24 hours. The next two times the bottle is opened, the same effect appears. If the bottle is opened a fourth time, the efreeti escapes and disappears, and the bottle loses its magic. |
 
 | **3d6** | **Effect** |
+|---|---|
 | 17-18 | The efreeti can cast the wish spell on your behalf three times. It disappears when it grants the final wish or after 1 hour, at which point the bottle loses its magic. |
 
 ## Eversmoking Bottle
@@ -1202,6 +1211,7 @@ this **necklace** has 1d4 + 2 magic beads made of aquamarine, black pearl, or to
 There are six types of magic beads. The Narrator decides the type of each bead on the necklace. A necklace can have more than one bead of the same type. To use one, you must be wearing the necklace. Each bead contains a spell that you can cast with two actions, with a Spell DC of 12 + 2x Level in case of a Saving Throw. Once a magic bead's spell is cast, that bead can't be used again until the next dawn.
 
 | **3d6** | **Bead of...** | **Spell** |
+|---|---|---|
 | 3-5 | Blessing | Bless |
 | 6-11 | Curing | Cure wounds 5 or Lesser restoration |
 | 12-14 | Divine Favor | Greater restoration |
@@ -1314,6 +1324,7 @@ The cube loses charges when the barrier is targeted by certain spells or comes i
 Below are the properties of each activatable face and its related charge cost.
 
 | **Face** | **Cost** | **Effect** |
+|---|---|---|
 | 1 | 1 | Gases, wind, and fog cannot pass through the barrier |
 | 2 | 2 | Nonliving matter cannot pass through the barrier. Walls, floors, and ceilings can pass through at your discretion. |
 | 3 | 3 | Living matter cannot pass through the barrier. |
@@ -1804,6 +1815,7 @@ To create a golem, you must spend the time indicated above, working without inte
 Once you finish creating the golem, the book is consumed by arcane flames. The golem becomes animated when the ashes of the manual are sprinkled on it. It is under your control and understands and obeys the orders you speak to it.
 
 | 3d6 | Golem | Time | Cost |
+|---|---|---|---|
 | 3-4 | Clay | 30 days | 65000 gp |
 | 5-16 | Flesh | 60 days | 50000 gp |
 | 17 | Iron | 120 days | 100000 gp |
@@ -1902,7 +1914,6 @@ Before drawing a card, you must declare how many cards you intend to draw and th
 
 You must draw each card within 1 hour of the previous draw. If you don't draw the chosen number of cards, the remaining cards will fly out of the deck by themselves and take effect simultaneously. Once drawn, a card disappears from existence. Unless the card is the Fool or the Jester, the card reappears in the deck, making it possible to draw the same card twice.
 
-\begin{adjustbox}{max width=0.5\textwidth}
 
 | {>{\raggedright}p{0.15\textwidth}|>{\raggedright}p{0.1\textwidth}>{\raggedright}p{0.15\textwidth}|>{\raggedright}p{0.1\textwidth |
 | --- | --- | --- |
@@ -1919,7 +1930,6 @@ You must draw each card within 1 hour of the previous draw. If you don't draw th
 | Two of clubs | Idiot | Joker | Fool* |
 | Joker | Jester |  | |
 
-\end{adjustbox}
 
 * Found only in a deck of 22 **cards**
 
@@ -2458,7 +2468,6 @@ when you drink this **potion**, for 1 hour or until you end the effect with two 
 
 when you drink this **potion**, for 1 hour your Strength score changes. The type of giant determines the score (see the following table). The potion has no effect if your Strength score is equal to or greater than the new score. The frost giant strength potion and the stone giant strength potion have the same effect.
 
- \setlength\itemsep{0em}
 - hill, Strength 5 500 gp
 - stone or frost, Strength 6 1000 gp
 - fire, Strength 7 2000 gp
@@ -2471,7 +2480,6 @@ when you drink this **potion**, for 1 hour your Strength score changes. The type
 
 when you drink **this** potion, you regain a number of Hit Points depending on the rarity of the healing potion.
 
- \setlength\itemsep{0em}
 - **Common**, Hit Points 1d8 + 1. Common, 50 gp
 - **Greater**, Hit Points 3d8 +3. Uncommon, 125 gp
 - **Superior**, Hit Points 3d10 +30. Rare, 300 gp
@@ -2513,7 +2521,6 @@ when you drink this **potion**, for 1d4 hours you gain the reduce effect of the 
 
 There are several types of **poisons**:
 
- \setlength\itemsep{0em}
 - **Weakening**, DC 15 Fortitude or -2 Attack Rolls and Saving Throws for 1 minute. Uncommon, 35gp
 - **Greater Weakening**, DC 18 Fortitude, -1d6 Attack Rolls and Saving Throws for 1 Turn, 50 gp
 - **Poison**, take 2d6+2 damage. ST DC 15 Fortitude. Uncommon, 30 gp
@@ -2933,6 +2940,7 @@ In addition, the robe has 4d4 other patches. The Narrator chooses the patches or
 Roll a d100 on the following table to discover the properties of the other 4d4 patches on the robe of useful items.
 
 | **d100** | **Effect** |
+|---|---|
 | 01-08 | Bag with 100 gp. |
 | 09-15 | Silver chest (30 cm long, 15 cm wide and deep) worth 500 gp. |
 | 16-22 | Iron door (up to 3 meters wide and high, barred on the side of your choice), which you can place on any opening within reach; it fits into the opening, attaching and creating hinges. |
@@ -2944,6 +2952,7 @@ Roll a d100 on the following table to discover the properties of the other 4d4 p
 | 69-75 | Rowboat (4 meters long). |
 
 | **d100** | **Effect** |
+|---|---|
 | 76-83 | Spell scroll containing a spell of 1st to 3rd level. |
 | 84-90 | Two mastiffs. |
 | 91-96 | Window (60 x 120 cm, up to 60 cm deep), which you can place on any vertical surface within reach. |
@@ -3172,6 +3181,7 @@ these iron **horseshoes** come in sets of four. When all four horseshoes are att
 **Rarity:** Very Rare; **Cost:** 1500 gp
 
 these iron **horseshoes** come in sets of four. When all four horseshoes are attached to a dinosaur steed or similar creature, they allow that creature to move normally while it floats about 10 centimeters above the ground. This effect means that the creature can cross or move over non-solid or unstable surfaces, such as water or lava. The creature leaves no tracks and ignores difficult terrain. Additionally, the creature can move at its normal speed for up to 12 hours a day without suffering exhaustion from a forced march.
+
 ---
 
 ---

@@ -140,6 +140,7 @@ Alternatively, they may be tools created in the last days of the first era when,
 So let's not be surprised to find objects that can be recharged, even if for a short time, with *Shocking Grasp*, or functioning vehicles when struck by a *Lightning Bolt*.
 
 These objects will be rare and precious, almost like a dose of still-active antibiotic. Feel free to create *technomagical* objects, taking inspiration from the modern world and science fiction to create amazing useful items for your adventure.
+
 ---
 
 ---

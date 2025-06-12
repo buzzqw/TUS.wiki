@@ -6,7 +6,7 @@ Per fare ciò che si vuole bisogna nascere re o stupidi. (*o Narratore*, NdA) (L
 
 "Non è compito del solo DM (*Narratore*) intrattenere i giocatori e assicurarsi che si divertano. Ogni persona che gioca è responsabile del divertimento del gioco di tutti. Tutti accelerano il gioco, aumentano il dramma, aiutano a stabilire quanto il gruppo si sente a suo agio nel gioco di ruolo e danno vita al mondo di gioco con la loro immaginazione. Tutti dovrebbero anche trattarsi reciprocamente con rispetto e considerazione: i litigi personali e le liti tra i personaggi ostacolano il divertimento.
 
-| Persone diverse hanno idee diverse su ciò che è divertente in D | D. Ricorda che il *modo giusto* di giocare a D | D è il modo in cui tu e i tuoi giocatori siete d'accordo e vi divertite. Se tutti si mettono al tavolo pronti a contribuire al gioco, tutti si divertono". (Dungeon Master Guide, 4ed) |
+| Persone diverse hanno idee diverse su ciò che è divertente in D&D. Ricorda che il *modo giusto* di giocare a D&D è il modo in cui tu e i tuoi giocatori siete d'accordo e vi divertite. Se tutti si mettono al tavolo pronti a contribuire al gioco, tutti si divertono". (Dungeon Master Guide, 4ed) |
 | --- | --- | --- |
 
 ## Il Narratore
@@ -57,6 +57,7 @@ Ogni qual volta il personaggio od il gruppo:
 **Tabella: Punti Esperienza per Livello**
 
 | **Livello** | **PX** | **Livello** | **PX** |
+|---|---|---|---|
 | 1 | 0 | 11 | 300000 |
 | 2 | 2000 | 12 | 390000 |
 | 3 | 8000 | 13 | 490000 |
@@ -124,7 +125,6 @@ Si noti che questa guida di riferimento alla creazione di un incontro presuppone
 
 **Tabella: Determinare gli Incontri**
 
-{@{}ll@ % @{} removes extra padding
 
 | **difficoltà** | **Grado di Sfida** |
 | --- | --- |
@@ -253,6 +253,7 @@ I personaggi avanzano di livello sconfiggendo mostri, superando sfide, divertend
 **Tabella: Ricchezza dei Personaggi per Livello**
 
 | **Livello** | **Ricchezza (mo)** | **Livello** | **Ricchezza (mo)** |
+|---|---|---|---|
 | 1 | 100 | 11 | 13900 |
 | 2 | 160 | 12 | 19900 |
 | 3 | 220 | 13 | 25900 |
@@ -288,7 +289,7 @@ Il giocatore deve sempre impersonare il personaggio, immedesimarsi e partecipare
 
 Ci possono essere situazioni di contorno, gestite velocemente, che vengono fatte in terza persona, eppure ogni volta che si renda necessario giocare allora deve essere vero, fatto dal giocatore calandosi appieno nel personaggio.
 
-**Quando un giocatore interpreta bene e descrive l'azione che va a svolgere in maniera \textbf{partecipativa**, **coinvolgente**, **ispirata**, dategli un premio, concedete un bonus di +1 all'azione che sta svolgendo}
+**Quando un giocatore interpreta bene e descrive l'azione che va a svolgere in maniera {partecipativa**, **coinvolgente**, **ispirata**, dategli un premio, concedete un bonus di +1 all'azione che sta svolgendo}
 
 Fatelo presente al giocatore che grazie alla sua interpretazione ha quel bonus.
 
@@ -318,7 +319,7 @@ oppure cliccate https://anydice.com/program/2610e per il codice già inserito.
 
 In OBSS vale la regola che se un successo viene fatto ottenendo almeno due 6 con i dadi si definisce successo critico, allo stesso modo se fallisco la prova ottenendo nel tiro di dadi due 1, oppure un 1 e due 2, allora si definisce un fallimento critico.
 
-Questi tiri critici molto legati all'aleatorietà dei dadi potrebbero non piacere a tutti i giocatori e come per la regola Opzionale Tiro Critico Variante (pag. ) questa regola opzionale stabilisce che in caso di Prova di Competenza, Tiro per Colpire e Tiro Salvezza:
+Questi tiri critici molto legati all'aleatorietà dei dadi potrebbero non piacere a tutti i giocatori e come per la regola Opzionale Tiro Critico Variante  questa regola opzionale stabilisce che in caso di Prova di Competenza, Tiro per Colpire e Tiro Salvezza:
 
 - considerare come un **fallimento critico** una prova **fallita di 8** o più.
 - considerare come un **successo critico** una prova **riuscita di 8** o più.

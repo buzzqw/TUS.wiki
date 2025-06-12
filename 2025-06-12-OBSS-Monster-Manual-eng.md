@@ -183,7 +183,6 @@ If not indicated, but necessary for checks (not for the Attack Roll, where the v
 
 **Table: Magic Weapons Equivalence**
 
-{lp{0.055\textwidth}p{0.06\textwidth}p{0.07\textwidth
 	
 
 | **Immunity** | **Magic Weapon** | **Natural Attack (WP)** | **Empty Fist** |
@@ -391,6 +390,7 @@ This table indicates the relative Experience Points for CR.
 **Table: Challenge Rating and Experience Points**
 
 | **CR** | **XP** | **CR** | **XP** | **CR** | **XP** |
+|---|---|---|---|---|---|
 | 0 | 10 | 9 | 5000 | 21 | 33000 |
 | 1/8 | 25 | 10 | 5900 | 22 | 41000 |
 | 1/4 | 50 | 11 | 7200 | 23 | 50000 |
@@ -446,17 +446,9 @@ This system is also used to calculate the XP gained for traps or challenges over
 
 ### Optional - Alternative Method for Building Encounters
 
-\begin{enumerate}[leftmargin=*] 
 - **Define the APL (Average Party Level):** Calculate the average level of the group. Add up the levels of all characters and divide by the number of characters, as already explained.
 - **Establish the Desired Difficulty:** Decide what level of challenge you want to present to the group.
 
-- \makebox[2.5cm][l]{Easy:} 75\% - 105\%
-- \makebox[2.5cm][l]{Medium:} 106\% - 145\%
-- \makebox[2.5cm][l]{Challenging:} 146\% - 195\%
-- \makebox[2.5cm][l]{High:} 196\% - 255\%
-- \makebox[2.5cm][l]{Extraordinary:} 256\% - 325\%
-- \makebox[2.5cm][l]{Deadly:} 326\% - 405\%
-- \makebox[2.5cm][l]{Epic:} 406\% and beyond
 - **Assign a Percentage Value to Monsters:** Use the following table to determine the *weight* (percentage) of each Adversary (*Adv.*) based on the difference between its Challenge Rating (CR) and the group's APL (*Ratio*)
 
 | **Ratio** | **\% per Adv.** | **Ratio** | **\% per Adv.** |
@@ -470,7 +462,6 @@ This system is also used to calculate the XP gained for traps or challenges over
 
 Start with the monsters with the highest Challenge Rating and then add monsters with lower CR to reach the desired percentage.
 
-\end{enumerate}
 ---
 
 ## Optional - What to Do with Monsters

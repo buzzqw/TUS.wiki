@@ -5,7 +5,7 @@ The Narrator in preparing the adventure can position the magic items they prefer
 The exclusively random approach is not always suggested, the results could overwhelm the adventure if not the entire campaign!
 Yet finding a dragon-slaying sword at the first level, rest assured it will generate endless adventures for the characters!
 
- %box narratore
+ 
 Earth is a world with a *rare* magic profile; magic items exist but are rare and even more so the more powerful ones. While natural potions and small trinkets can be found everywhere, it is only by actively searching, going into the depths that the best treasures can be found.
 
 ### Value of Gems and Jewelry
@@ -13,6 +13,7 @@ Earth is a world with a *rare* magic profile; magic items exist but are rare and
 When Gems or Jewelry are found, the Narrator must roll to determine their value in gold pieces. You can assign the same value to all objects, assign an individual value to each gem/jewelry, or roll randomly for each.
 
 | **4d6** | **Gems** | **4d6** | **Gems** |
+|---|---|---|---|
 | 4 | Quartz | 16 | Topaz |
 | 5-6 | Amber | 17 | Turquoise |
 | 7-8 | Zircon | 18 | Sapphire |
@@ -26,6 +27,7 @@ When Gems or Jewelry are found, the Narrator must roll to determine their value 
 **Table: Types of Jewelry**
 
 | **4d6** | **Magic bonus** |
+|---|---|
 | 4-6 | -2 Cursed |
 | 7-11 | +1 |
 | 12-16 | -1 Cursed |
@@ -35,6 +37,7 @@ When Gems or Jewelry are found, the Narrator must roll to determine their value 
 | 24 | +5 |
 
 | **4d6** | **Magic bonus** |
+|---|---|
 | 4-6 | -2 Cursed |
 | 7-11 | +1 |
 | 12-16 | -1 Cursed |
@@ -46,6 +49,7 @@ When Gems or Jewelry are found, the Narrator must roll to determine their value 
 **Table: Special Ability Armor/Shields Type 1**
 
 | **1d100** | **Special Ability Armor/Shields Type 1** |
+|---|---|
 | 11-15 | Archer's Bracers |
 | 16-20 | Bracers of Defense |
 | 21-25 | Bracers of Greater Defense |
@@ -63,6 +67,7 @@ When Gems or Jewelry are found, the Narrator must roll to determine their value 
 **Table: Special Ability Armor/Shields Type 2**
 
 | **1d100** | **Special Ability Armor/Shields Type 2** |
+|---|---|
 | 1-5 | Cursed |
 | 6-10 | Adamantine |
 | 31-35 | Demonic Armor |
@@ -75,6 +80,7 @@ When Gems or Jewelry are found, the Narrator must roll to determine their value 
 ### Amulets, Necklaces and Jewelry
 
 | **1d100** | **Amulets, Necklaces and Jewelry Type 1** |
+|---|---|
 | 1-8 | Anti-poison Amulet |
 | 8-12 | Gangrene Amulet |
 | 12-18 | Healing Amulet |
@@ -92,6 +98,7 @@ When Gems or Jewelry are found, the Narrator must roll to determine their value 
 | 91-100 | Scarab of Protection |
 
 | **1d100** | **Amulets, Necklaces and Jewelry Type 2** |
+|---|---|
 | 1-7 | Elemental Gem |
 | 8-13 | Gem of Brightness |
 | 9-16 | Gem of Sight |
@@ -110,6 +117,7 @@ When Gems or Jewelry are found, the Narrator must roll to determine their value 
 ### Belts, Helmets, Boots and Gloves
 
 | **1d100** | **Belts, Helmets, Boots and Gloves** |
+|---|---|
 | 1-3 | Belt of Giants |
 | 3-6 | Belt of Dwarves |
 | 6-11 | Helm of Comprehending Languages |
@@ -136,6 +144,7 @@ When Gems or Jewelry are found, the Narrator must roll to determine their value 
 Roll 1d8 to determine if you find a Wand or Staff or Rod.
 
 | **1d100** | **Wand** |
+|---|---|
 | 1-5 | Metal Detection Wand |
 | 6-10 | Wand of Arcane darts |
 | 11-15 | Wand of Comfort |
@@ -162,6 +171,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 **Table: Staff Generation**
 
 | **3d6** | **Staff** |
+|---|---|
 | 3 | Staff of the Archmage |
 | 4 | Staff of the Woodlands |
 | 5-6 | Staff of Charming |
@@ -178,6 +188,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 **Table: Rod Generation**
 
 | **1d100** | **Rod** |
+|---|---|
 | 1-10 | Rod of Enchantment |
 | 11-20 | Rod of Absorption |
 | 21-30 | Immovable Rod |
@@ -198,6 +209,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 | Potion Type 3 | 8 |
 
 | **1d100** | **Potion Type 1** |
+|---|---|
 | 1-8 | Potion of Climbing |
 | 9-15 | Potion of Growth |
 | 16-23 | Potion of Heroism |
@@ -214,6 +226,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 | 96-100 | Potion of Flying |
 
 | **1d100** | **Potion Type 2** |
+|---|---|
 | 1-10 | Potion of Animal Clairaudience |
 | 11-20 | Potion of Animal Clairvoyance |
 | 21-28 | Potion of Animal Control |
@@ -228,6 +241,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 | 96-100 | Enhanced Poison Potion |
 
 | **1d100** | **Potion Type 3** |
+|---|---|
 | 1-13 | Love Philter |
 | 14-27 | Treasure Finding Philter |
 | 28-40 | Oil of Sharpness |
@@ -246,6 +260,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 | Ring Type 2 | 17-18 |
 
 | **1d100** | **Rings Type 1** |
+|---|---|
 | 1-5 | Spell Storing Ring |
 | 6-13 | Ring of the Ram |
 | 14-21 | Ring of Feather Falling |
@@ -263,6 +278,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 | 93-100 | Ring of Telekinesis |
 
 | **1d100** | **Rings Type 2** |
+|---|---|
 | 1-8 | Ring of Person Control |
 | 9-17 | Ring of Plant Control |
 | 18-23 | Ring of Water Elementals |
@@ -281,9 +297,9 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 
 ### Hats, Cloaks, Glasses, Robes
 
-\hypertarget{Glasses}{Glasses}\hypertarget{Hats}{Hats}
 
 | **1d100** | **Hats, Cloaks, Glasses, Robes** |
+|---|---|
 | 1-3 | Bandana of Intelligence |
 | 4-10 | Hat of Disguise |
 | 11-17 | Cloak of Arachnida |
@@ -311,6 +327,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 ### Manuals, Tomes and Scrolls
 
 | **3d6** | **Scroll Rarity** | **Pages on Scroll** |
+|---|---|---|
 | 3-11 | Common | 1d4 |
 | 12-13 | UnCommon | 1d6 |
 | 14-16 | Rare | 1d8 |
@@ -318,6 +335,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 | 18 | Legendary | 2d6 |
 
 | **3d6** | **Spell Level** |
+|---|---|
 | 3-9 | 1 |
 | 10-12 | 2 |
 | 13-16 | 3 |
@@ -332,6 +350,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 | Tomes | 17-18 |
 
 | **3d6** | **Manuals** |
+|---|---|
 | 3-12 | Empty manual |
 | 13 | Manual of Golems |
 | 14 | Manual of Good Health |
@@ -341,6 +360,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 | 18 | Cursed Manual of Physical Exercise |
 
 | **3d6** | **Tomes** |
+|---|---|
 | 3-12 | Empty tome |
 | 13 | Tome of Authority and Influence |
 | 14 | Tome of Understanding |
@@ -352,6 +372,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 ### Miscellaneous Magic Items
 
 | **1d100** | **Miscellaneous magic items 1** |
+|---|---|
 | 1-8 | Purifying Water |
 | 9-17 | Chime of Opening |
 | 18-27 | Bag of Holding Type I |
@@ -374,6 +395,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 ### Miscellaneous magic items 2
 
 | **1d100** | **Miscellaneous magic items 2** |
+|---|---|
 | 1-8 | Brazier of Fire Elementals |
 | 9-17 | Cursed Brazier of Sleep |
 | 18-23 | Cube of Cold Protection |
@@ -397,6 +419,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 ### Miscellaneous magic items 3
 
 | **1d100** | **Miscellaneous magic items 3** |
+|---|---|
 | 1-15 | Bag of Annihilation |
 | 16-25 | Decanter of Endless Water |
 | 26-35 | Dimensional Shackles |
@@ -412,6 +435,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 ### Miscellaneous magic items 4
 
 | **1d100** | **Miscellaneous magic items 4** |
+|---|---|
 | 1-10 | Vial of Curses |
 | 11-18 | Chime of Cannibalism |
 | 19-28 | Bag of Holding Type II |
@@ -433,6 +457,7 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 ### Rare and Legendary
 
 | **1d100** | **Magic Item** |
+|---|---|
 | 1-3 | Wings of Flying |
 | 4-6 | Iron Flask |
 | 7-10 | Elemental Water Amphora |

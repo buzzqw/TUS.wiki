@@ -5,7 +5,7 @@ Il Narratore nella preparazione dell'avventura può posizionare gli oggetti magi
 L'approccio esclusivamente casuale non è sempre suggerito, i risultati potrebbero stravolgere l'avventura se non tutta la campagna!
 Eppure Trovare una spada ammazzadraghi al primo livello siate certi che genererà avventure a non finire per i personaggi!
 
- %box narratore
+ 
 La Terra è un mondo a *raro* profilo magico, gli oggetti magici esistono ma sono rari ed ancor di più quelli più potenti. Mentre pozioni naturali e piccoli ninnoli possono essere trovati ovunque è solo cercando attivamente, andando nelle profondità che si possono trovare i tesori migliori.
 
 ### Valore delle Gemme e Gioielli
@@ -13,6 +13,7 @@ La Terra è un mondo a *raro* profilo magico, gli oggetti magici esistono ma son
 Quando vengono trovate delle Gemme o Gioielli il Narratore deve tirare per determinarne il valore in monete d'oro. Si può assegnare a tutti gli oggetti lo stesso valore, assegnare un valore individuale a ciascuna gemma/gioiello, oppure e tirare casualmente per ciascuno.
 
 | **4d6** | **Gemme** | **4d6** | **Gemme** |
+|---|---|---|---|
 | 4 | Quarzo | 16 | Topazio |
 | 5-6 | Ambra | 17 | Turchese |
 | 7-8 | Zircone | 18 | Zaffiro |
@@ -26,6 +27,7 @@ Quando vengono trovate delle Gemme o Gioielli il Narratore deve tirare per deter
 **Tabella: tipologie di Gioielli**
 
 | **4d6** | **Bonus magico** |
+|---|---|
 | 4-6 | -2 Maledetta |
 | 7-11 | +1 |
 | 12-16 | -1 Maledetta |
@@ -37,6 +39,7 @@ Quando vengono trovate delle Gemme o Gioielli il Narratore deve tirare per deter
 **Tabella: Capacità Speciale Armi Tipo 1**
 
 | **4d6** | **Bonus magico** |
+|---|---|
 | 4-6 | -2 Maledetta |
 | 7-11 | +1 |
 | 12-16 | -1 Maledetta |
@@ -48,6 +51,7 @@ Quando vengono trovate delle Gemme o Gioielli il Narratore deve tirare per deter
 **Tabella: Capacità Speciale Armature/Scudi Tipo 1**
 
 | **1d100** | **Capacità Speciale Armature/Scudi Tipo 1** |
+|---|---|
 | 11-15 | Bracciali dell'Arciere |
 | 16-20 | Bracciali della Difesa |
 | 21-25 | Bracciali della Difesa Maggiore |
@@ -65,6 +69,7 @@ Quando vengono trovate delle Gemme o Gioielli il Narratore deve tirare per deter
 **Tabella: Capacità Speciale Armature/Scudi Tipo 2**
 
 | **1d100** | **Capacità Speciale Armature/Scudi Tipo 2** |
+|---|---|
 | 1-5 | Maledetta |
 | 6-10 | Adamantio |
 | 31-35 | Armatura Demoniaca |
@@ -77,6 +82,7 @@ Quando vengono trovate delle Gemme o Gioielli il Narratore deve tirare per deter
 ### Amuleti, Collane e Gioielli
 
 | **1d100** | **Amuleti, Collane e Gioielli Tipo 1** |
+|---|---|
 | 1-8 | Amuleto Antiveleno |
 | 8-12 | Amuleto della Cancrena |
 | 12-18 | Amuleto Cicatrizzante |
@@ -94,6 +100,7 @@ Quando vengono trovate delle Gemme o Gioielli il Narratore deve tirare per deter
 | 91-100 | Scarabeo di Protezione |
 
 | **1d100** | **Amuleti, Collane e Gioielli Tipo 2** |
+|---|---|
 | 1-7 | Gemma Elementale |
 | 8-13 | Gemma della Luminosità |
 | 9-16 | Gemma della Vista |
@@ -112,6 +119,7 @@ Quando vengono trovate delle Gemme o Gioielli il Narratore deve tirare per deter
 ### Cinture, Elmi, Stivali e Guanti
 
 | **1d100** | **Cinture, Elmi, Stivali e Guanti** |
+|---|---|
 | 1-3 | Cintura dei Giganti |
 | 3-6 | Cintura dei Nani |
 | 6-11 | Elmo della Comprensione dei Linguaggi |
@@ -138,6 +146,7 @@ Quando vengono trovate delle Gemme o Gioielli il Narratore deve tirare per deter
 Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 
 | **1d100** | **Bacchetta** |
+|---|---|
 | 1-5 | Bacchetta Cerca metalli |
 | 6-10 | Bacchetta dei Dardi Arcani |
 | 11-15 | Bacchetta delle Comodità |
@@ -164,6 +173,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 **Tabella: Generazione Bastoni**
 
 | **3d6** | **Bastone** |
+|---|---|
 | 3 | Bastone dell'Arcimago |
 | 4 | Bastone dei Boschi |
 | 5-6 | Bastone dello Charme |
@@ -180,6 +190,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 **Tabella: Generazione Verghe**
 
 | **1d100** | **Verga** |
+|---|---|
 | 1-10 | Verga dell'Ammaliamento |
 | 11-20 | Verga dell'Assorbimento |
 | 21-30 | Verga Inamovibile |
@@ -200,6 +211,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | Pozione Tipo 3 | 8 |
 
 | **1d100** | **Pozione Tipo 1** |
+|---|---|
 | 1-8 | Pozione di Arrampicata |
 | 9-15 | Pozione di Crescita |
 | 16-23 | Pozione di Eroismo |
@@ -216,6 +228,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 96-100 | Pozione di Volo |
 
 | **1d100** | **Pozione Tipo 2** |
+|---|---|
 | 1-10 | Pozione della Chiaraudienza animale |
 | 11-20 | Pozione della Chiaroveggenza animale |
 | 21-28 | Pozione di Controllo degli animali |
@@ -230,6 +243,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 96-100 | Pozione di Veleno Potenziata |
 
 | **1d100** | **Pozione Tipo 3** |
+|---|---|
 | 1-13 | Filtro d'Amore |
 | 14-27 | Filtro Scopritesori |
 | 28-40 | Olio di Affilatezza |
@@ -248,6 +262,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | Anello Tipo 2 | 17-18 |
 
 | **1d100** | **Anelli Tipo 1** |
+|---|---|
 | 1-5 | Anello Accumula Incantesimi |
 | 6-13 | Anello dell'Ariete |
 | 14-21 | Anello di Caduta Piuma |
@@ -265,6 +280,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 93-100 | Anello di Telecinesi |
 
 | **1d100** | **Anelli Tipo 2** |
+|---|---|
 | 1-8 | Anello del Controllo delle persone |
 | 9-17 | Anello del Controllo delle piante |
 | 18-23 | Anello degli Elementali dell'Acqua |
@@ -281,9 +297,10 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 92-96 | Anello dei Tre Desideri esaurito |
 | 97-100 | Anello della Vista ai Raggi X |
 
-### Cappelli, Mantelli, Occhiali, Tuniche\hypertarget{Occhiali}{Occhiali}\hypertarget{Cappelli}{Cappelli}
+### Cappelli, Mantelli, Occhiali, Tuniche
 
 | **1d100** | **Cappelli, Mantelli, Occhiali, Tuniche** |
+|---|---|
 | 1-3 | Bandana dell'Intelligenza |
 | 4-10 | Cappello del Camuffamento |
 | 11-17 | Mantello dell'Aracnide |
@@ -311,6 +328,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 ### Manuali, Tomi e Pergamene
 
 | **3d6** | **Rarità Pergamena** | **Pagine della Pergamena** |
+|---|---|---|
 | 3-11 | Comune | 1d4 |
 | 12-13 | Non Comune | 1d6 |
 | 14-16 | Rara | 1d8 |
@@ -318,6 +336,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 18 | Leggendaria | 2d6 |
 
 | **3d6** | **Livello Incantesimo** |
+|---|---|
 | 3-9 | 1 |
 | 10-12 | 2 |
 | 13-16 | 3 |
@@ -332,6 +351,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | Tomi | 17-18 |
 
 | **3d6** | **Manuali** |
+|---|---|
 | 3-12 | Manuale vuoto |
 | 13 | Manuale dei Golem |
 | 14 | Manuale della Buona salute |
@@ -341,6 +361,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 18 | Manuale dell'Esercizio fisico maledetto |
 
 | **3d6** | **Tomi** |
+|---|---|
 | 3-12 | Tomo vuoto |
 | 13 | Tomo dell'Autorità e dell'Influenza |
 | 14 | Tomo della Comprensione |
@@ -352,6 +373,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 ### Oggetti Magici vari
 
 | **1d100** | **Oggetti magici vari 1** |
+|---|---|
 | 1-8 | Acqua purificatrice |
 | 9-17 | Battaglio dell'Apertura |
 | 18-27 | Borsa Conservante Tipo I |
@@ -374,6 +396,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 ### Oggetti magici vari 2
 
 | **1d100** | **Oggetti magici vari 2** |
+|---|---|
 | 1-8 | Braciere degli Elementali del Fuoco |
 | 9-17 | Braciere del Sonno maledetto |
 | 18-23 | Cubo di protezione dal freddo |
@@ -397,6 +420,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 ### Oggetti magici vari 3
 
 | **1d100** | **Oggetti magici vari 3** |
+|---|---|
 | 1-15 | Borsa dell'Annullamento |
 | 16-25 | Brocca dell'Acqua Infinita |
 | 26-35 | Ceppi Dimensionali |
@@ -412,6 +436,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 ### Oggetti magici vari 4
 
 | **1d100** | **Oggetti magici vari 4** |
+|---|---|
 | 1-10 | Ampolla delle maledizioni |
 | 11-18 | Battaglio del Cannibalismo |
 | 19-28 | Borsa Conservante Tipo II |
@@ -433,6 +458,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 ### Rari e Leggendari
 
 | **1d100** | **Oggetto Magico** |
+|---|---|
 | 1-3 | Ali del Volo |
 | 4-6 | Ampolla di Ferro |
 | 7-10 | Anfora elementale dell'acqua |

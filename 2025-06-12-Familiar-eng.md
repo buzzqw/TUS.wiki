@@ -94,6 +94,7 @@ The familiar can deliver the Spell just like the master. The familiar uses one o
 ***Improved Deliver Touch Spells***: like *Deliver Touch Spells* but the familiar can be within 18 meters of the master.
 
 **NOTE**: intelligent and unique, a familiar remains an animal and as such cannot use magic items or scrolls; it may be able to use a potion if it has the ability to drink it. A particularly intelligent familiar might perform simple and immediate tasks.
+
 ---
 
 ---

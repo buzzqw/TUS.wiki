@@ -22,7 +22,7 @@ The player chooses the Ability Score they prefer. If Dexterity is chosen, it wil
 
 Whoever has the highest initiative between players and enemies starts first, followed by the others in descending order, declaring Actions and executing them. In case of Initiative with the same score, whoever has the higher Ability Score acts first, otherwise the clash will be simultaneous. Initiative is valid for the entire clash and is rerolled when changing opponents.
 
- %box narratore
+ 
 Try to make combat flow naturally. Don't interrupt the flow of actions, but by describing their effects involve players (and enemies) in subsequent actions. I recommend reading the article https://theangrygm.com/manage-combat-like-a-dolphin/ to understand the method in detail.
 
 **The Golden Rules also apply to the Initiative Check.**
@@ -229,6 +229,7 @@ If not indicated in the opponent's sheet, **reach** is equal to half the space o
 >> E.g., for a creature armed with a spear, the reach is 2, meaning the melee distance is 2 meters because the weapon is long. For a gnome armed with a hammer, or bare-handed, the melee distance is 1 meter. For particularly large creatures (Huge or larger) with equally large weapons, the reach is indicated or inferred from the monster's dimensions and weapon type.
 
 **Reach indicates how far you can hit in melee.**
+
 ---
 
 ## Life and Death
@@ -310,6 +311,7 @@ Every hour you recover, with a minimum of 1 Hit Point, your Constitution value.
 Unless otherwise indicated, whenever a character takes damage that lowers Maximum Hit Points, in addition to lowering these, they must also subtract them from current Hit Points. A character, when healed, cannot exceed the current Maximum Hit Points.
 
 Every 8 hours of rest, within 24 hours, recovers 1d4 + Constitution in Maximum Hit Points, with a minimum of 1.
+
 ---
 
 ## Attack Roll and Defense
@@ -831,55 +833,55 @@ The list proposes a catalog of Critical Actions for consumed Critical Hits. You 
 
 Use this list as guidelines to stimulate the character to create their own combat style.
 
-**Criticals** \hskip 0.5cm **Effect**
+**Criticals**  **Effect**
 
 - **Eye Attacks**
 
-- **\emph** - Sand in the eyes. Until the end of your next round, the opponent has -2 to their first Attack Roll
-- **\emph** - Eye scratch. Until the end of your next round, the opponent has -4 to the Attack Roll
-- **\emph** - Target dazzled. Roll 1d6, with 1-2-3 the opponent has missed their attack. Lasts until the end of the next round.
-- **\emph** - Target blinded. For 1d6 rounds, the opponent considers everyone as invisible.
-- **\emph** - One-eyed. The opponent makes a Fortitude Saving Throw with DC equal to your last Attack Roll; if they fail, they are permanently blinded, otherwise they suffer the effects of point 4.
+-  - Sand in the eyes. Until the end of your next round, the opponent has -2 to their first Attack Roll
+-  - Eye scratch. Until the end of your next round, the opponent has -4 to the Attack Roll
+-  - Target dazzled. Roll 1d6, with 1-2-3 the opponent has missed their attack. Lasts until the end of the next round.
+-  - Target blinded. For 1d6 rounds, the opponent considers everyone as invisible.
+-  - One-eyed. The opponent makes a Fortitude Saving Throw with DC equal to your last Attack Roll; if they fail, they are permanently blinded, otherwise they suffer the effects of point 4.
 - **Weapon Attacks**
 
-- **\emph** - Hit the weapon. The opponent makes a Fortitude Saving Throw DC 15, $ \pm 2 $ for weapon size relative to medium, or drops the weapon
-- **\emph** - Damaged weapon. The opponent's weapon inflicts one category of damage less
-- **\emph** - Hand strike. Due to pain, until the end of your next round, the opponent loses their first two attacks
-- **\emph** - Disarm the opponent. The opponent drops their weapon
-- **\emph** - Compromised hand. The opponent until dawn of the next day has -4 to the Attack Roll
+-  - Hit the weapon. The opponent makes a Fortitude Saving Throw DC 15, $ \pm 2 $ for weapon size relative to medium, or drops the weapon
+-  - Damaged weapon. The opponent's weapon inflicts one category of damage less
+-  - Hand strike. Due to pain, until the end of your next round, the opponent loses their first two attacks
+-  - Disarm the opponent. The opponent drops their weapon
+-  - Compromised hand. The opponent until dawn of the next day has -4 to the Attack Roll
 - **Pushes and Lunges**
 
-- **\emph** - Push the opponent 3 meters away, $ \pm 1$ for size difference
-- **\emph** - You can move one Movement Action as a Reaction. You treat the terrain as difficult
-- **\emph** - As point 1 but the initial distance is 6 meters
-- **\emph** - You can move one Movement Action as a Reaction
-- **\emph** - As point 1 but the initial distance is 9 meters
-- **\emph** - As point 3 and you can move with the opponent
+-  - Push the opponent 3 meters away, $ \pm 1$ for size difference
+-  - You can move one Movement Action as a Reaction. You treat the terrain as difficult
+-  - As point 1 but the initial distance is 6 meters
+-  - You can move one Movement Action as a Reaction
+-  - As point 1 but the initial distance is 9 meters
+-  - As point 3 and you can move with the opponent
 - **Trips**
 
-- **\emph** - Shoulder check. The opponent makes a Fortitude Saving Throw DC 15, $ \pm 4 $ for size difference or falls prone
-- **\emph** - Trip. The opponent makes a Reflex Saving Throw DC 19, $ \pm 2 $ for size difference or falls prone
-- **\emph** - Push. The opponent makes a Fortitude Saving Throw DC 23, $ \pm 2 $ for size difference or falls prone. If the Saving Throw succeeds, they are pushed 1d6 meters away
-- **\emph** - Collision. The opponent makes a Fortitude Saving Throw with DC equal to your last Attack Roll, $ \pm 2 $ for size difference or falls prone. If the Saving Throw succeeds, they are pushed 1d10 meters away
+-  - Shoulder check. The opponent makes a Fortitude Saving Throw DC 15, $ \pm 4 $ for size difference or falls prone
+-  - Trip. The opponent makes a Reflex Saving Throw DC 19, $ \pm 2 $ for size difference or falls prone
+-  - Push. The opponent makes a Fortitude Saving Throw DC 23, $ \pm 2 $ for size difference or falls prone. If the Saving Throw succeeds, they are pushed 1d6 meters away
+-  - Collision. The opponent makes a Fortitude Saving Throw with DC equal to your last Attack Roll, $ \pm 2 $ for size difference or falls prone. If the Saving Throw succeeds, they are pushed 1d10 meters away
 - **Projectiles**
 
 - ***x*** - For each Critical Hit used, add another range increment to your weapon
 - ***x*** - For every two Critical Hits used, add +4 to the next Attack Roll until the end of the next round
-- **\emph** - *Kennedy Arrow*. Until the end of your next round, the first projectile ignores any cover or obstacle and if physically possible hits the opponent
+-  - *Kennedy Arrow*. Until the end of your next round, the first projectile ignores any cover or obstacle and if physically possible hits the opponent
 - **Fury**
 
-- **\emph** - Encourage companions. Your companions within 6 meters have +2 to their first Attack Roll
-- **\emph** - Berserker. One of your companions within six meters can perform an Attack Action against an opponent in melee at the cost of a Reaction
-- **\emph** - Jolt. One of your companions, within 6 meters, can use a Reaction to execute a Movement Action treating the terrain as difficult
-- **\emph** - Glory. Your companions within 6 meters have +2 to the Attack Roll until the end of their next round
-- **\emph** - Glory!. Your companions within 9 meters have +4 to the Attack Roll until the end of their next round
+-  - Encourage companions. Your companions within 6 meters have +2 to their first Attack Roll
+-  - Berserker. One of your companions within six meters can perform an Attack Action against an opponent in melee at the cost of a Reaction
+-  - Jolt. One of your companions, within 6 meters, can use a Reaction to execute a Movement Action treating the terrain as difficult
+-  - Glory. Your companions within 6 meters have +2 to the Attack Roll until the end of their next round
+-  - Glory!. Your companions within 9 meters have +4 to the Attack Roll until the end of their next round
 - **Defense!**
 
-- **\emph** - Until the end of your next round, you have +2 to Defense.
-- **\emph** - Until the end of your next round, all companions in your melee range have +2 to Defense
-- **\emph** - Until the end of your next round, one companion has +8 to Defense.
-- **\emph** - Until the end of your next round, all companions within a range of 9 meters have +4 to Defense
-- **\emph** - For 1d6 rounds, all your companions have +4 to Defense
+-  - Until the end of your next round, you have +2 to Defense.
+-  - Until the end of your next round, all companions in your melee range have +2 to Defense
+-  - Until the end of your next round, one companion has +8 to Defense.
+-  - Until the end of your next round, all companions within a range of 9 meters have +4 to Defense
+-  - For 1d6 rounds, all your companions have +4 to Defense
 	
 
 **Alternatively in simplified version**:
@@ -1005,6 +1007,7 @@ You can only control a mount if it has been trained to accept a rider. War-train
 By spending 1 of your Actions, you can make the mount perform 2 of these Actions: Move, Attack, Disengage.
 
 If the mount is intelligent, it might move and act as it prefers, regardless of the rider's instructions. It might flee from combat, charge to attack and devour a severely wounded enemy, or act in some other way against the rider's will.
+
 ---
 
 ---

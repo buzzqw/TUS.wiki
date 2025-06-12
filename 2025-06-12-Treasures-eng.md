@@ -174,11 +174,10 @@ Then consult the Table Magic Item Type (p. ) to roll and discover what magic ite
 
 **Table: Treasure Composition**
 
-{\textwidth}{>{\bfseries}l|>
 	
 
 | **Treasures from lairs or hideouts of creatures** |  |  |  |  |  |  | |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- |---|
 | TC | **cp** | **sp** | **gp** | **pp** | **Gems** | **Jewelry** | **Magic Items** |
 | x 1000 | x 1000 | x 1000 | x 100 |  |  | |
 | A | 1d3, 25\% | 2d10, 30\% | 1d6, 40\% | 3d6, 35\% | 1d4, 60\% | 2d6, 50\% | 3 any, 30\% |
@@ -191,10 +190,9 @@ Then consult the Table Magic Item Type (p. ) to roll and discover what magic ite
 | H | 3d6, 25\% | 2d10, 40\% | 2d10, 55\% | 1d8, 40\% | 3d10, 50\% | 2d10, 50\% | 6 any 15\% |
 | I | - | - | - | 1d6, 30\% | 2d6, 55\% | 2d4, 50\% | 1 any 15\% |
 
-{\textwidth}{>{\bfseries}l|>
 
 | **Individual Treasures, small lairs, backpacks and bags** |  |  |  |  |  |  | |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- |---|
 | TC | **cp** | **sp** | **gp** | **pp** | **Gems** | **Jewelry** | **Magic Items** |
 | J | 3d8 | - | - | - | - | - | - |
 | K | - | 3d6 | - | - | - | - | - |
@@ -214,7 +212,7 @@ Then consult the Table Magic Item Type (p. ) to roll and discover what magic ite
 | Y | - | - | 1d6*100 | - | - | - | - |
 | Z | 1d3*100 | 1d4*100 | 1d6*100 | 1d4*100 | 1d6, 50\% | 2d6, 50\% | 3 any, 50\% |
 
-When the treasure is indicated by multiple letters, the creature possesses both indicated treasures. Some particularly \emph creatures might have the same treasure multiple times (2 H, i.e., 2 times treasure H).
+When the treasure is indicated by multiple letters, the creature possesses both indicated treasures. Some particularly creatures might have the same treasure multiple times (2 H, i.e., 2 times treasure H).
 
 ---
 
