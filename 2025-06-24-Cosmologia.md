@@ -752,7 +752,7 @@ I Devoti di Sixiser sono spesso negromanti circondati da non morti ed altre crea
 
 > Ogni uomo è colpevole di tutto il bene che non ha fatto. (Voltaire)
 
-Tutto ciò che non viene donato va perduto. (Dominique Lapierre)
+> Tutto ciò che non viene donato va perduto. (Dominique Lapierre)
 
 Patrono dell'Arcano di Luce. Sumkjr è bontà, correttezza, lealtà, giustizia, protezione.
 
@@ -921,7 +921,7 @@ I Patroni sono indicati in ordine alfabetico per Tratto maggiormente caratterizz
 
 **Erondil**: Arrogante, Vendicativo, Ambizioso, Compassionevole, Entusiasta, Leale, Avaro
 
-**\hyperlink{Rezh**}: Avaro, Indeciso, Ambizioso, Invidioso, Crudele, Cinico, Paziente
+Rezh: Avaro, Indeciso, Ambizioso, Invidioso, Crudele, Cinico, Paziente
 
 **Sixiser**: Prudente, Indeciso, Intransigente, Impulsivo, Disonesto, Cinico, Sospettoso
 

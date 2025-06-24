@@ -925,7 +925,7 @@ The Patrons are listed in alphabetical order by their most characteristic Trait.
 
 **Erondil**: Arrogant, Vindictive, Ambitious, Compassionate, Enthusiastic, Loyal, Greedy
 
-**\hyperlink{Rezh**}: Greedy, Indecisive, Ambitious, Envious, Cruel, Cynical, Patient
+Rezh: Greedy, Indecisive, Ambitious, Envious, Cruel, Cynical, Patient
 
 **Sixiser**: Cautious, Indecisive, Uncompromising, Impulsive, Dishonest, Cynical, Suspicious
 

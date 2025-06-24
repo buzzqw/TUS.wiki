@@ -47,7 +47,7 @@ Sono passati poco più di cento anni dalla seconda venuta eppure tanto è bastat
 
 Molti dei Patroni più oscuri hanno aperto portali verso regni dell'incubo se non demoniaci, altri hanno attinto dal folklore locale per divertirsi con la nostra sofferenza e morte. Come divinità i Patroni camminano sulla Terra con il solo scopo di avere più persone che le adorino, che seguano i loro insegnamenti, che abbiano i loro Tratti.
 
->> Si può scoprire di più su una persona in un'ora di gioco che in un anno di conversazione. (Platone)
+> Si può scoprire di più su una persona in un'ora di gioco che in un anno di conversazione. (Platone)
 >>
 >> 
 
