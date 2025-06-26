@@ -493,7 +493,7 @@ Concedete un bonus o penalità ($\pm 1-2$) se non indicato diversamente) ogni qu
 | **Mod**. | *Situazione* | *Situazione* |
 | | Affaticato (1), Luce fioca | Affaticato (1) |
 | | Affaticato (2), Intralciato | Affaticato (2), Afferrato, Intralciato, Sorpreso |
-| | Affaticato (3), Prono, Arma Lunga a corta distanza, attacco non letale con arma letale | Affaticato (3), Prono, In ginocchio, Seduto, Ristretto, Stordito, Afferrato ad una parete, Bloccato |
+| | Affaticato (4), Prono, Arma Lunga a corta distanza, attacco non letale con arma letale | Affaticato (4), Prono, In ginocchio, Seduto, Ristretto, Stordito, Afferrato ad una parete, Bloccato |
 | **-1d6** | Ristretto, Spaventato, Arma da Lancio contro avversario in mischia, Arma non conosciuta, Bersaglio invisibile ma Individuato, Afferrato ad una parete, Bloccato | |
 | **+2** | Fiancheggia, Posizione Sopraelevata, Attacca al spalle | Copertura leggera |
 | **+4** |  | Copertura media |

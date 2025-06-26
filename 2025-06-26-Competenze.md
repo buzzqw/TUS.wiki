@@ -21,7 +21,6 @@ Nella scheda va segnata la Professione iniziale e le competenze acquisite, in ac
 | **Professione** | **1 punto** | **2 punti** | **2 punti** | **3 punti** |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Accolito** | Occulto | Storia o Geografia | Arcana | Religione |
-| **Agricoltore** | Sopravvivenza | Erboristeria | Gestire Animali | Natura |
 | **Alchimista** | Valutare | Natura | Erboristeria | Arcana |
 | **Allevatore** | Sopravvivenza | Seguire tracce | Gestire animali | Natura |
 | **Allievo mago** | Storia e Geografia | Occulto | Miti e Leggende | Arcana |
@@ -45,6 +44,7 @@ Nella scheda va segnata la Professione iniziale e le competenze acquisite, in ac
 | **Mercenario** | Percepire Emozioni | Acrobatica | Intimidire | Atletica |
 | **Minatore** | Usare corde | Pronto soccorso | Valutare | Dungeon |
 | **Monaco** | Intrattenere | Pronto Soccorso | Natura | Religione |
+| **Nomade** | Erboristeria | Gestire Animali | Natura | Sopravvivenza |
 | **Orafo** | Tradizioni locali | Mani di fata | Valutare | Falsificare |
 | **Pescatore** | Usare corde | Nuotare | Sopravvivenza | Natura |
 | **Scriba** | Tradizioni Locali | Falsificare | Miti e Leggende | Lingue |

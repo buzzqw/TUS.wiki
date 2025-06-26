@@ -502,7 +502,7 @@ Grant a bonus or penalty ($\pm 1-2$) if not indicated otherwise) whenever the pl
 | **Mod**. | *Situation* | *Situation* |
 | | Fatigued (1), Dim Light | Fatigued (1) |
 | | Fatigued (2), Entangled | Fatigued (2), Grappled, Entangled, Surprised |
-| | Fatigued (3), Prone, Long Weapon at short distance, non-lethal attack with lethal weapon | Fatigued (3), Prone, Kneeling, Sitting, Restricted, Stunned, Climbing a wall, Restrained |
+| | Fatigued (4), Prone, Long Weapon at short distance, non-lethal attack with lethal weapon | Fatigued (4), Prone, Kneeling, Sitting, Restricted, Stunned, Climbing a wall, Restrained |
 | **-1d6** | Restricted, Frightened, Ranged Weapon against opponent in melee, Unfamiliar Weapon, Invisible but Detected target, Climbing a wall, Restrained | |
 | **+2** | Flanking, Elevated Position, Attacking from behind | Light Cover |
 | **+4** |  | Medium Cover |

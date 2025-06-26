@@ -21,37 +21,37 @@ In the character sheet, the initial Profession and acquired skills should be mar
 | **Profession** | **1pt** | **2pts** | **2pts** | **3pts** |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Acolyte** | Occult | History/Geography | Arcana | Religion |
-| **Farmer** | Survival | Herbalism | Handle Animals | Nature |
 | **Alchemist** | Appraise | Nature | Herbalism | Arcana |
-| **Breeder** | Survival | Track | Handle animals | Nature |
 | **App. wizard** | History/Geography | Occult | Myths/Legends | Arcana |
-| **Herald** | Local Trad. | Heraldry | Languages | Diplomacy |
-| **Pettifogger** | Appraise | Deceive | Sense Motive | Diplomacy |
-| **Librarian** | Nature/Geography | Local trad. | Religion/Arcana | History |
-| **Pickpocket** | Disable Dev. | Escape Artist | Stealth | Sleight of Hand |
-| **Lumberjack** | Use Rope | Track | Nature | Survival |
-| **Hunter** | Stealth | Track | Survival | Nature |
-| **Caravan drv.** | Local trad. | Handle animals | Survival | Ride |
-| **Peasant** | Use Rope | Herbalism | Handle Animals | Nature |
-| **Delinquent** | Survival | Ride | Appraise | Stealth |
-| **Herbalist** | Myths/Legends | Geography | Nature | Herbalism |
 | **Blacksmith** | First Aid | Appraise | Athletics | Craft |
+| **Broker** | Perform | Local trad. | Sense Motive | Diplomacy |
+| **Caravan drv.** | Local trad. | Handle animals | Survival | Ride |
 | **Card player** | Sense Motive | Appraise | Perform | Deceive |
-| **Ranger** | Myths/Legends | Herbalism | Ride | Nature |
+| **Delinquent** | Survival | Ride | Appraise | Stealth |
+| **Farmer** | Survival | Track | Handle animals | Nature |
+| **Fisherman** | Use rope | Swim | Survival | Nature |
+| **Goldsmith** | Local trad. | Sleight Hand | Appraise | Forgery |
 | **Guard** | Sense Motive | Knowledge Law | Ride | Intimidate |
 | **Guide** | Myths/Legends | Dungeon | Nature | Geography |
+| **Herald** | Local Trad. | Heraldry | Languages | Diplomacy |
+| **Herbalist** | Myths/Legends | Geography | Nature | Herbalism |
+| **Hunter** | Stealth | Track | Survival | Nature |
 | **Innkeeper** | First aid | Appraise | Sense Motive | Diplomacy |
-| **Merchant** | Languages | Local Trad. | Deceive | Appraise |
+| **Librarian** | Nature/Geography | Local trad. | Religion/Arcana | History |
+| **Lumberjack** | Use Rope | Track | Nature | Survival |
+| **Medicine man** | Myths/Legends | Nature | Herbalism | First aid |
 | **Mercenary** | Sense Motive | Acrobatics | Intimidate | Athletics |
+| **Merchant** | Languages | Local Trad. | Deceive | Appraise |
 | **Miner** | Use rope | First aid | Appraise | Dungeon |
 | **Monk** | Perform | First Aid | Nature | Religion |
-| **Goldsmith** | Local trad. | Sleight Hand | Appraise | Forgery |
-| **Fisherman** | Use rope | Swim | Survival | Nature |
-| **Scribe** | Local Trad. | Forgery | Myths/Legends | Languages |
-| **Broker** | Perform | Local trad. | Sense Motive | Diplomacy |
-| **Soldier** | Swim | Handle animals | Athletics | Ride |
+| **Nomad** | Nature | Herbalism | Handle Animals | Survival |
+| **Peasant** | Use Rope | Herbalism | Handle Animals | Nature |
 | **Performer** | Sense motive | Languages | Acrobatics | Perform |
-| **Medicine man** | Myths/Legends | Nature | Herbalism | First aid |
+| **Pettifogger** | Appraise | Deceive | Sense Motive | Diplomacy |
+| **Pickpocket** | Disable Dev. | Escape Artist | Stealth | Sleight of Hand |
+| **Ranger** | Myths/Legends | Herbalism | Ride | Nature |
+| **Scribe** | Local Trad. | Forgery | Myths/Legends | Languages |
+| **Soldier** | Swim | Handle animals | Athletics | Ride |
 
 > Although undoubtedly the desire to know is natural to all men, the willingness to learn is not for everyone...(Richard de Bury)
 
