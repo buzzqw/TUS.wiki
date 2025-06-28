@@ -16,7 +16,7 @@ Sono elencate alcune Professioni e le loro competenze relative, il personaggio a
 
 Nella scheda va segnata la Professione iniziale e le competenze acquisite, in accordo con il Narratore è possibile selezionare delle competenze diverse e anche creare professioni diverse!
 
-**Tabella: Elenco delle Professioni e relative Competenze**
+*Tabella: Elenco delle Professioni e relative Competenze**
 
 | **Professione** | **1 punto** | **2 punti** | **2 punti** | **3 punti** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -52,6 +52,7 @@ Nella scheda va segnata la Professione iniziale e le competenze acquisite, in ac
 | **Soldato** | Nuotare | Gestire animali | Atletica | Cavalcare |
 | **Tagliaborse** | Disattivare congegni | Artista della fuga | Furtività | Mani di fata |
 | **Teatrante** | Percepire emozioni | Lingue | Acrobatica | Intrattenere |
+
 
 > Anche se indubbiamente il desiderio di conoscere è naturale per tutti gli uomini, la voglia di imparare non è cosa da tutti...(Richard de Bury)
 
