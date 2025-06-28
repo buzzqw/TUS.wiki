@@ -19,7 +19,7 @@ Nella scheda va segnata la Professione iniziale e le competenze acquisite, in ac
 *Tabella: Elenco delle Professioni e relative Competenze**
 
 | **Professione** | **1 punto** | **2 punti** | **2 punti** | **3 punti** |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | **Accolito** | Occulto | Storia o Geografia | Arcana | Religione |
 | **Alchimista** | Valutare | Natura | Erboristeria | Arcana |
 | **Allevatore** | Sopravvivenza | Seguire tracce | Gestire animali | Natura |
