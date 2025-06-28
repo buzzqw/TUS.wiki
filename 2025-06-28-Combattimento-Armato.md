@@ -576,7 +576,7 @@ Un creatura può attaccare alle spalle se l'avversario non è in grado di fronte
 
 | A | G | D |
 | --- | --- | --- |
-| B | | E |
+| B | **X**| E |
 | C | H | F |
 
 In questo schema il fiancheggiamento è preso dalle coppie: A-F, B-E, C-D, G-H

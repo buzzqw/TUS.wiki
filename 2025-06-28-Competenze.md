@@ -16,10 +16,11 @@ Sono elencate alcune Professioni e le loro competenze relative, il personaggio a
 
 Nella scheda va segnata la Professione iniziale e le competenze acquisite, in accordo con il Narratore è possibile selezionare delle competenze diverse e anche creare professioni diverse!
 
-*Tabella: Elenco delle Professioni e relative Competenze**
+**Tabella: Elenco delle Professioni e relative Competenze**
 
 | **Professione** | **1 punto** | **2 punti** | **2 punti** | **3 punti** |
 | --- | --- | --- | --- | --- |
+| **Professione** | **1 punto** | **2 punti** | **2 punti** | **3 punti** |
 | **Accolito** | Occulto | Storia o Geografia | Arcana | Religione |
 | **Alchimista** | Valutare | Natura | Erboristeria | Arcana |
 | **Allevatore** | Sopravvivenza | Seguire tracce | Gestire animali | Natura |
@@ -52,7 +53,6 @@ Nella scheda va segnata la Professione iniziale e le competenze acquisite, in ac
 | **Soldato** | Nuotare | Gestire animali | Atletica | Cavalcare |
 | **Tagliaborse** | Disattivare congegni | Artista della fuga | Furtività | Mani di fata |
 | **Teatrante** | Percepire emozioni | Lingue | Acrobatica | Intrattenere |
-
 
 > Anche se indubbiamente il desiderio di conoscere è naturale per tutti gli uomini, la voglia di imparare non è cosa da tutti...(Richard de Bury)
 
@@ -207,9 +207,9 @@ Attribuire il punto di Competenze Attive alle **Competenza di Base** significa d
 
 > C'è solo un modo per allenarsi: quello giusto. (Carl Lewis)
 
-> Wang Chi: Sei pronto?
+Wang Chi: Sei pronto?
 
-> Jack Burton: Io sono nato pronto! (Grosso guaio a Chinatown, Film 1986)
+Jack Burton: Io sono nato pronto! (Grosso guaio a Chinatown, Film 1986)
 
 ### Tiri Salvezza
 

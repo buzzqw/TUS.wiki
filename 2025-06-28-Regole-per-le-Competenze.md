@@ -150,7 +150,7 @@ Il giocatore può richiedere di effettuare la prova anche se il risultato è cer
 **Tabella: Vantaggi e Svantaggi**:
 
 | **Vantaggio / Svantaggio** | **Prove** | |
-| --- | --- |
+| --- | --- |---|
 |  | **Dinamiche** | **Fisse** |
 | Bonus leggero | +1 | +1 |
 | Bonus normale | +2 | +2 |
