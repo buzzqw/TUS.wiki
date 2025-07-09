@@ -74,9 +74,9 @@ Quando vengono trovate delle Gemme o Gioielli il Narratore deve tirare per deter
 | 1-5 | Maledetta |
 | 6-10 | Adamantio |
 | 31-35 | Armatura Demoniaca |
-| 46-50 | Forma Eterea |
+| 46-50 | Armatura della Forma Eterea |
 | 61-65 | Mithral |
-| 66-70 | Ombra |
+| 66-70 | Armatura d'Ombra |
 | 71-80 | Armatura Titanica |
 | 81-100 | Maledetta |
 
@@ -103,7 +103,7 @@ Quando vengono trovate delle Gemme o Gioielli il Narratore deve tirare per deter
 | **1d100** | **Amuleti, Collane e Gioielli Tipo 2** |
 |---|---|
 | 1-7 | Gemma Elementale |
-| 8-13 | Gemma della Luminosità |
+| 8-13 | Gemma della Luminosita' |
 | 9-16 | Gemma della Vista |
 | 17-26 | Gioiello Attiramostri |
 | 27-33 | Medaglione dei Pensieri |
@@ -139,7 +139,7 @@ Quando vengono trovate delle Gemme o Gioielli il Narratore deve tirare per deter
 | 67-77 | Stivali degli Elfi |
 | 78-83 | Stivali dell'Inverno |
 | 84-90 | Stivali della Levitazione |
-| 91-95 | Stivali della Velocità |
+| 91-95 | Stivali della Velocita' |
 | 96-100 | Stivali Danzanti |
 
 ### Bacchette, Bastoni e Verghe
@@ -150,7 +150,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 |---|---|
 | 1-5 | Bacchetta Cerca metalli |
 | 6-10 | Bacchetta dei Dardi Arcani |
-| 11-15 | Bacchetta delle Comodità |
+| 11-15 | Bacchetta delle Comodita' |
 | 16-20 | Bacchetta dei Fulmini |
 | 21-25 | Bacchetta del Fuoco |
 | 26-30 | Bacchetta del Ghiaccio |
@@ -199,7 +199,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 42-50 | Verga della Forza Sovrana |
 | 51-60 | Verga della Prontezza |
 | 61-70 | Verga della Sicurezza |
-| 71-80 | Verga della Sovranità |
+| 71-80 | Verga della Sovranita' |
 | 81-90 | Verga Tentacolare |
 | 91-100 | Verga Maledetta |
 
@@ -220,12 +220,12 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 30-35 | Pozione di Forza dei Giganti |
 | 36-46 | Pozione di Guarigione |
 | 47-53 | Pozione dell'Inganno |
-| 54-64 | Pozione di Invisibilità |
+| 54-64 | Pozione di Invisibilita' |
 | 65-74 | Pozione della Levitazione |
 | 77-78 | Pozione di Resistenza |
 | 79-84 | Pozione di Respirare Sott'Acqua |
 | 84-90 | Pozione di Rimpicciolimento |
-| 91-95 | Pozione di Velocità |
+| 91-95 | Pozione di Velocita' |
 | 96-100 | Pozione di Volo |
 
 | **1d100** | **Pozione Tipo 2** |
@@ -237,7 +237,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 34-38 | Pozione di Controllo dei non morti |
 | 39-49 | Pozione di Controllo delle persone |
 | 50-55 | Pozione di Controllo delle piante |
-| 56-66 | Pozione dell'invulnerabilità |
+| 56-66 | Pozione dell'invulnerabilita' |
 | 67-77 | Pozione di Lettura del Pensiero |
 | 78-85 | Pozione di Veleno |
 | 86-95 | Pozione di Cura Maggiore |
@@ -249,9 +249,9 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 14-27 | Filtro Scopritesori |
 | 28-40 | Olio di Affilatezza |
 | 41-53 | Olio di Forma Eterea |
-| 54-66 | Olio di Scivolosità |
+| 54-66 | Olio di Scivolosita' |
 | 67-79 | Pozione di Amicizia con gli Animali |
-| 80-85 | Pozione della Longevità |
+| 80-85 | Pozione della Longevita' |
 | 86-95 | Pozione della Metamorfosi |
 | 96-100 | Pozione di Veleno Maggiore |
 
@@ -273,7 +273,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 42-47 | Anello di Elusione |
 | 48-50 | Anello di Influenza sugli Animali |
 | 51-55 | Anello dell'Inganno |
-| 56-61 | Anello di Libertà di Azione |
+| 56-61 | Anello di Liberta' di Azione |
 | 61-67 | Anello del Nuoto |
 | 68-77 | Anello di Protezione |
 | 76-84 | Anello di Resistenza |
@@ -290,7 +290,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 37-42 | Anello degli Elementali della Terra |
 | 43-48 | Anello di Elusione |
 | 49-56 | Anello Respingi Incantesimi |
-| 57-65 | Anello di Invisibilità |
+| 57-65 | Anello di Invisibilita' |
 | 66-75 | Anello di Rigenerazione |
 | 76-83 | Anello dello Scudo Mentale |
 | 84-90 | Anello delle Stelle Cadenti |
@@ -312,7 +312,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 46-50 | Mantello del Pipistrello |
 | 51-57 | Mantello di Protezione |
 | 58-62 | Mantello della Resistenza agli Incantesimi |
-| 63-68 | Mantello della velenosità |
+| 63-68 | Mantello della velenosita' |
 | 69-72 | Occhi della pietrificazione |
 | 73-75 | Occhi Affascinanti |
 | 76-77 | Occhi dell'Aquila |
@@ -328,8 +328,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 
 ### Manuali, Tomi e Pergamene
 
-| **3d6** | **Rarità Pergamena** | **Pagine della Pergamena** |
-|---|---|---|
+| **3d6** | **Rarita' Pergamena** | **Pagine della Pergamena** |
 | 3-11 | Comune | 1d4 |
 | 12-13 | Non Comune | 1d6 |
 | 14-16 | Rara | 1d8 |
@@ -356,7 +355,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 3-12 | Manuale vuoto |
 | 13 | Manuale dei Golem |
 | 14 | Manuale della Buona salute |
-| 15 | Manuale della Velocità di azione |
+| 15 | Manuale della Velocita' di azione |
 | 16 | Manuale dell'Esercizio fisico |
 | 17 | Manuale della Buona Salute maledetto |
 | 18 | Manuale dell'Esercizio fisico maledetto |
@@ -364,10 +363,10 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | **3d6** | **Tomi** |
 |---|---|
 | 3-12 | Tomo vuoto |
-| 13 | Tomo dell'Autorità e dell'Influenza |
+| 13 | Tomo dell'Autorita' e dell'Influenza |
 | 14 | Tomo della Comprensione |
 | 15 | Tomo del Pensiero Limpido |
-| 16 | Tomo dell'Autorità e dell'Influenza maledetto |
+| 16 | Tomo dell'Autorita' e dell'Influenza maledetto |
 | 17 | Tomo della Comprensione maledetto |
 | 18 | Tomo del Pensiero Limpido maledetto |
 
@@ -390,7 +389,7 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 70-73 | Pietra della Buona Sorte |
 | 74-80 | Filatterio contro i non morti |
 | 81-83 | Solvente Universale |
-| 84-89 | Polvere dell'Aridità |
+| 84-89 | Polvere dell'Aridita' |
 | 90-94 | Unguento di Ljust |
 | 95-100 | Zainetto Pratico |
 
@@ -481,11 +480,11 @@ Tirare 1d8 per determinare se si trova una Bacchetta o Bastone o Verga.
 | 68-75 | Pigmenti delle Meraviglie |
 | 76-83 | Portale Cubico |
 | 84-86 | Pozzo dei Molti Mondi |
-| 87-89 | Specchio dell'Abilità mentale |
+| 87-89 | Specchio dell'Abilita' mentale |
 | 90-91 | Sfera dell'Annientamento |
 | 92-94 | Turibolo Elementale dell'aria |
 | 95-96 | Vano Portatile |
-| 97-98 | Zoccoli della Velocità |
+| 97-98 | Zoccoli della Velocita' |
 | 99-100 | Zoccoli dello Zefiro |
 
 ---

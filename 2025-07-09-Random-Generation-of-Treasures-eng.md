@@ -74,7 +74,7 @@ When Gems or Jewelry are found, the Narrator must roll to determine their value 
 | 31-35 | Demonic Armor |
 | 46-50 | Ethereal Form |
 | 61-65 | Mithral |
-| 66-70 | Shadow |
+| 66-70 | Weapon Shadow |
 | 71-80 | Titanic Armor |
 | 81-100 | Cursed |
 

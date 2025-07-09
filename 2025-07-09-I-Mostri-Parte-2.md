@@ -61,7 +61,7 @@ Organizzazione: Solitario, Gruppo (3-6) o Mausoleo (7-12)
 
 Molte culture praticano l'arte sacra della mummificazione, anche se le sinistre tecniche magiche utilizzate per infondere ai cadaveri la vitalità dei non morti sono molto meno comuni. In alcune terre antiche, tali tecniche blasfeme sono state affinate attraverso secoli di cerimonie e innumerevoli morti, risultando in mummie di terribile potere. In rare occasioni, se il defunto era di rango elevato ed eccessiva malvagità, poteva sottoporsi a rituali così elaborati, risorgendo dalla tomba come un temibile signore mummia. Allo stesso modo, un sovrano noto per la sua malizia o morto in un momento di grande rabbia potrebbe presentarsi spontaneamente come un despota vendicativo. Indipendentemente dalle circostanze esatte della sua risurrezione, una mummia sovrana conserva le capacità che aveva in vita, diventando una creatura consumata dal desiderio di ripristinare il suo dominio e governare sia i vivi che i morti.
 
-## Naga Guardiano
+### Naga Guardiano
 - **Taglia/Tipo**: Grande mostruosità, buono
 - **Caratt.**: For 4 Des 4 Cos 3 Int 3 Sag 4 Car 4
 - **Punti Ferita**: 201,  **Difesa:** 29,  **Iniziativa:** +4
@@ -113,7 +113,7 @@ Sebbene abbiano un aspetto feroce, con scaglie brillanti, cappucci simili a quel
 
 Mentre alcuni naga guardiani aderiscono a pratiche esotiche di divinità antiche o dimenticate, altri sono semplicemente attratti da siti dalla spiccata bellezza naturale, quali templi su imponenti cascate, pinnacoli naturali e cime di montagne, custodendoli con il massimo della reverenza e del senso del dovere. Spesso questi naga si uniscono a fedi ancora attive, servendo come protettori di santuari o antichi tesori. Una coppia di naga può stabilirsi nei pressi di un sito che ritengono meritevole di protezione, covandovi una nidiata e crescendovi la prole. Quando i giovani raggiungono l'età adulta, possono scegliere di partire per cercare la propria casa o rimanere a proteggere la zona sorvegliata dai loro genitori. A volte, un naga guardiano che custodisce delle rovine od un tempio è solo l'ultimo di una successione di sentinelle che si sono avvicendate nel corso dei secoli. Queste sentinelle spesso prendono lo stesso nome dei loro predecessori sembrando un unico individuo eccezionalmente longevo.
 
-## Naga Spirituale
+### Naga Spirituale
 - **Taglia/Tipo**: Grande mostruosità, malvagio
 - **Caratt.**: For 4 Des 3 Cos 2 Int 3 Sag 2 Car 3
 - **Punti Ferita**: 162,  **Difesa:** 25,  **Iniziativa:** +3
@@ -147,7 +147,7 @@ livello 5 (2 slot): *Dominare Persone*
 
 **Reazione: *Attacco d'opportunità***: il naga effettua un attacco di sputo ad una creatura che attraversi o esca dalla sua portata di 3 metri.
 
-## Nano Oscuro
+### Nano Oscuro
 - **Taglia/Tipo**: Media umanoide (nano), malvagio
 - **Caratt.**: For 2 Des 0 Cos 2 Int 0 Sag 0 Car -1
 - **Punti Ferita**: 33,  **Difesa:** 13,  **Iniziativa:** +0
@@ -184,7 +184,7 @@ Organizzazione: solitario, gruppo (2-5), squadra (6-12 più 3 sergenti di 3° li
 
 Lontani parenti dei Nani, più cupi e deformi, i Nani Oscuro sono creature dal pessimo carattere che odiano gli intrusi nei loro reami sotterranei, ma mai più dei Nani. Vivono in comunità nelle profondità del sottosuolo. Hanno pelle grigio opaco, come fosse sporca di polvere o cenere, ma questa tonalità naturale permette di mimetizzarsi meglio nelle zone sotterranee. Sono una Razza di schiavisti, ma mentre costringono i prigionieri non Nani a lavori massacranti, uccidono senza remore i Nani catturati. In combattimento, i Nani Oscuro tirano di balestra, e poi passano al Martello da Guerra qualche round dopo. Se in inferiorità numerica, o se c'è un pericolo (e spazio) adeguato, un Nano Oscuro userà la sua capacità Ingrandire ed attaccherà.
 
-## Armatura Animata
+### Armatura Animata
 - **Taglia/Tipo**: Media costrutto, disallineato
 - **Caratt.**: For 2 Des 0 Cos 1 Int -5 Sag -4 Car -5
 - **Punti Ferita**: 33,  **Difesa:** 13,  **Iniziativa:** +0
@@ -205,7 +205,7 @@ Lontani parenti dei Nani, più cupi e deformi, i Nani Oscuro sono creature dal p
 
 *Colpisce:* 5 (1d6 + 2) danni contundenti.
 
-## Spada Volante
+### Spada Volante
 - **Taglia/Tipo**: Piccola costrutto, disallineato
 - **Caratt.**: For 1 Des 2 Cos 0 Int -5 Sag -3 Car -5
 - **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
@@ -224,7 +224,7 @@ Lontani parenti dei Nani, più cupi e deformi, i Nani Oscuro sono creature dal p
 
 *Colpisce:* 5 (1d8 + 1) danni taglienti.
 
-## Tappeto del Soffocamento
+### Tappeto del Soffocamento
 - **Taglia/Tipo**: Grande costrutto, disallineato
 - **Caratt.**: For 3 Des 2 Cos 0 Int -5 Sag -4 Car -5
 - **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
@@ -245,7 +245,7 @@ Lontani parenti dei Nani, più cupi e deformi, i Nani Oscuro sono creature dal p
 
 *Colpisce:* La creatura è afferrata (DC 14 per fuggire). Fino al termine dell'afferrare, il bersaglio è accecato e rischia di soffocare, ma il tappeto non può soffocare un altro bersaglio. Inoltre, all'inizio di ciascun round del bersaglio, il bersaglio subisce 10 (2d6 + 3) danni contundenti.
 
-## Ogre
+### Ogre
 - **Taglia/Tipo**: Grande gigante, sadico malvagio
 - **Caratt.**: For 4 Des -1 Cos 3 Int -3 Sag -2 Car -2
 - **Punti Ferita**: 52,  **Difesa:** 13,  **Iniziativa:** -1
@@ -290,7 +290,7 @@ La grande forza e la mancanza di immaginazione li rendono particolarmente adatti
 
 Un ogre adulto è alto sui 3 metri e pesa circa 325 kg.
 
-## Ombra
+### Ombra
 - **Taglia/Tipo**: Media non morto, malvagio
 - **Caratt.**: For -2 Des 2 Cos 1 Int -2 Sag 0 Car -1
 - **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
@@ -331,7 +331,7 @@ Organizzazione: Solitario, coppia, gruppo (3-6) o sciame (7-12)
 
 La malvagia ombra si muove lungo il confine tra il buio delle tenebre e la dura verità della luce. L'ombra preferisce infestare le rovine che la civiltà si lascia alle spalle, dove dà la caccia alle creature viventi tanto sciocche da incappare nel suo territorio. L'ombra è un orribile non morto, e come tale non ha scopi o motivazioni apparenti oltre a risucchiare forza vitale e vitalità dagli esseri viventi.
 
-## Omuncolo
+### Omuncolo
 - **Taglia/Tipo**: Minuscola costrutto, neutrale
 - **Caratt.**: For -3 Des 2 Cos 0 Int 0 Sag 0 Car -2
 - **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
@@ -351,7 +351,7 @@ La malvagia ombra si muove lungo il confine tra il buio delle tenebre e la dura 
 
 ***Tramite del Padrone***: usando 3 Azioni l'omuncolo diventa il tramite del lancio di un incantesimo del padrone.
 
-## Oni
+### Oni
 - **Taglia/Tipo**: Grande gigante, malvagio
 - **Caratt.**: For 4 Des 0 Cos 3 Int 2 Sag 1 Car 2
 - **Punti Ferita**: 145,  **Difesa:** 21,  **Iniziativa:** +2
@@ -388,7 +388,7 @@ A volontà: *Invisibilità, Oscurità*
 
 ***Arrabbiato:*** l'Oni viene pervaso da una furia assassina, fino alla fine del combattimento i suoi attacchi con Artiglio causano Sanguinamento 2/10.
 
-## Orchetto
+### Orchetto
 - **Taglia/Tipo**: Media umanoide (orco), caotico
 - **Caratt.**: For 2 Des 1 Cos 2 Int 0 Sag 0 Car 0
 - **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
@@ -419,7 +419,7 @@ Gli orchetti sono una razza creata da Cattalm come esperimento con lo scopo di v
 L'esperimento è stato un discreto successo con gli orchetti che hanno fondato regni e conquistato diverse regioni. La spinta caotica con il passare del tempo, l'acculturamento, il diventare stanziali e l'evoluzione della società ha portato gli orchetti sempre più fuori dalle spire di Cattalm, anche se non toglie che molti aspetti barbari sono rimasti nella cultura tradizionale.
 Un orchetti maschio adulto è alto 1,6 metri e pesa circa 60 kg. Caratteristica peculiare è il volto ed il naso in particolar modo da maiale. Gli orchetti e gli umani possono generare figli.
 
-## Orco
+### Orco
 - **Taglia/Tipo**: Media umanoide (orco), malvagio
 - **Caratt.**: For 3 Des 1 Cos 3 Int -2 Sag 0 Car 0
 - **Punti Ferita**: 33,  **Difesa:** 14,  **Iniziativa:** +1
@@ -456,7 +456,7 @@ Un orco maschio adulto è alto 2 metri e pesa circa 115 kg. Gli orchi e gli uman
 
 Per quanto la vulgata dica che gli orchi siano stati creati da Cattalm per distruggere e portare caos è anche vero che molto spesso sono vittima di pregiudizi e giudizi sommari. Non tutti gli orchi sono uguali e non solo fisicamente, singoli orchi se non intere tribù vivono in maniera normale, civilizzata la loro esistenza eppure in nessun stato del mondo sono previste pene per chi uccide un orco.
 
-## Orrore Arrampicamuri
+### Orrore Arrampicamuri
 - **Taglia/Tipo**: Grande mostruosità, disallineato
 - **Caratt.**: For 4 Des 0 Cos 2 Int -2 Sag 1 Car -2
 - **Punti Ferita**: 70,  **Difesa:** 16,  **Iniziativa:** +0
@@ -494,7 +494,7 @@ Gli Orrore Arrampicamuri comunicano colpendo il loro esoscheletro o le superfici
 
 *Clan Solidali*. Gli orrori uncinati vivono in vasti gruppi familiari o clan. Ogni clan è retto dalla femmina più anziana, che solitamente pone il suo compagno a capo dei cacciatori del clan. Gli Orrore Arrampicamuri depongono le uova in un'area centrale e ben difesa delle caverne usate come tana.
 
-## Orsogufo
+### Orsogufo
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 5 Des 1 Cos 3 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
@@ -540,7 +540,7 @@ Anche se è pressoché impossibile addomesticarli a causa della loro natura selv
 
 Questo Orsogufo è presente nelle regioni artiche o montane innevate. A differenza del normale Orsogufo è più robusto e forte. Ha 85 Punti Ferita, +10 al colpire, 21 di danno ad artiglio +1 da Sanguinamento, 15 di danno con becco. GS 4
 
-## Orsogufo Saggio
+### Orsogufo Saggio
 - **Taglia/Tipo**: Grande mostruosità, neutrale
 - **Caratt.**: For 3 Des 1 Cos 2 Int 3 Sag 3 Car 1
 - **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +3
@@ -586,7 +586,7 @@ Addestrare un Orsogufo saggio è molto più facile di un Orsogufo ma l'alta inte
 
 L'incantesimo Mano Magica è solitamente usato per sfogliare i tomi più delicati e per scrivere, anche se con estrema lentezza.
 
-## Otyugh
+### Otyugh
 - **Taglia/Tipo**: Grande aberrazione, neutrale
 - **Caratt.**: For 3 Des 0 Cos 4 Int 3 Sag 1 Car -2
 - **Punti Ferita**: 109,  **Difesa:** 18,  **Iniziativa:** +3
@@ -632,7 +632,7 @@ La cosa che la maggior parte delle razze trova terrificante degli otyugh non è 
 
 Un otyugh mangiando gli escrementi o parte di una creatura può capire quale malattia o veleno la affligge.
 
-## Panoptikhan
+### Panoptikhan
 - **Taglia/Tipo**: Grande aberrazione, malvagio
 - **Caratt.**: For 0 Des 1 Cos 2 Int 3 Sag 2 Car 2
 - **Punti Ferita**: 235,  **Difesa:** 29,  **Iniziativa:** +3
@@ -688,7 +688,7 @@ Purtroppo l'arroganza, la superbia, il desiderio di essere al centro dell'attenz
 
 I Panoptikhan hanno una lunghissima vita, nell'ordine dei mille anni ma risultano anche creature che hanno più che raddoppiato questo limite. I Panoptikhan aumentano di taglia con l'età e così il numero di occhi. Le statistiche qui riportate sono riferite ad un esemplare di età adulta di circa 300 anni.
 
-## Pegaso
+### Pegaso
 - **Taglia/Tipo**: Grande celestiale, buono
 - **Caratt.**: For 4 Des 2 Cos 3 Int 0 Sag 2 Car 1
 - **Punti Ferita**: 52,  **Difesa:** 16,  **Iniziativa:** +2
@@ -725,7 +725,7 @@ In alcuni pegasi il sangue di un antenato che era un eroico stallone è ancora f
 
 Pegasi ed Unicorni sono stati salvati dalla furia di Calicante verso i *cavalli* solo per espresse intercessione di Ljust.
 
-## Persecutore Invisibile
+### Persecutore Invisibile
 - **Taglia/Tipo**: Media elementale, neutrale
 - **Caratt.**: For 3 Des 4 Cos 2 Int 0 Sag 2 Car 0
 - **Punti Ferita**: 125,  **Difesa:** 24,  **Iniziativa:** +4
@@ -769,7 +769,7 @@ Molti cacciatori invisibili però considerano questi compiti come misere richies
 
 A causa delle continue evocazioni, molti cacciatori invisibili avversano gli abitanti del Piano Materiale. Quelli appena evocati nel mondo mortale conoscono solo le storie dei loro simili e mantengono un atteggiamento aperto nei riguardi di chi li richiama. Col tempo, o se servono un padrone malvagio, iniziano a farsi un'opinione negativa di queste creature mortali, che li porta a sviare le istruzioni e a danneggiare i loro padroni. Per i cacciatori invisibili più vecchi e con più esperienza, l'unica cosa che protegge chi li ha evocati è la magia che li lega. Queste creature tentano sempre di usare le incoerenze nella formulazione dei loro compiti e le distorsioni letterali nelle intenzioni per trovare un modo per infastidire, ferire o addirittura uccidere chi li ha portati su questo piano.
 
-## Pseudodrago
+### Pseudodrago
 - **Taglia/Tipo**: Minuscola drago, buono
 - **Caratt.**: For -2 Des 2 Cos 1 Int 0 Sag 1 Car 0
 - **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
@@ -808,7 +808,7 @@ Gli pseudodraghi sono carnivori e mangiano insetti, roditori, uccellini e serpen
 
 Raggiunta l'età adulta, il corpo di uno pseudodrago è lungo 30 centimetri con una coda di 60 centimetri, e pesa circa 3,5 kg. Le uova di uno pseudodrago sono grandi come quelle di gallina, ma di consistenza simile al cuoio e macchiate di marrone, e le femmine le depongono in gruppi di 2-5 ogni primavera. Un nido di pseudodraghi (che costituiscono un gruppo familiare, e non sono nati dallo stesso gruppo di uova) di solito consiste di una coppia di adulti e diversi cuccioli quasi adulti.
 
-## Rakshasa
+### Rakshasa
 - **Taglia/Tipo**: Media immondo, malvagio
 - **Caratt.**: For 2 Des 3 Cos 4 Int 1 Sag 3 Car 5
 - **Punti Ferita**: 259,  **Difesa:** 32,  **Iniziativa:** +3
@@ -853,7 +853,7 @@ I rakshasa disprezzano le religioni; riconoscono il potere degli dei, ma si vedo
 
 Un rakshasa è alto 1,8 metri e pesa 90 kg.
 
-## Razziamorti
+### Razziamorti
 - **Taglia/Tipo**: Grande costrutto, non morto, non allineato
 - **Caratt.**: For 5 Des 0 Cos 4 Int -4 Sag -2 Car -5
 - **Punti Ferita**: 127,  **Difesa:** 20,  **Iniziativa:** +0
@@ -902,7 +902,7 @@ Il grosso occhio centrale, forse una volta appartenuto ad un umanoide permette a
 
 Solitamente un Razziamorto è sempre accompagnato da diversi guardiani (altre creature al comando del controllore) che lo aiutano nel *sistemare* eventuali *resistenze* ancora attive.
 
-## Remorhaz
+### Remorhaz
 - **Taglia/Tipo**: Enorme mostruosità, disallineato
 - **Caratt.**: For 7 Des 1 Cos 5 Int -3 Sag 0 Car -3
 - **Punti Ferita**: 224,  **Difesa:** 27,  **Iniziativa:** +1
@@ -937,7 +937,7 @@ In un mondo di ghiaccio e neve, i remorhaz sono particolarmente temuti per il te
 
 Intelligenti nonostante l'apparenza, i remorhaz capiscono il linguaggio dei Giganti e spesso formano alleanze con loro. I Giganti del Gelo li usano come armi contro i nemici, mentre altri giganti li sfruttano come forge viventi. Un remorhaz misura 7 metri di lunghezza e pesa 5000 kg.
 
-## Rugginofago
+### Rugginofago
 - **Taglia/Tipo**: Media Mostruosità, disallineato
 - **Caratt.**: For 1 Des 1 Cos 1 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
@@ -975,7 +975,7 @@ Sebbene non siano intrinsecamente violenti, la loro insaziabile fame li spinge a
 
 Fortunatamente, è spesso possibile sfuggire alle attenzioni di un rugginofago lanciandogli un oggetto di metallo denso, come uno scudo, e correndo nella direzione opposta. Chi frequenta aree infestate dai rugginofagi impara presto a portare con sé armi di legno o pietra.
 
-## Sahuagin
+### Sahuagin
 - **Taglia/Tipo**: Media umanoide (sahuagin), malvagio
 - **Caratt.**: For 1 Des 0 Cos 1 Int 1 Sag 1 Car -1
 - **Punti Ferita**: 24,  **Difesa:** 12,  **Iniziativa:** +1
@@ -1021,7 +1021,7 @@ Famelici e crudeli, i sahuagin sono, sfortunatamente, tra le razze oceaniche pi�
 
 I sahuagin sono soggetti a mutazioni genetiche e quando nasce un mutante assurge quasi sempre ai ranghi nobiliari o di comando nella società. La mutazione sahuagin più comune consiste in un paio di braccia extra (che concedono due attacchi addizionali con gli artigli o la possibilità di maneggiare più armi). Alcuni parlano dei rari malenti sahuagin che non sembrano uomini squalo ma elfi acquatici, malgrado condividano la sete di sangue e la natura crudele dei loro simili. I malenti spesso servono come spie o assassini i governanti sahuagin, ma si narra di intere tribù composte di malenti in remote zone del mare.
 
-## Salamandra
+### Salamandra
 - **Taglia/Tipo**: Grande elementale, malvagio
 - **Caratt.**: For 4 Des 2 Cos 2 Int 0 Sag 0 Car 1
 - **Punti Ferita**: 107,  **Difesa:** 20,  **Iniziativa:** +2
@@ -1067,7 +1067,7 @@ Le Salamandre sono spesso evocate nel Piano Materiale per servire come guardiani
 
 Abitando zone così estreme, le Salamandre posseggono solo tesori che resistono alle alte temperature, come Spade, Armature, gioielli, Verghe e altri oggetti che hanno un alto punto di fusione. La società delle Salamandre è crudele e basata sul potere e sulla capacità di soggiogare chi è inferiore a loro. Gli esseri inferiori alle Salamandre che causano problemi affrontano una morte lenta e dolorosa.
 
-## Satiro
+### Satiro
 - **Taglia/Tipo**: Media fatato, caotico
 - **Caratt.**: For 1 Des 3 Cos 0 Int 1 Sag 0 Car 2
 - **Punti Ferita**: 24,  **Difesa:** 15,  **Iniziativa:** +3
@@ -1107,7 +1107,7 @@ Oltre ad amoreggiare costantemente, i satiri spesso fungono da guardiani delle l
 
 I bambini nati da questi incontri sono sempre satiri di sangue puro e vengono generalmente portati via dai loro sfrenati padri subito dopo la nascita.
 
-## Scheletro
+### Scheletro
 - **Taglia/Tipo**: Media non morto, malvagio
 - **Caratt.**: For 0 Des 2 Cos 2 Int -2 Sag -1 Car -3
 - **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
@@ -1138,7 +1138,7 @@ Organizzazione: Qualsiasi
 
 Gli scheletri sono ossa di morti animate, portate alla non vita da magie sacrileghe. Per la maggior parte, gli scheletri sono automi privi di volontà.
 
-## Scheletro Campione
+### Scheletro Campione
 - **Taglia/Tipo**: Media non morto, malvagio
 - **Caratt.**: For 4 Des 1 Cos 3 Int -2 Sag -1 Car -3
 - **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
@@ -1157,7 +1157,7 @@ Gli scheletri sono ossa di morti animate, portate alla non vita da magie sacrile
 
 *Colpisce:* 12 (1d12 + 4) danni taglienti.
 
-## Scheletro di Saurovallo da Guerra
+### Scheletro di Saurovallo da Guerra
 - **Taglia/Tipo**: Grande non morto, malvagio
 - **Caratt.**: For 4 Des 1 Cos 2 Int -4 Sag -1 Car -3
 - **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
@@ -1175,7 +1175,7 @@ Gli scheletri sono ossa di morti animate, portate alla non vita da magie sacrile
 
 *Colpisce:* 11 (2d6 + 4) danni contundenti.
 
-## Segugio Infernale
+### Segugio Infernale
 - **Taglia/Tipo**: Media immondo, malvagio
 - **Caratt.**: For 3 Des 1 Cos 2 Int -2 Sag 1 Car -2
 - **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
@@ -1197,7 +1197,7 @@ Gli scheletri sono ossa di morti animate, portate alla non vita da magie sacrile
 
 ***Soffio Infuocato (Ricarica 5-6).*** Il segugio esala fuoco in un cono di 5 metri. Ogni creatura in quell'area deve effettuare un Tiro Salvezza di Riflessi DC 14, e subire 21 (6d6) danni da fuoco se fallisce il Tiro Salvezza, o la metà di questi danni se lo riesce.
 
-## Androsfinge
+### Androsfinge
 - **Taglia/Tipo**: Grande mostruosità, legale
 - **Caratt.**: For 6 Des 0 Cos 5 Int 3 Sag 4 Car 6
 - **Punti Ferita**: 338,  **Difesa:** 34,  **Iniziativa:** +3
@@ -1273,7 +1273,7 @@ Le androsfingi ostentano una facciata scorbutica e astiosa nei confronti degli s
 
 Le androsfingi sono alte 3,6 metri e pesano 500 kg.
 
-## Ginosfinge
+### Ginosfinge
 - **Taglia/Tipo**: Grande mostruosità, legale
 - **Caratt.**: For 4 Des 2 Cos 3 Int 4 Sag 4 Car 4
 - **Punti Ferita**: 219,  **Difesa:** 28,  **Iniziativa:** +4
@@ -1339,7 +1339,7 @@ Pur non essendo grandi studiose in senso tradizionale, il grande apprezzamento d
 
 Una tipica sfinge è lunga 3 metri e pesa circa 400 kg. Anche se le loro ali possono tenerle in aria per lunghi periodi di tempo, sono delle volatrici scarse, e preferiscono atterrare prima di iniziare a combattere, attaccando con i loro poderosi artigli. Nonostante siano estremamente territoriali, le sfingi tendono ad avvisare gli intrusi varie volte prima di attaccare.
 
-## Sibilante
+### Sibilante
 - **Taglia/Tipo**: Grande mostruosità, caotico
 - **Caratt.**: For 2 Des 1 Cos 1 Int -3 Sag 0 Car -2
 - **Punti Ferita**: 51,  **Difesa:** 15,  **Iniziativa:** +1
@@ -1373,7 +1373,7 @@ I Sibilanti, chiamati così per via del rumore che fa la loro coda agitandosi è
 
 Di colore grigio scuro, marrone, preferiscono nascondersi nell'oscurità ed attaccare quando affamati o per difendere il loro territorio. Cercano di tenere le distanze in combattimento e se gravemente feriti scappano arrampicandosi sulle pareti.
 
-## Spettro
+### Spettro
 - **Taglia/Tipo**: Media non morto, malvagio
 - **Caratt.**: For -5 Des 2 Cos 0 Int 0 Sag 0 Car 2
 - **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
@@ -1406,7 +1406,7 @@ Gli spettri sono non morti malvagi che odiano la luce del sole e gli esseri vive
 
 Uno spettro assomiglia molto a come era in vita e può essere facilmente riconosciuto da coloro che conoscevano l’individuo o ne avevano visto il volto nei dipinti o nei disegni.
 
-## Spiritello
+### Spiritello
 - **Taglia/Tipo**: Minuscola fatato, buono
 - **Caratt.**: For -4 Des 4 Cos 0 Int 2 Sag 1 Car 0
 - **Punti Ferita**: 19,  **Difesa:** 16,  **Iniziativa:** +4
@@ -1441,7 +1441,7 @@ Sotto molti aspetti gli spiritelli sono più primitivi della maggior parte dei f
 
 Sebbene gli spiritelli di per sé abbiano una natura incolta e selvaggia, hanno una sana curiosità per tutte le cose dotate di magia innata. Sono particolarmente attratti dai luoghi di grande potere magico latente, quali le rovine di antichi templi. Questa curiosità li rende anche insolitamente adatti al ruolo di famigli. Un incantatore caotico di 5° livello può ottenere uno spiritello come famiglio se ha l'Abilità Famiglio.
 
-## Strige (Uccello Stigeo)
+### Strige (Uccello Stigeo)
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -3 Des 3 Cos 0 Int -4 Sag -1 Car -2
 - **Punti Ferita**: 17,  **Difesa:** 15,  **Iniziativa:** +3
@@ -1471,7 +1471,7 @@ più simili ai mammiferi che agli insetti, gli strige si alzano in volo con le l
 
 Di solito gli strige sono lunghi circa 30 centimetri, con un'apertura alare di circa il doppio, e pesano meno di 0,5 kg. Sono color rosso ruggine o marrone rossastro, ed hanno il ventre color giallo sporco, ma quelli che non si sono nutriti adeguatamente sono di colore rosa pallido.
 
-## Tarrasque
+### Tarrasque
 - **Taglia/Tipo**: Colossale mostruosità, disallineato
 - **Caratt.**: For 10 Des 0 Cos 10 Int -2 Sag 0 Car 0
 - **Punti Ferita**: 615,  **Difesa:** 52,  **Iniziativa:** +0
@@ -1540,7 +1540,7 @@ Pur non particolarmente intelligente, il Tarrasque è abbastanza intelligente da
 
 La leggenda dice che il Tarrasque sia l'animale da compagnia di Cattalm.
 
-## Teschio Fiammeggiante
+### Teschio Fiammeggiante
 - **Taglia/Tipo**: Piccolo non morto, Tratti malvagi
 - **Caratt.**: For 0 Des 1 Cos 1 Int 1 Sag 0 Car 0
 - **Punti Ferita**: 51,  **Difesa:** 15,  **Iniziativa:** +1
@@ -1574,7 +1574,7 @@ I Teschi Fiammeggianti sono creati dai cadaveri degli incantatori specializzati 
 
 Usati come custodi e torce rappresentano spesso una prima linea di difesa nei dungeon.
 
-## Testuggine Dragona
+### Testuggine Dragona
 - **Taglia/Tipo**: Mastodontica drago, neutrale
 - **Caratt.**: For 7 Des 0 Cos 5 Int 0 Sag 1 Car 1
 - **Punti Ferita**: 338,  **Difesa:** 34,  **Iniziativa:** +0
@@ -1620,7 +1620,7 @@ Il loro guscio varia di colore, da marrone e rosso ruggine a verde-blu con rifle
 
 Si nutrono di grandi pesci e alghe marine, e non disdegnano i passeggeri delle navi affondate. I loro gusci possono raggiungere i 5 metri di diametro, con una lunghezza totale di 7 metri
 
-## Topi, La
+### Topi, La
 - **Taglia/Tipo**: Minuscola fatata, indifferente. Patrono
 - **Caratt.**: For -1 Des 4 Cos 0 Int 6 Sag 1 Car 10
 - **Punti Ferita**: 15,  **Difesa:** 16,  **Iniziativa:** +6
@@ -1659,7 +1659,7 @@ Organizzazione: Solitario
 
 Potrebbe essere scambiata per una piccola topina bianca, ma La Topi è molto di più. Furba, intelligente, bellissima adora andare al mercato e comprare borsette.
 
-## Torciascura
+### Torciascura
 - **Taglia/Tipo**: Media non morto, malvagio
 - **Caratt.**: For 3 Des 1 Cos 2 Int 0 Sag -1 Car -2
 - **Punti Ferita**: 88,  **Difesa:** 18,  **Iniziativa:** +1
@@ -1694,7 +1694,7 @@ Solitamente il Torciascura si nasconde nell'oscurità aspettando di toccare l'av
 
 Un Torciascura quando viene distrutto lascia a terra la sua torcia. Questa torcia, di pura oscurità può lanciare l'incantesimo Oscurità a tocco tre volte al giorno, fuori dalle mani di un Torciascura se esposta alla luce del sole si distrugge in 2d4 round.
 
-## Troll
+### Troll
 - **Taglia/Tipo**: Grande gigante, malvagio
 - **Caratt.**: For 5 Des 1 Cos 5 Int -2 Sag -1 Car -2
 - **Punti Ferita**: 110,  **Difesa:** 19,  **Iniziativa:** +1
@@ -1734,7 +1734,7 @@ Nonostante la loro ferocia, i troll sono straordinariamente teneri e gentili ver
 
 E' universalmente conosciuto che i troll possono naturalmente mutare acquisendo per brevi periodi le caratteristiche più peculiari delle creature di cui si nutrono. Non avete idea di quanto può essere buffo un Pegasutroll...
 
-## Uomo Acquatico
+### Uomo Acquatico
 - **Taglia/Tipo**: Media umanoide (uomo acquatico), neutrale
 - **Caratt.**: For 0 Des 1 Cos 1 Int 0 Sag 0 Car 1
 - **Punti Ferita**: 17,  **Difesa:** 13,  **Iniziativa:** +1
@@ -1760,7 +1760,7 @@ Organizzazione: Solitario, pattuglia (2-6), banda (6-10 più un tenete di 3° li
 
 Fisicamente, gli Uomini Pesce somigliano ai loro antenati, con fronti espressive, pelle pallida, capelli scuri e occhi porpora. Hanno tre sottili branchie sul collo, ma possono passare per Umani per brevi periodi, se lo desiderano.
 
-## Uomo Albero (Arborom)
+### Uomo Albero (Arborom)
 - **Taglia/Tipo**: Enorme pianta, buono
 - **Caratt.**: For 6 Des -1 Cos 5 Int 1 Sag 3 Car 1
 - **Punti Ferita**: 186,  **Difesa:** 23,  **Iniziativa:** +1
@@ -1806,7 +1806,7 @@ Un tipico Arborom è alto 9 metri, con un tronco del diametro di 60 centimetri, 
 
 Gli Arborom si dice che siano creati per volere di Efrem.
 
-## Uomo Magma
+### Uomo Magma
 - **Taglia/Tipo**: Piccola elementale, caotico
 - **Caratt.**: For -2 Des 2 Cos 1 Int -1 Sag 0 Car 0
 - **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
@@ -1847,7 +1847,7 @@ Orgogliosi dei loro laghi di magma, ogni lago ha un diverso scopo: bagni, cottur
 
 Alla maturità, gli Ignim sono alti 1,2 metri e pesano 150 kg grazie alla loro densa composizione.
 
-## Unicorno
+### Unicorno
 - **Taglia/Tipo**: Grande celestiale, buono
 - **Caratt.**: For 4 Des 2 Cos 2 Int 0 Sag 3 Car 3
 - **Punti Ferita**: 107,  **Difesa:** 20,  **Iniziativa:** +2
@@ -1909,7 +1909,7 @@ Gli unicorni sono creature intelligenti e solitarie che abitano le foreste, appa
 
 Il corno dell'unicorno è la fonte dei suoi poteri magici, e le creature malvagie danno grande valore a questi corni per i loro riti oscuri e pozioni di guarigione. In rare occasioni, gli unicorni il cui partner è stato ucciso scelgono giovani donne virtuose come sostituti, permettendo loro di cavalcarli e diventare loro guardiani per tutta la vita.
 
-## Vampiro
+### Vampiro
 - **Taglia/Tipo**: Media non morto (mutaforma), malvagio
 - **Caratt.**: For 4 Des 4 Cos 4 Int 3 Sag 2 Car 4
 - **Punti Ferita**: 259,  **Difesa:** 33,  **Iniziativa:** +4
@@ -1990,7 +1990,7 @@ Organizzazione: Solitario o famiglia (vampiro più 2-8 Progenie)
 
 I vampiri sono creature umanoidi non morte che si nutrono del sangue dei viventi. Hanno un aspetto molto simile a quando erano in vita, diventando spesso più attraenti, sebbene alcuni appaiano invece duri e ferini.
 
-## Progenie Vampirica
+### Progenie Vampirica
 - **Taglia/Tipo**: Media non morto, malvagio
 - **Movimento**: 9 m
 - **Tiri Salvez.**: Tempra +9, Riflessi +9, Volontà +6
@@ -2040,7 +2040,7 @@ Organizzazione: Solitario, coppia, gruppo (3-6) o turba (7-12)
 
 Un Vampiro può decidere di creare da una vittima una progenie vampirica anziché farne un vampiro completo solo quando usa la sua capacità creare progenie su una creatura umanoide. Questa decisione deve essere presa appena un vampiro uccide una creatura appropriata usando il morso.
 
-## Vermi delle carne
+### Vermi delle carne
 - **Taglia/Tipo**: minuscola mostruosità, disallineato
 - **Caratt.**: For -4 Des 0 Cos -2 Int -4 Sag 0 Car -4
 - **Punti Ferita**: 32,  **Difesa:** 13,  **Iniziativa:** +0
@@ -2065,7 +2065,7 @@ Organizzazione: gruppi 3d6
 
 I vermi della carne sono tra i più temuti parassiti dagli avventurieri. Si trovano nei cumuli umidi di foglie o tronchi marci, nei cadaveri in putrefazione, nell acque torbide. Pallidi, viscidi, dotati di affilatissimi denti, lunghi poco più di 4 millimetri penetrano nella carne esposta in maniera facilissima e percepiscono il battito del cuore dove si dirigono. Mentre scavano nelle carni si possono percepire ed anche vedere strisciare sottopelle.
 
-## Verme Purpureo
+### Verme Purpureo
 - **Taglia/Tipo**: Mastodontica mostruosità, disallineato
 - **Caratt.**: For 9 Des -2 Cos 6 Int -5 Sag -1 Car -3
 - **Punti Ferita**: 303,  **Difesa:** 30,  **Iniziativa:** -2
@@ -2106,7 +2106,7 @@ Mentre vanno in cerca di creature viventi per divorarle, i vermi purpurei ingoia
 
 Un verme purpureo generalmente reclama una grande caverna sotterranea come sua tana, e anche se vi torna per riposare e digerire il cibo, passa la maggior parte del suo tempo in cerca di preda, scavando attraverso l'oscurità senza fine o scivolando lungo tunnel preesistenti alla costante ricerca di cibo per saziare la sua immensa fame. Sebbene quasi privi di intelletto, i vermi purpurei raramente sono stupidi. Sono diffusi come guardiani fra chi riesce a controllarli magicamente o hanno nel loro covo una stanza abbastanza grande da ospitarli.
 
-## Verme Strisciante Tentacolato
+### Verme Strisciante Tentacolato
 - **Taglia/Tipo**: Grande mostruosità, disallineato
 - **Caratt.**: For 4 Des 1 Cos 3 Int -4 Sag 1 Car -3
 - **Punti Ferita**: 89,  **Difesa:** 18,  **Iniziativa:** +1
@@ -2143,7 +2143,7 @@ Sono creature fameliche che non perdono occasione per cacciare e divorare o cons
 
 Le origini dei Vermi Striscianti Tentacolato sono piuttosto speculative, alcuni ipotizzano che un incantatore abbia provato, come al solito, fallendo criticamente, a trasformarsi in un Verme Purpureo, altri credono fermamente che i giardini di Shayalia avessero bisogni di maggiore concimazione e così la Patrona trasformò dei normali lombrichi in queste terrificanti creature perché divorassero e digerissero i cadaveri seppelliti.
 
-## Viverna
+### Viverna
 - **Taglia/Tipo**: Grande drago, disallineato
 - **Caratt.**: For 4 Des 0 Cos 3 Int -3 Sag 1 Car -2
 - **Punti Ferita**: 126,  **Difesa:** 20,  **Iniziativa:** +0
@@ -2188,7 +2188,7 @@ Seppur costantemente affamate ed inclini ad attaccare, una viverna può essere r
 
 Una viverna è lunga circa 4,8 metri e la coda rappresenta da sola circa metà della lunghezza. Una viverna pesa in media 1000 kg.
 
-## Wight
+### Wight
 - **Taglia/Tipo**: Media non morto, malvagio
 - **Caratt.**: For 2 Des 2 Cos 3 Int 0 Sag 1 Car 2
 - **Punti Ferita**: 70,  **Difesa:** 18,  **Iniziativa:** +2
@@ -2234,7 +2234,7 @@ I wight sono umanoidi risorti come non morti a causa della necromanzia, di una m
 
 Essendo non morti, i wight non hanno bisogno di respirare, così a volte si possono trovare sott'acqua, sebbene non siano nuotatori particolarmente abili a meno che non siano originati da creature nuotatrici quali elfi acquatici e marinidi. Sott'acqua i wight preferiscono le caverne dal soffitto basso dove le loro scarse capacità di nuoto non sono una limitazione.
 
-## Wraith
+### Wraith
 - **Taglia/Tipo**: Media non morto, malvagio
 - **Caratt.**: For -2 Des 3 Cos 3 Int 1 Sag 2 Car 2
 - **Punti Ferita**: 108,  **Difesa:** 21,  **Iniziativa:** +3
@@ -2273,7 +2273,7 @@ Organizzazione: Solitario, coppia, gruppo (3-6) o branco (7-12)
 
 I wraith sono creature nate dal male e dall'oscurità. Detestano la luce e le creature viventi, avendo perduto la maggior parte del legame con la loro vita precedente.
 
-## Xorn
+### Xorn
 - **Taglia/Tipo**: Media elementale, neutrale
 - **Caratt.**: For 3 Des 0 Cos 6 Int 0 Sag 0 Car 0
 - **Punti Ferita**: 111,  **Difesa:** 18,  **Iniziativa:** +0
@@ -2317,7 +2317,7 @@ Il tesoro che uno xorn porta con sé o nasconde nella sua tana consiste in uno s
 
 Gli xorn non sono molto religiosi, ma quelli fra loro che trovano la fede sono solitamente devoti a Efrem (anche se è raro, se non improbabile, che gli xorn abbiano Compagni Animali, dato che non possono seguirli nella roccia, e scelgono invece il dominio della Terra). Bardi e Devoti xorn non sono sconosciuti: i Bardi scelgono di solito Intrattenere (canto), e gli Devoti hanno invariabilmente la Stirpe Elementale (terra).
 
-## Zombi
+### Zombi
 - **Taglia/Tipo**: Media non morto, malvagio
 - **Caratt.**: For 1 Des -2 Cos 3 Int -4 Sag -2 Car -3
 - **Punti Ferita**: 19,  **Difesa:** 10,  **Iniziativa:** -2
@@ -2353,7 +2353,7 @@ Gli zombi sono automi senza mente e non possono fare altro che seguire gli ordin
 
 Sebbene siano in grado di seguire gli ordini, gli zombi vengono spesso lasciati liberi con l'ordine di uccidere tutte le creature viventi. Spesso vengono incontrati in branchi che infestano le terre frequentate dai viventi, in cerca di preda. La maggior parte degli zombi viene creata attraverso Animare Morti. Simili zombi sono sempre standard, a meno che il creatore lanci anche Velocità o Rimuovi Paralisi per creare Zombi Rapidi o Contagio per creare Zombi Infetti.
 
-## Zombi Ogre
+### Zombi Ogre
 - **Taglia/Tipo**: Grande non morto, malvagio
 - **Caratt.**: For 4 Des -2 Cos 4 Int -4 Sag -2 Car -3
 - **Punti Ferita**: 52,  **Difesa:** 12,  **Iniziativa:** -2
@@ -2380,7 +2380,7 @@ Sebbene siano in grado di seguire gli ordini, gli zombi vengono spesso lasciati 
 Questa appendice contiene le statistiche di vari animali, parassiti e
 altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
-## Albero Risvegliato
+### Albero Risvegliato
 - **Taglia/Tipo**: Enorme pianta, disallineato
 - **Caratt.**: For 4 Des -2 Cos 2 Int 0 Sag 0 Car -2
   - **Punti Ferita**: 51,  **Difesa:** 12,  **Iniziativa:** +0
@@ -2399,7 +2399,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 14 (3d6 + 4) danni contundenti.
 
-## Alce
+### Alce
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 3 Des 0 Cos 1 Int -4 Sag 0 Car -2
 - **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
@@ -2417,7 +2417,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 8 (2d4 + 3) danni contundenti.
 
-## Alce Gigante
+### Alce Gigante
 - **Taglia/Tipo**: Enorme bestia, disallineato
 - **Caratt.**: For 4 Des 3 Cos 2 Int -2 Sag 2 Car 0
 - **Tiri Salvez.**: Tempra +4, Riflessi +5, Volontà +4
@@ -2435,7 +2435,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 22 (4d4 + 4) danni contundenti.
 
-## Aquila
+### Aquila
 - **Taglia/Tipo**: Piccola bestia, disallineato
 - **Caratt.**: For -2 Des 2 Cos 0 Int -4 Sag 2 Car -2
 - **Tiri Salvez.**: Tempra +3, Riflessi +3, Volontà +3
@@ -2449,7 +2449,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 4 (1d4 + 2) danni taglienti.
 
-## Aquila Gigante
+### Aquila Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 3 Des 3 Cos 1 Int -1 Sag 2 Car 0
 - **Tiri Salvez.**: Tempra +3, Riflessi +4, Volontà +3
@@ -2470,7 +2470,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 10 (2d6 + 3) danni taglienti.
 
-## Avvoltoio
+### Avvoltoio
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For -2 Des 0 Cos 1 Int -4 Sag 1 Car -3
 - **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
@@ -2486,7 +2486,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 2 (1d4) danni perforanti.
 
-## Avvoltoio Gigante
+### Avvoltoio Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 2 Des 0 Cos 2 Int -2 Sag 1 Car -2
 - **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
@@ -2508,7 +2508,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 9 (2d6 + 2) danni taglienti.
 
-## Babbuino
+### Babbuino
 - **Taglia/Tipo**: Piccola bestia, disallineato
 - **Caratt.**: For -1 Des 2 Cos 0 Int -3 Sag 1 Car -2
 - **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
@@ -2522,7 +2522,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 1 (1d4 - 1) danni perforanti.
 
-## Balena Assassina (Orca)
+### Balena Assassina (Orca)
 - **Taglia/Tipo**: Enorme bestia, disallineato
 - **Caratt.**: For 4 Des 0 Cos 1 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 69,  **Difesa:** 16,  **Iniziativa:** +0
@@ -2540,7 +2540,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 21 (5d6 + 4) danni perforanti.
 
-## Becco d'Ascia
+### Becco d'Ascia
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 2 Des 1 Cos 1 Int -4 Sag 0 Car -3
 - **Punti Ferita**: 19,  **Difesa:** 13,  **Iniziativa:** +1
@@ -2552,7 +2552,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 6 (1d8 + 2) danni taglienti.
 
-## Cane della Morte
+### Cane della Morte
 - **Taglia/Tipo**: Media mostruosità, malvagio
 - **Caratt.**: For 2 Des 2 Cos 2 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
@@ -2568,7 +2568,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 5 (1d6 + 2) danni perforanti. Se il bersaglio è una creatura, deve riuscire un Tiro Salvezza di Tempra DC 12 contro la malattia o restare malato finché la malattia non viene curata. Dopo ogni 24 ore, la creatura deve ripetere il Tiro Salvezza, riducendo i suoi Punti Ferita massimi di 5 (1d10) in caso di fallimento. Questa riduzione perdura finché la malattia non viene curata. La creatura muore se la malattia riduce i suoi Punti Ferita massimi a 0.
 
-## Cane Intermittente
+### Cane Intermittente
 - **Taglia/Tipo**: Media mostruosità, malvagio
 - **Caratt.**: For 1 Des 3 Cos 1 Int 0 Sag 1 Car 0
 - **Punti Ferita**: 19,  **Difesa:** 15,  **Iniziativa:** +3
@@ -2585,7 +2585,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 ***Teletrasporto (Ricarica 4-6).*** Il cane si teletrasporta magicamente, insieme a qualsiasi cosa stia indossando o trasportando, fino a 12 metri in uno spazio non occupato che possa vedere. Prima o dopo il teletrasporto, il cane può effettuare un attacco di morso.
 
-## Caprone
+### Caprone
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 1 Des 0 Cos 0 Int -4 Sag 0 Car -3
 - **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
@@ -2601,7 +2601,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 3 (1d4 + 1) danni contundenti.
 
-## Caprone Gigante
+### Caprone Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 3 Des 0 Cos 1 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 24,  **Difesa:** 12,  **Iniziativa:** +0
@@ -2617,7 +2617,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 8 (2d4 + 3) danni contundenti.
 
-## Cavallo Marino Gigante
+### Cavallo Marino Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 1 Des 2 Cos 0 Int -4 Sag 1 Car -3
 - **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
@@ -2633,7 +2633,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 4 (1d6 + 1) danni contundenti.
 
-## Cervo
+### Cervo
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 0 Des 3 Cos 0 Int -4 Sag 2 Car -3
 - **Punti Ferita**: 15,  **Difesa:** 15,  **Iniziativa:** +3
@@ -2645,7 +2645,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 2 (1d4) danni perforanti.
 
-## Cinghiale
+### Cinghiale
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 1 Des 0 Cos 1 Int -4 Sag -1 Car -3
 - **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
@@ -2661,7 +2661,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 4 (1d6 + 1) danni taglienti.
 
-## Cinghiale Gigante
+### Cinghiale Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 3 Des 0 Cos 3 Int -4 Sag -2 Car -3
 - **Punti Ferita**: 52,  **Difesa:** 14,  **Iniziativa:** +0
@@ -2677,7 +2677,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 10 (2d6 + 3) danni taglienti.
 
-## Coccodrillo
+### Coccodrillo
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 2 Des 0 Cos 1 Int -4 Sag 0 Car -3
 - **Punti Ferita**: 24,  **Difesa:** 12,  **Iniziativa:** +0
@@ -2691,7 +2691,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 7 (1d10 + 2) danni perforanti, e il bersaglio è afferrato (DC 12 per fuggire). Fino al termine dell'afferrare il coccodrillo non può usare il morso contro un altro bersaglio.
 
-## Coccodrillo Gigante
+### Coccodrillo Gigante
 - **Taglia/Tipo**: Enorme bestia, disallineato
 - **Caratt.**: For 5 Des -1 Cos 3 Int -4 Sag 0 Car -2
 - **Punti Ferita**: 108,  **Difesa:** 17,  **Iniziativa:** -1
@@ -2711,7 +2711,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 21 (3d10 + 5) danni perforanti, e il bersaglio è afferrato (DC 16 per fuggire). Fino al termine dell'afferrare il coccodrillo non può usare il morso contro un altro bersaglio.
 
-## Corvo
+### Corvo
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -4 Des 2 Cos -1 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
@@ -2725,7 +2725,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 1 danno perforante.
 
-## Donnola Gigante
+### Donnola Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 0 Des 3 Cos 0 Int -3 Sag 1 Car -3
 - **Punti Ferita**: 17,  **Difesa:** 15,  **Iniziativa:** +3
@@ -2739,7 +2739,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 5 (1d4 + 3) danni perforanti.
 
-## Elefante
+### Elefante
 - **Taglia/Tipo**: Enorme bestia, disallineato
 - **Caratt.**: For 6 Des -1 Cos 3 Int -4 Sag 0 Car -2
 - **Punti Ferita**: 89,  **Difesa:** 16,  **Iniziativa:** -1
@@ -2757,7 +2757,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 22 (3d10 + 6) danni contundenti.
 
-## Falco
+### Falco
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -3 Des 3 Cos -1 Int -4 Sag 2 Car -2
 - **Punti Ferita**: 15,  **Difesa:** 15,  **Iniziativa:** +3
@@ -2771,7 +2771,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 1 danno tagliente.
 
-## Falco di Sangue
+### Falco di Sangue
 - **Taglia/Tipo**: Piccola bestia, disallineato
 - **Caratt.**: For -2 Des 2 Cos 0 Int -4 Sag 2 Car -3
 - **Punti Ferita**: 17,  **Difesa:** 14,  **Iniziativa:** +2
@@ -2787,7 +2787,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 4 (1d4 + 2) danni perforanti.
 
-## Pirana
+### Pirana
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -4 Des 3 Cos -1 Int -5 Sag -2 Car -4
 - **Punti Ferita**: 15,  **Difesa:** 15,  **Iniziativa:** +3
@@ -2803,7 +2803,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 1 danno perforante.
 
-## Gatto
+### Gatto
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -4 Des 2 Cos 0 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
@@ -2817,7 +2817,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 1 danno tagliente.
 
-## Granchio Gigante
+### Granchio Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 1 Des 2 Cos 0 Int -5 Sag -1 Car -4
 - **Punti Ferita**: 17,  **Difesa:** 14,  **Iniziativa:** +2
@@ -2831,7 +2831,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 4 (1d6 + 1) danni contundenti e il bersaglio è afferrato (DC 11 per fuggire). Il granchio ha due chele, ciascuna delle quali può afferrare un solo bersaglio.
 
-## Gufo
+### Gufo
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -4 Des 1 Cos -1 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 15,  **Difesa:** 13,  **Iniziativa:** +1
@@ -2847,7 +2847,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 1 danno tagliente.
 
-## Gufo Gigante
+### Gufo Gigante
 - **Taglia/Tipo**: Grande bestia, neutrale
 - **Caratt.**: For 1 Des 2 Cos 1 Int -1 Sag 1 Car 0
 - **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
@@ -2863,7 +2863,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 8 (2d6 + 1) danni perforanti.
 
-## Iena
+### Iena
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 0 Des 1 Cos 1 Int -4 Sag 1 Car -3
 - **Punti Ferita**: 15,  **Difesa:** 13,  **Iniziativa:** +1
@@ -2877,7 +2877,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 3 (1d6) danni perforanti.
 
-## Iena Gigante
+### Iena Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 3 Des 2 Cos 2 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
@@ -2891,7 +2891,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 10 (2d6 + 3) danni perforanti.
 
-## Leone
+### Leone
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 3 Des 2 Cos 1 Int -4 Sag 1 Car -1
 - **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
@@ -2915,7 +2915,7 @@ altre creature. Le statistiche sono organizzate in ordine alfabetico.
 
 *Colpisce:* 7 (1d8 + 3) danni perforanti.
 
-## Lucertola Gigante
+### Lucertola Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 2 Des 1 Cos 1 Int -4 Sag 0 Car -3
 - **Punti Ferita**: 19,  **Difesa:** 13,  **Iniziativa:** +1
@@ -2935,7 +2935,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ***Trattenere il Fiato.*** La lucertola può trattenere il fiato per 15 minuti. (Una lucertola con questo tratto possiede anche velocità di nuoto 9 metri).
 
-## Lupo
+### Lupo
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 1 Des 2 Cos 1 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
@@ -2951,7 +2951,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* 7 (2d4 + 2) danni perforanti. Se il bersaglio è una creatura, deve riuscire un Tiro Salvezza di Tempra DC 11 o cadere prona.
 
-## Dinolupo (Metalupo)
+### Dinolupo (Metalupo)
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 3 Des 2 Cos 2 Int -2 Sag 1 Car -2
 - **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
@@ -2967,7 +2967,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* 10 (2d6 + 3) danni perforanti. Se il bersaglio è una creatura, deve riuscire un Tiro Salvezza di Tempra DC 13 o cadere prona.
 
-## Lupo Invernale
+### Lupo Invernale
 - **Taglia/Tipo**: Grande mostruosità, malvagio
 - **Caratt.**: For 4 Des 1 Cos 2 Int -2 Sag 1 Car -1
 - **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
@@ -2987,7 +2987,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 ***Soffio Gelido (Ricarica 5-6).*** Il lupo esala un'esplosione di vento gelido in un cono di 5 metri. Ogni creatura in quell'area deve effettuare un Tiro Salvezza di Riflessi DC 15, e subire 18 (4d8) danni da freddo se fallisce il Tiro Salvezza, o la metà di questi danni se lo riesce.
 
-## Mammut
+### Mammut
 - **Taglia/Tipo**: Enorme bestia, disallineato
 - **Caratt.**: For 7 Des -1 Cos 5 Int -4 Sag 0 Car -2
 - **Punti Ferita**: 129,  **Difesa:** 19,  **Iniziativa:** -1
@@ -3005,7 +3005,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* 29 (4d10 + 7) danni contundenti.
 
-## Mastino
+### Mastino
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 1 Des 2 Cos 1 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 17,  **Difesa:** 14,  **Iniziativa:** +2
@@ -3019,7 +3019,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* 4 (1d6 + 1) danni perforanti. Se il bersaglio è una creatura, deve riuscire un Tiro Salvezza di Tempra DC 11 o cadere prono.
 
-## Orso Bruno
+### Orso Bruno
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 4 Des 0 Cos 3 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 33,  **Difesa:** 13,  **Iniziativa:** +0
@@ -3039,7 +3039,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* 8 (1d8 + 4) danni perforanti.
 
-## Orso Nero
+### Orso Nero
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 3 Des 0 Cos 2 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 24,  **Difesa:** 12,  **Iniziativa:** +0
@@ -3059,7 +3059,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* 6 (1d6 + 3) danni perforanti.
 
-## Orso Polare
+### Orso Polare
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 5 Des 0 Cos 3 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 52,  **Difesa:** 14,  **Iniziativa:** +0
@@ -3079,7 +3079,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* 9 (1d8 + 5) danni perforanti.
 
-## Orso Corazzato
+### Orso Corazzato
 - **Taglia/Tipo**: Enorme bestia, corrotta da Cattalm
 - **Caratt.**: For 7 Des 2 Cos 4 Int 1 Sag 1 Car 1
 - **Punti Ferita**: 90,  **Difesa:** 19,  **Iniziativa:** +2
@@ -3099,7 +3099,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* 20 (3d8 + 10) danni perforanti.
 
-## Pantera
+### Pantera
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 2 Des 2 Cos 0 Int -4 Sag 2 Car -2
 - **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
@@ -3119,7 +3119,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* 5 (1d6 + 2) danni perforanti.
 
-## Ragno
+### Ragno
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For 2 (-5) Des 2 Cos -1 Int -5 Sag 0 Car -4
 - **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
@@ -3137,7 +3137,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* 1 danno perforante e il bersaglio deve riuscire un Tiro Salvezza su Tempra 9 o subire 2 (1d4) danni da veleno.
 
-## Ragno Fase
+### Ragno Fase
 - **Taglia/Tipo**: Grande mostruosità, disallineato
 - **Caratt.**: For 2 Des 2 Cos 1 Int -2 Sag 0 Car -2
 - **Punti Ferita**: 69,  **Difesa:** 18,  **Iniziativa:** +2
@@ -3155,7 +3155,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* 7 (1d10 + 2) danni perforanti e il bersaglio deve effettuare un Tiro Salvezza di Tempra DC 14, e subire 18 (4d8) danni da veleno se fallisce il Tiro Salvezza, o la metà di questo danno se lo riesce. Se il danno da veleno riduce il bersaglio a 0 Punti Ferita, il bersaglio è stabile ma avvelenato per 1 ora, anche dopo aver recuperato i Punti Ferita, e mentre è avvelenato in questo modo resta paralizzato.
 
-## Ragno Gigante
+### Ragno Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 2 Des 3 Cos 1 Int -4 Sag 0 Car -3
 - **Punti Ferita**: 33,  **Difesa:** 16,  **Iniziativa:** +3
@@ -3179,7 +3179,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* Il bersaglio è intralciato dalla ragnatela. Con un'Azione, il bersaglio intralciato può effettuare un Tiro Salvezza Tempra con Forza DC 12 e, in caso di successo, spezzare la tela. La ragnatela può essere anche attaccata e distrutta (CA 10; Punti Ferita 5; vulnerabilità al danno da fuoco; immunità ai danni contundenti e da veleno).
 
-## Ragno Lupo Gigante
+### Ragno Lupo Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 1 Des 3 Cos 1 Int -4 Sag 1 Car -3
 - **Punti Ferita**: 19,  **Difesa:** 15,  **Iniziativa:** +3
@@ -3197,7 +3197,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 *Colpisce:* 4 (1d6 + 1) danni perforanti e il bersaglio deve effettuare un Tiro Salvezza di Tempra DC 11, e subire 7 (2d6) danni da veleno se fallisce il Tiro Salvezza, o la metà di questi danni se lo riesce. Se il danno da veleno riduce il bersaglio a 0 Punti Ferita, il bersaglio è stabile ma avvelenato per 1 ora, anche dopo aver recuperato i Punti Ferita, e mentre è avvelenato in questo modo resta paralizzato.
 
-## Rana
+### Rana
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -5 Des 1 Cos -1 Int -5 Sag -1 Car -4
 - **Punti Ferita**: 15,  **Difesa:** 13,  **Iniziativa:** +1
@@ -3211,7 +3211,7 @@ Alcune lucertole giganti possiedono uno o entrambi i seguenti tratti.
 
 Una **rana** è sprovvista di attacchi. Si nutre di piccoli insetti e di solito vive in prossimità di acquitrini, dentro gli alberi o sottoterra.
 
-## Rana Gigante
+### Rana Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 1 Des 1 Cos 0 Int -4 Sag 0 Car -4
 - **Punti Ferita**: 19,  **Difesa:** 13,  **Iniziativa:** +1
@@ -3229,7 +3229,7 @@ Una **rana** è sprovvista di attacchi. Si nutre di piccoli insetti e di solito 
 
 ***Inghiottire.*** La rana effettua una attacco di morso contro un bersaglio di taglia Piccola o inferiore che sta afferrando. Se l'attacco colpisce, il bersaglio è inghiottito, e l'afferrare ha termine. Il bersaglio inghiottito è accecato e intralciato, ha copertura completa contro gli attacchi e altri effetti all'esterno della rana, e subisce 5 (2d4) danni da acido all'inizio di ciascun round della rana. La rana può inghiottire solo un bersaglio alla volta. Se la rana muore, una creatura inghiottita non è più intralciata da essa e può uscire dal cadavere utilizzando 1 metro di movimento, uscendo prona.
 
-## Ratto
+### Ratto
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -4 Des 0 Cos -1 Int -4 Sag 0 Car -3
 - **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
@@ -3243,7 +3243,7 @@ Una **rana** è sprovvista di attacchi. Si nutre di piccoli insetti e di solito 
 
 *Colpisce:* 1 danno perforante.
 
-## Ratto Gigante
+### Ratto Gigante
 - **Taglia/Tipo**: Piccola bestia, disallineato
 - **Caratt.**: For -2 Des 2 Cos 0 Int -4 Sag 0 Car -3
 - **Punti Ferita**: 17,  **Difesa:** 14,  **Iniziativa:** +2
@@ -3267,7 +3267,7 @@ Alcuni ratti giganti recano una terribile malattia che diffondono tramite il mor
 
 *Colpisce:* 4 (1d4 + 2) danni perforanti. Se il bersaglio è una creatura, deve riuscire un Tiro Salvezza di Tempra DC 10 o contrarre una malattia. Fino a che la malattia non viene curata, TS Tempra DC 12 ogni 24 ore, il bersaglio non può recuperare Punti Ferita eccetto tramite metodi magici e i Punti Ferita massimi del bersaglio diminuiscono di 3 (1d6) ogni 24 ore. Se i Punti Ferita massimi del bersaglio scendono a 0 come risultato della malattia, il bersaglio muore.
 
-## Rinoceronte
+### Rinoceronte lanoso
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 5 Des -1 Cos 2 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 51,  **Difesa:** 13,  **Iniziativa:** -1
@@ -3281,7 +3281,7 @@ Alcuni ratti giganti recano una terribile malattia che diffondono tramite il mor
 
 *Colpisce:* 14 (2d8 + 5) danni contundenti.
 
-## Rospo Gigante
+### Rospo Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 2 Des 1 Cos 1 Int -4 Sag 0 Car -4
 - **Punti Ferita**: 33,  **Difesa:** 14,  **Iniziativa:** +1
@@ -3303,7 +3303,7 @@ Se il rospo muore, una creatura inghiottita non è più intralciata da esso e pu
 
 *Colpisce:* 8 (2d4 + 3) danni contundenti.
 
-## Saurovallo da Galoppo
+### Saurovallo da Galoppo
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 3 Des 0 Cos 1 Int -3 Sag 0 Car -2
 - **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
@@ -3313,7 +3313,7 @@ Se il rospo muore, una creatura inghiottita non è più intralciata da esso e pu
 
 **Azioni*Zoccoli.** Attacco con Arma da Mischia*: +4 a colpire, portata 1 m, un bersaglio.
 
-## Saurovallo da Guerra
+### Saurovallo da Guerra
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 4 Des 1 Cos 1 Int -2 Sag 1 Car -2
 - **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
@@ -3327,7 +3327,7 @@ Se il rospo muore, una creatura inghiottita non è più intralciata da esso e pu
 
 *Colpisce:* 11 (2d6 + 4) danni contundenti.
 
-## Saurovallo da Tiro
+### Saurovallo da Tiro
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 4 Des 0 Cos 1 Int -3 Sag 0 Car -2
 - **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
@@ -3351,7 +3351,7 @@ Creò anche poi una versione ridotta, nana nelle misure, che potesse adattarsi a
 
 Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
-## Saurovallo nano
+### Saurovallo nano
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 2 Des 0 Cos 1 Int -3 Sag 0 Car -2
 - **Punti Ferita**: 17,  **Difesa:** 12,  **Iniziativa:** +0
@@ -3363,7 +3363,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 7 (2d4 + 2) danni contundenti.
 
-## Scarabeo di Fuoco Gigante
+### Scarabeo di Fuoco Gigante
 - **Taglia/Tipo**: Piccola bestia, disallineato
 - **Caratt.**: For -1 Des 0 Cos 1 Int -5 Sag -2 Car -4
 - **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
@@ -3377,7 +3377,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 2 (1d6 - 1) danni taglienti.
 
-## Sciacallo
+### Sciacallo
 - **Taglia/Tipo**: Piccola bestia, disallineato
 - **Caratt.**: For -1 Des 2 Cos 0 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 15,  **Difesa:** 14,  **Iniziativa:** +2
@@ -3408,7 +3408,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 10 (4d4) danni perforanti, o 5 (2d4) danni perforanti se lo sciame è ha metà o meno dei suoi Punti Ferita. Una creatura ridotta a 0 Punti Ferita da uno sciame di centopiedi ma stabile resta avvelenata per 1 ora, anche dopo aver recuperato i Punti Ferita, e rimane paralizzata dal veleno durante questo periodo.
 
-## Sciame di Corvi
+### Sciame di Corvi
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
 - **Caratt.**: For -2 Des 2 Cos -1 Int -4 Sag 1 Car -2
 - **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
@@ -3423,7 +3423,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 7 (2d6) danni perforanti, o 3 (1d6) danni perforanti se lo sciame è ha metà o meno dei suoi Punti Ferita.
 
-## Sciame di Pirana
+### Sciame di Pirana
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
 - **Caratt.**: For 1 Des 3 Cos -1 Int -5 Sag -2 Car -4
 - **Punti Ferita**: 32,  **Difesa:** 16,  **Iniziativa:** +3
@@ -3442,7 +3442,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 14 (4d6) danni perforanti, o 7 (2d6) danni perforanti se lo sciame è ha metà o meno dei suoi Punti Ferita.
 
-## Sciame di Insetti
+### Sciame di Insetti
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
 - **Caratt.**: For -4 Des 1 Cos 0 Int -5 Sag -2 Car -5
 - **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
@@ -3457,7 +3457,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 10 (4d4) danni perforanti, o 5 (2d4) danni perforanti se lo sciame è ha metà o meno dei suoi Punti Ferita.
 
-## Sciame di Pipistrelli
+### Sciame di Pipistrelli
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
 - **Caratt.**: For -3 Des 2 Cos 0 Int -4 Sag 1 Car -3
 - **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
@@ -3476,7 +3476,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 5 (2d4) danni perforanti, o 2 (1d4) danni perforanti se lo sciame è ha metà o meno dei suoi Punti Ferita.
 
-## Sciame di Ragni
+### Sciame di Ragni
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
 - **Caratt.**: For -4 Des 1 Cos 0 Int -5 Sag -2 Car -5
 - **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
@@ -3497,7 +3497,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 10 (4d4) danni perforanti, o 5 (2d4) danni perforanti se lo sciame è ha metà o meno dei suoi Punti Ferita.
 
-## Sciame di Ratti
+### Sciame di Ratti
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
 - **Caratt.**: For -1 Des 0 Cos -1 Int -4 Sag 0 Car -4
 - **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
@@ -3520,7 +3520,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 10 (4d4) danni perforanti, o 5 (2d4) danni perforanti se lo sciame è ha metà o meno dei suoi Punti Ferita.
 
-## Sciame di Serpenti Velenosi
+### Sciame di Serpenti Velenosi
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
 - **Caratt.**: For -1 Des 4 Cos 0 Int -5 Sag 0 Car -4
 - **Punti Ferita**: 19,  **Difesa:** 16,  **Iniziativa:** +4
@@ -3535,7 +3535,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 7 (2d6) danni perforanti, o 3 (1d6) danni perforanti se lo sciame è ha metà o meno dei suoi Punti Ferita, e il bersaglio deve effettuare un Tiro Salvezza di Tempra DC 10, e subire 14 (4d6) danni da veleno se fallisce il Tiro Salvezza, o la metà di questi danni se lo riesce.
 
-## Sciame di Vespe
+### Sciame di Vespe
 - **Taglia/Tipo**: Media sciame di Minuscole bestie, disallineato
 - **Caratt.**: For -1 Des 1 Cos 0 Int -5 Sag -2 Car -5
 - **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
@@ -3549,7 +3549,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 10 (4d4) danni perforanti, o 5 (2d4) danni perforanti se lo sciame è ha metà o meno dei suoi Punti Ferita.
 
-## Scimmia
+### Scimmia
 - **Taglia/Tipo**: Piccola bestia, disallineato
 - **Caratt.**: For -3 Des 2 Cos 0 Int -3 Sag 1 Car -2
 - **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
@@ -3566,7 +3566,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 2 (1d4) danni perforanti.
 
-## Scimmione
+### Scimmione
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 3 Des 2 Cos 2 Int -2 Sag 1 Car -2
 - **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
@@ -3584,7 +3584,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 6 (1d6 + 3) danni contundenti.
 
-## Scimmione Gigante
+### Scimmione Gigante
 - **Taglia/Tipo**: Enorme bestia, disallineato
 - **Caratt.**: For 6 Des 2 Cos 4 Int -2 Sag 1 Car -2
 - **Punti Ferita**: 146,  **Difesa:** 23,  **Iniziativa:** +2
@@ -3602,7 +3602,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 30 (7d6 + 6) danni contundenti.
 
-## Scorpione
+### Scorpione
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -4 Des 0 Cos -1 Int -5 Sag -1 Car -4
 - **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
@@ -3614,7 +3614,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 1 danno perforante e il bersaglio deve effettuare un Tiro Salvezza di Tempra DC 9, e subire 4 (1d8) danni da veleno se fallisce il Tiro Salvezza, o la metà di questi danni se lo riesce.
 
-## Scorpione Gigante
+### Scorpione Gigante
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 2 Des 1 Cos 2 Int -5 Sag -1 Car -4
 - **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
@@ -3632,7 +3632,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 7 (1d10 + 2) danni perforanti e il bersaglio deve effettuare un Tiro Salvezza di Tempra DC 14, e subire 22 (4d10) danni da veleno se fallisce il Tiro Salvezza, o la metà di questi danni se lo riesce.
 
-## Serpente Costrittore
+### Serpente Costrittore
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 2 Des 2 Cos 1 Int -5 Sag 0 Car -4
 - **Punti Ferita**: 19,  **Difesa:** 14,  **Iniziativa:** +2
@@ -3648,7 +3648,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 6 (1d8 + 2) danni contundenti, e il bersaglio è afferrato (DC 14 per fuggire). Fino al termine dell'afferrare, la creatura è intralciata, e il serpente non può stritolare un altro bersaglio.
 
-## Serpente Costrittore Gigante
+### Serpente Costrittore Gigante
 - **Taglia/Tipo**: Enorme bestia, disallineato
 - **Caratt.**: For 4 Des 2 Cos 1 Int -5 Sag 0 Car -4
 - **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
@@ -3664,7 +3664,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 13 (2d8 + 4) danni contundenti, e il bersaglio è afferrato (DC 16 per fuggire). Fino al termine dell'afferrare, la creatura è intralciata, e il serpente non può stritolare un altro bersaglio.
 
-## Serpente Velenoso
+### Serpente Velenoso
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -4 Des 3 Cos 0 Int -5 Sag 0 Car -4
 - **Punti Ferita**: 17,  **Difesa:** 15,  **Iniziativa:** +3
@@ -3676,7 +3676,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 1 danno perforante e il bersaglio deve effettuare un Tiro Salvezza di Tempra DC 10, e subire 5 (2d4) danni da veleno se fallisce il Tiro Salvezza, o la metà di questi danni se lo riesce.
 
-## Serpente Velenoso Gigante
+### Serpente Velenoso Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 0 Des 4 Cos 1 Int -4 Sag 0 Car -4
 - **Punti Ferita**: 19,  **Difesa:** 16,  **Iniziativa:** +4
@@ -3688,7 +3688,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 6 (1d4 + 4) danni perforanti e il bersaglio deve effettuare un Tiro Salvezza di Tempra DC 11, e subire 10 (3d6) danni da veleno se fallisce il Tiro Salvezza, o la metà di questi danni se lo riesce.
 
-## Serpente Volante
+### Serpente Volante
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -3 Des 4 Cos 0 Int -4 Sag 1 Car -3
 - **Punti Ferita**: 17,  **Difesa:** 16,  **Iniziativa:** +4
@@ -3702,7 +3702,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 1 danno perforante più 7 (3d4) danni da veleno.
 
-## Squalo Cacciatore
+### Squalo Cacciatore
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 4 Des 1 Cos 2 Int -5 Sag 0 Car -3
 - **Punti Ferita**: 51,  **Difesa:** 15,  **Iniziativa:** +1
@@ -3718,7 +3718,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 13 (2d8 + 4) danni perforanti.
 
-## Squalo Corallino
+### Squalo Corallino
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 2 Des 1 Cos 1 Int -5 Sag 0 Car -3
 - **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
@@ -3734,7 +3734,7 @@ Purtroppo zanzare, cimici e mosche sono rimasti con massimo dispiacere di tutti!
 
 *Colpisce:* 6 (1d8 + 2) danni perforanti.
 
-## Squalo Gigante
+### Squalo Gigante
 - **Taglia/Tipo**: Enorme bestia, disallineato
 - **Caratt.**: For 6 Des 0 Cos 5 Int -5 Sag 0 Car -3
 - **Punti Ferita**: 110,  **Difesa:** 18,  **Iniziativa:** +0
@@ -3752,7 +3752,7 @@ in mischia contro qualsiasi creatura che non sia al massimo dei Punti Ferita.
 
 *Colpisce:* 22 (3d10 + 6) danni perforanti.
 
-## Strige
+### Strige
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -3 Des 3 Cos 0 Int -4 Sag -1 Car -2
 - **Punti Ferita**: 17,  **Difesa:** 15,  **Iniziativa:** +3
@@ -3766,7 +3766,7 @@ in mischia contro qualsiasi creatura che non sia al massimo dei Punti Ferita.
 
 Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver risucchiato 10 Punti Ferita dal bersaglio o alla morte del bersaglio. Una creatura, compreso il bersaglio, può usare una Azione per staccare lo strige.
 
-## Tasso
+### Tasso
 - **Taglia/Tipo**: Minuscola bestia, disallineato
 - **Caratt.**: For -3 Des 0 Cos 1 Int -4 Sag 1 Car -3
 - **Punti Ferita**: 15,  **Difesa:** 12,  **Iniziativa:** +0
@@ -3780,7 +3780,7 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 *Colpisce:* 1 danno perforante.
 
-## Tasso Gigante
+### Tasso Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 1 Des 0 Cos 2 Int -4 Sag 1 Car -3
 - **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
@@ -3800,7 +3800,7 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 *Colpisce:* 4 (1d6 + 1) danni perforanti.
 
-## Tigre
+### Tigre
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 3 Des 2 Cos 2 Int -4 Sag 1 Car -1
 - **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
@@ -3820,7 +3820,7 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 *Colpisce:* 8 (1d10 + 3) danni perforanti.
 
-## Tigre dai Denti a Sciabola
+### Tigre dai Denti a Sciabola
 - **Taglia/Tipo**: Grande bestia, disallineato
 - **Caratt.**: For 4 Des 2 Cos 2 Int -3 Sag 1 Car 0
 - **Punti Ferita**: 51,  **Difesa:** 16,  **Iniziativa:** +2
@@ -3840,7 +3840,7 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 *Colpisce:* 10 (1d10 + 5) danni perforanti.
 
-## Vespa Gigante
+### Vespa Gigante
 - **Taglia/Tipo**: Media bestia, disallineato
 - **Caratt.**: For 0 Des 2 Cos 0 Int -5 Sag 0 Car -4
 - **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2
@@ -3852,7 +3852,7 @@ Lo strige può staccarsi spendendo 1 Azione. Lo fa automaticamente dopo aver ris
 
 *Colpisce:* 5 (1d6 + 2) danni perforanti e il bersaglio deve effettuare un Tiro Salvezza di Tempra DC 11, e subire 10 (3d6) danni da veleno se fallisce il Tiro Salvezza, o la metà di questi danni se lo riesce. Se il danno da veleno riduce il bersaglio a 0 Punti Ferita, il bersaglio è stabile ma avvelenato per 1 ora, anche dopo aver recuperato i Punti Ferita, e mentre è avvelenato in questo modo resta paralizzato.
 
-## Worg
+### Worg
 - **Taglia/Tipo**: Grande mostruosità, malvagio
 - **Caratt.**: For 3 Des 1 Cos 1 Int -2 Sag 0 Car -1
 - **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
@@ -3887,7 +3887,7 @@ Alcuni oggetti magici di esempio sono descritti più avanti in questo documento.
 
 I combattenti sono individui che si guadagnano da vivere mettendo la loro spada al servizio di un individuo o un ideale.
 
-## Guardia
+### Guardia
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 1 Des 1 Cos 1 Int 0 Sag 0 Car 0
 - **Punti Ferita**: 24,  **Difesa:** 13,  **Iniziativa:** +1
@@ -3901,7 +3901,7 @@ Le guardie comprendono membri della ronda cittadina, sentinelle di una cittadell
 
 *Colpisce:* 4 (1d6 + 1) danni perforanti o 5 (1d8 + 1) danni perforanti se impiegata con due mani per effettuare un attacco da mischia.
 
-## Veterano
+### Veterano
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 3 Des 1 Cos 2 Int 0 Sag 0 Car 0
 - **Punti Ferita**: 70,  **Difesa:** 17,  **Iniziativa:** +1
@@ -3927,7 +3927,7 @@ Guerrieri sopravvissuti a lungo, guadagnandosi una grande fama di esperti e abil
 
 *Colpisce:* 6 (1d10 + 1) danni perforanti.
 
-## Cavaliere
+### Cavaliere
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 3 Des 0 Cos 2 Int 0 Sag 0 Car 2
 - **Punti Ferita**: 70,  **Difesa:** 16,  **Iniziativa:** +0
@@ -3956,7 +3956,7 @@ I cavalieri sono combattenti che giurano fedeltà a sovrani, ordini religiosi, e
 In questa categoria rientrano quegli individui che si occupano di mandare avanti il mondo, svolgendo le mansioni necessarie affinché i campi vengano coltivati, le città amministrate, il cibo coltivato e
 nuovi territori esplorati.
 
-## Nobile
+### Nobile
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 0 Des 1 Cos 0 Int 1 Sag 2 Car 3
 - **Punti Ferita**: 17,  **Difesa:** 13,  **Iniziativa:** +1
@@ -3974,7 +3974,7 @@ I nobili comandano sulla popolazione, in virtù di un diritto di nascita o per l
 
 **Reazioni*Parata.*** Il nobile somma 2 alla sua Difesa contro un attacco da mischia che lo colpirebbe. Per farlo, il nobile deve vedere l'attaccante e impugnare un'arma da mischia.
 
-## Popolano
+### Popolano
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 0 Des 0 Cos 0 Int 0 Sag 0 Car 0
 - **Punti Ferita**: 17,  **Difesa:** 12,  **Iniziativa:** +0
@@ -4012,7 +4012,7 @@ Che siano uomini di strada o di mare (pirati) costoro guadagnano da vivere depre
 
 *Colpisce:* 5 (1d8 + 1) danni taglienti.
 
-## Spia
+### Spia
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 0 Des 2 Cos 0 Int 1 Sag 2 Car 3
 - **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
@@ -4061,7 +4061,7 @@ Che viva in terra o in mare, è un individuo munito di una grande personalità c
 
 **Reazioni*Parata.*** Il capitano somma 2 alla sua Difesa contro un attacco da mischia che lo colpirebbe. Per farlo, il capitano deve vedere l'attaccante e impugnare un'arma da mischia.
 
-## Assassino
+### Assassino
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 0 Des 3 Cos 2 Int 1 Sag 0 Car 0
 - **Punti Ferita**: 162,  **Difesa:** 25,  **Iniziativa:** +3
@@ -4095,7 +4095,7 @@ Solitari o membri di una gilda, gli assassini sono pagati per eliminare, spesso 
 
 Il mago trascorre la vita nello studio e la pratica della magia.
 
-## Mago Avventuriero
+### Mago Avventuriero
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For -1 Des 2 Cos 0 Int 2 Sag 1 Car 0
 - **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +3
@@ -4119,7 +4119,7 @@ livello 2 (3 slot): *Blocca Persona, Passo Velato*
 
 *Colpisce:* 3 (1d8 - 1) danni contundenti.
 
-## Grande Mago
+### Grande Mago
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For -1 Des 2 Cos 0 Int 3 Sag 1 Car 0
 - **Punti Ferita**: 122,  **Difesa:** 22,  **Iniziativa:** +3
@@ -4151,7 +4151,7 @@ livello 5 (1 slot): *Cono di Freddo*
 
 **Reazione: *Incantesimo opportunistico***: il mago reagisce ad un attacco subito lanciando un trucchetto.
 
-## Arcimago
+### Arcimago
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 0 Des 2 Cos 1 Int 5 Sag 2 Car 3
 - **Punti Ferita**: 233,  **Difesa:** 30,  **Iniziativa:** +5
@@ -4199,7 +4199,7 @@ L'arcimago esegue questi {*} incantesimi su di sé prima del combattimento.
 
 I sacerdoti sono devoti di una divinità o una fede che si prendono cura di impartire gli insegnamenti divini al loro gregge.
 
-## Cultista
+### Cultista
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 0 Des 1 Cos 0 Int 0 Sag 0 Car 0
 - **Punti Ferita**: 17,  **Difesa:** 13,  **Iniziativa:** +1
@@ -4217,7 +4217,7 @@ I cultisti giurano fedeltà ai poteri oscuri, e nelle loro credenze e pratiche m
 
 *Colpisce:* 4 (1d6 + 1) danni taglienti.
 
-## Accolito
+### Accolito
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 0 Des 0 Cos 0 Int 0 Sag 2 Car 0
 - **Punti Ferita**: 19,  **Difesa:** 12,  **Iniziativa:** +0
@@ -4239,7 +4239,7 @@ livello 1 (3 slot): *Benedizione, Cura Ferite, Santuario*
 
 *Colpisce:* 2 (1d4) danni contundenti.
 
-## Accolito
+### Cultista capo
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 0 Des 2 Cos 1 Int 0 Sag 1 Car 2
 - **Punti Ferita**: 33,  **Difesa:** 15,  **Iniziativa:** +2
@@ -4267,7 +4267,7 @@ livello 2 (3 slot): *Arma Spirituale, Blocca Persona*
 
 *Colpisce:* 4 (1d4 + 2) danni perforanti.
 
-## Gran Sacerdote
+### Gran Sacerdote
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 0 Des 0 Cos 1 Int 1 Sag 3 Car 1
 - **Punti Ferita**: 51,  **Difesa:** 14,  **Iniziativa:** +1
@@ -4298,7 +4298,7 @@ livello 3 (2 slot): *Dissolvi Magie*
 
 Questi individui vivono ai margini della civiltà, a volte entrandovi raramente in contatto. A disagio tra le mura e nelle terre civilizzate, si trovano nel loro ambiente quando possono muoversi tra le terre selvagge.
 
-## Berserker
+### Berserker
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 3 Des 1 Cos 3 Int -1 Sag 0 Car -1
 - **Punti Ferita**: 52,  **Difesa:** 15,  **Iniziativa:** +1
@@ -4315,7 +4315,7 @@ Provenienti da terre selvagge, gli imprevedibili berserker si radunano in compag
 
 *Colpisce:* 9 (1d12 + 3) danni taglienti.
 
-## Combattente Tribale
+### Combattente Tribale
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 1 Des 0 Cos 1 Int -1 Sag 0 Car -1
 - **Punti Ferita**: 17,  **Difesa:** 12,  **Iniziativa:** +0
@@ -4332,7 +4332,7 @@ Sono i difensori delle tribù che vivono ai margini della civiltà.
 
 *Colpisce:* 4 (1d6 + 1) danni perforanti
 
-## Druido
+### Druido
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 0 Des 1 Cos 1 Int 1 Sag 2 Car 0
 - **Punti Ferita**: 51,  **Difesa:** 15,  **Iniziativa:** +1
@@ -4356,7 +4356,7 @@ livello 2 (3 slot): *Animale Messaggero, Pelle di Corteccia*
 
 *Colpisce:* 3 (1d6) danni contundenti, o 6 (1d8 + 2) danni contundenti con *Randello Incantato* o se impugnato con due mani.
 
-## Esploratore
+### Esploratore
 - **Taglia/Tipo**: Media umanoide, qualsiasi Tratto
 - **Caratt.**: For 0 Des 2 Cos 1 Int 0 Sag 1 Car 0
 - **Punti Ferita**: 24,  **Difesa:** 14,  **Iniziativa:** +2

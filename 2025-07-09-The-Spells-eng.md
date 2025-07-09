@@ -3398,7 +3398,7 @@ You can cast this spell through solid objects if you are familiar with the targe
 
 **For each Critical Magic Success** obtained in the Magic Check, the spell lasts 1 additional round.
 
-## Meteor Swarm
+### Meteor Swarm
 - **Magic List**:: Fire, Earth
 - **Level**:: 9, Legendary
 - **Casting Time**:: 3 Actions
@@ -4352,7 +4352,7 @@ In a 2-meter radius, creatures must make a Will Saving Throw or fall asleep. Any
 
 Until the spell ends, freezing rain and sleet fall in a 6-meter-tall cylinder with a 12-meter radius centered on a point you choose within range. The area is heavily obscured, and exposed flames in the area are doused. The ground in the area is covered with slick ice, making it difficult terrain. When a creature enters the spell' \*\*s area for the first time on a turn or starts its turn there, it must make a Reflex Saving Throw. On a failed save, it falls prone. If a creature in the spell' \*\*s area is concentrating, it must make a successful Fortitude Saving Throw against your spell save DC or lose concentration.
 
-## Slow
+### Slow
 - **Magic List**:: Transmutation
 - **Level**:: 3, Uncommon
 - **Casting Time**:: 2 Actions
@@ -4488,7 +4488,7 @@ You shape a 3-meter cube of stone that you touch into any form that suits your p
 
 So, for example, you could shape a large stone into a weapon, idol, or coffin, or make a passage through a wall. You could also shape a stone door or its frame to seal the door. The object you create can have up to two hinges and a latch, but finer mechanical detail isn' \*\*t possible.
 
-## Stone to Mud - Mud to Stone
+### Stone to Mud - Mud to Stone
 - **Spell List**:: Earth
 - **Level**:: 5, Uncommon - Very Rare
 - **Casting Time**:: 2 Actions
@@ -4556,7 +4556,7 @@ The target must make a Will Saving Throw. On a failed save, it follows the cours
 
 You can also specify conditions that will trigger a special activity during the duration. For example, you might suggest that a knight give her warhorse to the first beggar she meets. If the condition isn' \*\*t met before the spell expires, the activity isn' \*\*t performed. If you or any of your companions damage the target, the spell ends.
 
-## Sunbeam
+### Sunbeam
 - **Magic List**:: Conjuration
 - **Level**:: 6, Uncommon
 - **Casting Time**:: 2 Actions

@@ -1,8 +1,10 @@
 # The Monsters (Parte 2)
 
+*Hit:* 7 (1d8 + 4) piercing damage, and the target must make a Fortitude Saving Throw DC 20, taking 31 (7d8) poison damage on a failed save, or half as much damage on a successful one.
+
 **Reaction: *Opportunity Attack***: the naga makes a spitting attack against a creature that moves through or leaves its 10-foot reach.
 
-## Sprite
+### Sprite
 - **Size/Type**: Tiny fey, good
 - **Ability**: Str -4 Dex 4 Con 0 Int 2 Wis 1 Cha 0
 - **Hit Points**: 19,  **Defense:** 16,  **Initiative:** +4
@@ -37,7 +39,7 @@ In many ways, sprites are more primitive than most fey. They appreciate the comp
 
 Although sprites themselves have an uncultivated and wild nature, they have a healthy curiosity for all things with innate magic. They are particularly attracted to places of great latent magical power, such as the ruins of ancient temples. This curiosity also makes them unusually suited to the role of familiars. A chaotic 5th-level spellcaster can obtain a sprite as a familiar if they have the Familiar Feat.
 
-## Steam Mephit
+### Steam Mephit
 - **Size/Type**: Small elemental, evil
 - **Ability**: Str -3 Dex 0 Con 0 Int 0 Wis 0 Cha 1
 - **Hit Points**: 19,  **Defense:** 12,  **Initiative:** +0
@@ -72,7 +74,7 @@ Mephits are the servants of powerful elemental creatures. The key sites and loca
 
 Steam mephits are commonly found on the Plane of Fire. These mephits are insolent and contemptuous.
 
-## Stirge
+### Stirge
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -3 Dex 3 Con 0 Int -4 Wis -1 Cha -2
 - **Hit Points**: 17,  **Defense:** 15,  **Initiative:** +3
@@ -102,7 +104,7 @@ More similar to mammals than insects, stirges take flight with their four fleshy
 
 Stirges are usually about 12 inches long, with a wingspan of about twice that, and weigh less than 1 pound. They are rusty red or reddish-brown in color, with a dirty yellow belly, but those that have not fed adequately are pale pink.
 
-## Stone Giant
+### Stone Giant
 - **Size/Type**: Huge giant, neutral
 - **Ability**: Str 6 Dex 2 Con 5 Int 0 Wis 1 Cha -1
 - **Hit Points**: 148,  **Defense:** 23,  **Initiative:** +2
@@ -150,7 +152,7 @@ Stone giants prefer to live in huge caves on rocky peaks. They rarely live more 
 
 Older stone giants tend to move away from the tribe for long periods, to live in solitude somewhere or attempting to fit into other humanoid civilizations. After decades of self-imposed exile, those who return are known as Stone Giants Elders.
 
-## Stone Golem
+### Stone Golem
 - **Size/Type**: Large construct, unaligned
 - **Ability**: Str 6 Dex -1 Con 5 Int -4 Wis 0 Cha -5
 - **Hit Points**: 205,  **Defense:** 24,  **Initiative:** -1
@@ -199,7 +201,7 @@ There are numerous variants of Stone Golems, depending on the materials they are
 **Construction**
 The body of a stone golem is carved from a single block of hard stone, such as granite, weighing at least 1,500 kg. The stone must be of exceptional quality, and cost 5000 gp.
 
-## Storm Giant
+### Storm Giant
 - **Size/Type**: Huge giant, good
 - **Ability**: Str 9 Dex 2 Con 5 Int 3 Wis 4 Cha 4
 - **Hit Points**: 262,  **Defense:** 31,  **Initiative:** +3
@@ -253,7 +255,7 @@ As their name suggests, they are prone to violent mood swings. Storm giants are 
 
 Storm giants live in beautiful towers, castles, or in walled settlements and love to cultivate the land. They own huge well-tended gardens and manage hundreds of acres of crops per group. They often employ other humanoids, such as Elves or Humans, as support to run their immense farms. A storm giant enclave often takes responsibility for the security of an entire island or coastline.
 
-## Succubus
+### Succubus
 - **Size/Type**: Medium demon, evil
 - **Ability**: Str -1 Dex 3 Con 1 Int 2 Wis 1 Cha 5
 - **Hit Points**: 87,  **Defense:** 20,  **Initiative:** +3
@@ -292,7 +294,7 @@ Organization: Solitary, pair, or harem (3-12)
 
 Among the demonic hordes, a succubus can often reach very high levels of power, using her manipulations and sensual charm, and many demonic wars rage because of the subtle machinations of these creatures. A succubus originates from the souls of particularly libidinous and greedy evil mortals.
 
-## Tarrasque
+### Tarrasque
 - **Size/Type**: Colossal monstrosity, unaligned
 - **Ability**: Str 10 Dex 0 Con 10 Int -2 Wis 0 Cha 0
 - **Hit Points**: 615,  **Defense:** 52,  **Initiative:** +0
@@ -361,7 +363,7 @@ Though not particularly intelligent, the Tarrasque is smart enough to understand
 
 Legend says that the Tarrasque is Cattalm' \*\*s pet.
 
-## Tentacled Crawler Worm
+### Tentacled Crawler Worm
 - **Size/Type**: Large monstrosity, unaligned
 - **Ability**: Str 4 Dex 1 Con 3 Int -4 Wis 1 Cha -3
 - **Hit Points**: 89,  **Defense:** 18,  **Initiative:** +1
@@ -398,7 +400,7 @@ They are voracious creatures that don' \*\*t miss an opportunity to hunt and dev
 
 The origins of the Tentacled Crawler Worms are rather speculative; some hypothesize that a spellcaster tried, as usual, critically failing, to transform into a Purple Worm; others firmly believe that Shayalia' \*\*s gardens needed more fertilization, and so the Patron transformed ordinary earthworms into these terrifying creatures to devour and digest buried corpses.
 
-## Tree Man (Arborom)
+### Tree Man (Arborom)
 - **Size/Type**: Huge plant, good
 - **Ability**: Str 6 Dex -1 Con 5 Int 1 Wis 3 Cha 1
 - **Hit Points**: 186,  **Defense:** 23,  **Initiative:** +1
@@ -444,7 +446,7 @@ A typical Arborom is 9 meters tall, with a trunk 60 centimeters in diameter, and
 
 Arboroms are said to be created by the will of Efrem.
 
-## Triceratops
+### Triceratops
 - **Size/Type**: Huge beast, unaligned
 - **Ability**: Str 6 Dex -1 Con 3 Int -4 Wis 0 Cha -3
 - **Hit Points**: 108,  **Defense:** 17,  **Initiative:** -1
@@ -474,7 +476,7 @@ Organization: Solitary, pair or herd (5-8)
 
 The triceratops is an irascible and stubborn herbivore. A typical triceratops is 9 meters long and weighs 10000 kg.
 
-## Troll
+### Troll
 - **Size/Type**: Large giant, evil
 - **Ability**: Str 5 Dex 1 Con 5 Int -2 Wis -1 Cha -2
 - **Hit Points**: 110,  **Defense:** 19,  **Initiative:** +1
@@ -514,7 +516,7 @@ Despite their ferocity, trolls are extraordinarily tender and gentle toward thei
 
 It is universally known that trolls can naturally mutate, temporarily acquiring the most peculiar characteristics of the creatures they feed on. You have no idea how funny a Pegasustroll can be...
 
-## Tyrannosaurus
+### Tyrannosaurus
 - **Size/Type**: Huge beast, unaligned
 - **Ability**: Str 7 Dex 0 Con 4 Int -4 Wis 1 Cha -1
 - **Hit Points**: 165,  **Defense:** 22,  **Initiative:** +0
@@ -550,7 +552,7 @@ Organization: Solitary, pair or pack (3-6)
 
 The tyrannosaurus is a primary predator that measures 12 meters in length and weighs 7000 kg.
 
-## Tàhil
+### Tàhil
 - **Size/Type**: Colossal dragon, Patron
 - **Ability**: Str 10 Dex 0 Con 10 Int 8 Wis 8 Cha 9
 - **Hit Points**: 615,  **Defense:** 52,  **Initiative:** +8
@@ -621,7 +623,7 @@ Organization: Unique
 
 Tàhil is the embodied Patron of Dragons. Nothing can withstand his fury, madness, rage, and destruction. Tàhil is a gargantuan creature with 7 dragon heads, each colored differently, each representing a color of a Dragon. See the Cosmology chapter for details of his history.
 
-## Unicorn
+### Unicorn
 - **Size/Type**: Large celestial, good
 - **Ability**: Str 4 Dex 2 Con 2 Int 0 Wis 3 Cha 3
 - **Hit Points**: 107,  **Defense:** 20,  **Initiative:** +2
@@ -681,7 +683,7 @@ Unicorns are intelligent and solitary creatures that inhabit forests, appearing 
 
 The unicorn' \*\*s horn is the source of its magical powers, and evil creatures place great value on these horns for their dark rituals and healing potions. On rare occasions, unicorns whose partner has been killed choose virtuous young women as substitutes, allowing them to ride them and become their guardians for life.
 
-## Vampire
+### Vampire
 - **Size/Type**: Medium undead (shapechanger), evil
 - **Ability**: Str 4 Dex 4 Con 4 Int 3 Wis 2 Cha 4
 - **Hit Points**: 259,  **Defense:** 33,  **Initiative:** +4
@@ -761,7 +763,7 @@ Organization: Solitary or family (vampire plus 2-8 Spawn)
 
 Vampires are undead humanoid creatures that feed on the blood of the living. They look very similar to when they were alive, often becoming more attractive, although some appear harsh and feral instead.
 
-## Vampire Spawn
+### Vampire Spawn
 - **Size/Type**: Medium undead, evil
 - **Movement**: 9 m
 - **Saving Throws**: Fortitude +9, Reflex +9, Will +6
@@ -811,7 +813,7 @@ Organization: Solitary, pair, group (3-6) or mob (7-12)
 
 A Vampire can decide to create a vampire spawn from a victim rather than a full vampire only when using its ability to create spawn on a humanoid creature. This decision must be made as soon as a vampire kills an appropriate creature using its bite.
 
-## Violet Fungus
+### Violet Fungus
 - **Size/Type**: Medium plant, unaligned
 - **Ability**: Str -4 Dex -5 Con 0 Int -5 Wis -4 Cha -5
 - **Hit Points**: 19,  **Defense:** 7,  **Initiative:** -5
@@ -847,7 +849,7 @@ Some species of Shrieking Boletes have an appearance quite similar to that of vi
 
 A violet fungus is 1.2 meters tall and weighs 25 kg.
 
-## Vrock
+### Vrock
 - **Size/Type**: Large demon, evil
 - **Ability**: Str 3 Dex 2 Con 4 Int -1 Wis 1 Cha -1
 - **Hit Points**: 127,  **Defense:** 22,  **Initiative:** +2
@@ -891,7 +893,7 @@ Organization: Solitary, pair, or band (3-10)
 
 A typical vrock is 2.3 meters tall and weighs 200 kg. These creatures usually originate from the souls of evil mortals filled with hatred and anger, particularly those who were professional criminals, mercenaries, or assassins.
 
-## Wall Crawler Horror
+### Wall Crawler Horror
 - **Size/Type**: Large monstrosity, unaligned
 - **Ability**: Str 4 Dex 0 Con 2 Int -2 Wis 1 Cha -2
 - **Hit Points**: 70,  **Defense:** 16,  **Initiative:** +0
@@ -929,7 +931,7 @@ Wall Crawler Horrors communicate by striking their exoskeleton or the surroundin
 
 *Solidarity Clans*. The hooked horrors live in vast family groups or clans. Each clan is ruled by the oldest female, who usually places her mate in charge of the clan' \*\*s hunters. The Wall Crawler Horrors lay their eggs in a central, well-defended area of the caverns used as a lair.
 
-## Warhorse Skeleton
+### Warhorse Skeleton
 - **Size/Type**: Large undead, evil
 - **Ability**: Str 4 Dex 1 Con 2 Int -4 Wis -1 Cha -3
 - **Hit Points**: 24,  **Defense:** 13,  **Initiative:** +1
@@ -947,7 +949,7 @@ Wall Crawler Horrors communicate by striking their exoskeleton or the surroundin
 
 *Hit:* 11 (2d6 + 4) bludgeoning damage.
 
-## Werebear
+### Werebear
 - **Size/Type**: Medium humanoid (human, shapechanger), good
 - **Ability**: Str 4 Dex 0 Con 3 Int 0 Wis 1 Cha 1
 - **Hit Points**: 108,  **Defense:** 18,  **Initiative:** +0
@@ -986,7 +988,7 @@ Organization: Solitary, pair, family (3-6) or troop (3-6 plus 1-4 Black or Grizz
 
 In their humanoid forms, werebears tend to be muscular and broad-shouldered, with rough features and dark eyes. They have red, brown, or black hair and appear accustomed to a life of hard work. Though the most benign of the lycanthropes, they are avoided by most normal people, who fear their animal transformation. For the most part they live in isolated woodland areas or in small family units of their own kind. They avoid confronting strangers, but they don' \*\*t hesitate if they must drive evil humanoids from their territories.
 
-## Wereboar
+### Wereboar
 - **Size/Type**: Medium humanoid, shapechanger, evil
 - **Ability**: Str 3 Dex 0 Con 2 Int 0 Wis 0 Cha -1
 - **Hit Points**: 88,  **Defense:** 17,  **Initiative:** +0
@@ -1022,7 +1024,7 @@ Organization: Solitary, pair, family (3-8) or troop (3-8 plus 1-4 Boars)
 
 In their humanoid forms, wereboars tend to be stocky, with upturned noses, bristly hair, and prominent tusks. They have red, brown, or black hair, but some are also blond, gray-haired, or bald. Males usually can' \*\*t grow beards. Because they are stubborn and aggressive, they have small communities of their own kind and don' \*\*t mix with non-lycanthropes: they usually live in small farms that look absolutely normal. They tend to have large families and many children.
 
-## Wererat
+### Wererat
 - **Size/Type**: Medium humanoid (human, shapechanger), evil
 - **Ability**: Str 0 Dex 2 Con 1 Int 0 Wis 0 Cha -1
 - **Hit Points**: 51,  **Defense:** 16,  **Initiative:** +2
@@ -1062,7 +1064,7 @@ Organization: Solitary, pair, pack (5-10) or guild (11-30 plus 5-12 Cruel Rats)
 
 Natural wererats are short, wiry, and muscular, with quick, sharp eyes and twitchy movements. Males often have thin, scraggly mustaches.
 
-## Weretiger
+### Weretiger
 - **Size/Type**: Medium humanoid (human, shapechanger), neutral
 - **Ability**: Str 3 Dex 2 Con 3 Int 0 Wis 1 Cha 0
 - **Hit Points**: 89,  **Defense:** 19,  **Initiative:** +2
@@ -1111,7 +1113,7 @@ Organization: Solitary or pair
 
 Weretigers in humanoid form have large eyes, elongated noses, prominent cheekbones, and brown or red hair, or white, black, or blue-gray. Their movements are careful and graceful, and those who observe them might mistake them for an excellent pickpocket, a graceful dancer, or a skilled courtesan.
 
-## Werewolf
+### Werewolf
 - **Size/Type**: Medium humanoid (human, shapechanger), evil
 - **Ability**: Str 2 Dex 1 Con 2 Int 0 Wis 0 Cha 0
 - **Hit Points**: 70,  **Defense:** 17,  **Initiative:** +1
@@ -1150,7 +1152,7 @@ Organization: Solitary, pair or pack (3-6)
 
 In human form, werewolves look like normal people, though some tend to have feral features and wild hair. Eyebrows that grow together, an index finger longer than the middle finger, and strange birthmarks on the palm of the hand are all commonly accepted signs that a person is in fact a werewolf. Of course, these telltale signs aren' \*\*t always accurate, as these physical traits exist in normal people as well, but in areas where werewolves are a common problem, such traits may be considered damning regardless.
 
-## White Dragon Wyrmling
+### White Dragon Wyrmling
 - **Size/Type**: Medium dragon, evil
 - **Ability**: Str 2 Dex 0 Con 2 Int -3 Wis 0 Cha 0
 - **Hit Points**: 51,  **Defense:** 14,  **Initiative:** +0
@@ -1178,7 +1180,7 @@ Organization: Solitary
 
 See Ancient White Dragon description.
 
-## Wight
+### Wight
 - **Size/Type**: Medium undead, evil
 - **Ability**: Str 2 Dex 2 Con 3 Int 0 Wis 1 Cha 2
 - **Hit Points**: 70,  **Defense:** 18,  **Initiative:** +2
@@ -1224,7 +1226,7 @@ Wights are humanoids raised as undead due to necromancy, a violent death, or an 
 
 Being undead, wights have no need to breathe, so they can sometimes be found underwater, although they are not particularly skilled swimmers unless they originated from swimming creatures such as aquatic elves and merfolk. Underwater, wights prefer low-ceiling caverns where their poor swimming abilities are not a limitation.
 
-## Will-o' \*\*-Wisp
+### Will-o' \*\*-Wisp
 - **Size/Type**: Tiny undead, evil
 - **Ability**: Str -5 Dex 9 Con 0 Int 1 Wis 2 Cha 0
 - **Hit Points**: 51,  **Defense:** 23,  **Initiative:** +9
@@ -1271,7 +1273,7 @@ Despite being denigrated by the majority of sentient creatures, will-o' \*\*-wis
 
 Will-o' \*\*-wisps have no age and are de facto immortal, unless they die a violent death; the oldest will-o' \*\*-wisps can be excellent repositories of knowledge from the past, although convincing one of these cruel creatures to cooperate can be quite complicated.
 
-## Wise Owlbear
+### Wise Owlbear
 - **Size/Type**: Large monstrosity, neutral
 - **Ability**: Str 3 Dex 1 Con 2 Int 3 Wis 3 Cha 1
 - **Hit Points**: 70,  **Defense:** 17,  **Initiative:** +3
@@ -1317,7 +1319,7 @@ Training a Wise Owlbear is much easier than an Owlbear, but the high intelligenc
 
 The Mage Hand spell is usually used to flip through the most delicate tomes and to write, albeit extremely slowly.
 
-## Wraith
+### Wraith
 - **Size/Type**: Medium undead, evil
 - **Ability**: Str -2 Dex 3 Con 3 Int 1 Wis 2 Cha 2
 - **Hit Points**: 108,  **Defense:** 21,  **Initiative:** +3
@@ -1356,7 +1358,7 @@ Organization: Solitary, pair, group (3-6), or pack (7-12)
 
 Wraiths are creatures born of evil and darkness. They detest light and living creatures, having lost most of their connection to their previous life.
 
-## Wyvern
+### Wyvern
 - **Size/Type**: Large dragon, unaligned
 - **Ability**: Str 4 Dex 0 Con 3 Int -3 Wis 1 Cha -2
 - **Hit Points**: 126,  **Defense:** 20,  **Initiative:** +0
@@ -1401,7 +1403,7 @@ Although constantly hungry and inclined to attack, a wyvern can be made friendly
 
 A wyvern is about 4.8 meters long, with the tail alone accounting for about half of the length. A wyvern weighs on average 1000 kg.
 
-## Xorn
+### Xorn
 - **Size/Type**: Medium elemental, neutral
 - **Ability**: Str 3 Dex 0 Con 6 Int 0 Wis 0 Cha 0
 - **Hit Points**: 111,  **Defense:** 18,  **Initiative:** +0
@@ -1445,7 +1447,7 @@ The treasure that a xorn carries or hides in its lair consists of a snack it has
 
 Xorns are not very religious, but those among them who find faith are usually devoted to Efrem (although it is rare, if not unlikely, for xorns to have Animal Companions, since they cannot follow them through rock, and instead choose the Earth domain). Bard and Cleric xorns are not unknown: Bards usually choose Entertainer (singing), and Clerics invariably have the Elemental Bloodline (earth).
 
-## Young Black Dragon
+### Young Black Dragon
 - **Size/Type**: Large dragon, evil
 - **Ability**: Str 4 Dex 2 Con 3 Int 1 Wis 0 Cha 2
 - **Hit Points**: 145,  **Defense:** 23,  **Initiative:** +2
@@ -1488,7 +1490,7 @@ Organization: Solitary
 
 - Bestow Curse
 
-## Young Blue Dragon
+### Young Blue Dragon
 - **Size/Type**: Huge dragon, evil
 - **Ability**: Str 5 Dex 0 Con 4 Int 2 Wis 1 Cha 3
 - **Hit Points**: 184,  **Defense:** 24,  **Initiative:** +2
@@ -1529,7 +1531,7 @@ Organization: Solitary
 
 - Ice Storm
 
-## Young Brass Dragon
+### Young Brass Dragon
 - **Size/Type**: Large dragon, good
 - **Ability**: Str 4 Dex 0 Con 3 Int 1 Wis 0 Cha 2
 - **Hit Points**: 126,  **Defense:** 20,  **Initiative:** +1
@@ -1572,7 +1574,7 @@ Organization: Solitary
 
 - Scrying
 
-## Young Bronze Dragon
+### Young Bronze Dragon
 - **Size/Type**: Large dragon, good
 - **Ability**: Str 5 Dex 0 Con 4 Int 2 Wis 1 Cha 3
 - **Hit Points**: 165,  **Defense:** 22,  **Initiative:** +2
@@ -1618,7 +1620,7 @@ Organization: Solitary
 
 - Freedom of Movement
 
-## Young Copper Dragon
+### Young Copper Dragon
 - **Size/Type**: Large dragon, good
 - **Ability**: Str 4 Dex 1 Con 3 Int 3 Wis 1 Cha 2
 - **Hit Points**: 145,  **Defense:** 22,  **Initiative:** +3
@@ -1663,7 +1665,7 @@ Organization: Solitary
 
 - Fire Shield
 
-## Young Gold Dragon
+### Young Gold Dragon
 - **Size/Type**: Large dragon, good
 - **Ability**: Str 6 Dex 2 Con 5 Int 3 Wis 1 Cha 5
 - **Hit Points**: 205,  **Defense:** 27,  **Initiative:** +3
@@ -1710,7 +1712,7 @@ Organization: Solitary
 
 - Black Tentacles
 
-## Young Green Dragon
+### Young Green Dragon
 - **Size/Type**: Large dragon, evil
 - **Ability**: Str 4 Dex 1 Con 3 Int 3 Wis 1 Cha 2
 - **Hit Points**: 163,  **Defense:** 23,  **Initiative:** +3
@@ -1753,7 +1755,7 @@ Organization: Solitary
 
 - Neutralize Poison
 
-## Young Red Dragon
+### Young Red Dragon
 - **Size/Type**: Large dragon, evil
 - **Ability**: Str 6 Dex 0 Con 5 Int 2 Wis 0 Cha 4
 - **Hit Points**: 205,  **Defense:** 25,  **Initiative:** +2
@@ -1795,7 +1797,7 @@ Organization: Solitary
 
 - Wall of Fire
 
-## Young Silver Dragon
+### Young Silver Dragon
 - **Size/Type**: Large dragon, good
 - **Ability**: Str 6 Dex 0 Con 5 Int 2 Wis 0 Cha 4
 - **Hit Points**: 186,  **Defense:** 24,  **Initiative:** +2
@@ -1840,7 +1842,7 @@ Organization: Solitary
 
 - Dream
 
-## Young White Dragon
+### Young White Dragon
 - **Size/Type**: Large dragon, evil
 - **Ability**: Str 4 Dex 0 Con 4 Int -2 Wis 0 Cha 1
 - **Hit Points**: 127,  **Defense:** 20,  **Initiative:** +0
@@ -1881,7 +1883,7 @@ Organization: Solitary
 
 - Sleet Storm
 
-## Zombie
+### Zombie
 - **Size/Type**: Medium undead, evil
 - **Ability**: Str 1 Dex -2 Con 3 Int -4 Wis -2 Cha -3
 - **Hit Points**: 19,  **Defense:** 10,  **Initiative:** -2
@@ -1921,7 +1923,7 @@ Although they are able to follow orders, zombies are often set free with the ord
 
 This appendix contains the statistics of various animals, parasites, and other creatures. The statistics are organized in alphabetical order.
 
-## Ape
+### Ape
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 3 Dex 2 Con 2 Int -2 Wis 1 Cha -2
 - **Hit Points**: 24,  **Defense:** 14,  **Initiative:** +2
@@ -1939,7 +1941,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 6 (1d6 + 3) bludgeoning damage.
 
-## Armored Bear
+### Armored Bear
 - **Size/Type**: Huge beast, corrupted by Cattalm
 - **Ability**: Str 7 Dex 2 Con 4 Int 1 Wis 1 Cha 1
 - **Hit Points**: 90,  **Defense:** 19,  **Initiative:** +2
@@ -1959,7 +1961,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 20 (3d8 + 10) piercing damage.
 
-## Awakened Tree
+### Awakened Tree
 - **Size/Type**: Huge plant, unaligned
 - **Ability**: Str 4 Dex -2 Con 2 Int 0 Wis 0 Cha -2
 - **Hit Points**: 51,  **Defense:** 12,  **Initiative:** +0
@@ -1978,7 +1980,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 14 (3d6 + 4) bludgeoning damage.
 
-## Axe Beak
+### Axe Beak
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 2 Dex 1 Con 1 Int -4 Wis 0 Cha -3
 - **Hit Points**: 19,  **Defense:** 13,  **Initiative:** +1
@@ -1990,7 +1992,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 6 (1d8 + 2) slashing damage.
 
-## Baboon
+### Baboon
 - **Size/Type**: Small beast, unaligned
 - **Ability**: Str -1 Dex 2 Con 0 Int -3 Wis 1 Cha -2
 - **Hit Points**: 15,  **Defense:** 14,  **Initiative:** +2
@@ -2004,7 +2006,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 1 (1d4 - 1) piercing damage.
 
-## Badger
+### Badger
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -3 Dex 0 Con 1 Int -4 Wis 1 Cha -3
 - **Hit Points**: 15,  **Defense:** 12,  **Initiative:** +0
@@ -2019,7 +2021,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 1 piercing damage.
 
-## Black Bear
+### Black Bear
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 3 Dex 0 Con 2 Int -4 Wis 1 Cha -2
 - **Hit Points**: 24,  **Defense:** 12,  **Initiative:** +0
@@ -2039,7 +2041,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 6 (1d6 + 3) piercing damage.
 
-## Blink Dog
+### Blink Dog
 - **Size/Type**: Medium monstrosity, evil
 - **Ability**: Str 1 Dex 3 Con 1 Int 0 Wis 1 Cha 0
 - **Hit Points**: 19,  **Defense:** 15,  **Initiative:** +3
@@ -2056,7 +2058,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 ***Teleport (Recharge 4-6).*** The dog magically teleports, along with any equipment it is wearing or carrying, up to 12 meters to an unoccupied space it can see. Before or after teleporting, the dog can make a bite attack.
 
-## Blood Hawk
+### Blood Hawk
 - **Size/Type**: Small beast, unaligned
 - **Ability**: Str -2 Dex 2 Con 0 Int -4 Wis 2 Cha -3
 - **Hit Points**: 17,  **Defense:** 14,  **Initiative:** +2
@@ -2072,7 +2074,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 4 (1d4 + 2) piercing damage.
 
-## Boar
+### Boar
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 1 Dex 0 Con 1 Int -4 Wis -1 Cha -3
 - **Hit Points**: 19,  **Defense:** 12,  **Initiative:** +0
@@ -2088,7 +2090,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 4 (1d6 + 1) slashing damage.
 
-## Brown Bear
+### Brown Bear
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 4 Dex 0 Con 3 Int -4 Wis 1 Cha -2
 - **Hit Points**: 33,  **Defense:** 13,  **Initiative:** +0
@@ -2108,7 +2110,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 8 (1d8 + 4) piercing damage.
 
-## Cat
+### Cat
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -4 Dex 2 Con 0 Int -4 Wis 1 Cha -2
 - **Hit Points**: 15,  **Defense:** 14,  **Initiative:** +2
@@ -2122,7 +2124,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 1 slashing damage.
 
-## Constrictor Snake
+### Constrictor Snake
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 2 Dex 2 Con 1 Int -5 Wis 0 Cha -4
 - **Hit Points**: 19,  **Defense:** 14,  **Initiative:** +2
@@ -2138,7 +2140,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 6 (1d8 + 2) bludgeoning damage, and the target is grappled (DC 14 to escape). Until this grapple ends, the creature is restrained, and the snake can' \*\*t constrict another target.
 
-## Crocodile
+### Crocodile
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 2 Dex 0 Con 1 Int -4 Wis 0 Cha -3
 - **Hit Points**: 24,  **Defense:** 12,  **Initiative:** +0
@@ -2152,7 +2154,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 7 (1d10 + 2) piercing damage, and the target is grappled (DC 12 to escape). Until the grapple ends, the crocodile can' \*\*t use its bite against another target.
 
-## Death Dog
+### Death Dog
 - **Size/Type**: Medium monstrosity, evil
 - **Ability**: Str 2 Dex 2 Con 2 Int -4 Wis 1 Cha -2
 - **Hit Points**: 33,  **Defense:** 15,  **Initiative:** +2
@@ -2168,7 +2170,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 5 (1d6 + 2) piercing damage. If the target is a creature, it must succeed on a DC 12 Fortitude Saving Throw against disease or become diseased. The disease has no effect for 24 hours and can be removed by any magic that cures disease. After each 24 hours, the creature must repeat the Saving Throw, reducing its hit point maximum by 5 (1d10) on a failure. This reduction lasts until the disease is cured. The creature dies if the disease reduces its hit point maximum to 0.
 
-## Deer
+### Deer
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 0 Dex 3 Con 0 Int -4 Wis 2 Cha -3
 - **Hit Points**: 15,  **Defense:** 15,  **Initiative:** +3
@@ -2180,7 +2182,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 2 (1d4) piercing damage.
 
-## Dire Wolf (Metawolf)
+### Dire Wolf (Metawolf)
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 3 Dex 2 Con 2 Int -2 Wis 1 Cha -2
 - **Hit Points**: 33,  **Defense:** 15,  **Initiative:** +2
@@ -2196,7 +2198,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Fortitude Saving Throw or be knocked prone.
 
-## Eagle
+### Eagle
 - **Size/Type**: Small beast, unaligned
 - **Ability**: Str -2 Dex 2 Con 0 Int -4 Wis 2 Cha -2
 - **Saving Throws**: Fortitude +3, Reflex +3, Will +3
@@ -2210,7 +2212,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 4 (1d4 + 2) slashing damage.
 
-## Elephant
+### Elephant
 - **Size/Type**: Huge beast, unaligned
 - **Ability**: Str 6 Dex -1 Con 3 Int -4 Wis 0 Cha -2
 - **Hit Points**: 89,  **Defense:** 16,  **Initiative:** -1
@@ -2228,7 +2230,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 22 (3d10 + 6) bludgeoning damage.
 
-## Elk
+### Elk
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 3 Dex 0 Con 1 Int -4 Wis 0 Cha -2
 - **Hit Points**: 19,  **Defense:** 12,  **Initiative:** +0
@@ -2246,7 +2248,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 8 (2d4 + 3) bludgeoning damage.
 
-## Flying Snake
+### Flying Snake
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -3 Dex 4 Con 0 Int -4 Wis 1 Cha -3
 - **Hit Points**: 17,  **Defense:** 16,  **Initiative:** +4
@@ -2260,7 +2262,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 *Hit:* 1 piercing damage plus 7 (3d4) poison damage.
 
-## Frog
+### Frog
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -5 Dex 1 Con -1 Int -5 Wis -1 Cha -4
 - **Hit Points**: 15,  **Defense:** 13,  **Initiative:** +1
@@ -2274,7 +2276,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 A **frog** has no attacks. It feeds on small insects and typically lives near marshes, in trees, or underground.
 
-## Giant Ape
+### Giant Ape
 - **Size/Type**: Huge beast, unaligned
 - **Ability**: Str 6 Dex 2 Con 4 Int -2 Wis 1 Cha -2
 - **Hit Points**: 146,  **Defense:** 23,  **Initiative:** +2
@@ -2292,7 +2294,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 *Hit:* 30 (7d6 + 6) bludgeoning damage.
 
-## Giant Badger
+### Giant Badger
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 1 Dex 0 Con 2 Int -4 Wis 1 Cha -3
 - **Hit Points**: 19,  **Defense:** 12,  **Initiative:** +0
@@ -2313,7 +2315,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 *Hit:* 4 (1d6 + 1) piercing damage.
 
-## Giant Boar
+### Giant Boar
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 3 Dex 0 Con 3 Int -4 Wis -2 Cha -3
 - **Hit Points**: 52,  **Defense:** 14,  **Initiative:** +0
@@ -2329,7 +2331,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 *Hit:* 10 (2d6 + 3) slashing damage.
 
-## Giant Constrictor Snake
+### Giant Constrictor Snake
 - **Size/Type**: Huge beast, unaligned
 - **Ability**: Str 4 Dex 2 Con 1 Int -5 Wis 0 Cha -4
 - **Hit Points**: 51,  **Defense:** 16,  **Initiative:** +2
@@ -2345,7 +2347,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 *Hit:* 13 (2d8 + 4) bludgeoning damage, and the target is grappled (DC 16 to escape). Until the grapple ends, the creature is restrained, and the snake cannot constrict another target.
 
-## Giant Crab
+### Giant Crab
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 1 Dex 2 Con 0 Int -5 Wis -1 Cha -4
 - **Hit Points**: 17,  **Defense:** 14,  **Initiative:** +2
@@ -2359,7 +2361,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 *Hit:* 4 (1d6 + 1) bludgeoning damage, and the target is grappled (DC 11 to escape). The crab has two claws, each of which can grapple only one target.
 
-## Giant Crocodile
+### Giant Crocodile
 - **Size/Type**: Huge beast, unaligned
 - **Ability**: Str 5 Dex -1 Con 3 Int -4 Wis 0 Cha -2
 - **Hit Points**: 108,  **Defense:** 17,  **Initiative:** -1
@@ -2379,7 +2381,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 *Hit:* 21 (3d10 + 5) piercing damage, and the target is grappled (DC 16 to escape). Until the grapple ends, the crocodile can' \*\*t use its bite against another target.
 
-## Giant Eagle
+### Giant Eagle
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 3 Dex 3 Con 1 Int -1 Wis 2 Cha 0
 - **Saving Throws**: Fortitude +3, Reflex +4, Will +3
@@ -2400,7 +2402,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 *Hit:* 10 (2d6 + 3) slashing damage.
 
-## Giant Elk
+### Giant Elk
 - **Size/Type**: Huge beast, unaligned
 - **Ability**: Str 4 Dex 3 Con 2 Int -2 Wis 2 Cha 0
 - **Saving Throws**: Fortitude +4, Reflex +5, Will +4
@@ -2418,7 +2420,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 *Hit:* 22 (4d4 + 4) bludgeoning damage.
 
-## Giant Fire Beetle
+### Giant Fire Beetle
 - **Size/Type**: Small beast, unaligned
 - **Ability**: Str -1 Dex 0 Con 1 Int -5 Wis -2 Cha -4
 - **Hit Points**: 15,  **Defense:** 12,  **Initiative:** +0
@@ -2432,7 +2434,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 *Hit:* 2 (1d6 - 1) slashing damage.
 
-## Giant Frog
+### Giant Froggy
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 1 Dex 1 Con 0 Int -4 Wis 0 Cha -4
 - **Hit Points**: 19,  **Defense:** 13,  **Initiative:** +1
@@ -2450,7 +2452,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 ***Swallow.*** The frog makes a bite attack against a Small or smaller target it is grappling. If the attack hits, the target is swallowed, and the grapple ends. The swallowed target is blinded and restrained, has total cover against attacks and other effects outside the frog, and takes 5 (2d4) acid damage at the start of each of the frog' \*\*s turns. The frog can have only one target swallowed at a time. If the frog dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 1 meter of movement, exiting prone.
 
-## Giant Frog
+### Giant Frog
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 2 Dex 1 Con 1 Int -4 Wis 0 Cha -4
 - **Hit Points**: 33,  **Defense:** 14,  **Initiative:** +1
@@ -2472,7 +2474,7 @@ If the toad dies, a swallowed creature is no longer restrained by it and can esc
 
 *Hit:* 8 (2d4 + 3) bludgeoning damage.
 
-## Giant Goat
+### Giant Goat
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 3 Dex 0 Con 1 Int -4 Wis 1 Cha -2
 - **Hit Points**: 24,  **Defense:** 12,  **Initiative:** +0
@@ -2488,7 +2490,7 @@ If the toad dies, a swallowed creature is no longer restrained by it and can esc
 
 *Hit:* 8 (2d4 + 3) bludgeoning damage.
 
-## Giant Hyena
+### Giant Hyena
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 3 Dex 2 Con 2 Int -4 Wis 1 Cha -2
 - **Hit Points**: 33,  **Defense:** 15,  **Initiative:** +2
@@ -2502,7 +2504,7 @@ If the toad dies, a swallowed creature is no longer restrained by it and can esc
 
 *Hit:* 10 (2d6 + 3) piercing damage.
 
-## Giant Lizard
+### Giant Lizard
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 2 Dex 1 Con 1 Int -4 Wis 0 Cha -3
 - **Hit Points**: 19,  **Defense:** 13,  **Initiative:** +1
@@ -2522,7 +2524,7 @@ Some giant lizards have one or both of the following traits.
 
 ***Hold Breath.*** The lizard can hold its breath for 15 minutes. (A lizard with this trait also has a swimming speed of 9 meters.)
 
-## Giant Owl
+### Giant Owl
 - **Size/Type**: Large beast, neutral
 - **Ability**: Str 1 Dex 2 Con 1 Int -1 Wis 1 Cha 0
 - **Hit Points**: 19,  **Defense:** 14,  **Initiative:** +2
@@ -2538,7 +2540,7 @@ Some giant lizards have one or both of the following traits.
 
 *Hit:* 8 (2d6 + 1) piercing damage.
 
-## Giant Poisonous Snake
+### Giant Poisonous Snake
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 0 Dex 4 Con 1 Int -4 Wis 0 Cha -4
 - **Hit Points**: 19,  **Defense:** 16,  **Initiative:** +4
@@ -2550,7 +2552,7 @@ Some giant lizards have one or both of the following traits.
 
 *Hit:* 6 (1d4 + 4) piercing damage and the target must make a DC 11 Fortitude Saving Throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
 
-## Giant Rat
+### Giant Rat
 - **Size/Type**: Small beast, unaligned
 - **Ability**: Str -2 Dex 2 Con 0 Int -4 Wis 0 Cha -3
 - **Hit Points**: 17,  **Defense:** 14,  **Initiative:** +2
@@ -2574,7 +2576,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 4 (1d4 + 2) piercing damage. If the target is a creature, it must succeed on a Fortitude Saving Throw DC 10 or contract a disease. Until the disease is cured, Fortitude Saving Throw DC 12 every 24 hours, the target can' \*\*t regain hit points except by magical means, and the target' \*\*s hit point maximum decreases by 3 (1d6) every 24 hours. If the target' \*\*s hit point maximum drops to 0 as a result of this disease, the target dies.
 
-## Giant Scorpion
+### Giant Scorpion
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 2 Dex 1 Con 2 Int -5 Wis -1 Cha -4
 - **Hit Points**: 70,  **Defense:** 17,  **Initiative:** +1
@@ -2592,7 +2594,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 7 (1d10 + 2) piercing damage, and the target must make a Fortitude Saving Throw DC 14, taking 22 (4d10) poison damage on a failed save, or half as much damage on a successful one.
 
-## Giant Sea Horse
+### Giant Sea Horse
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 1 Dex 2 Con 0 Int -4 Wis 1 Cha -3
 - **Hit Points**: 24,  **Defense:** 14,  **Initiative:** +2
@@ -2608,7 +2610,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 4 (1d6 + 1) bludgeoning damage.
 
-## Giant Shark
+### Giant Shark
 - **Size/Type**: Huge beast, unaligned
 - **Ability**: Str 6 Dex 0 Con 5 Int -5 Wis 0 Cha -3
 - **Hit Points**: 110,  **Defense:** 18,  **Initiative:** +0
@@ -2625,7 +2627,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 22 (3d10 + 6) piercing damage.
 
-## Giant Spider
+### Giant Spider
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 2 Dex 3 Con 1 Int -4 Wis 0 Cha -3
 - **Hit Points**: 33,  **Defense:** 16,  **Initiative:** +3
@@ -2649,7 +2651,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* The target is restrained by webbing. As an Action, the restrained target can make a Fortitude Saving Throw with Strength DC 12 and, on a success, break free. The webbing can also be attacked and destroyed (AC 10; Hit Points 5; vulnerability to fire damage; immunity to bludgeoning and poison damage).
 
-## Giant Vulture
+### Giant Vulture
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 2 Dex 0 Con 2 Int -2 Wis 1 Cha -2
 - **Hit Points**: 15,  **Defense:** 12,  **Initiative:** +0
@@ -2671,7 +2673,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 9 (2d6 + 2) slashing damage.
 
-## Giant Wasp
+### Giant Wasp
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 0 Dex 2 Con 0 Int -5 Wis 0 Cha -4
 - **Hit Points**: 24,  **Defense:** 14,  **Initiative:** +2
@@ -2684,7 +2686,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 5 (1d6 + 2) piercing damage and the target must make a DC 11 Fortitude Saving Throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 Hit Points, the target is stable but poisoned for 1 hour, even after regaining Hit Points, and is paralyzed while poisoned in this way.
 
-## Giant Weasel
+### Giant Weasel
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 0 Dex 3 Con 0 Int -3 Wis 1 Cha -3
 - **Hit Points**: 17,  **Defense:** 15,  **Initiative:** +3
@@ -2698,7 +2700,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 5 (1d4 + 3) piercing damage.
 
-## Giant Wolf Spider
+### Giant Wolf Spider
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 1 Dex 3 Con 1 Int -4 Wis 1 Cha -3
 - **Hit Points**: 19,  **Defense:** 15,  **Initiative:** +3
@@ -2716,7 +2718,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 4 (1d6 + 1) piercing damage, and the target must make a Fortitude Saving Throw DC 11, taking 7 (2d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 Hit Points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.
 
-## Goat
+### Goat
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 1 Dex 0 Con 0 Int -4 Wis 0 Cha -3
 - **Hit Points**: 15,  **Defense:** 12,  **Initiative:** +0
@@ -2732,7 +2734,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 3 (1d4 + 1) bludgeoning damage.
 
-## Hawk
+### Hawk
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -3 Dex 3 Con -1 Int -4 Wis 2 Cha -2
 - **Hit Points**: 15,  **Defense:** 15,  **Initiative:** +3
@@ -2746,7 +2748,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 1 slashing damage.
 
-## Hunter Shark
+### Hunter Shark
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 4 Dex 1 Con 2 Int -5 Wis 0 Cha -3
 - **Hit Points**: 51,  **Defense:** 15,  **Initiative:** +1
@@ -2762,7 +2764,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 13 (2d8 + 4) piercing damage.
 
-## Hyena
+### Hyena
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 0 Dex 1 Con 1 Int -4 Wis 1 Cha -3
 - **Hit Points**: 15,  **Defense:** 13,  **Initiative:** +1
@@ -2776,7 +2778,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 3 (1d6) piercing damage.
 
-## Jackal
+### Jackal
 - **Size/Type**: Small beast, unaligned
 - **Ability**: Str -1 Dex 2 Con 0 Int -4 Wis 1 Cha -2
 - **Hit Points**: 15,  **Defense:** 14,  **Initiative:** +2
@@ -2792,7 +2794,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 1 (1d4 - 1) piercing damage.
 
-## Killer Whale (Orca)
+### Killer Whale (Orca)
 - **Size/Type**: Huge beast, unaligned
 - **Ability**: Str 4 Dex 0 Con 1 Int -4 Wis 1 Cha -2
 - **Hit Points**: 69,  **Defense:** 16,  **Initiative:** +0
@@ -2810,7 +2812,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 21 (5d6 + 4) piercing damage.
 
-## Lion
+### Lion
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 3 Dex 2 Con 1 Int -4 Wis 1 Cha -1
 - **Hit Points**: 33,  **Defense:** 15,  **Initiative:** +2
@@ -2834,7 +2836,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 7 (1d8 + 3) piercing damage.
 
-## Mammoth
+### Mammoth
 - **Size/Type**: Huge beast, unaligned
 - **Ability**: Str 7 Dex -1 Con 5 Int -4 Wis 0 Cha -2
 - **Hit Points**: 129,  **Defense:** 19,  **Initiative:** -1
@@ -2852,7 +2854,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 29 (4d10 + 7) bludgeoning damage.
 
-## Mastiff
+### Mastiff
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 1 Dex 2 Con 1 Int -4 Wis 1 Cha -2
 - **Hit Points**: 17,  **Defense:** 14,  **Initiative:** +2
@@ -2866,7 +2868,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 4 (1d6 + 1) piercing damage. If the target is a creature, it must succeed on a DC 11 Fortitude Saving Throw or be knocked prone.
 
-## Monkey
+### Monkey
 - **Size/Type**: Small beast, unaligned
 - **Ability**: Str -3 Dex 2 Con 0 Int -3 Wis 1 Cha -2
 - **Hit Points**: 19,  **Defense:** 14,  **Initiative:** +2
@@ -2883,7 +2885,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 2 (1d4) piercing damage.
 
-## Owl
+### Owl
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -4 Dex 1 Con -1 Int -4 Wis 1 Cha -2
 - **Hit Points**: 15,  **Defense:** 13,  **Initiative:** +1
@@ -2899,7 +2901,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 1 slashing damage.
 
-## Panther
+### Panther
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 2 Dex 2 Con 0 Int -4 Wis 2 Cha -2
 - **Hit Points**: 19,  **Defense:** 14,  **Initiative:** +2
@@ -2919,7 +2921,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 5 (1d6 + 2) piercing damage.
 
-## Phase Spider
+### Phase Spider
 - **Size/Type**: Large monstrosity, unaligned
 - **Ability**: Str 2 Dex 2 Con 1 Int -2 Wis 0 Cha -2
 - **Hit Points**: 69,  **Defense:** 18,  **Initiative:** +2
@@ -2937,7 +2939,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 7 (1d10 + 2) piercing damage, and the target must make a Fortitude Saving Throw DC 14, taking 18 (4d8) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 Hit Points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.
 
-## Piranha
+### Piranha
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -4 Dex 3 Con -1 Int -5 Wis -2 Cha -4
 - **Hit Points**: 15,  **Defense:** 15,  **Initiative:** +3
@@ -2953,7 +2955,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 1 piercing damage.
 
-## Poisonous Snake
+### Poisonous Snake
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -4 Dex 3 Con 0 Int -5 Wis 0 Cha -4
 - **Hit Points**: 17,  **Defense:** 15,  **Initiative:** +3
@@ -2965,7 +2967,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 1 piercing damage and the target must make a DC 10 Fortitude Saving Throw, taking 5 (2d4) poison damage on a failed save, or half as much damage on a successful one.
 
-## Polar Bear
+### Polar Bear
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 5 Dex 0 Con 3 Int -4 Wis 1 Cha -2
 - **Hit Points**: 52,  **Defense:** 14,  **Initiative:** +0
@@ -2985,7 +2987,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 9 (1d8 + 5) piercing damage.
 
-## Rat
+### Rat
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -4 Dex 0 Con -1 Int -4 Wis 0 Cha -3
 - **Hit Points**: 15,  **Defense:** 12,  **Initiative:** +0
@@ -2999,7 +3001,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 1 piercing damage.
 
-## Raven
+### Raven
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -4 Dex 2 Con -1 Int -4 Wis 1 Cha -2
 - **Hit Points**: 15,  **Defense:** 14,  **Initiative:** +2
@@ -3013,7 +3015,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 1 piercing damage.
 
-## Reef Shark
+### Reef Shark
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 2 Dex 1 Con 1 Int -5 Wis 0 Cha -3
 - **Hit Points**: 24,  **Defense:** 13,  **Initiative:** +1
@@ -3030,7 +3032,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 6 (1d8 + 2) piercing damage.
 
-## Rhinoceros
+### Rhinoceros
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 5 Dex -1 Con 2 Int -4 Wis 1 Cha -2
 - **Hit Points**: 51,  **Defense:** 13,  **Initiative:** -1
@@ -3044,7 +3046,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 *Hit:* 14 (2d8 + 5) bludgeoning damage.
 
-## Saber-Toothed Tiger
+### Saber-Toothed Tiger
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 4 Dex 2 Con 2 Int -3 Wis 1 Cha 0
 - **Hit Points**: 51,  **Defense:** 16,  **Initiative:** +2
@@ -3077,7 +3079,7 @@ He also created a smaller, dwarf version that could adapt to carrying creatures 
 
 Unfortunately mosquitoes, bedbugs, and flies remained, to everyone' \*\*s utmost displeasure!
 
-## Saurovall, Draft
+### Saurovall, Draft
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 4 Dex 0 Con 1 Int -3 Wis 0 Cha -2
 - **Hit Points**: 19,  **Defense:** 12,  **Initiative:** +0
@@ -3089,7 +3091,7 @@ Unfortunately mosquitoes, bedbugs, and flies remained, to everyone' \*\*s utmost
 
 *Hit:* 9 (2d4 + 4) bludgeoning damage.
 
-## Saurovall, Pony
+### Saurovall, Pony
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 2 Dex 0 Con 1 Int -3 Wis 0 Cha -2
 - **Hit Points**: 17,  **Defense:** 12,  **Initiative:** +0
@@ -3101,7 +3103,7 @@ Unfortunately mosquitoes, bedbugs, and flies remained, to everyone' \*\*s utmost
 
 *Hit:* 7 (2d4 + 2) bludgeoning damage.
 
-## Saurovall, Riding
+### Saurovall, Riding
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 3 Dex 0 Con 1 Int -3 Wis 0 Cha -2
 - **Hit Points**: 19,  **Defense:** 12,  **Initiative:** +0
@@ -3111,7 +3113,7 @@ Unfortunately mosquitoes, bedbugs, and flies remained, to everyone' \*\*s utmost
 
 **Actions*Hooves.** Melee Weapon Attack*: +4 to hit, reach 1 m, one target.
 
-## Saurovall, War
+### Saurovall, War
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 4 Dex 1 Con 1 Int -2 Wis 1 Cha -2
 - **Hit Points**: 24,  **Defense:** 13,  **Initiative:** +1
@@ -3125,7 +3127,7 @@ Unfortunately mosquitoes, bedbugs, and flies remained, to everyone' \*\*s utmost
 
 *Hit:* 11 (2d6 + 4) bludgeoning damage.
 
-## Scorpion
+### Scorpion
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -4 Dex 0 Con -1 Int -5 Wis -1 Cha -4
 - **Hit Points**: 15,  **Defense:** 12,  **Initiative:** +0
@@ -3137,7 +3139,7 @@ Unfortunately mosquitoes, bedbugs, and flies remained, to everyone' \*\*s utmost
 
 *Hit:* 1 piercing damage, and the target must make a Fortitude Saving Throw DC 9, taking 4 (1d8) poison damage on a failed save, or half as much damage on a successful one.
 
-## Spider
+### Spider
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str 2 (-5) Dex 2 Con -1 Int -5 Wis 0 Cha -4
 - **Hit Points**: 15,  **Defense:** 14,  **Initiative:** +2
@@ -3155,7 +3157,7 @@ Unfortunately mosquitoes, bedbugs, and flies remained, to everyone' \*\*s utmost
 
 *Hit:* 1 piercing damage, and the target must succeed on a Fortitude Saving Throw 9 or take 2 (1d4) poison damage.
 
-## Stirge
+### Stirgy
 - **Size/Type**: Tiny beast, unaligned
 - **Ability**: Str -3 Dex 3 Con 0 Int -4 Wis -1 Cha -2
 - **Hit Points**: 17,  **Defense:** 15,  **Initiative:** +3
@@ -3170,7 +3172,7 @@ Unfortunately mosquitoes, bedbugs, and flies remained, to everyone' \*\*s utmost
 
 The stirge can detach itself by spending 1 Action. It does so automatically after it has drained 10 Hit Points of blood from the target or the target dies. A creature, including the target, can use an Action to detach the stirge.
 
-## Swarm of Bats
+### Swarm of Bats
 - **Size/Type**: Medium swarm of Tiny beasts, unaligned
 - **Ability**: Str -3 Dex 2 Con 0 Int -4 Wis 1 Cha -3
 - **Hit Points**: 19,  **Defense:** 14,  **Initiative:** +2
@@ -3189,7 +3191,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 *Hit:* 5 (2d4) piercing damage, or 2 (1d4) piercing damage if the swarm has half of its hit points or fewer.
 
-## Swarm of Centipedes
+### Swarm of Centipedes
 - **Size/Type**: Medium swarm of Tiny beasts, unaligned
 - **Ability**: Str -4 Dex 1 Con 0 Int -5 Wis -2 Cha -5
 - **Hit Points**: 24,  **Defense:** 13,  **Initiative:** +1
@@ -3204,7 +3206,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 *Hit:* 10 (4d4) piercing damage, or 5 (2d4) piercing damage if the swarm has half of its hit points or fewer. A creature reduced to 0 hit points by a swarm of centipedes but stabilized remains poisoned for 1 hour, even after regaining hit points, and remains paralyzed by the poison during this period.
 
-## Swarm of Piranhas
+### Swarm of Piranhas
 - **Size/Type**: Medium swarm of Tiny beasts, unaligned
 - **Ability**: Str 1 Dex 3 Con -1 Int -5 Wis -2 Cha -4
 - **Hit Points**: 32,  **Defense:** 16,  **Initiative:** +3
@@ -3223,7 +3225,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 *Hit:* 14 (4d6) piercing damage, or 7 (2d6) piercing damage if the swarm has half of its hit points or fewer.
 
-## Swarm of Poisonous Snakes
+### Swarm of Poisonous Snakes
 - **Size/Type**: Medium swarm of Tiny beasts, unaligned
 - **Ability**: Str -1 Dex 4 Con 0 Int -5 Wis 0 Cha -4
 - **Hit Points**: 19,  **Defense:** 16,  **Initiative:** +4
@@ -3238,7 +3240,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 *Hit:* 7 (2d6) piercing damage, or 3 (1d6) piercing damage if the swarm has half of its hit points or fewer, and the target must make a Fortitude Saving Throw DC 10, taking 14 (4d6) poison damage on a failed save, or half as much damage on a successful one.
 
-## Swarm of Rats
+### Swarm of Rats
 - **Size/Type**: Medium swarm of Tiny beasts, unaligned
 - **Ability**: Str -1 Dex 0 Con -1 Int -4 Wis 0 Cha -4
 - **Hit Points**: 19,  **Defense:** 12,  **Initiative:** +0
@@ -3261,7 +3263,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 *Hit:* 10 (4d4) piercing damage, or 5 (2d4) piercing damage if the swarm has half of its hit points or fewer.
 
-## Swarm of Ravens
+### Swarm of Ravens
 - **Size/Type**: Medium swarm of Tiny beasts, unaligned
 - **Ability**: Str -2 Dex 2 Con -1 Int -4 Wis 1 Cha -2
 - **Hit Points**: 19,  **Defense:** 14,  **Initiative:** +2
@@ -3276,7 +3278,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 *Hit:* 7 (2d6) piercing damage, or 3 (1d6) piercing damage if the swarm has half of its hit points or fewer.
 
-## Swarm of Spiders
+### Swarm of Spiders
 - **Size/Type**: Medium swarm of Tiny beasts, unaligned
 - **Ability**: Str -4 Dex 1 Con 0 Int -5 Wis -2 Cha -5
 - **Hit Points**: 24,  **Defense:** 13,  **Initiative:** +1
@@ -3297,7 +3299,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 *Hit:* 10 (4d4) piercing damage, or 5 (2d4) piercing damage if the swarm has half of its hit points or fewer.
 
-## Swarm of Wasps
+### Swarm of Wasps
 - **Size/Type**: Medium swarm of Tiny beasts, unaligned
 - **Ability**: Str -1 Dex 1 Con 0 Int -5 Wis -2 Cha -5
 - **Hit Points**: 24,  **Defense:** 13,  **Initiative:** +1
@@ -3311,7 +3313,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 *Hit:* 10 (4d4) piercing damage, or 5 (2d4) piercing damage if the swarm has half of its hit points or fewer.
 
-## Tiger
+### Tiger
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 3 Dex 2 Con 2 Int -4 Wis 1 Cha -1
 - **Hit Points**: 33,  **Defense:** 15,  **Initiative:** +2
@@ -3332,7 +3334,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 *Hit:* 8 (1d10 + 3) piercing damage.
 
-## Vulture
+### Vulture
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str -2 Dex 0 Con 1 Int -4 Wis 1 Cha -3
 - **Hit Points**: 15,  **Defense:** 12,  **Initiative:** +0
@@ -3348,7 +3350,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 *Hit:* 2 (1d4) piercing damage.
 
-## Swarm of Insects
+### Swarm of Insects
 - **Size/Type**: Medium swarm of Tiny beasts, unaligned
 - **Ability**: Str -4 Dex 1 Con 0 Int -5 Wis -2 Cha -5
 - **Hit Points**: 24,  **Defense:** 13,  **Initiative:** +1
@@ -3363,7 +3365,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 *Hit:* 10 (4d4) piercing damage, or 5 (2d4) piercing damage if the swarm has half of its hit points or fewer.
 
-## Winter Wolf
+### Winter Wolf
 - **Size/Type**: Large monstrosity, evil
 - **Ability**: Str 4 Dex 1 Con 2 Int -2 Wis 1 Cha -1
 - **Hit Points**: 70,  **Defense:** 17,  **Initiative:** +1
@@ -3383,7 +3385,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 ***Cold Breath (Recharge 5-6).*** The wolf exhales a blast of freezing wind in a 5-meter cone. Each creature in that area must make a DC 15 Reflex Saving Throw, taking 18 (4d8) cold damage on a failed save, or half as much damage on a successful one.
 
-## Wolf
+### Wolf
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 1 Dex 2 Con 1 Int -4 Wis 1 Cha -2
 - **Hit Points**: 19,  **Defense:** 14,  **Initiative:** +2
@@ -3399,7 +3401,7 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 
 *Hit:* 7 (2d4 + 2) piercing damage. If the target is a creature, it must succeed on a DC 11 Fortitude Saving Throw or be knocked prone.
 
-## Worg
+### Worg
 - **Size/Type**: Large monstrosity, evil
 - **Ability**: Str 3 Dex 1 Con 1 Int -2 Wis 0 Cha -1
 - **Hit Points**: 24,  **Defense:** 13,  **Initiative:** +1
@@ -3436,7 +3438,7 @@ Some example magic items are described later in this document.
 
 Fighters are individuals who earn a living by putting their sword in service to an individual or an ideal.
 
-## Guard
+### Guard
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 1 Dex 1 Con 1 Int 0 Wis 0 Cha 0
 - **Hit Points**: 24,  **Defense:** 13,  **Initiative:** +1
@@ -3450,7 +3452,7 @@ Guards include members of the city watch, sentinels in a citadel or fortified to
 
 *Hit:* 4 (1d6 + 1) piercing damage or 5 (1d8 + 1) piercing damage if used with two hands to make a melee attack.
 
-## Veteran
+### Veteran
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 3 Dex 1 Con 2 Int 0 Wis 0 Cha 0
 - **Hit Points**: 70,  **Defense:** 17,  **Initiative:** +1
@@ -3476,7 +3478,7 @@ Warriors who have survived long, earning a great reputation as expert and skille
 
 *Hit:* 6 (1d10 + 1) piercing damage.
 
-## Knight
+### Knight
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 3 Dex 0 Con 2 Int 0 Wis 0 Cha 2
 - **Hit Points**: 70,  **Defense:** 16,  **Initiative:** +0
@@ -3505,7 +3507,7 @@ Knights are fighters who swear allegiance to rulers, religious orders, and noble
 This category includes individuals who keep the world running, performing the necessary tasks to ensure that fields are cultivated, cities are administered, food is grown and
 new territories are explored.
 
-## Noble
+### Noble
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 0 Dex 1 Con 0 Int 1 Wis 2 Cha 3
 - **Hit Points**: 17,  **Defense:** 13,  **Initiative:** +1
@@ -3523,7 +3525,7 @@ Nobles command the population by virtue of birthright or accumulated wealth. Amo
 
 **Reactions*Parry.*** The noble adds 2 to its Defense against a melee attack that would hit it. To do so, the noble must see the attacker and be wielding a melee weapon.
 
-## Commoner
+### Commoner
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 0 Dex 0 Con 0 Int 0 Wis 0 Cha 0
 - **Hit Points**: 17,  **Defense:** 12,  **Initiative:** +0
@@ -3542,7 +3544,7 @@ Commoners include peasants, serfs, slaves, servants, pilgrims, merchants, artisa
 
 Criminals are individuals who live on the edge of legality, making their living by engaging in activities often considered illegal and immoral.
 
-## Bandit/Pirate
+### Bandit/Pirate
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 0 Dex 1 Con 1 Int 0 Wis 0 Cha 0
 - **Hit Points**: 17,  **Defense:** 13,  **Initiative:** +1
@@ -3561,7 +3563,7 @@ Whether they are men of the street or the sea (pirates), these individuals make 
 
 *Hit:* 5 (1d8 + 1) slashing damage.
 
-## Spy
+### Spy
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 0 Dex 2 Con 0 Int 1 Wis 2 Cha 3
 - **Hit Points**: 33,  **Defense:** 15,  **Initiative:** +2
@@ -3586,7 +3588,7 @@ A spy is an individual trained in gathering secrets for someone, or sometimes to
 
 *Hit:* 5 (1d6 + 2) piercing damage.
 
-## Bandit Captain or Pirate
+### Bandit Captain or Pirate
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 2 Dex 3 Con 2 Int 2 Wis 0 Cha 2
 - **Hit Points**: 51,  **Defense:** 17,  **Initiative:** +3
@@ -3610,7 +3612,7 @@ Whether living on land or at sea, this is an individual with a great personality
 
 **Reactions*Parry.*** The captain adds 2 to their Defense against a melee attack that would hit them. To do so, the captain must see the attacker and be wielding a melee weapon.
 
-## Assassin
+### Assassin
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 0 Dex 3 Con 2 Int 1 Wis 0 Cha 0
 - **Hit Points**: 162,  **Defense:** 25,  **Initiative:** +3
@@ -3644,7 +3646,7 @@ Solitary or members of a guild, assassins are paid to eliminate, often silently 
 
 The wizard spends their life studying and practicing magic.
 
-## Adventuring Wizard
+### Adventuring Wizard
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str -1 Dex 2 Con 0 Int 2 Wis 1 Cha 0
 - **Hit Points**: 33,  **Defense:** 15,  **Initiative:** +3
@@ -3668,7 +3670,7 @@ level 2 (3 slots): *Hold Person, Misty Step*
 
 *Hit:* 3 (1d8 - 1) bludgeoning damage.
 
-## Great Wizard
+### Great Wizard
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str -1 Dex 2 Con 0 Int 3 Wis 1 Cha 0
 - **Hit Points**: 122,  **Defense:** 22,  **Initiative:** +3
@@ -3700,7 +3702,7 @@ level 5 (1 slot): *Cone of Cold*
 
 **Reaction: *Opportunistic Spell***: the wizard reacts to an attack by casting a cantrip.
 
-## Archmage
+### Archmage
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 0 Dex 2 Con 1 Int 5 Wis 2 Cha 3
 - **Hit Points**: 233,  **Defense:** 30,  **Initiative:** +5
@@ -3748,7 +3750,7 @@ The archmage casts these {*} spells on itself before combat.
 
 Priests are devoted to a deity or faith who take care of imparting divine teachings to their flock.
 
-## Cultist
+### Cultist
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 0 Dex 1 Con 0 Int 0 Wis 0 Cha 0
 - **Hit Points**: 17,  **Defense:** 13,  **Initiative:** +1
@@ -3766,7 +3768,7 @@ Cultists swear allegiance to dark powers, and in their beliefs and practices oft
 
 *Hit:* 4 (1d6 + 1) slashing damage.
 
-## Acolyte
+### Acolyte
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 0 Dex 0 Con 0 Int 0 Wis 2 Cha 0
 - **Hit Points**: 19,  **Defense:** 12,  **Initiative:** +0
@@ -3788,7 +3790,7 @@ level 1 (3 slots): *Bless, Cure Wounds, Sanctuary*
 
 *Hit:* 2 (1d4) bludgeoning damage.
 
-## Acolyte
+### Cult leader
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 0 Dex 2 Con 1 Int 0 Wis 1 Cha 2
 - **Hit Points**: 33,  **Defense:** 15,  **Initiative:** +2
@@ -3816,7 +3818,7 @@ level 2 (3 slots): *Spiritual Weapon, Hold Person*
 
 *Hit:* 4 (1d4 + 2) piercing damage.
 
-## High Priest
+### High Priest
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 0 Dex 0 Con 1 Int 1 Wis 3 Cha 1
 - **Hit Points**: 51,  **Defense:** 14,  **Initiative:** +1
@@ -3847,7 +3849,7 @@ level 3 (2 slots): *Dispel Magic*
 
 These individuals live on the fringes of civilization, sometimes rarely coming into contact with it. Uncomfortable within walls and in civilized lands, they are in their element when they can move through the wilderness.
 
-## Berserker
+### Berserker
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 3 Dex 1 Con 3 Int -1 Wis 0 Cha -1
 - **Hit Points**: 52,  **Defense:** 15,  **Initiative:** +1
@@ -3864,7 +3866,7 @@ Coming from wild lands, unpredictable berserkers gather in war bands and are alw
 
 *Hit:* 9 (1d12 + 3) slashing damage.
 
-## Tribal Warrior
+### Tribal Warrior
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 1 Dex 0 Con 1 Int -1 Wis 0 Cha -1
 - **Hit Points**: 17,  **Defense:** 12,  **Initiative:** +0
@@ -3881,7 +3883,7 @@ They are the defenders of tribes living on the fringes of civilization.
 
 *Hit:* 4 (1d6 + 1) piercing damage
 
-## Druid
+### Druid
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 0 Dex 1 Con 1 Int 1 Wis 2 Cha 0
 - **Hit Points**: 51,  **Defense:** 15,  **Initiative:** +1
@@ -3905,7 +3907,7 @@ level 2 (3 slots): *Animal Messenger, Barkskin*
 
 *Hit:* 3 (1d6) bludgeoning damage, or 6 (1d8 + 2) bludgeoning damage with *Shillelagh* or if wielded with two hands.
 
-## Scout
+### Scout
 - **Size/Type**: Medium humanoid, any Trait
 - **Ability**: Str 0 Dex 2 Con 1 Int 0 Wis 1 Cha 0
 - **Hit Points**: 24,  **Defense:** 14,  **Initiative:** +2

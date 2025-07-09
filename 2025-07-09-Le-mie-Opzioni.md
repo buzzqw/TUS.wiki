@@ -7,7 +7,6 @@ Al mio tavolo da gioco solitamente propongo queste Opzioni, da decidere in Sessi
 - Successo Parziale pag. 
 - Opzionale - Elenco Manovre d'Arme  per rendere meno *noiso* il fumbolare...
 - Un solo credo o Abilità di Lista, a scelta del giocatore.
-- Componenti come offerta per una magia personale, diversa e unica, sempre legata al personaggio. Pag. 
 - Abilità Iconiche in caso di lunghe campagne. Pag. 
 - Droghe **NO**. Solo in caso di gruppi composti da persone mature ed adulte di testa. Pag. 
 - **No all'utilizzo del cronometro sulle Luci**: se le vostre avventure non sono ambientate in dungeon o volete una gestione più snella non gestite la durata delle luci in tempo reale.

@@ -19,7 +19,7 @@ In the character sheet, the initial Profession and acquired skills should be mar
 **Table: List of Professions and related Skills**
 
 | {\textwidth}{>{\raggedright}l|c|c|c|c} |
-		
+
 | **Profession** | **1pt** | **2pts** | **2pts** | **3pts** |
 | --- | --- | --- | --- | --- |
 | **Acolyte** | Occult | History/Geography | Arcana | Religion |

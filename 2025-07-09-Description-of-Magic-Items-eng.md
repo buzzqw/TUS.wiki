@@ -12,7 +12,7 @@ Spells are also magic items and as such, if the Narrator allows, can be purchase
 
 A spell costs in gold pieces level * level * level * 80
 
-## Blinding
+### Blinding
 
 **Aura:** Moderate evocation; **Cost:** 3000 gp
 
@@ -20,7 +20,7 @@ A spell costs in gold pieces level * level * level * 80
 
 A **shield** with this enchantment emits a blinding light up to twice per day on its wielder' \*\*s command. All those within 6 meters of the shield, except the wielder, must succeed on a Reflex Saving Throw with DC 14 or be Blinded for 1d4 rounds.
 
-## Spell Storing
+### Spell Storing
 
 **Aura:** Strong and variable evocation; **Cost:** 3000 gp
 
@@ -34,19 +34,19 @@ The weapon magically reveals to its wielder the name of the spell currently cont
 
 A Spell Storing weapon emits a strong aura of the Evocation school, plus the aura of the contained spell.
 
-## Purifying Water
+### Purifying Water
 
 **Rarity:** Rare; **Cost:** 500 gp
 
 this sweet **liquid** can be used to purify water (even to desalinate seawater) and to transform poisons, acids and other harmful liquids into a drinkable beverage. Additionally, purifying water neutralizes the effectiveness of any other potion. This potion can transform up to 1000 cubic meters of almost all water-based liquids, but only 10 cubic meters of acid. The effects are permanent and a purified liquid cannot be deteriorated or contaminated again for a period of 5d4 rounds.
 
-## Adamantine
+### Adamantine
 
 **Rarity:** Uncommon; **Cost:** +700 gp
 
 Whoever wears this **armor**, the first critical hit of the round becomes a normal hit (but does not protect against damage explosion).
 
-## Adaptive
+### Adaptive
 
 **Aura:** Weak transmutation; **Cost:** 1500 gp
 
@@ -54,7 +54,7 @@ Whoever wears this **armor**, the first critical hit of the round becomes a norm
 
 This ability can only be added to composite **bows**. An Adaptive bow reacts to the strength of its wielder, acting as a bow with a Strength bonus equal to that of the person wielding it. The wielder can shoot with a lower Strength bonus (and cause less damage) if desired.
 
-## Keen
+### Keen
 
 **Aura:** Moderate transmutation; **Cost:** 5000 gp
 
@@ -62,13 +62,13 @@ This ability can only be added to composite **bows**. An Adaptive bow reacts to 
 
 This ability in case of a critical allows counting the number of 6s rolled, increasing it by 1. Only piercing or slashing **weapons** can be Keen.
 
-## Wings of Flying
+### Wings of Flying
 
 **Rarity:** Legendary; **Cost:** 54000 gp
 
 while wearing this **Cloak**, you can use two actions to speak its command word, transforming it into a pair of bat or bird wings that sprout from your back for 1 hour or until you repeat the command word with an Action. The wings give you a flying speed of 18 meters. When they disappear, you can' \*\*t use them again until the dawn of the next day.
 
-## Dragon Slayer
+### Dragon Slayer
 
 **Aura:** Moderate evocation; **Cost:** 8000 gp
 
@@ -76,7 +76,7 @@ while wearing this **Cloak**, you can use two actions to speak its command word,
 
 When you hit a dragon with this **weapon**, the dragon takes 3d6 additional damage of the weapon' \*\*s type. For the purpose of this weapon, dragon is any creature of the dragon type.
 
-## Giant Slayer
+### Giant Slayer
 
 **Aura:** Moderate evocation; **Cost:** 8000 gp
 
@@ -84,7 +84,7 @@ When you hit a dragon with this **weapon**, the dragon takes 3d6 additional dama
 
 When you hit a giant with this **weapon**, the giant takes 2d6 additional damage of the weapon' \*\*s type and must succeed on a Fortitude Saving Throw with DC 18 or fall prone. For the purpose of this weapon, giant is any creature of the giant type.
 
-## Amorphous
+### Amorphous
 
 **Aura:** Moderate transmutation; **Cost:** 2250 gp
 
@@ -92,13 +92,13 @@ When you hit a giant with this **weapon**, the giant takes 2d6 additional damage
 
 Once per day on command, the wearer of the **armor** (along with any equipment worn) can take the form of a viscous liquid that is able to pass through any space through which thick mud could reasonably flow. While using this ability, your speed is reduced to 3 meters and you can only take movement actions. You can assume this form for 1 minute or until you spend a Move Action to return to your natural form. An Amorphous armor must be made primarily of leather, cloth, or other organic and flexible material.
 
-## Flask of Curses
+### Flask of Curses
 
 **Rarity:** Rare; **Cost:** 800 gp
 
 this object looks like a flask, bottle, jug, container, decanter, or pitcher. It can contain a liquid or emit smoke. When the **flask** is uncorked for the first time, all creatures within 9 m are cursed.
 
-## Iron Flask
+### Iron Flask
 
 **Rarity:** Legendary; **Cost:** 35000 gp
 
@@ -126,7 +126,7 @@ The *identify* spell reveals that a creature is inside the flask, but the only w
 | 97-99 | Succubus/Incubus |
 | 100 | Topi, La |
 
-## Amulet of Poison Resistance
+### Amulet of Poison Resistance
 
 **Aura:** Moderate necromancy; **Cost:** 3000 gp
 
@@ -134,7 +134,7 @@ The *identify* spell reveals that a creature is inside the flask, but the only w
 
 this **gem** hanging from a silver chain is black and shiny. The wearer has a +2 to Saving Throws against poison.
 
-## Scarring Amulet
+### Scarring Amulet
 
 **Aura:** Strong necromancy; **Cost:** 25000 gp
 
@@ -142,7 +142,7 @@ this **gem** hanging from a silver chain is black and shiny. The wearer has a +2
 
 this **gem** hanging from a gold chain is red and brilliant. The wearer recovers Hit Points twice as fast as normal (even Maximum Hit Points). The amulet prevents taking damage from Bleeding.
 
-## Amulet Against Possession
+### Amulet Against Possession
 
 **Aura:** Strong abjuration; **Cost:** 32000 gp
 
@@ -150,11 +150,11 @@ this **gem** hanging from a gold chain is red and brilliant. The wearer recovers
 
 the bearer of this copper **amulet** becomes immune to possession and domination spells.
 
-## Amulet of Gangrene
+### Amulet of Gangrene
 
 this engraved **gem** hanging from a chain appears to be of little value. If a character keeps it for more than 1 day, they are struck by a terrible gangrene that causes them to permanently lose 1 point of Dexterity, Constitution, and Charisma per week. The gem (and gangrene) can only be neutralized by Remove Curse and Remove Disease, followed by Healing or Wish. The gangrene can also be defeated by grinding an amulet of health and sprinkling the powder on the afflicted character.
 
-## Amulet of Inevitable Location
+### Amulet of Inevitable Location
 
 **Aura:** Strong divination; **Cost:** 8000 gp
 
@@ -162,7 +162,7 @@ this engraved **gem** hanging from a chain appears to be of little value. If a c
 
 this cursed **amulet** has the appearance of an amulet of undetectability. On the contrary, it makes the wearer vulnerable to this type of magic. The probability of observing the wearer and the duration of spells used for this purpose are doubled.
 
-## Amulet of Physical Resistance
+### Amulet of Physical Resistance
 
 **Aura:** Strong abjuration; **Cost:** 8000 gp
 
@@ -170,7 +170,7 @@ this cursed **amulet** has the appearance of an amulet of undetectability. On th
 
 while wearing this **amulet** you have a +2 to Fortitude Saving Throws.
 
-## Amulet of Protection from Detection and Location
+### Amulet of Protection from Detection and Location
 
 **Aura:** Strong abjuration; **Cost:** 20000 gp
 
@@ -178,7 +178,7 @@ while wearing this **amulet** you have a +2 to Fortitude Saving Throws.
 
 while wearing this **amulet** you are hidden from divination magic. You cannot be targeted by these magics or perceived through magical scrying sensors.
 
-## Bane
+### Weapon Bane
 
 **Aura:** Moderate evocation; **Cost:** 3000 gp
 
@@ -203,7 +203,7 @@ A Bane **weapon** excels at attacking certain creatures. Against the chosen enem
 | 91-98 | Undead |
 | 99-100 | Insects |
 
-## Ring of Spell Storing
+### Ring of Spell Storing
 
 **Rarity:** Rare; **Cost:** 24000 gp
 
@@ -213,7 +213,7 @@ Any creature can cast a stored spell of level 1 to 5 on the ring by touching it.
 
 To charge the spell into the ring, the caster must aim at the ring to have it absorbed. If the ring cannot contain the spell, the spell manifests normally. A spell cast through this ring is no longer contained within it and frees up space for other spells.
 
-## Weapon Ring
+### Weapon Ring
 
 **Aura:** Moderate enchantment; **Cost:** 4000 gp
 
@@ -222,7 +222,7 @@ To charge the spell into the ring, the caster must aim at the ring to have it ab
 A Weapon **ring** can only be applied to melee weapons. When inserted into the weapon' \*\*s hilt, the character can twice per day use 1 Action to make the weapon magical +1 for 10 rounds. This ability cannot be activated on objects that already have a magical bonus.
 The Weapon Ring' \*\*s ability recharges at dawn. The weapon ring does not count against the limits for wearing rings.
 
-## Greater Weapon Ring
+### Greater Weapon Ring
 
 **Aura:** Strong abjuration; **Cost:** 8000 gp
 
@@ -244,7 +244,7 @@ A Greater Weapon **ring** can only be applied to melee weapons and has only one 
 
 When inserted into the hilt of the **weapon**, the character can twice per day use 1 Action and add the rolled feat to the weapon for 10 rounds. If the weapon is not at least magical +1, it becomes magical +1. The ability of the Greater Weapon Ring recharges at dawn.
 
-## Ring of Fire Elemental Command
+### Ring of Fire Elemental Command
 
 **Rarity:** Legendary; **Cost:** 250000 gp
 
@@ -262,7 +262,7 @@ The ring has 5 charges. It regains 1d4 + 1 charges daily at dawn.
 
 Spells cast through the ring have Saving Throw DC 21.
 
-## Ring of Water Elemental Command
+### Ring of Water Elemental Command
 
 **Rarity:** Legendary; **Cost:** 250000 gp
 
@@ -278,7 +278,7 @@ If you help kill a water elemental while wearing the ring, you gain access to th
 
 The ring has 5 charges. It regains 1d4 + 1 charges daily at dawn. Spells cast through the ring have Saving Throw DC 21.
 
-## Ring of Air Elemental Command
+### Ring of Air Elemental Command
 
 **Rarity:** Legendary; **Cost:** 250000 gp
 
@@ -298,7 +298,7 @@ The ring has 5 charges. It regains 1d4 + 1 charges daily at dawn.
 
 Spells cast through the ring have Saving Throw DC 21.
 
-## Ring of Earth Elemental Command
+### Ring of Earth Elemental Command
 
 **Rarity:** Legendary; **Cost:** 250000 gp
 
@@ -318,43 +318,43 @@ The ring has 5 charges. It regains 1d4 + 1 charges daily at dawn.
 
 Spells cast through the ring have Saving Throw DC 21.
 
-## Ring of Three Wishes
+### Ring of Three Wishes
 
 **Rarity:** Legendary; **Cost:** 75000 gp
 
 while wearing this **ring**, you can use two actions to spend 1 of its 1d3 charges to cast the wish spell through it. The ring loses its magic when you use the last charge.
 
-## Ring of Warmth
+### Ring of Warmth
 
 **Rarity:** Uncommon; **Cost:** 5000 gp
 
 while wearing this **ring**, you have resistance to cold damage. Additionally, you and everything you wear and carry are immune to the effects of low temperatures down to -45° C.
 
-## Ring of Human Control
+### Ring of Human Control
 
 **Rarity:** Rare; **Cost:** 2500 gp
 
 this **ring** gives the wearer the ability to use the *charm* spell once per day. The effect lasts until the controller ends it, 1 hour passes, or the spell is dispelled.
 
-## Ring of Plant Control
+### Ring of Plant Control
 
 **Rarity:** Very Rare; **Cost:** 5000 gp
 
 the wearer of this **ring** can control plants and plant creatures in a 3x3 m square area within a distance of 18 meters. Even if a plant is immobile, it can be moved while under the effect of this ring. The control lasts as long as the controller maintains total concentration, which prevents any other Action.
 
-## Ring of Swimming
+### Ring of Swimming
 
 **Rarity:** Uncommon; **Cost:** 3000 gp
 
 while wearing this **ring**, you have swimming speed equal to your Movement.
 
-## Ring of Jumping
+### Ring of Jumping
 
 **Rarity:** Uncommon; **Cost:** 2500 gp
 
 while wearing this **ring**, with two actions you can cast the jump spell through it at will, but the target can only be yourself.
 
-## Ring of the Ram
+### Ring of the Ram
 
 **Rarity:** Rare; **Cost:** 5000 gp
 
@@ -366,7 +366,7 @@ Alternatively, you can spend 1 to 3 charges of the ring, with two actions per ch
 
 This ring has 3 charges, and regains 1 spent charge every morning at dawn.
 
-## Ring of Djinni Summoning
+### Ring of Djinni Summoning
 
 **Rarity:** Legendary; **Cost:** 35000 gp
 
@@ -376,19 +376,19 @@ While it remains summoned, the djinni is friendly to you and your companions. It
 
 After the djinni departs, it cannot be summoned again before 24 hours have passed, and if the djinni dies, the ring loses its magic.
 
-## Ring of Deception
+### Ring of Deception
 
 **Rarity:** Rare
 
 the wearer of this cursed **ring** is convinced that it has a power chosen by the Narrator or determined randomly.
 
-## Ring of Weakness
+### Ring of Weakness
 
 **Rarity:** Rare
 
 once worn, this **ring** can only be removed by *Remove Curse*. The wearer loses one point of Strength per round until it is reduced to -3.
 
-## Ring of X-ray Vision
+### Ring of X-ray Vision
 
 **Rarity:** Common; **Cost:** 6000 gp
 
@@ -396,7 +396,7 @@ while wearing this **ring**, you can use two actions to speak its command word. 
 
 This sight can penetrate 30 centimeters of stone, 2.5 centimeters of common metal, or up to 90 centimeters of wood or dirt. Denser substances block the vision, as does a thin sheet of lead. Each time you use the ring again before completing a night' \*\*s rest, you must succeed on a Fortitude Saving Throw with DC 18 or become fatigued.
 
-## Ring of Shooting Stars
+### Ring of Shooting Stars
 
 **Rarity:** Very Rare; **Cost:** 14000 gp
 
@@ -411,31 +411,31 @@ Each sphere appears in an unoccupied space you can see within 36 meters of you. 
 
 *Shooting Stars*. You can spend 1 to 3 charges with two actions. For each charge spent, you shoot a spark of light from the ring to a visible point within 18 meters of you. Each creature in a 3-meter-sided cube originating from that point is covered in sparks and must make a Dexterity Saving Throw DC 15, taking 5d4 fire damage if they fail, or half as much damage if they succeed.
 
-## Ring of Mind Shielding
+### Ring of Mind Shielding
 
 **Rarity:** Uncommon; **Cost:** 16000 gp
 
 while wearing this **ring**, you are immune to magic that allows other creatures to read your thoughts, determine if you are lying, know your Traits, or learn what kind of creature you are. Creatures can communicate telepathically with you only if you allow it.
 
-## Ring of Feather Fall
+### Ring of Feather Fall
 
 **Rarity:** Rare; **Cost:** 2000 gp
 
 if you fall from more than 1 meter and wear this **ring**, the Feather Fall spell activates automatically.
 
-## Ring of Water Walking
+### Ring of Water Walking
 
 **Rarity:** Uncommon; **Cost:** 1500 gp
 
 while wearing this **ring**, you can stand on and move across any liquid surface as if it were solid ground.
 
-## Ring of Evasion
+### Ring of Evasion
 
 **Rarity:** Rare; **Cost:** 5000 gp
 
 while wearing this **ring** and failing a Reflex Saving Throw, you can use your Reaction Action to spend 1 charge to repeat the Saving Throw you just failed. This ring has 3 charges, and regains 1 spent charge every morning at dawn.
 
-## Ring of Animal Influence
+### Ring of Animal Influence
 
 **Rarity:** Rare; **Cost:** 4000 gp
 
@@ -445,25 +445,25 @@ While wearing this **ring**, you can use two actions to spend 1 of its charges t
 
 This ring has 3 charges, and regains 1 spent charge daily at dawn.
 
-## Ring of Invisibility
+### Ring of Invisibility
 
 **Rarity:** Very Rare; **Cost:** 10000 gp
 
 while wearing this **ring**, you can turn invisible with two actions. Everything you wear or carry becomes invisible with you. You remain invisible until the ring is removed, you attack or cast a spell, or until you use two actions to become visible again. The ring can be used 3 times per day.
 
-## Ring of Free Action
+### Ring of Free Action
 
 **Rarity:** Rare; **Cost:** 20000 gp
 
 while wearing this **ring**, difficult terrain doesn' \*\*t cost you extra movement. Additionally, magic can neither reduce your speed nor render you paralyzed or restrained.
 
-## Ring of Protection
+### Ring of Protection
 
 **Rarity:** Very Rare; **Cost:** 5000 gp
 
 various cost, various rarity, while wearing this **ring**, you have a bonus of +1 (5000 gp, rare), +2 (7500 gp, rare), +3 (12000 gp, very rare) to Defense and Saving Throws.
 
-## Ring of Resistance
+### Ring of Resistance
 
 **Rarity:** Rare; **Cost:** 12000 gp
 
@@ -482,31 +482,31 @@ while wearing this **ring**, you have resistance to one type of damage. The gem 
 | 9 | Sound | Spinel |
 | 10 | Negative Energy | Slate |
 
-## Ring of Regeneration
+### Ring of Regeneration
 
 **Rarity:** Very Rare; **Cost:** 12000 gp
 
 while wearing this **ring**, you regain 1d6 Hit Points every 10 minutes, provided you have at least 1 Hit Point. If you lose a body part, the ring causes the missing part to regrow and return to full functionality in 1d6 + 1 days, provided that for the entire period you keep at least 1 Hit Point.
 
-## Ring of Telekinesis
+### Ring of Telekinesis
 
 **Rarity:** Very Rare; **Cost:** 80000 gp
 
 while wearing this **ring**, you can cast the *telekinesis* spell at will, but you can only target objects that are not being worn or carried.
 
-## Ring of Spell Turning
+### Ring of Spell Turning
 
 **Rarity:** Legendary; **Cost:** 35000 gp
 
 while wearing this **ring**, you have +1d6 to Saving Throws against any spell that targets only you and not an area of effect. Additionally, if you make a Critical Success on your Saving Throw and the spell is level 5 or lower, the spell has no effect on you and instead targets the spellcaster who cast the spell.
 
-## Elemental Water Amphora
+### Elemental Water Amphora
 
 **Rarity:** Rare; **Cost:** 2500 gp
 
 this **amphora** can be used to summon and control a water elemental similarly to the summon elemental spell. It is necessary to prepare the magic item and conduct a ritual for one round before the actual summoning, which requires one round. After the elemental has been summoned, concentration must be maintained in order to give it orders. The amphora can be used once per day.
 
-## Anti-hemorrhagic
+### Anti-hemorrhagic
 
 **Aura:** Moderate healing; **Cost:** 3000 gp
 
@@ -514,7 +514,7 @@ this **amphora** can be used to summon and control a water elemental similarly t
 
 An Anti-hemorrhagic **armor** helps stop blood loss from the wearer' \*\*s wounds. An Anti-hemorrhagic armor reduces Bleeding damage by 1 each end of round.
 
-## Apparatus of the Crab
+### Apparatus of the Crab
 
 **Rarity:** Legendary; **Cost:** 15000 gp
 
@@ -548,7 +548,7 @@ To be used as a vehicle, the apparatus requires a pilot. When the apparatus door
 
 10: Unlocks and opens the rear hatch. Closes and seals the rear hatch.
 
-## Battering
+### Battering
 
 **Aura:** Weak evocation; **Cost:** 3000 gp
 
@@ -556,7 +556,7 @@ To be used as a vehicle, the apparatus requires a pilot. When the apparatus door
 
 These **shields** are very solid and often bear the emblem of a ram or bull. When the wearer of a battering shield makes an attack with the shield as part of a Charge, the shield' \*\*s Defense bonus applies to Attack Rolls and damage. This does not stack with any other enhancement that the shield possesses. This ability is not applicable to light shields.
 
-## Magic Weapon
+### Magic Weapons
 
 **Cost:** 1800 gp
 
@@ -564,7 +564,7 @@ These **shields** are very solid and often bear the emblem of a ram or bull. Whe
 
 You have a bonus to Attack Rolls and damage rolls made with this **weapon**. The bonus is determined by the rarity of the weapon. Some magic weapons possess additional properties, such as emitting light.
 
-## Magic Armor / Shield
+### Magic Armor / Shield
 
 *Armor (any)* +1 2500 gp, +2 10000 gp, +3 18000 gp, +4 35000 gp, +5 80000 gp
 
@@ -572,7 +572,7 @@ You have a bonus to Attack Rolls and damage rolls made with this **weapon**. The
 
 While wielding this **shield**/**armor**, you have a bonus to Defense determined by the magic bonus of the shield/armor. This bonus is in addition to the normal Defense bonus provided by the shield/armor.
 
-## Demonic Armor
+### Demonic Armor
 
 **Aura:** Strong evocation; **Cost:** 5000 gp
 
@@ -580,50 +580,50 @@ While wielding this **shield**/**armor**, you have a bonus to Defense determined
 
 While wearing the **armor** you can understand and speak Abyssal. Additionally, the armor' \*\*s clawed gauntlets transform unarmed strikes made with your hands into magic weapons that deal slashing damage, with a +1 bonus to Attack Rolls and damage rolls and d6 as the damage die.
 
-## Wand of Metal Detection
+### Wand of Metal Detection
 
 **Rarity:** Uncommon; **Cost:** 500 gp
 
 when a charge is spent, the **wand** points in the direction of any metal mass of at least 100 kg within 6 meters. The wielder of the wand has an intuitive perception of the type of metal detected.
 
-## Wand of Arcane darts
+### Wand of Arcane darts
 
 **Rarity:** Rare; **Cost:** 8000 gp
 
 while holding this **wand**, you can use two actions to spend 1 or more of its charges to cast Arcane dart through it, as the eponymous spell. Each charge generates 1 dart. The wand has 7 charges. The wand regains 1d3+1 spent charges at dawn.
 
-## Wand of Lightning
+### Wand of Lightning
 
 **Rarity:** Rare; **Cost:** 32000 gp
 
 while holding this **wand**, you can use two actions to spend 1 charge to cast lightning bolt through it (Saving Throw DC 18).
 This wand has 7 charges. The wand regains 1d3 + 1 spent charges at dawn.
 
-## Wand of Secrets
+### Wand of Secrets
 
 **Rarity:** Uncommon; **Cost:** 500 gp
 
 while holding this **wand**, you can use two actions to spend 1 charge and detect if a secret door or trap is located within 9 meters of you, the wand pulses and points to the one nearest to you. The wand has 3 charges. The wand regains all spent charges at dawn.
 
-## Wand of Fire
+### Wand of Fire
 
 **Rarity:** Very Rare; **Cost:** 18000 gp
 
 a **wand** of fire produces various spells and consumes 1 charge + level of the manifested spell. The spells that can be manifested are: Heat wave, pyrotechnics, fireball, wall of fire. As long as the wand is held in hand, any 1s on the dice for fire damage it inflicts is considered as 2. The wand has 7 charges and recovers 1 at dawn.
 
-## Wand of Ice
+### Wand of Ice
 
 **Rarity:** Very Rare; **Cost:** 15000 gp
 
 a **wand** of fire produces various spells and consumes 1 charge + level of the manifested spell. The spells that can be manifested are: Ray of Frost, Sleet Storm, ice storm, cone of cold. As long as the wand is held in hand, any 1s on the dice for cold damage it inflicts is considered as 2. The wand has 7 charges and recovers 1 at dawn.
 
-## Wand of the War Mage
+### Wand of the War Mage
 
 **Rarity:** Very Rare; **Cost:** 25000 gp
 
 1500 / 5500 / 25000 gp, uncommon (+1), rare (+2), or very rare (+3), while holding this **wand**, you gain a bonus to Attack Rolls with spells determined by the rarity of the wand. In addition, you ignore light cover when making a spell attack.
 
-## Wand of Binding
+### Wand of Binding
 
 **Rarity:** Rare; **Cost:** 10000 gp
 
@@ -633,43 +633,43 @@ this **wand** has 7 charges for the following properties. The wand regains 1 spe
 
 while wielding this **wand**, with two actions you can spend 1 charge to cast detect magic through it. This wand has 7 charges, and recovers 1d3 spent charges every morning at dawn.
 
-## Wand of Secret Door Detection
+### Wand of Secret Door Detection
 
 **Rarity:** Uncommon; **Cost:** 300 gp
 
 this **wand** points to the nearest secret passage within 6 meters. The effect consumes one charge of the 7 available; all charges are recovered at dawn each day.
 
-## Wand of Assisted Escape
+### Wand of Assisted Escape
 
 **Rarity:** Rare; **Cost:** 2000 gp
 
 while wielding this **wand**, you can use the Reaction Action and spend 1 charge to gain +1d6 on Saving Throws you make to avoid becoming paralyzed or hindered, or you can spend 1 charge to gain +1d6 on any check made to escape a grapple attempt.
 
-## Wand of Light
+### Wand of Light
 
 **Rarity:** Rare; **Cost:** 3500 gp
 
 a **wand** of light manifests various spells and consumes 1 charge + the level of the manifested spell. The spells that can be manifested are: dancing lights, light, continual flame, daylight. Finally, by spending 5 charges, the wielder can create a beam of intense sunlight. The light of intense golden-yellow color has a range of 36 m, and forms a sphere of light with a diameter of 12 m. Anyone in the area of effect is blinded and stunned for 1 round if they fail a Fortitude Saving Throw DC 17. The golden sphere has a devastating effect on undead, inflicting 6d6 Light damage with no possibility of a Saving Throw. This wand has 7 charges. The wand recovers 2 spent charges at dawn.
 
-## Wand of Polymorph
+### Wand of Polymorph
 
 **Rarity:** Very Rare; **Cost:** 32000 gp
 
 while wielding this **wand**, you can use two actions to spend 1 charge to cast polymorph through it (DC 18, Will Saving Throw). This wand has 3 charges. The wand recovers 1 spent charge at dawn.
 
-## Wand of Negation
+### Wand of Negation
 
 **Rarity:** Very Rare; **Cost:** 35000 gp
 
 this **wand** negates spells or similar effects produced by magic items. The wielder points the wand toward an object within 36 meters, and it emits a light gray ray that hits the target. The ray automatically cancels spell manifestations or similar effects of level 3 or lower. Each use of the wand costs 1 charge and it can only be used once per round. This wand has 3 charges. The wand recovers 1 charge every day at dawn.
 
-## Wand of Paralysis
+### Wand of Paralysis
 
 **Rarity:** Rare; **Cost:** 16000 gp
 
 while wielding this **wand**, you can use two actions to spend 1 charge to cause a thin ray to shoot from its tip toward a visible creature within 18 meters of you. The target must succeed on a Fortitude Saving Throw with DC 17 or be paralyzed for 1 minute. At the end of each of the target' \*\*s rounds, it can make a Fortitude Saving Throw DC 15, ending the effect on itself if it succeeds. This wand has 7 charges. The wand recovers 1 spent charge at dawn.
 
-## Wand of Fear
+### Wand of Fear
 
 **Rarity:** Rare; **Cost:** 13000 gp
 
@@ -681,25 +681,25 @@ this **wand** has 7 charges for the following properties. The wand recovers 1 sp
 
 It also cannot take reactions. As its action, the creature can only use the Dash Action or try to escape from an effect that prevents it from moving. If it cannot move anywhere, the creature can use the Total Defense Action. At the end of each of its rounds, the creature can repeat the Saving Throw, ending the effect on itself if it succeeds. This wand has 7 charges. The wand recovers 1 spent charge at dawn.
 
-## Wand of Web
+### Wand of Web
 
 **Rarity:** Uncommon; **Cost:** 8000 gp
 
 while wielding the **wand**, you can use two actions to spend 1 charge to cast web through it (Saving Throw DC 18). This wand has 7 charges. The wand recovers 1 spent charge at dawn.
 
-## Wand of Conveniences
+### Wand of Conveniences
 
 **Rarity:** Common; **Cost:** 300 gp
 
 The wielder of the **wand** can spend 1 charge to cast the spells unseen servant or unseen cook or floating disk. The wand has 7 charges that are recovered at dawn.
 
-## Wand of Illusions
+### Wand of Illusions
 
 **Rarity:** Rare; **Cost:** 3000 gp
 
 whoever wields this **wand** can cast Major Image (3), Silent Image (1), Mirror Image (2). Each spell costs a number of charges equal to the level +1. While concentrating on the effect, the character can only move at half speed. If hit, they must succeed on a Magic Check or the illusion immediately vanishes.
 
-## Wand of Wonder
+### Wand of Wonder
 
 **Rarity:** Very Rare; **Cost:** 25000 gp
 
@@ -725,51 +725,51 @@ Each time you use the wand of wonder, roll a d100 and consult this table.
 | 50-53 | You enlarge the target as if you had cast the enlarge/reduce spell. If the target cannot be subject to the spell, or if it is not a creature, you become the target. |
 | 54-58 | You cast the darkness spell. |
 | 59-62 | Thick grass sprouts in a radius of 18 meters around the target. If there is already grass, it grows ten times as tall and remains so for 1 minute. |
+
 | 63-65 | An object chosen by the Narrator disappears into the Ethereal Plane. The object must not be worn or carried, must be within 36 meters of the target, and no larger than 3 meters in any dimension. |
 | 66-69 | You shrink as if you had cast the enlarge/reduce spell on yourself. |
 | 70-79 | You cast the Fireball spell. |
 | 80-84 | You cast the Invisibility spell on yourself. |
-
 | 85-87 | Leaves grow on the target. If you chose a point in space as a target, the leaves will sprout on the creature closest to that point. Unless they are torn off, the leaves will turn brown and fall off after 24 hours. |
 | 88-90 | A stream of 1d4 x 10 gems worth 1 gp each shoots from the tip of the wand in a 9-meter long, 1-meter wide line. Each gem inflicts 1 bludgeoning damage, and their total damage is divided equally among all creatures on the line. |
 | 91-95 | A burst of sparkling, colored lights extends from you in a 9-meter radius. You and all creatures in the area must succeed on a Fortitude Saving Throw with DC 15 or be blinded for 1 minute. A creature can repeat the Saving Throw at the end of each of its rounds, ending the effect on itself if it succeeds. |
 | 96-97 | The target' \*\*s skin turns bright blue for 1d10 days. If you chose a point in space, the subject will be the creature closest to that point. |
 | 98-00 | If the target is a creature, it must make a Fortitude Saving Throw with DC 18. If the target is not a creature, the target becomes you and you will make the Saving Throw. If the Saving Throw fails by 5 or more, the target is petrified. If the Saving Throw fails by less, the target is hindered and begins to turn to stone. While hindered in this way, the target must repeat the Saving Throw at the end of each of its rounds, becoming petrified on a failure or ending the effect on a success. The target remains petrified until it is freed by the stone to flesh spell or similar magic. |
 
-## Wand of Fireballs
+### Wand of Fireballs
 
 **Rarity:** Rare; **Cost:** 32000 gp
 
 while wielding this **wand**, you can use two actions to spend 1 charge to cast fireball through it (Saving Throw DC 18). This wand has 7 charges. The wand recovers 1 spent charge at dawn.
 
-## Wand of Enemy Detection
+### Wand of Enemy Detection
 
 **Rarity:** Rare; **Cost:** 4000 gp
 
 while wielding this **wand**, you can use two actions and spend 1 charge to speak its command word. For the next minute, you know the direction of the nearest hostile creature within 18 meters of you, but not the distance separating you. The wand can sense the presence of hostile creatures that are ethereal, invisible, disguised, or hidden, as well as those in plain sight. The effect ends if you stop wielding the wand. This wand has 7 charges. The wand recovers 2 spent charges at dawn.
 
-## Wand of Trap Detection
+### Wand of Trap Detection
 
 **Rarity:** Uncommon; **Cost:** 400 gp
 
 this **wand** points to the nearest trap within 6 m. The effect consumes one charge. This wand has 7 charges. The wand recovers all spent charges at dawn.
 
-## Basin of Drowning
+### Basin of Drowning
 
 this cursed **basin** appears to be a water elemental vessel. However, instead of summoning an elemental, it releases a globe of water that envelops the character' \*\*s head. They drown in 2d4 rounds unless they succeed on a Reflex Saving Throw DC 19. The water is "sticky" and can only be removed with magic (*Dispel Magic* or *destroy water*).
 
-## Crossbow of Arcane Bolts
+### Crossbow of Arcane Bolts
 
 this one-handed small **crossbow** has the ability to manifest a magic bolt.
 By spending 1 Action, it' \*\*s possible to fire a magic bolt as if it were a single Arcane dart.
 
-## Headband of Intellect
+### Headband of Intellect
 
 **Rarity:** Rare; **Cost:** 8000 gp
 
 while wearing this **headband** your Intelligence is +4. The headband has no effect if your Intelligence is already +4 or higher.
 
-## Folding Boat
+### Folding Boat
 
 **Rarity:** Rare; **Cost:** 12000 gp
 
@@ -779,7 +779,7 @@ The second command word causes the box to unfold into a ship 7.2 meters long, 2.
 
 The third command word causes the folding boat to fold back into a box, provided that no creatures are aboard. Any objects aboard that cannot fit inside the box remain outside the box as it folds. Any objects aboard that can fit inside the box do so.
 
-## Staff of Swarming Insects
+### Staff of Swarming Insects
 
 **Rarity:** Rare; **Cost:** 160000 gp
 
@@ -789,7 +789,7 @@ this **staff** has 10 charges that you can use for the properties described belo
 
 - *Insect Cloud*. While holding this staff, you can use two actions and spend 1 charge to cause a swarm of harmless flying insects to spread out in a 9-meter radius from you. The insects remain for 10 minutes, making the area heavily obscured for everyone but you. The swarm moves with you, remaining centered on you. A wind of at least 15 kilometers per hour disperses the swarm and ends the effect.
 
-## Staff of the Woodlands
+### Staff of the Woodlands
 
 **Rarity:** Rare; **Cost:** 44000 gp
 
@@ -800,7 +800,7 @@ This staff has 10 charges for the following properties. It regains 1 expended ch
 
 - *Tree Form*. You can use two actions to plant one end of the staff in fertile soil and expend 1 charge to transform the staff into a healthy tree. The tree is 18 meters tall and has a 1-meter-diameter trunk; its branches spread out at the top for 6 meters. The tree appears ordinary but radiates a faint aura of transmutation magic if targeted by detect magic. While touching the tree and using another Action to speak its command word, you return the staff to its normal form. Any creature on the tree falls when it transforms back into a staff.
 
-## Staff of Thunder and Lightning
+### Staff of Thunder and Lightning
 
 **Rarity:** Very Rare; **Cost:** 10000 gp
 
@@ -816,13 +816,13 @@ the **staff** can be wielded as a magic quarterstaff that grants a +2 bonus to A
 
 - *Thunder and Lightning*. You can use two Actions to use the Lightning Strike and Thunderclap properties at the same time. Doing so doesn' \*\*t expend the daily use of those properties, only the use of this one.
 
-## Staff of Striking
+### Staff of Striking
 
 **Rarity:** Very Rare; **Cost:** 25000 gp
 
 this **staff** can be wielded as a magic quarterstaff that grants a +3 bonus to Attack Rolls and damage rolls made with it. When you hit with a melee attack using the staff, you can expend up to 3 of its charges. For each charge expended, the target takes an extra 1d6 force damage. The staff has 10 charges, and regains 1 expended charge daily at dawn.
 
-## Staff of Fire
+### Staff of Fire
 
 **Rarity:** Very Rare; **Cost:** 16000 gp
 
@@ -831,7 +831,7 @@ In addition, you can use two actions to expend 1 or more of its charges to cast 
 
 The staff has 10 charges, and regains 1 expended charge daily at dawn.
 
-## Staff of Frost
+### Staff of Frost
 
 **Rarity:** Very Rare; **Cost:** 26000 gp
 
@@ -842,7 +842,7 @@ In addition, you can use two actions to expend 1 or more of its charges to cast 
 
 The staff has 10 charges, and regains 1 expended charge daily at dawn.
 
-## Staff of the Python
+### Staff of the Python
 
 **Rarity:** Uncommon; **Cost:** 2000 gp
 
@@ -850,7 +850,7 @@ you can use two actions to speak the command word of the **staff** and throw it 
 
 On your round, you can mentally command the snake as long as it is within 18 meters of you and you aren' \*\*t incapacitated. You decide what actions the snake will take and where it will move during its next round, or you can issue it a general command, such as to attack your enemies or guard a location. If the snake is reduced to 0 Hit Points, it dies and reverts to its staff form. The staff is then destroyed. If the snake reverts to staff form before losing all its Hit Points, it regains all lost ones.
 
-## Staff of Power
+### Staff of Power
 
 **Rarity:** Legendary; **Cost:** 150000 gp
 
@@ -874,7 +874,7 @@ If the Saving Throw succeeds, the creature takes half this damage.
 
 Note: The Staff of the Archmage and Power are similar, because they were prepared by two bitter enemies who wanted to create the most powerful Staff.
 
-## Staff of the Archmage
+### Staff of the Archmage
 
 **Rarity:** Legendary; **Cost:** 125000 gp
 
@@ -896,25 +896,25 @@ A staff of the archmage can be used for a retributive strike, which requires it 
 
 The character who breaks the staff has a 50\% chance of going to another plane of existence, otherwise the explosive release of magical energy destroys them. When all charges are consumed, the staff becomes a +2 staff. If the charges are exhausted it cannot be used for a retributive strike.
 
-## Staff of Withering
+### Staff of Withering
 
 **Rarity:** Rare; **Cost:** 3000 gp
 
 the **staff** can be wielded as a magic quarterstaff. On a hit, it deals damage as a normal quarterstaff, and you can expend 1 charge to deal an extra 2d10 Void damage to the target. In addition, the target must succeed on a Fortitude Saving Throw with DC 18 or have -1d6 for 1 hour on any Skill check or Saving Throw that requires Constitution. This staff has 3 charges and regains 1d3 expended charges at midnight.
 
-## Staff of Healing
+### Staff of Healing
 
 **Rarity:** Rare; **Cost:** 13000 gp
 
 while holding the **staff**, you can use two actions to expend 1 or more of its charges to cast one of the following spells from it: Cure Wounds (1 charge), lesser restoration (2 charges), remove disease (3 charges). This staff has 10 charges, and regains 1 expended charge daily at dawn.
 
-## Staff of Sorcery
+### Staff of Sorcery
 
 **Rarity:** Very Rare; **Cost:** 85000 gp
 
 in combat, this **staff** functions as a +1 staff. It can be used to cast summon elemental, invisibility, passwall and web. The staff can be used as a wand of paralysis. Each of these powers requires one charge. It' \*\*s possible to break the staff to produce a "final strike," the effect of which depends on the number of remaining charges. The staff explodes in a large sphere of flames, hitting all creatures within 9 m (including the owner of the staff) and inflicting 8 damage per remaining charge, Fortitude Saving Throw DC 27 to halve.
 
-## Staff of Charming
+### Staff of Charming
 
 **Rarity:** Rare; **Cost:** 12000 gp
 
@@ -926,11 +926,11 @@ If you succeed on a Saving Throw against an enchantment spell that targets only 
 
 The staff has 7 charges, and regains 1 expended charge daily at dawn.
 
-## Clapper of Cannibalism
+### Clapper of Cannibalism
 
 this **object** appears to be a Clapper of Opening. It functions as such for the first round of use (and has 1d4×10 charges for this purpose). However, on the second ringing all creatures within 18 m must succeed on a Will Saving Throw DC 21 or fall prey to a voracious hunger, attacking the nearest humanoid to kill and devour it. A new Saving Throw is allowed on alternate rounds. If no humanoids are present, affected creatures will attack other creatures present.
 
-## Chime of Opening
+### Chime of Opening
 
 **Rarity:** Rare; **Cost:** 1500 gp
 
@@ -938,7 +938,7 @@ this hollow **metal** tube measures about 30 centimeters in length and weighs 0.
 
 The chime can be used ten times. After the tenth use, it cracks and becomes unusable.
 
-## Bag of Holding
+### Bag of Holding
 
 **Rarity:** Common
 
@@ -952,7 +952,7 @@ Placing a bag of holding inside the extradimensional space generated by a handy 
 
 Some spellcasters prefer to create Holding Chests, which function in exactly the same way as bags of holding.
 
-## Bag of Holding Type I
+### Bag of Holding Type I
 
 **Rarity:** Uncommon; **Cost:** 500 gp
 
@@ -960,7 +960,7 @@ this is the smallest model of **bags** of holding. It appears to be a small bag 
 It is not possible to insert objects with a width greater than 20 cm and a length greater than 50 cm.
 The maximum capacity is 20 kg/Encumbrance 7.
 
-## Bag of Holding Type II
+### Bag of Holding Type II
 
 **Rarity:** Uncommon; **Cost:** 1000 gp
 
@@ -968,21 +968,21 @@ this is the medium model of **bags** of holding. It appears to be a bag 40 cm in
 It is not possible to insert objects with a width greater than 40 cm and a length greater than 100 cm.
 The maximum capacity is 100 kg/Encumbrance 25.
 
-## Bag of Holding Type III
+### Bag of Holding Type III
 
 **Rarity:** Rare; **Cost:** 1500 gp
 
 it appears to be a **sack** 80 cm in diameter with a mouth about as wide.
 It is not possible to insert objects with a width greater than 80 cm and a length greater than 150 cm. The maximum capacity is 200 kg/Encumbrance 50.
 
-## Bag of Holding Type IV
+### Bag of Holding Type IV
 
 **Rarity:** Very Rare; **Cost:** 5000 gp
 
 it appears to be a **large sack** 120 cm in diameter with a mouth about as wide.
 It is not possible to insert objects with a width greater than 120 cm and a length greater than 200 cm. The maximum capacity is 300 kg/Encumbrance 75.
 
-## Bag of Beans
+### Bag of Beans
 
 **Rarity:** Rare; **Cost:** 5000 gp
 
@@ -1003,18 +1003,18 @@ The fire ignites flammable objects in the area that aren' \*\*t being worn or ca
 | 51-60 | 1d4 + 8 pink toads appear. Whenever a toad is touched, it transforms into a monster of Large size or smaller chosen by the Narrator. The monster remains for 1 minute and then disappears in a puff of pink smoke. |
 | 61-70 | A bulette bursts out of the ground and attacks. |
 | 71-80 | A fruit tree grows. It has 1d10+20 fruits, each fruit has a chance (50/50) of working as an enhanced poison or as a random natural potion. The tree vanishes after 1 hour. The harvested fruits remain and maintain their magic for 30 days. |
-| 81-90 | A nest with 1d4+3 eggs appears. Any creature that eats an egg must make a Fortitude Saving Throw with DC 28. If it succeeds, it permanently increases its lowest ability score by 1, |
-| choosing randomly in case of a tie; if it fails, it takes 10d6 force damage. |
+| 81-90 | A nest with 1d4+3 eggs appears. Any creature that eats an egg must make a Fortitude Saving Throw with DC 28. If it succeeds, it permanently increases its lowest ability score by 1, choosing randomly in case of a tie; if it fails, it takes 10d6 force damage. |
 | 91-99 | A pyramid with a square base of 18 meters sprouts from the ground. Inside is a sarcophagus containing a mummy lord. Its sarcophagus contains treasure of the Narrator' \*\*s choice. |
+
 | 100 | A giant beanstalk grows on the spot, rising to a height of the Narrator' \*\*s choice. The top leads wherever the Narrator wishes, be it to a cloud giant' \*\*s castle or another plane of existence. |
 
-## Bag of Negation
+### Bag of Negation
 
 **Rarity:** Rare; **Cost:** 9000 gp
 
 this magic **bag** functions as a bag of holding for 1d6 days. After this period, all material inside it or new material added is subject to a transformation depending on its nature. Gemstones become useless rocks, and precious metals transform into base metals like lead. Magic items lose their power without any Saving Throw and transform into mundane items of their type. Only extremely powerful magic items are possibly immune to this effect.
 
-## Bag of Devouring
+### Bag of Devouring
 
 **Rarity:** Rare; **Cost:** 2000 gp
 
@@ -1022,7 +1022,7 @@ the **bag** appears to be a bag of holding. When part of a living creature is pl
 
 Another creature can use two actions to reach into the bag and pull out the creature inside, succeeding on a Fortitude Strength Saving Throw DC 25 (provided it' \*\*s not itself pulled into the bag). Animal or plant matter placed inside the bag is devoured and lost forever if it begins its round inside the bag.
 
-## Efreeti Bottle
+### Efreeti Bottle
 
 **Rarity:** Very Rare; **Cost:** 15000 gp
 
@@ -1031,13 +1031,15 @@ this painted brass **bottle** weighs 500 grams. When you use two actions to remo
 | **3d6** | **Effect** |
 |---|---|
 | 3-5 | The efreeti attacks you. After fighting for 5 rounds, the efreeti disappears and the bottle loses its magic. |
-| 6-16 | The efreeti serves you for 1 hour, doing as you command. Then it returns to the bottle and a new stopper appears and seals it. The stopper cannot be removed for 24 hours. The next two times the bottle is opened, the same effect appears. If the bottle is opened a fourth time, the efreeti escapes and disappears, and the bottle loses its magic. |
+| 6-16 | The efreeti serves you for 1 hour, doing as you command. Then it returns to the bottle and a new stopper appears and seals it. |
 
 | **3d6** | **Effect** |
 |---|---|
+| --- | --- |
+| The stopper cannot be removed for 24 hours. The next two times the bottle is opened, the same effect appears. If the bottle is opened a fourth time, the efreeti escapes and disappears, and the bottle loses its magic. |
 | 17-18 | The efreeti can cast the wish spell on your behalf three times. It disappears when it grants the final wish or after 1 hour, at which point the bottle loses its magic. |
 
-## Eversmoking Bottle
+### Eversmoking Bottle
 
 **Rarity:** Uncommon; **Cost:** 1200 gp
 
@@ -1045,7 +1047,7 @@ smoke continually pours from the mouth of this brass **bottle**, which is stoppe
 
 The cloud persists as long as the bottle remains open. Closing the bottle requires you to speak its command word with two actions. Once the bottle is closed, the cloud disperses after 10 minutes. A moderate wind (15 to 30 km/h) can disperse the smoke in 1 minute, and a strong wind (more than 30 km/h) can disperse it in 1 round.
 
-## Bracers of Archery
+### Bracers of Archery
 
 **Aura:** Weak transmutation; **Cost:** 3000 gp
 
@@ -1053,7 +1055,7 @@ The cloud persists as long as the bottle remains open. Closing the bottle requir
 
 While wearing these **bracers**, you are proficient with the Bow Weapon List, and you gain a +2 bonus to damage rolls on ranged attacks made with such weapons.
 
-## Bracers of Defense
+### Bracers of Defense
 
 **Aura:** Abjuration; **Cost:**  Cost +6000 gp, 15000 gp, 30000 gp, 45000 gp, 60000 gp.
 
@@ -1061,7 +1063,7 @@ While wearing these **bracers**, you are proficient with the Bow Weapon List, an
 
 While wearing these **bracers**, you gain a +1, +2, +3, +4, +5 bonus to your Defense if you' \*\*re not wearing any armor and not using any shield.
 
-## Bracers of Greater Defense
+### Bracers of Greater Defense
 
 **Aura:** Abjuration;  **Cost:**  +12000 gp, 24000 gp, 36000 gp, 50000 gp, 75000 gp
 
@@ -1071,7 +1073,7 @@ While wearing these **bracers**, you gain a +1, +2, +3, +4, +5 bonus to your Def
 
 These **bracers** function as armor while not being such. You are wrapped in an invisible magical shield that grants you Defense 15, 17, 19, 21, 23. The Defense can be increased with magic items that improve Defense, except for armor and shields.
 
-## Brazier of Commanding Fire Elementals
+### Brazier of Commanding Fire Elementals
 
 **Rarity:** Rare; **Cost:** 8000 gp
 
@@ -1079,11 +1081,11 @@ while a fire burns in this brass **brazier**, you can use two actions to speak t
 
 The brazier weighs 2.5 kilograms, encumbrance 3.
 
-## Brazier of Cursed Sleep
+### Brazier of Cursed Sleep
 
 this **brazier** has the appearance of, and functions as, a brazier of commanding fire elementals. However, when activated, the smoke thickens within a 3 m radius around the brazier, inducing a cursed sleep on anyone in the area, unless they succeed on a Will Saving Throw DC 21. A fire elemental appears normally, but it is hostile and attacks all creatures present. Creatures subject to the cursed sleep sleep indefinitely until they are killed, unless Remove Curse is used.
 
-## Brilliant
+### Brilliant
 
 **Aura:** Moderate evocation; **Cost:** 3750 gp
 
@@ -1093,7 +1095,7 @@ this **brazier** has the appearance of, and functions as, a brazier of commandin
 
 This armor must be cleaned at least once a day or it loses its powers for a week.
 
-## Decanter of Endless Water
+### Decanter of Endless Water
 
 **Rarity:** Uncommon; **Cost:** 12000 gp
 
@@ -1105,23 +1107,13 @@ This armor must be cleaned at least once a day or it loses its powers for a week
 
 	The target must succeed on a Fortitude Saving Throw with DC 15 or take 1d4 bludgeoning damage and fall prone. Instead of a creature, you can target an object that isn' \*\*t being worn or carried and weighs no more than 100 kilograms. The object is knocked over or pushed 3 meters away from you.
 
-## Potion Jug
+### Potion Jug
 
 **Rarity:** Legendary; **Cost:** 18000 gp
 
 this blue ceramic **jug** has a solid gold stopper. The jug contains 1d4+1 magic potions, each of which can be poured every 2 days. The specific potions are determined randomly, remain the same over time, and must always be poured in the same order. Not all are necessarily beneficial.
 
-## Portable Hole
-
-**Rarity:** Rare; **Cost:** 10000 gp
-
-this elegant black **cloth**, as soft as silk, folds down to the size of a handkerchief. It unfolds into a circular layer 1 meter in diameter. You can use 1 round to unfold a portable hole and place it against a solid surface, whereupon the Portable Hole creates a 3-meter-deep hole. Any creature small enough can use the Portable Hole to pass through the wall or surface it' \*\*s placed on as long as it' \*\*s less than 3 meters thick.
-
-You can use 1 round to close a portable hole by taking hold of the edges of the cloth and folding it up. Folding the cloth closes the hole, and any creature or object inside it is expelled with a 50\% chance of coming out on one side or the other.
-
-Placing a portable hole inside the extradimensional space created by a bag of holding, Portable Cabinet, handy haversack, or similar item instantly destroys both items and opens a gate to the Astral Plane. The gate originates where one item was placed inside the other. Any creature within 3 meters of the gate is sucked through it and deposited in a random location on the Astral Plane. The gate then closes. The gate is one-way and can' \*\*t be reopened.
-
-## Candle of Invocation
+### Candle of Invocation
 
 **Rarity:** Very Rare; **Cost:** 8000 gp
 
@@ -1135,17 +1127,17 @@ When lit, the candle radiates dim light in a 9-meter radius. Any creature within
 
 Alternatively, when you first light the candle, you can cast the gate spell. Doing so destroys the candle.
 
-## Chaos
+### Chaos
 
 **Weapon** Cursed. This ability grants a +2 bonus to attacks, however, at the beginning of battle, it causes the bearer to be seized by uncontrollable rage. The character will attack the nearest creature, friend or foe, until none remain alive within 18 m. The Remove Curse spell is necessary to free oneself from the weapon.
 
-## Hat of Disguise
+### Hat of Disguise
 
 **Rarity:** Uncommon; **Cost:** 5000 gp
 
 while wearing this **hat**, you can use two actions to cast the *Disguise Self* spell at will. The spell ends when the hat is removed.
 
-## Dimensional Shackles
+### Dimensional Shackles
 
 **Rarity:** Rare; **Cost:** 4000 gp
 
@@ -1153,7 +1145,7 @@ you can use 2 Actions to place these **manacles** on an incapacitated creature. 
 
 You and any creature you designate when you use the shackles can use two actions to remove them. Once every 30 days, the bound creature can make a Fortitude Saving Throw with Strength DC 40. On a success, the creature breaks free and destroys the shackles.
 
-## Circlet of Blasting
+### Circlet of Blasting
 
 **Aura:** Fire List; **Cost:** 1500 gp
 
@@ -1161,7 +1153,7 @@ You and any creature you designate when you use the shackles can use two actions
 
 while wearing this **circlet**, you can use two actions, bringing two fingers to your forehead, to cast the Scorching Ray spell through it. The circlet cannot be used in this way again until the next dawn.
 
-## Belt of Giant Strength
+### Belt of Giant Strength
 
 **Rarity:** Very Rare; **Cost:** 45000 gp
 
@@ -1179,7 +1171,7 @@ There are four variants of this belt, each corresponding to a kind of true giant
 | **Cloud** | 8 | Legendary |
 | **Storm** | 9 | Legendary |
 
-## Belt of Dwarvenkind
+### Belt of Dwarvenkind
 
 **Rarity:** Rare; **Cost:** 86000 gp
 
@@ -1195,13 +1187,13 @@ If you aren' \*\*t a dwarf, you gain the following additional benefits while wea
 
 - you have +2 to Saving Throws against poison and have resistance to poison damage. You have darkvision out to a range of 18 meters. You can speak, read, and write Dwarvish.
 
-## Sovereign Glue
+### Sovereign Glue
 
 **Rarity:** Uncommon; **Cost:** 400 gp
 
 this milky-white, viscous **substance** can form a permanent adhesive bond between any two objects. It must be stored in a jar or flask that has been coated inside with oil of slipperiness. When found, it contains 1d6 + 1 ounces. One ounce of the glue can cover a 1-foot square surface. The glue takes 1 minute to set. Once it has done so, the bond it creates can be broken only by the universal solvent or oil of etherealness, or with a wish spell.
 
-## Necklace of Prayer Beads
+### Necklace of Prayer Beads
 
 **Aura:** Animals and Plants List; **Cost:** 3000 gp
 
@@ -1220,7 +1212,7 @@ There are six types of magic beads. The Narrator decides the type of each bead o
 | 17 | Wind Walking | Wind walk |
 | 18 | Summons | Blade barrier |
 
-## Necklace of Adaptation
+### Necklace of Adaptation
 
 **Aura:** Air List; **Cost:** 1500 gp
 
@@ -1228,13 +1220,13 @@ There are six types of magic beads. The Narrator decides the type of each bead o
 
 while wearing this **necklace**, you can breathe normally in any environment that has air, and you have +1d6 to Saving Throws made against harmful gases and vapors.
 
-## Necklace of Fresh Air
+### Necklace of Fresh Air
 
 **Rarity:** Uncommon; **Cost:** 2500 gp
 
 this **necklace** is a chain with a platinum medallion. The magic of the necklace surrounds the wearer with a bubble of clean air, making them immune to the effects of vapors and gases. The bubble allows survival in an airless environment for a week.
 
-## Necklace of Fireballs
+### Necklace of Fireballs
 
 **Aura:** Animals and Plants List; **Cost:** 500 gp * Fireball
 
@@ -1242,7 +1234,7 @@ this **necklace** is a chain with a platinum medallion. The magic of the necklac
 
 from this **necklace** hang 1d6 + 3 beads. You can use two actions to detach a bead and throw it up to 18 meters away. When it reaches the end of its trajectory, the bead detonates as a fireball spell (DC 18).
 
-## Necklace of Strangulation
+### Necklace of Strangulation
 
 **Aura:** Animals and Plants List; **Cost:** 3000 gp
 
@@ -1250,7 +1242,7 @@ from this **necklace** hang 1d6 + 3 beads. You can use two actions to detach a b
 
 this **necklace** appears to be a valuable piece of jewelry. As soon as it is worn, it tightens lightning-fast around the neck, inflicting 6 damage per round. It cannot be removed in any way except with a Wish or Remove Curse, remaining tight around its victim' \*\*s neck even after death. The necklace will only loosen when the victim has become a skeleton, ready to be collected by an unsuspecting treasure hunter.
 
-## Brave
+### Brave
 
 **Aura:** Enchantment weak; **Cost:** 3000 gp
 
@@ -1258,7 +1250,7 @@ this **necklace** appears to be a valuable piece of jewelry. As soon as it is wo
 
 This special ability can only be added to a melee **weapon**. A Brave weapon fortifies the courage and morale of its wielder in battle. The wielder gains a bonus to Saving Throws against Fear equal to the weapon' \*\*s bonus.
 
-## Rope of Climbing
+### Rope of Climbing
 
 **Rarity:** Uncommon; **Cost:** 2000 gp
 
@@ -1266,7 +1258,7 @@ this 18-meter-long silk **rope** weighs 1.5 pounds, encumbrance 1, and can hold 
 
 The rope has Defense 20, Hardness 3, and 20 Hit Points. It regains 1 hit point every 5 minutes as long as it has at least 1 hit point. If the rope drops to 0 Hit Points, it is destroyed.
 
-## Rope of Entanglement
+### Rope of Entanglement
 
 **Rarity:** Rare; **Cost:** 4000 gp
 
@@ -1274,19 +1266,19 @@ this **rope** is 9 meters long and weighs 1.5 pounds, encumbrance 1. If you hold
 
 The rope has Defense 20 and 20 Hit Points. It regains 1 hit point every 5 minutes as long as it has at least 1 hit point. If the rope drops to 0 Hit Points, it is destroyed.
 
-## Strangling Rope
+### Strangling Rope
 
 **Rarity:** Rare
 
 this magic **rope**, though normal in appearance, can animate and attack those who try to use it, tightening around the neck and trying to strangle its victim. The strangling rope is long enough to strangle up to 1d4 creatures within a 3 m radius, inflicting 2d6 wounds per round to each. A Reflex Saving Throw DC 19 must be passed to avoid being caught. The rope has Defense 22 and 25 Hit Points, but only those not being strangled can attack it. Victims cannot free themselves in any way, nor cast spells.
 
-## Horn of Valhalla
+### Horn of Valhalla
 
 **Rarity:** Rare; **Cost:** 6000 gp
 
 you can use two Actions to blow this **horn**. In response, warrior spirits from Asgard appear within 18 meters of you. These spirits use the statistics of berserkers. They return to Asgard after 1 hour or when they drop to 0 Hit Points. Once used, the horn can' \*\*t be used again before 7 days have passed.
 
-## Horn of Blasting
+### Horn of Blasting
 
 **Rarity:** Rare; **Cost:** 750 gp
 
@@ -1294,7 +1286,7 @@ you can use two actions to speak the command word of the **horn** and then blow 
 
 Each use of the horn' \*\*s magic has a 20\% chance of causing the horn to explode. The explosion deals 10d6 fire damage to the blower and destroys the horn.
 
-## Corrosive
+### Corrosive
 
 **Aura:** Earth List moderate; **Cost:** 3000 gp
 
@@ -1302,7 +1294,7 @@ Each use of the horn' \*\*s magic has a 20\% chance of causing the horn to explo
 
 A Corrosive **weapon** is coated with a layer of acid that inflicts an additional 1d6 acid damage when it hits a target. The acid doesn' \*\*t harm the wielder.
 
-## Cube of Force
+### Cube of Force
 
 **Rarity:** Rare; **Cost:** 16000 gp
 
@@ -1337,13 +1329,13 @@ Below are the properties of each activatable face and its related charge cost.
 
 Each activation lasts one minute.
 
-## Cube of Cold Protection
+### Cube of Cold Protection
 
 **Rarity:** Rare; **Cost:** 2500 gp
 
 this cubic **pendant** is activated and deactivated by pressing one face (Immediate Action). When activated, it emanates a cubic protective field with a 3 m edge (similar to that of a force cube but with a different effect). The temperature inside the protective field is maintained at 21 °C. The field absorbs all cold attacks, completely negating them. If it negates more than 50 cold damage in one round (either from a single attack or multiple attacks), however, the magic field collapses and cannot be reactivated for an hour. If the field negates more than 100 cold damage in one round, the cube is destroyed.
 
-## Dancing
+### Dancing
 
 **Aura:** Transmutation strong; **Cost:** 25000 gp
 
@@ -1355,7 +1347,7 @@ It always remains next to the person who released it, even if they move by physi
 
 This ability can only be added to melee weapons.
 
-## Of Pain
+### Of Pain
 
 **Aura:** Invocation moderate; **Cost:** 3000 gp
 
@@ -1363,7 +1355,7 @@ This ability can only be added to melee weapons.
 
 This ability can only be added to melee **weapons**. When a weapon of pain hits an opponent, it produces a flash of Void that echoes between the wielder and the target. The energy inflicts 2d6 additional damage to the opponent and 1d6 damage to the wielder.
 
-## Negating
+### Negating
 
 **Aura:** Abjuration strong; **Cost:** 25000 gp
 
@@ -1371,7 +1363,7 @@ This ability can only be added to melee **weapons**. When a weapon of pain hits 
 
 When the wearer of the **armor** is the target of a Critical Hit or damage Explosion made with a melee weapon, they can automatically negate this Critical and make it a normal attack. This ability can only be applied to heavy armor. The ability can be used a number of times per day equal to the armor/shield' \*\*s magic bonus.
 
-## Determination
+### Determination
 
 **Aura:** Healing List moderate; **Cost:** 15000 gp
 
@@ -1379,7 +1371,7 @@ When the wearer of the **armor** is the target of a Critical Hit or damage Explo
 
 A **shield** or **armor** grants the ability to fight in seemingly impossible circumstances. Once per day, when the wearer reaches 0 or fewer Hit Points, the item automatically activates the Cure wounds 2 spell.
 
-## Defensive
+### Defensive
 
 **Aura:** Abjuration moderate; **Cost:** 3000 gp
 
@@ -1387,7 +1379,7 @@ A **shield** or **armor** grants the ability to fight in seemingly impossible ci
 
 A Defensive **weapon** allows its wielder to transfer part or all of the weapon' \*\*s bonus to their Defense as a bonus that stacks with any other bonuses. As an Immediate Action at the beginning of their round, the wielder can choose to transfer part or all of the weapon' \*\*s attack bonus as a bonus to Defense and Saving Throws. The bonus scores remain valid until the beginning of the next round.
 
-## Spell Defense
+### Spell Defense
 
 **Aura:** Abjuration strong; **Cost:** 5000 gp
 
@@ -1395,7 +1387,7 @@ A Defensive **weapon** allows its wielder to transfer part or all of the weapon'
 
 You have +1d6 to Saving Throws against spells and other magical effects.
 
-## Distance
+### Distance
 
 **Aura:** Divination moderate; **Cost:** 3000 gp
 
@@ -1403,7 +1395,7 @@ You have +1d6 to Saving Throws against spells and other magical effects.
 
 This special ability can only be added to **projectiles**. A Distance projectile ignores the attack penalty up to triple the range. The cost is for 20 projectiles.
 
-## Giant Destroyer
+### Giant Destroyer
 
 **Aura:** Invocation strong; **Cost:** 16000 gp
 
@@ -1419,7 +1411,7 @@ You can spend 1 charge and make a ranged weapon attack by throwing it as if it h
 
 The hammer has 5 charges and regains 1 expended charge each day at dawn.
 
-## Destruction
+### Destruction
 
 **Aura:** Evocation strong; **Cost:** 6000 gp
 
@@ -1427,7 +1419,7 @@ The hammer has 5 charges and regains 1 expended charge each day at dawn.
 
 A **weapon** of Destruction is the bane of all Undead. Any Undead creature hit in combat must succeed on a Will Saving Throw with DC 14 or be destroyed or take 2d8 additional Light damage. A weapon of Destruction must be a bludgeoning melee weapon.
 
-## Elegant
+### Elegant
 
 **Aura:** Illusion moderate; **Rarity:** Common; **Cost:** 3000 gp
 
@@ -1435,25 +1427,25 @@ A **weapon** of Destruction is the bane of all Undead. Any Undead creature hit i
 
 You can use two actions to speak the command word to make the **armor** assume the appearance of a normal set of clothing or some other kind of armor. You decide what it looks like, including color, style, and accessories, but the armor / shield maintains its normal Encumbrance and weight. The illusory appearance lasts until you use this property again or remove the armor.
 
-## Helm of Underwater Action
+### Helm of Underwater Action
 
 **Rarity:** Rare; **Cost:** 4000 gp
 
 this **helm**, usually made of fish skin, grants the ability to breathe underwater, Swimming movement 18 meters, echolocation 18 meters. The power can be used for 6 hours per day and recharges at dawn.
 
-## Helm of Teleportation
+### Helm of Teleportation
 
 **Rarity:** Rare; **Cost:** 64000 gp
 
 while wearing this **helm**, you can use two actions and spend 1 charge to cast the teleport spell through it. The helm has 3 charges and regains 1 each morning at dawn.
 
-## Helm of Comprehending Languages
+### Helm of Comprehending Languages
 
 **Rarity:** Common; **Cost:** 600 gp
 
 while wearing this **helm**, you can use two actions to cast comprehend languages at will through it.
 
-## Helm of Brilliance
+### Helm of Brilliance
 
 **Rarity:** Legendary; **Cost:** 75000 gp
 
@@ -1467,13 +1459,13 @@ As long as the helm has at least one fire opal, you can use two actions and spea
 
 If you' \*\*re wearing the helm and take fire damage as a result of a Critical Failure on a Saving Throw against a spell, the helm emits a beam of light from its remaining gems. Each creature within 18 meters of the helm, except you, must succeed on a Reflex Saving Throw with DC 21 or be struck by the beam, taking Light damage equal to the number of gems in the helm x 5. Then the gems and the helm are destroyed.
 
-## Helm of Telepathy
+### Helm of Telepathy
 
 **Rarity:** Rare; **Cost:** 12000 gp
 
 while wearing this **helm**, you can use two actions to cast detect thoughts (Saving Throw DC 13) through it. As long as you maintain concentration on the spell, you can use two actions to send a telepathic message to a creature you are focused on. It can reply (using two actions to do so) while your focus on it continues. While focusing on a creature with detect thoughts, you can use two actions to cast the suggestion spell (Saving Throw DC 13) through the helm on that creature. Once used, the suggestion property can' \*\*t be used again until the next dawn.
 
-## Light Energy
+### Light Energy
 
 **Aura:** Transmutation strong; **Cost:** 45000 gp
 
@@ -1487,7 +1479,7 @@ The weapon has a +2 bonus to Attack Rolls and damage rolls and deals Light damag
 
 The sword' \*\*s luminous blade emits bright light in a 3-meter radius and dim light for 6 meters. The light is sunlight. While the blade persists, you can use 1 Action to expand or reduce the radius of bright and dim light by 1 meter each, for 3 rounds.
 
-## Efficient Quiver
+### Efficient Quiver
 
 **Rarity:** Rare; **Cost:** 2500 gp
 
@@ -1495,7 +1487,7 @@ each of the **quiver**' \*\*s three compartments connects to an extradimensional
 
 The shortest compartment can hold up to 60 arrows, bolts, or similar objects. The midsize compartment holds up to 18 javelins or similar objects. The longest compartment holds up to 6 long objects, such as bows, quarterstaffs, or spears. You can draw any item the quiver contains as if you were drawing it from a regular quiver or scabbard.
 
-## Iron Bands of Binding
+### Iron Bands of Binding
 
 **Rarity:** Rare; **Cost:** 5000 gp
 
@@ -1503,7 +1495,7 @@ this rusty iron **sphere** measures 7.5 centimeters in diameter and weighs 500 g
 
 A creature, including the restrained one, can use two actions to make a Fortitude Saving Throw with Strength DC 25 to break the iron bands. If it succeeds, the item is destroyed, and the restrained creature is freed. If the check fails, any further attempts made by that creature automatically fail until 24 hours have elapsed. Once the bands are used, they can' \*\*t be used again until the next dawn.
 
-## Comfortable
+### Comfortable
 
 **Aura:** Transmutation strong; **Cost:** 6000 gp
 
@@ -1511,7 +1503,7 @@ A creature, including the restrained one, can use two actions to make a Fortitud
 
 **Armor** with the Comfortable ability counts as light armor for wearing penalties and encumbrance. The character can move almost without difficulty with this armor.
 
-## Wounding
+### Wounding
 
 **Aura:** Necromancy moderate; **Cost:** 6000 gp
 
@@ -1522,31 +1514,31 @@ Bleeding creatures take the Bleeding damage at the beginning of their round.
 
 Creatures immune to Critical Hits are immune to the Bleeding damage inflicted by this weapon.
 
-## Phylactery against Undead
+### Phylactery against Undead
 
 **Rarity:** Common; **Cost:** 1000 gp
 
 this sacred **object** allows the use of the Turn Undead Feat with a +2 bonus to the sum of Traits in common with the Patron.
 
-## Phylactery of Youth
+### Phylactery of Youth
 
 **Rarity:** Legendary; **Cost:** 10000 gp
 
 the **parchment** strip of this phylactery is usually enclosed in a small metal tube worn around the neck. When a character wears it, their natural aging rate decreases and they age 1 month in a year, while any magical aging is reduced by half.
 
-## Love Potion
+### Love Potion
 
 **Rarity:** Uncommon; **Cost:** 120 gp
 
 you will be Charmed for 1 hour by the first creature you see within 10 minutes after drinking this **potion**. If the creature is of a species or gender you would normally be attracted to, you consider it your true love while you are Charmed.
 
-## Treasure Finding Potion
+### Treasure Finding Potion
 
 **Rarity:** Rare; **Cost:** 500 gp
 
 one who drinks this **potion** can sense within 72 meters treasures containing precious metals or gems, provided they have a value of at least 50 gold coins. The direction of the treasure can be perceived, but not its exact distance. No non-magical barrier can prevent the perception of treasures, except for a lead sheet.
 
-## Shocking
+### Shocking
 
 **Aura:** Air List; **Cost:** 3000 gp
 
@@ -1554,7 +1546,7 @@ one who drinks this **potion** can sense within 72 meters treasures containing p
 
 On command, a Shocking **weapon** is wreathed in crackling electricity that inflicts 1d6 additional electricity damage for each successful hit. This electricity doesn' \*\*t harm the wielder. The effect remains active as long as the weapon is drawn; the weapon is immune to electricity damage.
 
-## Ethereal Form
+### Ethereal Form
 
 **Aura:** Transmutation strong; **Cost:** 24500 gp
 
@@ -1562,7 +1554,7 @@ On command, a Shocking **weapon** is wreathed in crackling electricity that infl
 
 On command, this property allows the wearer of the **armor** to become Ethereal (as per the Ethereal Form spell) once per day. The character can remain Ethereal for as long as desired but, once returned to normal, cannot become Ethereal again that day.
 
-## Instant Fortress
+### Instant Fortress
 
 **Rarity:** Very Rare; **Cost:** 75000 gp
 
@@ -1576,7 +1568,7 @@ The tower is made of adamantine, and its magic prevents it from being tipped ove
 
 Only a wish spell can repair the fortress. Each casting of wish causes the roof, door, or one wall to regain 50 Hit Points.
 
-## Lucky
+### Weapon Lucky
 
 **Aura:** Invocation very strong; **Cost:** 30000 gp
 
@@ -1588,13 +1580,13 @@ While you have the **weapon** on your person, you also receive a +1 bonus to Sav
 
 - *Wish*. While holding it, you can use two actions to expend 1 charge and cast the wish spell from it. This property can' \*\*t be used again until the next dawn. The sword has 1 charge and loses this property if it runs out of charges.
 
-## Locator Arrow
+### Locator Arrow
 
 **Rarity:** Uncommon; **Cost:** 400 gp
 
 this **arrow** can be used up to 8 times per day. It is thrown into the air, and when it lands it points to a desired direction or location. Possible indications include the nearest exit or entrance, stairs, passages, caves, and similar areas.
 
-## Frost
+### Frost
 
 **Aura:** Water List moderate; **Cost:** 3000 gp
 
@@ -1602,7 +1594,7 @@ this **arrow** can be used up to 8 times per day. It is thrown into the air, and
 
 On command, a Frost **weapon** is wreathed in terrible cold that inflicts 1d6 cold damage for each successful hit. This cold doesn' \*\*t harm the wielder. The effect remains active as long as the weapon is drawn. The weapon is immune to cold damage.
 
-## Gem of Brightness
+### Gem of Brightness
 
 **Aura:** Fire List; **Cost:** 5000 gp
 
@@ -1616,13 +1608,13 @@ this **prism** has 50 charges. While holding it, you can use two actions to spea
 
 When all of the gem' \*\*s charges are expended, the gem becomes a non-magical jewel worth 50 gp.
 
-## Gem of Seeing
+### Gem of Seeing
 
 **Rarity:** Very Rare; **Cost:** 32000 gp
 
 with two actions, you can speak the command word of the **gem** and spend 1 charge. For the next 10 minutes, when you look through the gem, you have truesight out to 36 meters. The gem has 3 charges and regains 1 expended charge each day at dawn.
 
-## Elemental Gem
+### Elemental Gem
 
 **Aura:** Elements List; **Cost:** 12000 gp
 
@@ -1639,11 +1631,11 @@ this **gem** contains a spark of elemental energy. When you use two actions to b
 | Emerald | Water elemental |
 | Blue sapphire | Air elemental |
 
-## Monster Attracting Jewel
+### Monster Attracting Jewel
 
 this magic **jewel** is cursed, the owner attracts wandering monsters with twice the probability. Monsters will also pursue them at twice the probability if they flee. The jewel cannot be abandoned and will immediately reappear on the owner' \*\*s person every time they try to get rid of it. Only Remove Curse will allow the owner to leave the jewel behind.
 
-## Glorious
+### Glorious
 
 **Aura:** Invocation moderate; **Cost:** 6000 gp
 
@@ -1653,35 +1645,35 @@ A Glorious **weapon** illuminates with a dazzling light equal to that of a Dayli
 
 When a Glorious weapon scores a Critical Hit, the target is Blinded until the beginning of the wielder' \*\*s next round (Fortitude DC 14 negates). Only a melee weapon can have the Glorious ability.
 
-## Gloves of Missile Snaring
+### Gloves of Missile Snaring
 
 **Rarity:** Uncommon; **Cost:** 3000 gp
 
 these **gloves** seem to almost merge with your skin when you wear them. When a ranged weapon attack hits you while you' \*\*re wearing them, you can use a Reaction to reduce the damage by 1d10 + Dexterity, provided you have a free hand. If you reduce the damage to 0 and the projectile is small enough to be held in one hand, you can catch it.
 
-## Gloves of Swimming and Climbing
+### Gloves of Swimming and Climbing
 
 **Rarity:** Uncommon; **Cost:** 2000 gp
 
 while wearing both of these **gloves**, climbing and swimming don' \*\*t cost you extra movement. In addition, you have a +1d6 bonus to Constitution and Wisdom checks made while climbing or swimming.
 
-## Gauntlets of Ogre Power
+### Gauntlets of Ogre Power
 
 **Rarity:** Rare; **Cost:** 9000 gp
 
 while wearing these **gauntlets**, your Strength is 4. The gauntlets have no effect if your Strength is already 4 or higher.
 
-## Gloves of Dexterity
+### Gloves of Dexterity
 
 **Cost:** 12000 gp
 
 rare, these **gloves** grant the wearer a minimum Dexterity of +2 and if they already have a score of +2, this increases by 1 (up to a maximum of +4). Additionally, the wearer gains +1d6 in the Sleight of Hand Skill.
 
-## Fumbling Gloves
+### Fumbling Gloves
 
 these **gloves** can be made of soft leather or heavy protective material suitable for use with armor. In the first case, they appear to be gloves of dexterity. In the second case, they appear to be gloves of orc power. At every test, the gloves seem to have the above functions until the wearer is under attack or in a life-or-death situation. At that moment, the curse activates. The character becomes clumsy, with a 50\% chance each round of dropping an object held in hand. The gloves reduce Dexterity by 2 points. Once the curse is active, the gloves can only be removed with a Remove Curse spell or a wish.
 
-## Guardian
+### Guardian
 
 **Aura:** Moderate abjuration; **Cost:** 3000 gp
 
@@ -1689,25 +1681,25 @@ these **gloves** can be made of soft leather or heavy protective material suitab
 
 This ability can only be added to **melee weapons**. A Guardian weapon allows its wielder to transfer, as an Immediate Action, part or all of the weapon' \*\*s bonus to the Defense of a creature within melee range. The transferred bonus lasts until the beginning of the next round.
 
-## Censer of Controlling Air Elementals
+### Censer of Controlling Air Elementals
 
 **Rarity:** Rare; **Cost:** 8000 gp
 
 while **incense** burns inside this censer, you can use two actions to speak the censer' \*\*s command word and summon an air elemental, as if you had cast the Summon Elemental spell. The censer can' \*\*t be used this way again until the next dawn. This censer is 15 centimeters wide and 30 centimeters high, resembling a chalice with a decorated cover. It weighs 0.5 kilograms, encumbrance L.
 
-## Incense of Obsession
+### Incense of Obsession
 
 **Rarity:** Rare
 
 rare, completely similar to **incense** of meditation, this incense also gives the user the impression of its effect, but they will be under Confusion for 24 hours if they fail a Will Saving Throw DC 23.
 
-## Incense of Meditation
+### Incense of Meditation
 
 **Rarity:** Rare; **Cost:** 5000 gp
 
 this block of sweet-scented **incense** is indistinguishable from normal incense until lit. When burning, its distinctive fragrance and clear smoke are recognizable with an Arcana check DC 15. After a spellcaster has spent 8 hours reviewing their Tome and meditating near a lit block, the Magic Point cost of spells will decrease by 1 point for the next 8 hours. Each block of incense burns for 8 hours, and the effect persists for another 8 hours. Usually 2d4 blocks of incense are found in the same case.
 
-## Invulnerability
+### Invulnerability
 
 **Aura:** Strong abjuration; **Cost:** 15000 gp
 
@@ -1715,7 +1707,7 @@ this block of sweet-scented **incense** is indistinguishable from normal incense
 
 This **armor** grants the wearer Damage Reduction 5/magic.
 
-## Untraceable
+### Untraceable
 
 **Aura:** Weak transmutation; **Cost:** 3750 gp
 
@@ -1723,7 +1715,7 @@ This **armor** grants the wearer Damage Reduction 5/magic.
 
 An Untraceable **armor** lightens the wearer' \*\*s steps and disguises their appearance. Survival checks to track the wearer suffer a -4 penalty, and the wearer gains a +4 bonus to Stealth checks. Only leather or hide armors can be Untraceable.
 
-## Thief of Nine Lives
+### Thief of Nine Lives
 
 **Aura:** Strong necromancy; **Cost:** 25000 gp
 
@@ -1733,7 +1725,7 @@ You gain a +2 bonus to Attack Rolls and damage made with this magic **weapon**. 
 
 The sword has 1d8 + 1 charges and loses 1 charge when a creature is killed. When the sword has no more charges, it loses this property.
 
-## Lantern of Revealing
+### Lantern of Revealing
 
 **Rarity:** Uncommon; **Cost:** 5000 gp
 
@@ -1741,7 +1733,7 @@ while lit, this **lantern** burns for 6 hours on 1 flask of oil, shedding bright
 
 You can use two actions to lower the hood, reducing the light to dim with a radius of 1 meter.
 
-## Flame Tongue
+### Flame Tongue
 
 **Aura:** Fire List; **Cost:** 3000 gp
 
@@ -1749,25 +1741,25 @@ You can use two actions to lower the hood, reducing the light to dim with a radi
 
 On command, a flaming **weapon** is wreathed in flames that deal 1d6 fire damage for each successful hit. This fire does not harm the wielder. The effect remains active until deactivated with another command. The weapon is immune to fire damage.
 
-## Cloak of the Charlatan
+### Cloak of the Charlatan
 
 **Rarity:** Rare; **Cost:** 8000 gp
 
 while wearing this **cloak** that smells faintly of sulfur, you can use it to cast the *dimension door* spell with two actions. This property of the cloak can' \*\*t be used again until dawn. When you disappear, you leave behind a cloud of smoke and reappear at your destination inside a similar cloud of smoke. This smoke slightly obscures the space you left and the space where you reappear and dissipates at the end of your next round. A light breeze or stronger wind disperses the smoke.
 
-## Cloak of Elvenkind
+### Cloak of Elvenkind
 
 **Rarity:** Uncommon; **Cost:** 5000 gp
 
 while you wear this **cloak** with its hood up, Awareness checks made to notice you have -1d6, and you have +1d6 on Stealth checks made to hide. Pulling the hood up or down requires two Actions.
 
-## Cloak of the Bat
+### Cloak of the Bat
 
 **Rarity:** Rare; **Cost:** 6000 gp
 
 in areas of dim light or darkness, you can grasp the edges of the **cloak** with both hands and use it to fly at a speed of 12 meters. If you ever fail to hold the edges of the cloak while flying in this way, you lose your flying speed. While wearing the cloak in an area of dim light or darkness, you can use two Actions to cast *polymorph* on yourself, transforming into a bat. While in bat form, you retain your Intelligence, Wisdom, and Charisma scores. The cloak can' \*\*t be used again in this way until the next dawn.
 
-## Cloak of Arachnida
+### Cloak of Arachnida
 
 **Rarity:** Very Rare; **Cost:** 8000 gp
 
@@ -1779,37 +1771,37 @@ while wearing this elegant **garment** of black silk woven with silver threads, 
 - You can' \*\*t be caught in webs of any sort and can move through webs as if they were difficult terrain.
 - You can use two actions to cast the *web* spell (Saving Throw DC 15). The web created by the spell fills twice its normal area. Once used, this property of the cloak can' \*\*t be used again until the next dawn.
 
-## Cloak of the Manta Ray
+### Cloak of the Manta Ray
 
 **Rarity:** Uncommon; **Cost:** 6000 gp
 
 while wearing this **cloak** with its hood up, you can breathe underwater, and you have a swimming speed of 18 meters. Pulling the hood up or down requires 2 Actions.
 
-## Cloak of Spell Resistance
+### Cloak of Spell Resistance
 
 **Rarity:** Uncommon; **Cost:** 3000 gp
 
 uncommon, while wearing this **cloak**, you have +1 to Saving Throws against spells.
 
-## Cloak of poisonousness
+### Cloak of poisonousness
 
 **Rarity:** Rare; **Cost:** 4000 gp
 
 this **cloak** is usually made of wool, though it could also be made of leather. The garment can be handled without danger, but as soon as it is worn it causes 5d6 poison damage. In subsequent rounds, a Fortitude Saving Throw DC 21 can be made to reduce the damage to 1d6. The cloak can be removed only with a *Remove Curse* or *Wish* spell.
 
-## Cloak of Displacement
+### Cloak of Displacement
 
 **Rarity:** Rare; **Cost:** 60000 gp
 
 while you wear this **cloak**, it projects an illusion that makes you appear to be standing in a place near your actual location, causing all creatures to have -1d6 on Attack Rolls against you. If you take damage, the property ceases to function until the start of your next round. This property is suppressed while you are incapacitated, restrained, or otherwise unable to move.
 
-## Cloak of Protection
+### Cloak of Protection
 
 **Rarity:** Very Rare; **Cost:** 3500 gp
 
 while wearing this **cloak**, you gain a bonus of +1 (uncommon, 3500 gp), +2 (rare, 6000 gp), +3 (very rare, 15000 gp) to Defense and Saving Throws.
 
-## Manual of Golems
+### Manual of Golems
 
 **Rarity:** Very Rare; **Cost:** 10000 gp
 
@@ -1828,25 +1820,25 @@ Once you finish creating the golem, the book is consumed by arcane flames. The g
 | 17 | Iron | 120 days | 100000 gp |
 | 18 | Stone | 90 days | 80000 gp |
 
-## Manual of Physical Exercise
+### Manual of Physical Exercise
 
 **Rarity:** Very Rare; **Cost:** 15000 gp
 
 this **tome** works exactly like the manual of bodily health, but grants the reader one point of Strength. The *cursed version* of this manual, while appearing absolutely identical to the original, causes the loss of one point of Strength at the end of the 4 weeks.
 
-## Manual of Bodily Health
+### Manual of Bodily Health
 
 **Rarity:** Very Rare; **Cost:** 15000 gp
 
 this **tome** contains instructions for improving body and health. Reading the book takes 24 hours over a minimum of 3 days. Its instructions must be followed for 4 weeks, after which the reader permanently gains one point of Constitution. Once read, the manual loses its magic, which returns after a century. The *cursed version* of this manual, while appearing absolutely identical to the original, causes the loss of one point of Constitution at the end of the 4 weeks.
 
-## Manual of Quickness of Action
+### Manual of Quickness of Action
 
 **Rarity:** Very Rare; **Cost:** 15000 gp
 
 this **tome** contains exercises for balance and coordination. It works like a manual of bodily health, but grants one point of Dexterity. The *cursed version* of this manual, while appearing absolutely identical to the original, causes the loss of one point of Dexterity at the end of the 4 weeks.
 
-## Mariner
+### Mariner
 
 **Aura:** Moderate Water List; **Cost:** 3000 gp
 
@@ -1854,7 +1846,7 @@ this **tome** contains exercises for balance and coordination. It works like a m
 
 This special ability can only be added to **melee weapons**. A Mariner weapon functions normally in aquatic environments. While holding the weapon, the wielder gains a bonus to Swimming checks equal to twice the weapon' \*\*s bonus.
 
-## Mace of Smiting
+### Mace of Smiting
 
 **Aura:** Strong evocation; **Cost:** 7000 gp
 
@@ -1864,7 +1856,7 @@ You gain an additional +3 to hit and damage when using this **weapon** to attack
 
 When you score a critical hit with this weapon, the target takes an additional critical, or 2 additional Critical Rolls if it is a construct. If, after taking this damage, a construct has 25 Hit Points or fewer remaining, it is destroyed.
 
-## Deck of Illusions
+### Deck of Illusions
 
 **Rarity:** Uncommon; **Cost:** 6500 gp
 
@@ -1900,6 +1892,9 @@ The illusion remains until the card is moved or the illusion is dispelled. When 
 | Ten of diamonds | Fire giant |
 | Nine of diamonds | Oni |
 | Eight of diamonds | Gnoll |
+
+| **Playing Card** | **Illusion** |
+| --- | --- |
 | Two of diamonds | Kobold |
 | Ace of clubs | Iron golem |
 | King of clubs | Bandit captain and three bandits |
@@ -1911,7 +1906,7 @@ The illusion remains until the card is moved or the illusion is dispelled. When 
 | Two of clubs | Kobold |
 | Joker (2) | You (the owner of the deck) |
 
-## Deck of Many Things
+### Deck of Many Things
 
 **Rarity:** Legendary; **Cost:** 100000 gp
 
@@ -2000,7 +1995,9 @@ Medium undead, neutral evil
 
 **ActionsReaping Scythe**. The Manifestation plunges its spectral scythe into a creature within 1 meter of it, dealing 7 (1d8 + 3) piercing damage plus 4 (1d8) Void damage. It cannot miss.
 
-* **Figurine of Wondrous Power** variable rarity, variable cost, a **figurine** of wondrous power is a statuette of a beast small enough to fit in a pocket. If you use two actions to speak a command word and throw the figurine on the ground within 18 meters of you, the figurine becomes a living creature. If the space where the creature would appear is occupied by another creature or object, or if there isn' \*\*t enough space for the creature, the figurine doesn' \*\*t transform.
+### Figurine of Wondrous Power
+
+variable rarity, variable cost, a **figurine** of wondrous power is a statuette of a beast small enough to fit in a pocket. If you use two actions to speak a command word and throw the figurine on the ground within 18 meters of you, the figurine becomes a living creature. If the space where the creature would appear is occupied by another creature or object, or if there isn' \*\*t enough space for the creature, the figurine doesn' \*\*t transform.
 
 The creature is friendly to you and your companions. It understands your languages and obeys your spoken commands. If you don' \*\*t issue any commands, the creature defends itself but takes no other actions. See the Bestiary for the creature' \*\*s other statistics.
 
@@ -2029,25 +2026,25 @@ The goat of traveling can become a Large goat with the same statistics as a Ridi
 
 *Golden Lions* (Rare, 800 gp). These golden statuettes of lions are always created in pairs. You can use one or both figurines simultaneously. Each can become a lion for up to 1 hour. Once used, the lion can' \*\*t be used again before 7 days have passed.
 
-## Medallion of Thoughts
+### Medallion of Thoughts
 
 **Rarity:** Uncommon; **Cost:** 3000 gp
 
 while wearing this **medallion**, you can use two actions and expend 1 charge to cast the detect thoughts spell (Saving Throw DC 15) from it. The medallion has 3 charges, and regains 1 expended charge each day at dawn.
 
-## Feather Fall Medallion
+### Feather Fall Medallion
 
 **Rarity:** Uncommon; **Cost:** 400 gp
 
 this **medallion** automatically activates the Feather Fall spell when the wearer falls from a height of 2 meters or more.
 
-## Mithral
+### Mithral
 
 **Rarity:** Uncommon; **Cost:** 1000 gp; **Rarity:** Rare
 
 Light, Medium or heavy **armor**, but not leather +1000 gp over the base price of the armor. Mithral is a light and flexible metal. A mithral chain shirt or breastplate can be worn under normal clothes. Reduces weight category by 1 for determining penalties to Basic and Magic skill checks.
 
-## Ammunition of Slaying
+### Ammunition of Slaying
 
 **Rarity:** Very Rare; **Cost:** 700 gp
 
@@ -2055,7 +2052,7 @@ if a creature belonging to the type, race, or group to which the slaying **arrow
 
 Once an arrow of slaying has been fired, it becomes a non-magical arrow.
 
-## Ghost Touch Ammunition
+### Ghost Touch Ammunition
 
 **Aura:** Moderate transmutation
 
@@ -2065,7 +2062,7 @@ This ability can only be conferred upon **ammunition**. Ammunition with this spe
 
 The price refers to 50 Ghost Touch Ammunition.
 
-## Endless Ammunition
+### Endless Ammunition
 
 **Aura:** Moderate conjuration; **Cost:** 6000 gp
 
@@ -2075,7 +2072,7 @@ Only **bows** and **crossbows** can be made into weapons with Endless Ammunition
 
 Unlike normal bow or crossbow ammunition, these arrows and bolts are always destroyed when fired.
 
-## Shapeshifter
+### Shapeshifter
 
 **Aura:** Moderate illusion; **Cost:** 2000 gp
 
@@ -2083,53 +2080,53 @@ Unlike normal bow or crossbow ammunition, these arrows and bolts are always dest
 
 A Shapeshifter **weapon** can be commanded to change its form and appear as another object of similar size. The weapon retains all its properties (including weight) even when disguised, but does not radiate magic. Only True Seeing or similar magic reveals the true nature of the transformed weapon. After a Shapeshifter weapon has been used to attack, this special ability is suppressed for 1 minute.
 
-## Eyes of Charming
+### Eyes of Charming
 
 **Rarity:** Uncommon; **Cost:** 3000 gp
 
 while wearing these crystal **lenses** in front of your eyes, you can expend 1 charge with two actions to cast the *Charm Person* spell (Saving Throw DC 15) on a humanoid within 9 meters of you, provided that you and the target can see each other. The lenses have 3 charges and regain 1 expended charge each day at dawn.
 
-## Eyes of the Eagle
+### Eyes of the Eagle
 
 **Rarity:** Uncommon; **Cost:** 4500 gp
 
 while wearing these crystal **lenses** in front of your eyes, you have +1d6 on Awareness checks based on sight. In conditions of clear visibility, you can make out details of even very distant creatures and objects as small as 50 centimeters.
 
-## Eyes of petrification
+### Eyes of petrification
 
 these two magical crystal **lenses** overlay the pupils of the eyes. When a creature puts on these lenses, it is immediately petrified without a Saving Throw. About a quarter of these items (25\% chance) instead allow the wearer to petrify with their gaze, but in this case victims are entitled to a Saving Throw DC 17. It is not possible to combine two types of magical lenses.
 
-## Eyes of Minute Seeing
+### Eyes of Minute Seeing
 
 **Rarity:** Uncommon; **Cost:** 2500 gp
 
 while wearing these crystal **lenses** in front of your eyes, you can see much better than normal up to a distance of 30 centimeters. You have +1d6 on Awareness checks based on sight when searching an area or studying an object at close range.
 
-## Goggles of Night
+### Goggles of Night
 
 **Rarity:** Uncommon; **Cost:** 3500 gp
 
 while wearing these dark **lenses**, you have darkvision with a range of 9 meters. If you already have darkvision, wearing these goggles increases its range by 18 meters.
 
-## Oil of Sharpness
+### Oil of Sharpness
 
 **Rarity:** Very Rare; **Cost:** 3200 gp
 
 this **oil** can coat one slashing or piercing weapon or up to 5 slashing or piercing ammunition. Applying the oil takes 1 minute. For 1 hour, the coated item is magical and has a +3 bonus to Attack Rolls and damage.
 
-## Oil of Etherealness
+### Oil of Etherealness
 
 **Rarity:** Rare; **Cost:** 2000 gp
 
 one dose of **oil** is sufficient to cover a Medium or smaller creature, and the equipment it wears and carries (an additional vial is needed for each size category above Medium). Applying the oil takes 10 minutes. Afterward, the creature gains the effect of the ethereal form spell for 1 hour.
 
-## Oil of Slipperiness
+### Oil of Slipperiness
 
 **Rarity:** Uncommon; **Cost:** 500 gp
 
 the **oil** can cover a Medium or smaller creature, along with all equipment it wears and carries (an additional vial is needed for each size category above Medium). Applying the oil takes 10 minutes. The creature then gains the benefit of the freedom of movement spell for 8 hours. Alternatively, with two actions you can pour the oil on the ground, duplicating the effect of the grease spell on that area for 8 hours.
 
-## Shadow
+### Weapon Shadow
 
 **Aura:** Weak illusion; **Cost:** 1875 gp
 
@@ -2137,7 +2134,7 @@ the **oil** can cover a Medium or smaller creature, along with all equipment it 
 
 This **armor** makes the wearer blurred whenever they attempt to hide, providing a +4 bonus to their Stealth checks for hiding. The armor check penalty applies normally.
 
-## Hosteling
+### Hosteling
 
 **Aura:** Moderate Animals and Plants List; **Cost:** 3750 gp
 
@@ -2149,7 +2146,7 @@ While stored, the animal sleeps and provides no benefit (such as a Familiar' \*\
 
 Since the stored animal sleeps rather than being in suspended animation (or even hibernation), it ages and becomes hungry at the normal rate while stored. A hosteling armor or shield automatically releases a stored animal 24 hours after it was stored inside.
 
-## Crystal Ball
+### Crystal Ball
 
 **Rarity:** Very Rare; **Cost:** 50000 gp
 
@@ -2161,19 +2158,19 @@ a typical crystal **ball** has a diameter of about 15 centimeters. While touchin
 
 *Crystal Ball of True Seeing*. This crystal ball is about 12 centimeters in diameter. While touching it, you can cast the scrying spell (Saving Throw DC 21) through it. While scrying with this crystal ball, you have truesight with a range of 36 meters centered on the spell' \*\*s sensor.
 
-## Hypnotic Crystal Ball
+### Hypnotic Crystal Ball
 
 **Rarity:** Rare
 
 this **cursed** object is indistinguishable from a normal crystal ball. However, anyone who attempts to use the device becomes charmed for 1d6 turns, and a telepathic suggestion is implanted in their mind if they fail a Will Saving Throw DC 27. The user of the device believes they have seen the desired creature or scene, but in reality they are under the influence of a powerful spellcaster, or even a power or being from another plane of existence. With each subsequent use, the user falls more and more under the controller' \*\*s influence, as a servant or as a tool. The user is always unaware of being subjugated.
 
-## Slippers of Spider Climbing
+### Slippers of Spider Climbing
 
 **Rarity:** Uncommon; **Cost:** 5000 gp
 
 while wearing these light **shoes**, you can move up, down, and across vertical surfaces and upside down along ceilings, leaving your hands free. You have a climbing speed equal to your walking speed. However, the slippers don' \*\*t allow you to move this way on difficult terrain, such as walls covered with ice, oil, rubble...
 
-## Vicious
+### Vicious
 
 **Aura:** Weak evocation; **Cost:** 3000 gp
 
@@ -2181,49 +2178,49 @@ while wearing these light **shoes**, you can move up, down, and across vertical 
 
 When you score a Critical Hit with this magic **weapon**, you inflict an additional Critical Hit.
 
-## Scroll against elementals
+### Scroll against elementals
 
 **Rarity:** Rare; **Cost:** 800 gp
 
 this **scroll** protects against all elementals for 20 rounds, granting +4 to Defense and Saving Throws against attacks or effects produced by elementals.
 
-## Scroll against lycanthropes
+### Scroll against lycanthropes
 
 **Rarity:** Uncommon; **Cost:** 700 gp
 
 this **scroll** protects against all lycanthropes for 20 rounds, granting +4 to Defense and Saving Throws against attacks or effects produced by lycanthropes.
 
-## Scroll against undead
+### Scroll against undead
 
 **Rarity:** Uncommon; **Cost:** 900 gp
 
 this **scroll** protects against all undead for 20 rounds, granting +4 to Defense and Saving Throws against attacks or effects produced by undead.
 
-## Spell Scroll
+### Spell Scroll
 
 this **scroll** contains the words of a single spell, written in a mystical code. See Creating Scrolls, p. .
 
 Casting the spell by reading it from a scroll requires the normal casting time of the spell. Once the spell has been cast, the words on the scroll vanish, and the scroll turns to dust. If the casting is interrupted, the scroll doesn' \*\*t dissolve.
 
-## Protection Scroll against Magic
+### Protection Scroll against Magic
 
 **Rarity:** Rare; **Cost:** 1500 gp
 
 the **scroll** casts an Anti-Magic Field spell.
 
-## Pearl of Power
+### Pearl of Power
 
 **Rarity:** Uncommon; **Cost:** 6000 gp
 
 while the **pearl** is on your person, you can use two actions to recover 1d4 Magic Points. Once used, the pearl cannot be used again until the next dawn. There are more powerful variants that allow more points to be recovered.
 
-## Pearl of Wisdom
+### Pearl of Wisdom
 
 **Rarity:** Rare; **Cost:** 20000 gp
 
 this magic **pearl** grants an extra point of Wisdom to whoever keeps it with them for 4 weeks. After this time, the pearl must always be carried to avoid losing its benefits. There is a 5\% chance that a pearl is cursed and has the opposite effect. In this case, after 4 weeks, the negative effect is permanent and can only be canceled by wish.
 
-## Merciful
+### Merciful
 
 **Aura:** Weak evocation; **Cost:** 3000 gp
 
@@ -2233,7 +2230,7 @@ All damage inflicted by the **weapon** is temporary.
 
 On command, as an Immediate Action, the weapon suppresses this ability until ordered to reactivate it.
 
-## Ioun Stone
+### Ioun Stone
 
 **Rarity:** Very Rare; **Cost:** 3000 gp
 
@@ -2262,29 +2259,29 @@ A stone has Defense 24, 10 Hit Points, and resistance to all damage. While it or
 
 *Sustenance* (rare, 3500 gp). While this stone orbits your head, you don' \*\*t need to eat or drink.
 
-## Stone of Earth Elemental Control
+### Stone of Earth Elemental Control
 
 **Rarity:** Rare; **Cost:** 8000 gp
 
 if the **stone** touches earth, you can use two actions to speak the command word and summon an earth elemental, as if you had cast the conjure elemental spell. The stone can' \*\*t be used this way again until the next dawn. The stone weighs 2.5 kilograms, encumbrance 3.
 
-## Stone of Weight
+### Stone of Weight
 
 this object looks like a smooth, shiny black **stone**. When the bearer is involved in combat or flight, they suddenly suffer the effects of the *slow* spell. Once taken, the stone cannot be thrown away normally, as it magically reappears on the possessor after a short time. To permanently get rid of the stone, the Remove Curse spell is required.
 
-## Stone of Good Luck
+### Stone of Good Luck
 
 **Rarity:** Uncommon; **Cost:** 4500 gp
 
 while this **stone** is on your person, you gain a +1 bonus to ability checks and Saving Throws.
 
-## Talking Stones
+### Talking Stones
 
 **Rarity:** Rare; **Cost:** 4000 gp
 
 these two **stones**, always sold as a pair, allow communication at a distance between their users. There is no limit to distance or Plane. The stones can be used for 10 minutes per day, then must be exposed to sunlight for at least 3 hours. Encumbrance L.
 
-## Pipes of the Sewers
+### Pipes of the Sewers
 
 **Rarity:** Uncommon; **Cost:** 2000 gp
 
@@ -2294,13 +2291,13 @@ Whenever a swarm of rats that is not under another creature' \*\*s control comes
 
 If a friendly swarm starts its turn unable to hear the pipes' \*\* music, your control over that swarm ends, and the swarm behaves as it normally would and can' \*\*t be charmed by the pipes' \*\* music for the next 24 hours.
 
-## Pipes of Haunting
+### Pipes of Haunting
 
 **Rarity:** Uncommon; **Cost:** 6000 gp
 
 you must be proficient with wind instruments to use these **pipes**. You can use two actions to play them and spend 1 charge to create an eerie, spellbinding sound. Each creature within 9 meters of you that hears you play must succeed on a Will Saving Throw with DC 21 or be frightened of you for 1 minute. If you wish, all creatures in the area that are not hostile toward you automatically succeed on their Saving Throw. A creature that fails its Saving Throw can repeat it at the end of its turn, ending the effect on itself on a success. A creature that succeeds on its Saving Throw is immune to the effect of these pipes for 24 hours. The pipes have 3 charges and regain 1 charge daily at dawn.
 
-## Pigments of Wonder
+### Pigments of Wonder
 
 **Rarity:** Very Rare; **Cost:** 400 gp
 
@@ -2314,7 +2311,7 @@ Nothing created by the pigments can have a value greater than 25 gp. If you pain
 
 If you paint a form of energy such as fire or lightning, the energy appears but dissipates as soon as you complete the painting, without causing damage to anything.
 
-## Quaal' \*\*s Feather Token
+### Quaal' \*\*s Feather Token
 
 **Rarity:** variable; **Cost:** 50 gp
 
@@ -2332,7 +2329,7 @@ this tiny object resembles a **feather**. Different types of feather tokens exis
 
 *Fan*. If you are on a boat or ship, you can use two actions to toss the token up to 3 meters in the air. The token disappears, and a giant fan appears in its place. The fan floats and creates a wind strong enough to fill the sails of the vessel, increasing its speed by 7.5 kilometers per hour for 8 hours. You can dismiss the fan as two actions. 250 gp
 
-## Dust of Dryness
+### Dust of Dryness
 
 **Rarity:** Rare; **Cost:** 120 gp
 
@@ -2342,25 +2339,25 @@ Anyone can use two actions to smash the pellet against a hard surface, causing t
 
 An elemental composed mostly of water that is exposed to a pinch of this dust must make a Fortitude Saving Throw with DC 15, taking 10d6 damage from Void on a failed save, or half as much damage on a successful one.
 
-## Dust of Disappearance
+### Dust of Disappearance
 
 **Rarity:** Rare; **Cost:** 700 gp
 
 found in small pouches, this **powder** looks like very fine sand. A pouch contains enough for one use. When you use two actions to throw the dust into the air, you and each creature and object within 3 meters of you become invisible for 2d4 minutes. The duration is the same for all subjects, and the dust is consumed when its magic takes effect. If a creature affected by the dust attacks or casts a spell, the invisibility ends for that creature only.
 
-## Dust of Sneezing and Choking
+### Dust of Sneezing and Choking
 
 **Rarity:** Uncommon; **Cost:** 480 gp
 
 found in small containers, this **powder** looks like fine sand. It appears similar to dust of disappearance, and the identify spell reveals it as such. There' \*\*s enough for one use. When you use two actions to throw a handful of the dust into the air, you and all creatures that need to breathe and are within 9 meters of you must succeed on a Fortitude Saving Throw with DC 17 or stop breathing, and begin to sneeze uncontrollably. A creature affected in this way is incapacitated and suffocating. As long as it is conscious, the creature can repeat the Saving Throw at the end of each of its turns, ending the effect on itself on a success. The lesser restoration spell can also end the effect on a creature.
 
-## Dust of Appearance
+### Dust of Appearance
 
 **Rarity:** Uncommon; **Cost:** 500 gp
 
 this fine powder resembles a very light metallic **dust**. A handful of this substance sprinkled in the air coats all objects within a 3-meter radius, making everything visible. If sprinkled through a blowgun, the dust fills a 6-meter long cone that is 1 meter wide at the far end. The dust negates the effects of blur, displacement, invisibility, elven cloak, and the special abilities of creatures like blink dogs and displacer beasts; the effect lasts for 2d10 turns. The dust of appearance is usually stored in small silk bags or in hollow tubes made of bone; typically 5d10 doses of dust are found.
 
-## Cubic Gate
+### Cubic Gate
 
 **Rarity:** Legendary; **Cost:** 40000 gp
 
@@ -2368,109 +2365,109 @@ this **cube** of 7.5 centimeters on a side radiates palpable magical energy. The
 
 You can use two actions to press one face of the cube to cast the gate spell with it, opening a portal to the plane linked to that face. Alternatively, if you use two actions to press one face twice, you can plane shift (DC 17 Saving Throw) with the cube and transport its targets to the plane linked to that face. The cube has 3 charges. Each use of the cube expends 1 charge. The cube regains 1 expended charge daily at dawn.
 
-## Potion of Delusion
+### Potion of Delusion
 
 **Rarity:** Rare; **Cost:** 500 gp
 
 this **potion** has a most appropriate name, as it convinces the drinker that they have ingested a potion of a different type. For example, a fake "potion of clairaudience" might make the drinker hear sounds that don' \*\*t actually exist. If multiple people taste this potion, there is a 90\% chance they will agree it' \*\*s the same type.
 
-## Potion of Invulnerability
+### Potion of Invulnerability
 
 **Rarity:** Rare; **Cost:** 800 gp
 
 a **potion** of invulnerability grants the drinker a +2 bonus to Saving Throws and a 2-point improvement to Defense for 10 minutes.
 
-## Potion of Animal Clairaudience
+### Potion of Animal Clairaudience
 
 **Rarity:** Uncommon; **Cost:** 500 gp
 
 uncommon, this **potion** grants the drinker the ability to perceive sounds through the ears of an animal within a range of 18 meters. A lead barrier blocks this effect.
 
-## Potion of Animal Clairvoyance
+### Potion of Animal Clairvoyance
 
 **Rarity:** Uncommon; **Cost:** 500 gp
 
 uncommon, this **potion** grants the drinker the ability to see through the eyes of an animal within a range of 18 meters. A lead barrier blocks this effect.
 
-## Potion of Levitation
+### Potion of Levitation
 
 **Rarity:** Uncommon; **Cost:** 200 gp
 
 this **potion** has the same effect as the levitation spell.
 
-## Potion of Longevity
+### Potion of Longevity
 
 **Rarity:** Legendary; **Cost:** 15000 gp
 
 this **potion** makes you younger by 1d12 years. The youth regained not only reverses natural aging, but also aging caused by magical effects or creatures. There is a danger in using this potion, as each time you drink a potion of longevity, there is a cumulative 1\% chance that all benefits previously gained from potions of this type are reversed. It' \*\*s not possible to consume a partial dose of this potion.
 
-## Potion of Polymorph
+### Potion of Polymorph
 
 **Rarity:** Rare; **Cost:** 2500 gp
 
 this **potion** grants a power similar to the polymorph spell.
 
-## Potion of Animal Friendship
+### Potion of Animal Friendship
 
 **Rarity:** Uncommon; **Cost:** 200 gp
 
 when you drink this **potion**, for 1 hour you can cast the Animal Friendship spell at will (Saving Throw DC 15).
 
-## Potion of Climbing
+### Potion of Climbing
 
 **Rarity:** Common; **Cost:** 250 gp
 
 when you drink this **potion**, for 1 hour you gain a climbing speed equal to your walking speed. During this period, you have +1d6 on Strength checks you make to climb.
 
-## Potion of Animal Control
+### Potion of Animal Control
 
 **Rarity:** Rare; **Cost:** 1500 gp
 
 anyone who drinks this **potion** is as if they had cast Dominate Beast
 
-## Potion of Dragon Control
+### Potion of Dragon Control
 
 **Rarity:** Legendary; **Cost:** 5000 gp
 
 this **potion** confers a power equivalent to the dominate monster spell on a single type of dragon. It is possible to control a dragon within 18 meters for 5d4 rounds.
 
-## Potion of Undead Control
+### Potion of Undead Control
 
 **Rarity:** Rare; **Cost:** 2500 gp
 
 although undead are normally immune to this type of effect, this **potion** allows the drinker to influence up to 4 undead with CR 3 or less (intelligent or not) as if using the charm spell. The effect lasts for 5d4 rounds.
 
-## Potion of Person Control
+### Potion of Person Control
 
 **Rarity:** Uncommon; **Cost:** 500 gp
 
 once ingested, this **potion** grants the drinker a power similar to the charm spell.
 
-## Potion of Plant Control
+### Potion of Plant Control
 
 **Rarity:** Rare; **Cost:** 1500 gp
 
 whoever drinks this **potion** is able to control all plants and plant creatures (including fungi) in a 6x6 m square area within a distance of 27 meters. The effect lasts for 5d4 rounds. Plants obey according to their abilities (for example, vines can twist and thicken, causing slowness or blocking sight). You can give orders to sentient plant creatures, but they are entitled to a Will Saving Throw DC 19. As with other types of charm, a controlled creature cannot be ordered to harm itself.
 
-## Potion of Growth
+### Potion of Growth
 
 **Rarity:** Rare; **Cost:** 300 gp
 
 when you drink this **potion**, for 1d4 hours you gain the enlarge effect of the enlarge/reduce spell (no concentration required).
 
-## Potion of Heroism
+### Potion of Heroism
 
 **Rarity:** Rare; **Cost:** 200 gp
 
 when you drink this **potion**, you gain 10 temporary Hit Points that last for 1 hour. For the same duration, you are under the effect of the bless spell (no concentration required).
 
-## Potion of Gaseous Form
+### Potion of Gaseous Form
 
 **Rarity:** Rare; **Cost:** 1500 gp
 
 when you drink this **potion**, for 1 hour or until you end the effect with two actions, you gain the effect of the gaseous form spell (no concentration required).
 
-## Potion of Giant Strength
+### Potion of Giant Strength
 
 **Rarity:** Very Rare; **Cost:** 500 gp
 
@@ -2482,7 +2479,7 @@ when you drink this **potion**, for 1 hour your Strength score changes. The type
 - cloud, Strength 8 5000 gp
 - storm, Strength 9 10000 gp
 
-## Potion of Healing
+### Potion of Healing
 
 **Rarity:** Uncommon; **Cost:** 50 gp
 
@@ -2493,37 +2490,37 @@ when you drink **this** potion, you regain a number of Hit Points depending on t
 - **Superior**, Hit Points 3d10 +30. Rare, 300 gp
 - **Supreme**, Hit Points 5d10 + 50. Very Rare, 1500 gp
 
-## Potion of Invisibility
+### Potion of Invisibility
 
 **Rarity:** Very Rare; **Cost:** 200 gp
 
 when you drink this **potion**, for 1 hour you become invisible. While you are invisible, everything you are carrying or wearing remains invisible with you. The effect ends if you attack or cast a spell.
 
-## Potion of Mind Reading
+### Potion of Mind Reading
 
 **Rarity:** Rare; **Cost:** 200 gp
 
 when you drink this **potion**, you gain the effect of the detect thoughts spell (Saving Throw DC 15).
 
-## Potion of Resistance
+### Potion of Resistance
 
 **Rarity:** Uncommon; **Cost:** 300 gp
 
 when you drink this **potion**, for 1 hour you gain resistance to one type of damage. The Narrator chooses the type of damage or determines it randomly (Acid, Cold, Fire, Lightning, Poison, Sound, Light, Void)
 
-## Potion of Water Breathing
+### Potion of Water Breathing
 
 **Rarity:** Uncommon; **Cost:** 200 gp
 
 after drinking this **potion**, you can breathe underwater for 1 hour.
 
-## Potion of Diminution
+### Potion of Diminution
 
 **Rarity:** Rare; **Cost:** 300 gp
 
 when you drink this **potion**, for 1d4 hours you gain the reduce effect of the enlarge/reduce spell (no concentration required).
 
-## Potion of Poison
+### Potion of Poison
 
 **Rarity:** Uncommon; **Cost:** 35gp
 
@@ -2535,25 +2532,25 @@ There are several types of **poisons**:
 - **Greater Poison**, take 2d8+4 damage. ST DC 18 Fortitude. Rare, 50 gp
 - **Superior Poison**, take 4d10+8 damage. ST DC 24 Fortitude. Very Rare, 125 gp
 
-## Potion of Speed
+### Potion of Speed
 
 **Rarity:** Very Rare; **Cost:** 400 gp
 
 when you drink this **potion**, you gain the effect of the *Haste* spell for 1 minute (no concentration required).
 
-## Potion of Flying
+### Potion of Flying
 
 **Rarity:** Very Rare; **Cost:** 500 gp
 
 when you drink this **potion**, for 10 minutes you gain a flying speed equal to your normal walking speed and can hover. If the potion ends while you are flying, you fall unless you have some other means of staying in the air.
 
-## Well of Many Worlds
+### Well of Many Worlds
 
 **Rarity:** Legendary; **Cost:** 75000 gp
 
 this elegant black **cloth**, soft as silk, is folded to the size of a handkerchief. It unfolds into a circular sheet 1.8 meters in diameter. You can use two actions to unfold and place the well of many worlds on a solid surface, whereupon it creates a two-way portal to another world or plane of existence. Each time the item opens a portal, the Narrator decides where it leads. You can use two actions to close an open portal by grabbing the edges of the cloth and folding it up. Once a well of many worlds has opened a portal, it can' \*\*t do so again for 1d8 hours.
 
-## Poison Resistance
+### Poison Resistance
 
 **Aura:** Faint Transmutation; **Cost:** 1125 gp
 
@@ -2561,7 +2558,7 @@ this elegant black **cloth**, soft as silk, is folded to the size of a handkerch
 
 An **armor** or **shield** with this special ability grants its wearer a +2 bonus to Saving Throws against poison.
 
-## Energy Resistance
+### Energy Resistance
 
 **Aura:** Faint Abjuration; **Cost:** 9000 gp
 
@@ -2569,7 +2566,7 @@ An **armor** or **shield** with this special ability grants its wearer a +2 bonu
 
 This type of **armor** or **shield** protects against one type of energy (Fire, Light, Sound, Electricity, Positive Energy, Negative Energy, Cold, Void) and is decorated with designs depicting the element it protects against. The armor or shield grants Damage Reduction 6 to energy damage per attack that would normally be suffered by the wearer.
 
-## Greater Energy Resistance
+### Greater Energy Resistance
 
 **Aura:** Moderate Abjuration; **Cost:** 21000 gp
 
@@ -2577,19 +2574,19 @@ This type of **armor** or **shield** protects against one type of energy (Fire, 
 
 This type of **armor** or **shield** protects against one type of energy (Fire, Light, Sound, Electricity, Positive Energy, Negative Energy, Cold, Void) and is decorated with designs depicting the element it protects against. The armor or shield grants Resistance to the indicated energy.
 
-## Entangling Net
+### Entangling Net
 
 **Rarity:** Rare; **Cost:** 800 gp
 
 this 3-meter square **net** can be thrown at an opponent to entangle them. The net is very strong and requires the strength of a giant (DC 20) to tear it with bare hands. The net also resists cutting, and must be hit with extreme precision (Defense 25, Hit Points 30) for it to give way. The net can also be hung or placed on the ground as a trap, which will activate magically at the owner' \*\*s command.
 
-## Trapping Net
+### Trapping Net
 
 **Rarity:** Rare; **Cost:** 900 gp
 
 this **net** can only be used underwater, but functions exactly like an entangling net on the surface, floating if necessary up to 9 m away to ensnare an opponent.
 
-## Seeking
+### Seeking
 
 **Aura:** Strong Divination; **Cost:** 3000 gp
 
@@ -2597,7 +2594,7 @@ this **net** can only be used underwater, but functions exactly like an entangli
 
 This ability can only be added to **ranged weapons**. A Seeking weapon veers toward its designated target, negating any bonus due to cover.
 
-## Returning
+### Returning
 
 **Aura:** Moderate Conjuration; **Cost:** 3000 gp
 
@@ -2605,7 +2602,7 @@ This ability can only be added to **ranged weapons**. A Seeking weapon veers tow
 
 A **weapon** with the Returning property can teleport into its owner' \*\*s hands as an Immediate Action, even if it is in another creature' \*\*s possession. This ability has a maximum range of 30 meters, and effects that block teleportation prevent a Returning weapon from returning. A Returning weapon must be in a creature' \*\*s possession for at least 24 hours for this ability to work.
 
-## Holy
+### Holy
 
 **Aura:** Strong Evocation; **Rarity:** Rare; **Cost:** 10000 gp
 
@@ -2615,7 +2612,7 @@ When you hit a fiend or an undead with it, that creature takes an extra 2d10 Lig
 
 While you hold the drawn **weapon**, it creates a 3-meter-radius aura around you. You and all friendly creatures within the aura gain +1d6 on Saving Throws against spells and other magical effects generated by Followers or Devotees of other Patrons. If you have Common Traits with the Patron 13 or more, the radius of the aura increases to 9 meters.
 
-## Dragon Scales
+### Dragon Scales
 
 **Aura:** Moderate Abjuration; **Cost:** 8000 gp; **Rarity:** Legendary
 
@@ -2627,11 +2624,11 @@ While wearing it, you have +1d6 on Saving Throws against the Frightful Presence 
 
 Additionally, with two actions, you can focus your senses to magically determine the distance and direction to the closest dragon within 45 kilometers that is of the same species as the armor. This special action can' \*\*t be used again until the next dawn.
 
-## Scarab of Death
+### Scarab of Death
 
 this **brooch** shaped like a scarab appears to be a simple good luck charm. However, if held in hand for 1 round or worn for 1 Turn, it transforms into a horrible carnivorous insect. Equipped with powerful mandibles, the hungry creature penetrates through leather and fabric, burrowing into the flesh and reaching the heart in 1 round. After killing its victim, the creature resumes the form of a brooch. Only the heat from contact with a living being can animate the monstrous insect, so placing the brooch in a box or case is sufficient precaution to avoid any danger.
 
-## Scarab of Protection
+### Scarab of Protection
 
 **Rarity:** Legendary; **Cost:** 36000 gp
 
@@ -2641,15 +2638,15 @@ if you hold this **medallion** shaped like a scarab in your hands for 1 round, a
 
 - The scarab has 12 charges. If you fail a Saving Throw against a necromancy spell or a harmful effect originating from an undead creature, you can use a Reaction to spend 1 charge and turn the failed Saving Throw into a success. The scarab crumbles to dust and is destroyed when its last charge is spent.
 
-## Cursed Broom of Flying
+### Cursed Broom of Flying
 
 this magic **broom** appears to be a broom of flying. However, when activated, it flies up to a height of 15 m or to the ceiling (if lower) and then stops working, causing its rider to fall.
 
-## Broom of Animated Attack
+### Broom of Animated Attack
 
 this object is indistinguishable in appearance from a normal **broom**. In all tests it appears identical to a flying broom, until it flies 6 meters high. When this happens, the broom performs a pirouette and drops its pilot on their head from a height of 1d4+5 x 30 cm (no falling damage is inflicted since the distance is less than 3 m). The broom then attacks the victim, hitting them in the face with the brush and beating them with the handle. The broom makes two attacks per round with each end (two attacks with the brush and two with the handle for a total of four attacks). The brush blinds the victim for 1 round when it hits. The handle inflicts 1d3 wounds. The broom has Defense 13, 18 Hit Points, and has +4 to Attack Rolls.
 
-## Broom of Flying
+### Broom of Flying
 
 **Rarity:** Uncommon; **Cost:** 8000 gp
 
@@ -2657,7 +2654,7 @@ this wooden **broom**, weighing about 1.5 kilograms (encumbrance 2), functions a
 
 By speaking the command word, naming the location and if you are familiar with it, you can send the broom alone to a location up to 1.5 kilometers away from you. The broom will return to you when you speak another command word, provided it is still within 1.5 kilometers of you.
 
-## Animated Shield
+### Animated Shield
 
 **Aura:** Strong Transmutation; **Cost:** 6000 gp
 
@@ -2667,7 +2664,7 @@ While holding this **shield**, you can use two actions to speak a command word a
 
 The shield remains animated for 1 minute, until you use two actions to end the effect, you are incapacitated, or you die, at which point the shield falls to the ground or back into your hand if you have one free.
 
-## Shield of Missile Attraction
+### Shield of Missile Attraction
 
 **Aura:** Strong Transmutation; **Cost:** 2000 gp
 
@@ -2679,7 +2676,7 @@ While holding this **shield**, you seemingly have resistance to damage from rang
 
 Removing the shield does not end the curse (DC 28). Whenever a ranged weapon attack is made against a target within 3 meters of you, the curse causes you to become the target of the attack.
 
-## Sphere of Annihilation
+### Sphere of Annihilation
 
 **Rarity:** Legendary; **Cost:** 250000 gp
 
@@ -2691,7 +2688,7 @@ The sphere remains stationary until someone controls it. If you are within 18 me
 
 If you attempt to control a sphere that is under another creature' \*\*s control, you make an opposed Arcana check against the other creature' \*\*s Arcana. The winner of the contest gains control of the sphere and can levitate it as normal.
 
-## Dragon Breath
+### Dragon Breath
 
 **Aura:** Faint Evocation; **Cost:** 2500 gp
 
@@ -2701,13 +2698,13 @@ A **shield** with this special ability is usually crafted with a dragon' \*\*s j
 
 On command, 2 Actions, the wearer can consume 1 to 5 charges of the shield to make it emit a Breath in a 3-meter cone that inflicts 1d4 energy damage per charge consumed (Reflex DC 13 halves). This damage is the same type of energy tied to the shield. A shield cannot have more than one Dragon Breath ability.
 
-## Universal Solvent
+### Universal Solvent
 
 **Rarity:** Legendary; **Cost:** 300 gp
 
 this **tube** contains a white liquid with a strong alcohol smell. You can use two actions to pour its contents onto a surface within reach. The liquid instantly dissolves 1000 square cm of adhesive it touches, including sovereign glue.
 
-## Mirror of Mental Prowess
+### Mirror of Mental Prowess
 
 **Rarity:** Very Rare; **Cost:** 15000 gp
 
@@ -2721,13 +2718,13 @@ this object appears to be a normal **mirror** one and a half meters tall and 60 
 
 - Once a week, the mirror can accurately answer a question about a person reflected on its surface (an effect similar to the legend lore spell).
 
-## Mirror of Duplication
+### Mirror of Duplication
 
 **Rarity:** Legendary
 
 legendary, this **mirror** is a little more than a meter tall and a little less than a meter wide. When a creature is reflected on the mirror' \*\*s surface, its reflected image (an identical duplicate in every way) comes out to attack the original. The duplicate has all the equipment and powers of the original, including magic. The duplicate disappears immediately, along with all its objects, upon the death of either itself or the original.
 
-## Mirror of Life Trapping
+### Mirror of Life Trapping
 
 **Rarity:** Rare; **Cost:** 18000 gp
 
@@ -2745,95 +2742,95 @@ While you are within 1 meter of the mirror, you can use two actions to speak the
 
 In a similar way, you can use two actions to speak a second command word and free one of the creatures trapped in the mirror. The freed creature appears, along with all its possessions, in the unoccupied space nearest to the mirror and facing away from it.
 
-## Defense Pin
+### Defense Pin
 
 **Rarity:** Uncommon; **Cost:** 7500 gp
 
 the **pin** can absorb 101 damage from Force spells, then loses its magical properties.
 
-## Winged Boots
+### Winged Boots
 
 **Rarity:** Rare; **Cost:** 15000 gp
 
 while wearing these **boots**, you have a flying speed equal to your walking speed. You can use these boots to fly for up to 4 hours, all at once or in short flights, each of which uses a minimum of 1 minute of duration. If the duration ends while you are flying, you descend at a rate of 9 meters per round until you land. The boots regain 2 hours of flying capability each dawn.
 
-## Dancing Boots
+### Dancing Boots
 
 these **boots** function as other magical boots. However, when the character enters combat or attempts to flee from potential combat, they are affected by an irresistible dance spell, with no Saving Throw allowed. It is possible to remove the Dancing Boots with the Remove Curse or Wish spell.
 
-## Boots of Elvenkind
+### Boots of Elvenkind
 
 **Rarity:** Uncommon; **Cost:** 3000 gp
 
 while you wear these **boots**, your steps make no sound, regardless of the surface you are moving across. Moving silently does not force you to treat the terrain as difficult (though it might still be difficult).
 
-## Boots of the Winterlands
+### Boots of the Winterlands
 
 **Cost:** 10000 gp
 
 while you wear these **boots** you have resistance to cold damage, ignore difficult terrain created by snow or ice. You can tolerate temperatures as low as -45°C without requiring additional protection. If you wear heavy clothing, you can tolerate temperatures as low as -75°C.
 
-## Boots of Striding and Springing
+### Boots of Striding and Springing
 
 **Rarity:** Uncommon; **Cost:** 5000 gp
 
 while you wear these **boots**, your walking speed becomes 9 meters, unless your walking speed is higher, and your speed isn' \*\*t reduced if you are encumbered or wearing heavy armor. In addition, you jump three times the normal distance, up to a maximum of 9 meters.
 
-## Boots of Levitation
+### Boots of Levitation
 
 **Rarity:** Rare; **Cost:** 5000 gp
 
 while you wear these **boots**, you can use two actions at will to cast the Levitation spell on yourself.
 
-## Boots of Speed
+### Boots of Speed
 
 **Rarity:** Rare; **Cost:** 5000 gp
 
 while you wear these **boots**, you can use a Reaction to gain an additional Movement Action. This ability can be used for a maximum of 10 minutes per day. The ability recharges at dawn.
 
-## Talisman of Pure Good
+### Talisman of Pure Good
 
 **Rarity:** Legendary; **Cost:** 50000 gp
 
 a Devotee of Gradh or Sumkjr in possession of this item can cause a chasm of flames to appear at the feet of a Devotee of Calicante or Shayalia within 30 m. The victim is swallowed by fire and falls screaming toward the center of the Earth. A talisman of pure good has 6 charges and cannot be recharged. If a Devotee of Calicante or Shayalia touches it, they take 6d6 damage. Any other Devotee or Follower suffers no effect. The **Talisman** pulses with light within 36 meters of a Devotee or Follower of Calicante or Shayalia.
 
-## Talisman of Ultimate Evil
+### Talisman of Ultimate Evil
 
 **Rarity:** Legendary; **Cost:** 50000 gp
 
 this **talisman** works exactly like the talisman of pure good but with the Patrons reversed.
 
-## Talisman of Poison Protection
+### Talisman of Poison Protection
 
 **Rarity:** Rare; **Cost:** 5000 gp
 
 while wearing this **pendant**, poisons have no effect on you. You are immune to the poisoned condition and have immunity to poison damage.
 
-## Talisman of Health
+### Talisman of Health
 
 **Rarity:** Rare; **Cost:** 5000 gp
 
 while wearing this **pendant**, you are immune to contracting any disease. If you are already infected with a disease, its effects are suspended while you wear this pendant.
 
-## Talisman of the Sphere
+### Talisman of the Sphere
 
 **Rarity:** Legendary; **Cost:** 75000 gp
 
 when you make an Arcana check to control a sphere of annihilation while holding this **talisman**, you have a +5 bonus. In addition, when you start your round with control over a sphere of annihilation, you can use two actions to levitate it 3 meters plus an additional number of meters equal to 3 x your Intelligence score.
 
-## Drums of Panic
+### Drums of Panic
 
 **Rarity:** Uncommon; **Cost:** 1500 gp
 
 these **drums** are similar to timpani (small percussion instruments that are easily portable). They come in pairs and have a nondescript appearance. If both are played, all creatures within 72 m (except those within a 3 m circle centered on the drums) are overcome with Fear and flee for 30 rounds at maximum speed. A Will Saving Throw DC 21 is allowed to save from the effects.
 
-## Drums of Stunning
+### Drums of Stunning
 
 **Rarity:** Rare
 
 these two paired **drums** resemble the drums of panic; when both are played, all creatures within 3 m must succeed on a Fortitude Saving Throw DC 21 or be stunned for 2d4 rounds. All creatures within 21 m are immediately deafened. Greater restoration, heal, regeneration, or similar spells can cure the deafness.
 
-## Flying Carpet
+### Flying Carpet
 
 **Rarity:** Very Rare; **Cost:** 15000 gp
 
@@ -2853,7 +2850,7 @@ There are four sizes of flying carpet. The Narrator chooses the carpet' \*\*s si
 
 The Capacity value indicates both the weight carried and the Encumbrance. The carpet can carry up to double the load indicated in the table, but flies at half speed if it carries more.
 
-## Titanic Weapon
+### Titanic Weapon
 
 **Aura:** Moderate transmutation; **Cost:** 3000 gp
 
@@ -2861,7 +2858,7 @@ The Capacity value indicates both the weight carried and the Encumbrance. The ca
 
 This giant **weapon** is 3 m long and weighs almost 40 kg (8 Encumbrance). If used as a weapon, it has a +2 bonus to hit and deals 2 die categories higher of damage. It can also be used to quickly drive piles as thick as tree trunks and to break down doors and gates with a few blows. Due to fatigue when using it, it cannot be wielded for more than 10 rounds per day.
 
-## Titanic Armor
+### Titanic Armor
 
 **Aura:** Moderate transmutation; **Cost:** 15000 gp
 
@@ -2869,7 +2866,7 @@ This giant **weapon** is 3 m long and weighs almost 40 kg (8 Encumbrance). If us
 
 An **armor** with the Titanic property is oversized, although the effect is only external and the interior accommodates a creature as normal, without requiring modifications. A creature wearing a Titanic armor is considered one size category larger, including for the purpose of using objects and weapons or being affected by special attacks that depend on size, such as Swallow and Trample.
 
-## Ghost Touch
+### Ghost Touch
 
 **Aura:** Moderate evocation; **Cost:** 3000 gp
 
@@ -2877,25 +2874,25 @@ An **armor** with the Titanic property is oversized, although the effect is only
 
 A Ghost Touch **weapon** inflicts additional critical damage when it hits creatures with Incorporeal Movement. While wielding a Ghost Touch weapon, you can see invisible creatures.
 
-## Tome of Clear Thought
+### Tome of Clear Thought
 
 **Rarity:** Very Rare; **Cost:** 15000 gp
 
 this **book** contains memory and logic exercises, and its words are suffused with magic. If you spend 48 hours over a period of 6 days or fewer studying the book' \*\*s contents and practicing its guidelines, your Intelligence score increases by 1. Once you' \*\*ve read the manual, it loses its magic, regaining it after a century. The *cursed version* of this manual, while appearing absolutely identical to the original, causes the loss of one Intelligence point.
 
-## Tome of Leadership and Influence
+### Tome of Leadership and Influence
 
 **Rarity:** Very Rare; **Cost:** 15000 gp
 
 this **book** contains guidelines on how to influence and charm others, and its words are suffused with magic. If you spend 48 hours over a period of 6 days or fewer studying the book' \*\*s contents and practicing its guidelines, your Charisma score increases by 1. Once you' \*\*ve read the manual, it loses its magic, regaining it after a century. The *cursed version* of this manual, while appearing absolutely identical to the original, causes the loss of one Charisma point.
 
-## Tome of Understanding
+### Tome of Understanding
 
 **Rarity:** Very Rare; **Cost:** 15000 gp
 
 this **book** contains intuition and discernment exercises, and its words are suffused with magic. If you spend 48 hours over a period of 6 days or fewer studying the book' \*\*s contents and practicing its guidelines, your Wisdom score increases by 1, as does your maximum for that ability score. Once you' \*\*ve read the manual, it loses its magic, regaining it after a century. The *cursed version* of this manual, while appearing absolutely identical to the original, causes the loss of one Wisdom point.
 
-## Thundering
+### Thundering
 
 **Aura:** Weak necromancy; **Cost:** 3000 gp
 
@@ -2903,7 +2900,7 @@ this **book** contains intuition and discernment exercises, and its words are su
 
 A Thundering **weapon** creates a tremendous crash like thunder when it scores a Critical Hit. The sonic energy doesn' \*\*t harm the wielder and inflicts 1d8 additional sonic damage for each Critical Hit scored. Anyone subject to a Critical Hit from a Thundering weapon must make a Fortitude Saving Throw DC 14 or be permanently Deafened.
 
-## Transforming
+### Transforming
 
 **Aura:** Moderate transmutation; **Cost:** 5000 gp
 
@@ -2913,7 +2910,7 @@ This ability can only be added to melee **weapons**. A Transforming weapon alter
 
 The weapon retains all of its abilities, including bonuses and special abilities of the weapon, except those prohibited by its current form. If left unattended, the weapon returns to its original form.
 
-## Item Finder
+### Item Finder
 
 **Aura:** Light divination; **Cost:** 1000 gp
 
@@ -2921,7 +2918,7 @@ The weapon retains all of its abilities, including bonuses and special abilities
 
 This ability grants the wielder of this **weapon** the ability to cast the Locate Object spell once per day
 
-## Robe of Eyes
+### Robe of Eyes
 
 **Rarity:** Legendary; **Cost:** 30000 gp
 
@@ -2937,7 +2934,7 @@ The eyes on the robe can' \*\*t be closed or averted, and while wearing this rob
 
 The *light* spell cast on the robe or a daylight spell cast within 1 meter of the robe causes you to be blinded for 1 minute. At the end of each of your turns, you can make a Fortitude Saving Throw (DC 15 for light or DC 19 for daylight), ending the blinded condition on a success.
 
-## Robe of Useful Items
+### Robe of Useful Items
 
 **Rarity:** Uncommon; **Cost:** 300 gp
 
@@ -2968,19 +2965,19 @@ Roll a d100 on the following table to discover the properties of the other 4d4 p
 | 91-96 | Window (60 x 120 cm, up to 60 cm deep), which you can place on any vertical surface within reach. |
 | 97-100 | Portable ram. |
 
-## Robe of Scintillating Colors
+### Robe of Scintillating Colors
 
 **Rarity:** Very Rare; **Cost:** 6000 gp
 
 this **robe** has 3 charges, and regains 1 expended charge each day at dawn. While wearing it, you can use two actions and expend 1 charge to cause the garment to produce a shifting pattern of dazzling colors until the end of your next round. During this period, the robe sheds bright light in a 9-meter radius and dim light for 18 meters. Creatures that can see you have -1d6 to Attack Rolls against you. Additionally, any creature in the bright light that sees you when the robe' \*\*s power is activated must succeed on a Will Saving Throw with DC 17 or be stunned until the effect ends.
 
-## Robe of Blending
+### Robe of Blending
 
 **Rarity:** Rare; **Cost:** 2500 gp
 
 when wearing this **robe**, a character immediately understands its power. A robe of blending allows the character to blend into the surroundings, whatever they may be, and to hide. You have +1d6 on Stealth checks to hide in shadows. The wearer can take on the appearance of another humanoid at will, as with the *Alter Self* spell (Change Appearance). In this case, the wearer' \*\*s friends and those who know them very well are instinctively aware of their true identity.
 
-## Robe of the Archmage
+### Robe of the Archmage
 
 **Rarity:** Legendary; **Cost:** 8000 gp
 
@@ -2990,37 +2987,37 @@ this apparently normal **garment** can be yellow (01-45 on 1d100), gray (46-75),
 
 - +2 to Saving Throws against spells and magical items
 
-## Robe of Weakness
+### Robe of Weakness
 
 **Rarity:** Rare; **Cost:** 5000 gp
 
 a **robe** of weakness appears to be a magical garment of another type. As soon as a character puts it on, their Strength and Intelligence drop to -3, and they lose the ability to cast spells. The robe can be easily removed, but to restore the attributes requires *Remove Curse* followed by *heal*.
 
-## Robe of Stars
+### Robe of Stars
 
 **Rarity:** Rare; **Cost:** 60000 gp
 
 while wearing this **robe**, you gain a +1 bonus to Saving Throws. Six stars, positioned on the upper front part of the robe, are larger than the others. While wearing this robe, you can use 1 Action to pull off one of the stars and use it to cast Arcane dart (1d4+1). Each day at sunset, the removed star reappears on the robe. While wearing the robe, you can use two actions to enter the Astral Plane along with everything you wear or carry. You will remain there until you use two actions to return to the plane where you were before. You reappear in the space you last occupied, or if that space is occupied, in the nearest unoccupied space.
 
-## Censer of Cursed Summoning
+### Censer of Cursed Summoning
 
 **Rarity:** Rare
 
 this **censer** appears to be, and seems to function as, an air elemental censer. However, once lit, it is impossible to extinguish for 1d4 rounds. In each round, an air elemental emerges and attacks all nearby creatures.
 
-## Elemental Air Censer
+### Elemental Air Censer
 
 **Rarity:** Rare; **Cost:** 1500 gp
 
 this **censer** can be used to summon and control an air elemental in a manner similar to the summon elemental spell. It is necessary to prepare the magical item and conduct a ritual for one round before the actual summoning, which requires one round. After the elemental has been summoned, it is necessary to maintain concentration in order to give it commands.
 
-## Ljust' \*\*s Salve
+### Ljust' \*\*s Salve
 
 **Rarity:** Uncommon; **Cost:** 5000 gp
 
 this glass **jar**, 7.5 centimeters in diameter, contains 1d4 + 1 doses of a thick mixture. The jar and its contents weigh 250 grams, encumbrance 1. With two actions, one dose of the salve can be swallowed or applied to the skin. The creature that receives it regains 2d8 + 2 Hit Points, stops being poisoned, and is cured of any disease.
 
-## Vampiric
+### Vampiric
 
 **Aura:** Moderate necromancy; **Cost:** 8000 gp
 
@@ -3028,7 +3025,7 @@ this glass **jar**, 7.5 centimeters in diameter, contains 1d4 + 1 doses of a thi
 
 When you attack a creature with this magic **weapon** and score a critical on the Attack Roll, the target, except for constructs and undead, takes additional critical damage and the wielder regains 1d6 Hit Points.
 
-## Portable Hole
+### Portable Hole
 
 **Rarity:** Rare; **Cost:** 10000 gp
 
@@ -3040,7 +3037,7 @@ If the Hole is folded up, a creature inside the extradimensional space can use t
 
 Placing a Portable Hole inside the extradimensional space created by a bag of holding, handy haversack, or similar item instantly destroys both items and opens a gateway to the Astral Plane. Any creature within 3 meters of the gateway is sucked through it and deposited in a random location on the Astral Plane. Then the gateway closes. The gateway is one-way and cannot be reopened.
 
-## Speed
+### Speed
 
 **Aura:** Moderate transmutation; **Cost:** 15000 gp
 
@@ -3048,32 +3045,32 @@ Placing a Portable Hole inside the extradimensional space created by a bag of ho
 
 When making multiple attacks (2 Actions), the wielder of a Speed **weapon** can make an additional attack with the weapon without using Action. The additional attack does not have the penalties for multiple attacks. This ability does not stack with similar spells or effects.
 
-## Arcane Fan
+### Arcane Fan
 
 **Rarity:** Uncommon; **Cost:** 1500 gp
 
 while holding this **fan**, you can use two actions to cast the gust of wind spell (Saving Throw DC 15) through it. Once used, the fan
 should not be used again until the next dawn. Each time it is used before then, there is a cumulative 20\% chance that it will not work and will tear into useless, nonmagical tatters.
 
-## Rod of Mighty Striking
+### Rod of Mighty Striking
 
 **Rarity:** Very Rare; **Cost:** 30000 gp
 
 a **rod** of mighty striking inflicts 1d8+3 damage, and functions as a magical light mace +3. When the rod is used against golems, it consumes 1 charge per hit inflicted, and inflicts 2d8+6 damage. Note that when the rod is used as a weapon against a golem, a Critical Attack Roll instantly annihilates it. In addition, this rod inflicts additional damage to fiends and undead. When attacking these monsters, a Critical Attack Roll causes the consumption of 1 charge, and the rod inflicts triple damage.
 
-## Rod of Charming
+### Rod of Charming
 
 **Rarity:** Rare; **Cost:** 28000 gp
 
 by spending 1 charge, the wielder of the **rod** can cast dominate beast, with 2 charges Dominate Person, and with 3 charges dominate monster.
 
-## Rod of Absorption
+### Rod of Absorption
 
 **Rarity:** Very Rare; **Cost:** 50000 gp
 
 while holding this **rod**, you can use an Action to absorb a spell that targets only you and has no area of effect. The effect of the absorbed spell is canceled, and the energy of the spell (not the spell itself) is absorbed by the rod. During its existence, the rod can absorb and contain up to a sum of 31 spell levels. Once the rod has absorbed 8 spells (max level 4), it cannot absorb any more. If you are the target of a spell that the rod cannot contain, the rod has no effect on the spell. When you pick up the rod, you know how many spells the rod has absorbed so far. If you are a spellcaster and hold the rod, you can convert all the energy contained to get 10 more Magic Points.
 
-## Rod of Lordly Might
+### Rod of Lordly Might
 
 **Cost:** 50000 gp
 
@@ -3101,7 +3098,7 @@ legendary, this **rod** has a flanged head, and functions as a magic mace that g
 
 This rod cannot be recharged. When the charges run out, it remains a
 
-## Rod of Alertness
+### Rod of Alertness
 
 **Rarity:** Very Rare; **Cost:** 25000 gp
 
@@ -3113,7 +3110,7 @@ this **rod** with a flanged head has the following properties.
 
 *Protective Aura*. With two actions, you can plant the end of the rod in the ground. At that point, the rod' \*\*s head emits bright light in a 18-meter radius and dim light for 36 meters. While in this bright light, you and any friendly creature gain a +1 bonus to Defense and Saving Throws and can sense the location of any invisible hostile creature that is also in the bright light. The rod' \*\*s head stops glowing and the effect ends after 10 minutes, or when a creature uses two actions to pull the rod from the ground. This property can' \*\*t be used again until the next dawn.
 
-## Rod of Security
+### Rod of Security
 
 **Rarity:** Very Rare; **Cost:** 90000 gp
 
@@ -3123,25 +3120,25 @@ For each hour spent in this paradise, a visitor regains Hit Points as if they ha
 
 When the time runs out or you use two actions to end it, all visitors reappear in the location they occupied when you activated the rod, or in the nearest unoccupied space to that location. The rod can' \*\*t be used again for ten days.
 
-## Rod of Rulership
+### Rod of Rulership
 
 **Rarity:** Rare; **Cost:** 16000 gp
 
 you can use two actions to present the **rod** and command obedience from each creature of your choice that you can see within 36 meters of you. Each target must succeed on a Will Saving Throw with DC 17 or be Charmed by you for 8 hours. While charmed in this way, the creature regards you as a trusted leader. If harmed by you or your companions, or ordered to do something contrary to its nature, the target ceases to be charmed in this way. The rod can' \*\*t be used again until the next dawn.
 
-## Immovable Rod
+### Immovable Rod
 
 **Rarity:** Uncommon; **Cost:** 5000 gp
 
 this flat iron **rod** has a button on one end. You can use two actions to press the button, which causes the rod to magically fix in place. Until you or another creature uses two actions to press the button again, the rod doesn' \*\*t move, even if it is defying gravity. The rod can hold up to 4000 kilograms of weight. More weight causes the rod to deactivate and fall. A creature can use two actions to make a Fortitude Saving Throw with Strength DC 30, moving the rod up to 3 meters on a success.
 
-## Tentacle Rod
+### Tentacle Rod
 
 **Rarity:** Rare; **Cost:** 5000 gp
 
 this **rod** is a magic weapon that ends in three leather tentacles. While holding the rod, you can use two actions to direct each tentacle to attack a visible creature within 3 meters of you. Each tentacle makes a melee Attack Roll with a +9 bonus. On a hit, the tentacle deals 1d6 bludgeoning damage. If you hit a target with all three tentacles, it must make a Fortitude Saving Throw with DC 15. On a failed save, the creature' \*\*s speed is halved, it has -1d6 to Reflex Saving Throws, and for 1 minute it cannot use its reactions. Moreover, during each of its turns, it can take either two actions or two actions but not both. The target can repeat the Saving Throw at the end of each of its turns, ending the effect on itself on a success.
 
-## Vorpal
+### Vorpal
 
 **Aura:** Very strong evocation; **Cost:** 150000 gp
 
@@ -3153,7 +3150,7 @@ A creature is immune to this effect if it is immune to slashing damage, doesn' \
 
 Such a creature instead takes 6d8 extra slashing damage from the hit.
 
-## Vulnerability
+### Vulnerability
 
 **Aura:** Moderate necromancy; **Cost:** 3000 gp
 
@@ -3161,7 +3158,7 @@ Such a creature instead takes 6d8 extra slashing damage from the hit.
 
 While wearing this **armor**, you have resistance to one of the following damage types: bludgeoning, piercing, or slashing. The Narrator chooses the type. The armor is cursed, while you are cursed, you have vulnerability to two of the three damage types associated with the armor (that isn' \*\*t the one to which you have resistance).
 
-## Handy Haversack
+### Handy Haversack
 
 **Rarity:** Rare; **Cost:** 7000 gp
 
@@ -3174,19 +3171,19 @@ The haversack has a few limitations. If overloaded, or if a sharp object cuts it
 
 Placing the haversack inside an extradimensional space created by a bag of holding, portable hole, or similar item instantly destroys both items and opens a gate to the Astral Plane. The gate originates where the one item was placed inside the other. Any creature within 3 meters of the gate is sucked through it and deposited in a random location on the Astral Plane. The gate then closes. The gate is one-way and cannot be reopened.
 
-## Hoe of the Titans
+### Hoe of the Titans
 
 **Rarity:** Uncommon; **Cost:** 2000 gp
 
 this oversized tool is 3 m long and weighs 120 kg (30 Encumbrance), and can only be used by a giant (or an enlarged character) to move large amounts of soil and build embankments (a 3 m cube per Turn). The **hoe** can also be used to break stone very quickly. If used as a weapon, it has a +3 bonus to hit and inflicts 5d6 damage.
 
-## Horseshoes of Speed
+### Horseshoes of Speed
 
 **Rarity:** Rare; **Cost:** 5000 gp
 
 these iron **horseshoes** come in sets of four. When all four horseshoes are attached to a dinosaur steed or similar creature, they increase that creature' \*\*s walking speed by 9 meters.
 
-## Horseshoes of a Zephyr
+### Horseshoes of a Zephyr
 
 **Rarity:** Very Rare; **Cost:** 1500 gp
 
