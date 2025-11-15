@@ -6,5 +6,7 @@ Benvenuto nella wiki del progetto TUS.
 
 - 2025-11-15 - [OBSSv2 (Italiano)](2025-11-15-OBSSv2)
 - 2025-11-15 - [OBSSv2 (English)](2025-11-15-OBSSv2-eng)
+- 2025-11-15 - [OBSSv2 (Italiano)](2025-11-15-OBSSv2)
+- 2025-11-15 - [OBSSv2 (English)](2025-11-15-OBSSv2-eng)
 - 2025-09-28 - [OBSSv2 (Italiano)](2025-09-28-OBSSv2)
 - 2025-09-28 - [OBSSv2 (English)](2025-09-28-OBSSv2-eng)
